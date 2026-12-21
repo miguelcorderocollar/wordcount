@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direction C: Poster</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  .dir { --field:#c2b8ff; --ink:#000; --soft:#3b3366; --paper:#fff;
+         font-family:"Onest", system-ui, sans-serif; color:var(--ink); }
+  .cap { font: 500 14px/1.4 var(--font-sans, system-ui); margin: 0 0 12px; color: var(--muted-foreground, #666); }
+  .row { display:flex; gap:16px; flex-wrap:wrap; }
+  .phone { width:340px; background:var(--field); border-radius:28px; padding:20px 20px 22px; box-sizing:border-box; display:flex; flex-direction:column; }
+  .top { display:flex; justify-content:space-between; align-items:center; font-size:14px; font-weight:500; }
+  .wm { font-family:"Big Shoulders Display"; font-weight:900; font-size:22px; line-height:.8; text-transform:lowercase; }
+  .top a { color:var(--ink); }
+  .q { font-family:"Big Shoulders Display"; font-weight:900; font-size:60px; line-height:.86; margin:28px 0 16px; letter-spacing:-.005em; }
+  .lede { font-size:15px; line-height:1.45; margin:0 0 20px; max-width:28ch; }
+  .modes { background:var(--paper); border-radius:18px; padding:6px; display:grid; gap:2px; }
+  .modes div { display:flex; justify-content:space-between; padding:11px 12px; border-radius:12px; font-size:14px; }
+  .modes div b { font-weight:700; font-size:16px; }
+  .modes .on { background:var(--ink); color:#fff; }
+  .btn { display:block; text-align:center; background:var(--ink); color:#fff; border-radius:18px; padding:17px; font-weight:700; font-size:16px; margin-top:10px; }
+  .pr { text-align:center; font-size:14px; margin-top:12px; text-decoration:underline; text-underline-offset:3px; }
+  /* result */
+  .r-lab { font-size:16px; font-weight:500; margin:22px 0 0; }
+  .big { font-family:"Big Shoulders Display"; font-weight:900; font-size:116px; line-height:.8; letter-spacing:-.01em; margin:4px 0 6px -3px; font-variant-numeric:tabular-nums; }
+  .words { font-family:"Big Shoulders Display"; font-weight:900; font-size:40px; line-height:.9; }
+  .rng { font-size:14.5px; margin:10px 0 16px; }
+  .panel { background:var(--paper); border-radius:18px; padding:14px; }
+  .panel h2 { font-size:14px; font-weight:700; margin:0 0 10px; display:flex; justify-content:space-between; }
+  .panel h2 span { font-weight:500; color:var(--soft); }
+  .bars { display:flex; gap:3px; align-items:flex-end; height:64px; }
+  .bars i { flex:1; background:var(--ink); border-radius:2px 2px 0 0; }
+  .cmp { display:flex; justify-content:space-between; margin-top:12px; font-size:12.5px; border-top:1px solid #0000001a; padding-top:10px; }
+  .cmp b { display:block; font-family:"Big Shoulders Display"; font-size:22px; font-weight:900; }
+  .cmp .me { background:var(--field); border-radius:8px; padding:0 6px; }
+</style>
+</head>
+<body>
+<p class="cap">C. Poster: one flat colour field, black condensed type set huge, white panels for the controls. Loud and made for screenshots.</p>
+<div class="row dir">
+  <div class="phone">
+    <div class="top"><div class="wm">wordcount</div><a href="#">How it works</a></div>
+    <div class="q">How many English words do you know?</div>
+    <p class="lede">Pick the meaning of each word. Get one number you can compare with anyone.</p>
+    <div class="modes">
+      <div><b>Quick</b><span>25 words, 3 min</span></div>
+      <div class="on"><b>Standard</b><span>50 words, 6 min</span></div>
+      <div><b>Precise</b><span>100 words, 12 min</span></div>
+      <div><b>Adaptive</b><span>Stops when sure</span></div>
+    </div>
+    <a class="btn">Start</a>
+    <div class="pr">Or practise without a score</div>
+  </div>
+  <div class="phone">
+    <div class="top"><div class="wm">wordcount</div><a href="#">How it works</a></div>
+    <p class="r-lab">You know about</p>
+    <div class="big">13,800</div>
+    <div class="words">English words</div>
+    <p class="rng">Likely 12,900 to 14,700. That's C1, advanced.</p>
+    <div class="panel">
+      <h2>Band by band <span>common to rare</span></h2>
+      <div class="bars"><i style="height:100%"></i><i style="height:98%"></i><i style="height:97%"></i><i style="height:95%"></i><i style="height:93%"></i><i style="height:90%"></i><i style="height:86%"></i><i style="height:80%"></i><i style="height:74%"></i><i style="height:66%"></i><i style="height:58%"></i><i style="height:50%"></i><i style="height:42%"></i><i style="height:34%"></i><i style="height:27%"></i><i style="height:20%"></i><i style="height:15%"></i><i style="height:10%"></i><i style="height:7%"></i><i style="height:4%"></i></div>
+      <div class="cmp"><div>B2 learner<b>6,500</b></div><div class="me">You<b>13,800</b></div><div>Native adult<b>20,000</b></div></div>
+    </div>
+    <a class="btn">Share result</a>
+  </div>
+</div>
+</body>
+</html>
