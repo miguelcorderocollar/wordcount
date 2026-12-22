@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How it works, Wordcount</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="wordcount.css">
+<style>.how{padding-top:var(--wc-space-7)} .how .display{max-width:12ch;font-size:clamp(2.75rem,12vw,5.5rem)}</style>
+</head>
+<body>
+<div class="page">
+  <header class="bar">
+    <a class="wordmark" href="home.html" aria-label="Wordcount home">
+      <picture><source srcset="../assets/wordmark-on-dark.svg" media="(prefers-color-scheme: dark)"><img src="../assets/wordmark.svg" alt="Wordcount" height="26"></picture>
+    </a>
+    <nav aria-label="Main"><a href="practice.html">Practice</a><a href="how-it-works.html">How it works</a></nav>
+  </header>
+
+  <main class="main how" id="main">
+    <h1 class="display">How we count your words</h1>
+    <div class="prose">
+      <p class="lede" style="max-width:46ch">Nobody can ask you every word in English. So we ask a few from each level, and work out the rest.</p>
+
+      <ol class="steps">
+        <li><div>We sort English words from the most common to the rarest, and cut the list into groups of 1,000.</div></li>
+        <li><div>We ask you some words from each group, and move up while you keep getting them right.</div></li>
+        <li><div>The share you know in a group tells us how many of its 1,000 words you know. We add up all the groups.</div></li>
+      </ol>
+
+      <div class="formula" role="group" aria-label="Example: four of the forty groups and the total">
+        <div class="row small muted"><span>Group</span><span>You know</span><span></span><span class="r">Words</span></div>
+        <div class="row"><span>1k</span><span class="b"><span style="width:98%"></span></span><span class="r">98%</span><span class="r">980</span></div>
+        <div class="row"><span>5k</span><span class="b"><span style="width:90%"></span></span><span class="r">90%</span><span class="r">900</span></div>
+        <div class="row"><span>10k</span><span class="b"><span style="width:49%"></span></span><span class="r">49%</span><span class="r">490</span></div>
+        <div class="row"><span>15k</span><span class="b"><span style="width:9%"></span></span><span class="r">9%</span><span class="r">90</span></div>
+        <div class="total"><span>All 40 groups together</span><span class="num">9,400</span></div>
+      </div>
+
+      <h2>Why you should say “I don't know”</h2>
+      <p>With four answers, a blind guess is right one time in four. A wrong guess lowers your result more than “I don't know” does, so being honest gives you the best number.</p>
+
+      <h2>Why there's a range</h2>
+      <p>We only ask a sample, so your real number could be a little higher or lower. Longer tests ask more words and give a narrower range.</p>
+
+      <h2>What counts as a word</h2>
+      <p>One word and its forms count once: <b>run</b>, <b>runs</b> and <b>running</b> are one word. <!-- BUILD: confirm the counting unit (lemma or word family) and reword to match. --></p>
+
+      <h2>Questions</h2>
+      <div class="faq">
+        <details open><summary>Is this my English level?</summary><p>It's one part of it. Vocabulary size says a lot about how well you read, and less about how well you speak or write.</p></details>
+        <details><summary>Can I take it again?</summary><p>Yes. You'll get different words, so expect a slightly different number.</p></details>
+        <details><summary>What do you store?</summary><p>Nothing. Your answers and your practice history stay in your browser.</p></details>
+      </div>
+
+      <h2>Sources</h2>
+      <!-- BUILD: add links, licences and the studies behind the reference groups once verified. -->
+      <ul>
+        <li>Method: the Vocabulary Size Test by Paul Nation and David Beglar.</li>
+        <li>How common each word is: an open word-frequency list.</li>
+        <li>Meanings: written by us, checked against Open English WordNet and Wiktionary.</li>
+      </ul>
+      <p style="margin-top:var(--wc-space-6)"><a class="btn" style="background:var(--wc-ink);color:var(--wc-on-ink)" href="home.html">Take the test</a></p>
+    </div>
+  </main>
+  <footer class="foot"><span>Your answers stay in your browser.</span><a href="how-it-works.html">Method and sources</a></footer>
+</div>
+<script>/* mockup only */ if (innerWidth >= 960) document.documentElement.classList.add("show-keys");</script>
+</body>
+</html>

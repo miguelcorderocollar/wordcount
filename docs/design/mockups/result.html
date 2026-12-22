@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>9,400 words, Wordcount</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="wordcount.css">
+<style>
+  .result { padding-top: var(--wc-space-6); }
+  .result .actions { margin-top: var(--wc-space-6); }
+  @media (min-width: 960px) {
+    .result { display: grid; grid-template-columns: 1fr 1fr; gap: var(--wc-space-8); padding-top: var(--wc-space-8); align-items: start; }
+    .result .headline { position: sticky; top: var(--wc-space-6); }
+    .result .detail .section:first-child { margin-top: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="bar">
+    <a class="wordmark" href="home.html" aria-label="Wordcount home">
+      <picture><source srcset="../assets/wordmark-on-dark.svg" media="(prefers-color-scheme: dark)"><img src="../assets/wordmark.svg" alt="Wordcount" height="26"></picture>
+    </a>
+    <nav aria-label="Main"><a href="practice.html">Practice</a><a href="how-it-works.html">How it works</a></nav>
+  </header>
+
+  <main class="main" id="main">
+    <div class="result">
+      <section class="headline score-box">
+        <p class="score-label">You know about</p>
+        <!-- Count-up runs on the text, then .is-drawing sweeps the marker in. Screen readers get the final value only. -->
+        <h1 style="margin:0;font-size:inherit"><span class="score mark is-drawing">9,400</span><span class="score-unit" style="display:block">English words</span></h1>
+        <p class="score-range num">Most likely between 8,700 and 10,100</p>
+        <div class="chips"><span class="chip"><b>C1</b> Advanced</span></div>
+        <div class="actions">
+          <button class="btn btn--block">Share my result</button>
+          <button class="btn btn--block btn--ghost">Challenge a friend</button>
+          <div class="share-links"><button class="btn btn--quiet">Copy link</button><button class="btn btn--quiet">X</button><button class="btn btn--quiet">WhatsApp</button><button class="btn btn--quiet">LinkedIn</button></div>
+        </div>
+      </section>
+
+      <div class="detail">
+        <section class="section">
+          <h2 class="h2">Where your words run out</h2>
+          <p class="bands-readout" aria-live="polite" data-default="You know nearly all of the first 5,000 words. After 9,000, it's fewer than half.">You know nearly all of the first 5,000 words. After 9,000, it's fewer than half.</p>
+          <div class="bands">
+            <div class="bands-plot" role="img" tabindex="0" aria-label="Share of words known in each group of 1,000, from the most common to the rarest. Use the table below for every value."><i class="inferred" style="--k:98%" data-band="1" data-pct="98"></i><i class="inferred" style="--k:97%" data-band="2" data-pct="97"></i><i class="" style="--k:96%" data-band="3" data-pct="96"></i><i class="" style="--k:94%" data-band="4" data-pct="94"></i><i class="" style="--k:90%" data-band="5" data-pct="90"></i><i class="" style="--k:85%" data-band="6" data-pct="85"></i><i class="" style="--k:79%" data-band="7" data-pct="79"></i><i class="" style="--k:70%" data-band="8" data-pct="70"></i><i class="" style="--k:60%" data-band="9" data-pct="60"></i><i class="drop" style="--k:49%" data-band="10" data-pct="49"></i><i class="" style="--k:38%" data-band="11" data-pct="38"></i><i class="" style="--k:28%" data-band="12" data-pct="28"></i><i class="" style="--k:20%" data-band="13" data-pct="20"></i><i class="" style="--k:13%" data-band="14" data-pct="13"></i><i class="" style="--k:9%" data-band="15" data-pct="9"></i><i class="" style="--k:6%" data-band="16" data-pct="6"></i><i class="" style="--k:4%" data-band="17" data-pct="4"></i><i class="" style="--k:2%" data-band="18" data-pct="2"></i><i class="inferred" style="--k:2%" data-band="19" data-pct="2"></i><i class="inferred" style="--k:1%" data-band="20" data-pct="1"></i><i class="inferred" style="--k:1%" data-band="21" data-pct="1"></i><i class="inferred" style="--k:0%" data-band="22" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="23" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="24" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="25" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="26" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="27" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="28" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="29" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="30" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="31" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="32" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="33" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="34" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="35" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="36" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="37" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="38" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="39" data-pct="0"></i><i class="inferred" style="--k:0%" data-band="40" data-pct="0"></i></div>
+            <div class="bands-axis"><span style="--x:0%">Common</span><span style="--x:25%">10k</span><span style="--x:50%">20k</span><span style="--x:75%">30k</span><span style="--x:100%">Rare, 40k</span></div>
+            <div class="bands-legend"><span><i></i>Known</span><span><i class="dr"></i>First below half</span><span><i class="inf"></i>Estimated, not asked</span></div>
+          </div>
+          <details class="more"><summary>Show as a table</summary>
+            <table class="table"><thead><tr><th>Words by how common they are</th><th>Known</th></tr></thead><tbody><tr><td>1 to 1,000</td><td>98%</td></tr><tr><td>1,001 to 2,000</td><td>97%</td></tr><tr><td>2,001 to 3,000</td><td>96%</td></tr><tr><td>3,001 to 4,000</td><td>94%</td></tr><tr><td>4,001 to 5,000</td><td>90%</td></tr><tr><td>5,001 to 6,000</td><td>85%</td></tr><tr><td>6,001 to 7,000</td><td>79%</td></tr><tr><td>7,001 to 8,000</td><td>70%</td></tr><tr><td>8,001 to 9,000</td><td>60%</td></tr><tr><td>9,001 to 10,000</td><td>49%</td></tr><tr><td>10,001 to 11,000</td><td>38%</td></tr><tr><td>11,001 to 12,000</td><td>28%</td></tr><tr><td>12,001 to 13,000</td><td>20%</td></tr><tr><td>13,001 to 14,000</td><td>13%</td></tr><tr><td>14,001 to 15,000</td><td>9%</td></tr><tr><td>15,001 to 16,000</td><td>6%</td></tr><tr><td>16,001 to 17,000</td><td>4%</td></tr><tr><td>17,001 to 18,000</td><td>2%</td></tr><tr><td>18,001 to 19,000</td><td>2%</td></tr><tr><td>19,001 to 20,000</td><td>1%</td></tr><tr><td>20,001 to 40,000</td><td>Under 1%</td></tr></tbody></table>
+          </details>
+        </section>
+
+        <section class="section">
+          <h2 class="h2">You and others</h2>
+          <!-- SAMPLE FIGURES. The build must replace every group and number with sourced norms, then delete the note below. -->
+          <ul class="compare">
+          <li class=""><span>Learners, B1</span><span class="rail"><span class="range" style="left:5.5%;width:4.0%"></span><span class="dot" style="left:7.5%"></span></span><span class="val">3,000</span></li>
+          <li class=""><span>Learners, C1</span><span class="rail"><span class="range" style="left:16.2%;width:7.5%"></span><span class="dot" style="left:20.0%"></span></span><span class="val">8,000</span></li>
+          <li class="you"><span>You</span><span class="rail"><span class="dot" style="left:23.5%"></span></span><span class="val">9,400</span></li>
+          <li class=""><span>Native, age 12</span><span class="rail"><span class="range" style="left:23.8%;width:12.5%"></span><span class="dot" style="left:30.0%"></span></span><span class="val">12,000</span></li>
+          <li class=""><span>Native adults</span><span class="rail"><span class="range" style="left:42.5%;width:30.0%"></span><span class="dot" style="left:55.0%"></span></span><span class="val">22,000</span></li>
+          </ul>
+          <p class="small muted">Sample figures for this mockup, not real norms.</p>
+        </section>
+
+        <section class="section actions">
+          <h2 class="h2" style="margin-bottom:var(--wc-space-1)">Keep going</h2>
+          <a class="btn btn--block btn--ghost" href="practice.html">Practice the 14 words you missed</a>
+          <a class="btn btn--block btn--quiet" href="home.html">Take another test</a>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="foot"><span>Your answers stay in your browser.</span><a href="how-it-works.html">Method and sources</a></footer>
+<script>
+  // Band chart readout: hover, touch-drag or arrow keys name the band in the line above the chart.
+  const plot = document.querySelector('.bands-plot'), out = document.querySelector('.bands-readout'), bars = [...plot.children];
+  let on = -1;
+  const show = i => {
+    on = i; bars.forEach((b, j) => b.classList.toggle('is-on', j === i));
+    if (i < 0) { out.textContent = out.dataset.default; return; }
+    const n = +bars[i].dataset.band;
+    out.textContent = `Words ${((n - 1) * 1000 + 1).toLocaleString('en')} to ${(n * 1000).toLocaleString('en')}: you know ${bars[i].dataset.pct}%`;
+  };
+  plot.addEventListener('pointermove', e => { const r = plot.getBoundingClientRect(); show(Math.max(0, Math.min(39, Math.floor((e.clientX - r.left) / r.width * 40)))); });
+  plot.addEventListener('pointerleave', () => show(-1));
+  plot.addEventListener('blur', () => show(-1));
+  plot.addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); show(Math.max(0, Math.min(39, on + d))); } });
+
+  // The reveal: count up, then the marker swipes in. Skipped with reduced motion.
+  const s = document.querySelector('.score'), end = 9400;
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !location.hash) {
+    s.setAttribute('aria-label', '9,400'); s.classList.add('is-waiting');
+    const w = s.offsetWidth; s.style.minWidth = w + 'px';
+    const t0 = performance.now(), dur = 1200;
+    const tick = t => { const p = Math.min(1, (t - t0) / dur), v = end * (1 - Math.pow(1 - p, 4));
+      s.textContent = (p < 1 ? Math.round(v / 10) * 10 : end).toLocaleString('en');
+      if (p < 1) requestAnimationFrame(tick); else { s.classList.remove('is-waiting'); } };
+    requestAnimationFrame(tick);
+  }
+</script>
+</div>
+<script>/* mockup only */ if (innerWidth >= 960) document.documentElement.classList.add("show-keys");</script>
+</body>
+</html>

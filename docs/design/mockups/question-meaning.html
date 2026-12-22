@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Question 12 of 50, Wordcount</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="wordcount.css">
+</head>
+<body>
+<div class="page">
+  <!-- Test header: quit, count, progress. No wordmark during the test: nothing competes with the word. -->
+  <header>
+    <div class="test-bar">
+      <a class="icon-btn" href="home.html" aria-label="Quit the test"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+      <div class="count" aria-live="polite">12 of 50</div>
+      <span></span>
+    </div>
+    <div class="progress-wrap"><div class="progress" role="progressbar" aria-label="Test progress" aria-valuemin="0" aria-valuemax="50" aria-valuenow="11"><span style="width:22%"></span></div></div>
+  </header>
+
+  <main class="question" id="main">
+    <div class="prompt">
+      <span class="task">Pick the meaning</span>
+      <h1 class="word">meticulous</h1>
+      <span class="pos">adjective</span>
+      <p class="context">She kept <b>meticulous</b> notes of every meeting.</p>
+    </div>
+
+    <div class="answers" role="group" aria-label="Answers">
+      <button class="option"><span class="key">1</span><span class="option-text">easily annoyed by other people</span></button>
+      <button class="option"><span class="key">2</span><span class="option-text">very careful about every small detail</span></button>
+      <button class="option"><span class="key">3</span><span class="option-text">happy to take risks</span></button>
+      <button class="option"><span class="key">4</span><span class="option-text">tired after a lot of work</span></button>
+      <button class="idk"><span>I don't know</span><span class="key">5</span></button>
+    </div>
+  </main>
+</div>
+<script>/* mockup only */ if (innerWidth >= 960) document.documentElement.classList.add("show-keys");</script>
+</body>
+</html>

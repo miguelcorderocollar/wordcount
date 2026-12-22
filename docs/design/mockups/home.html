@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wordcount: how many English words do you know?</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="wordcount.css">
+<style>
+  .home { display: grid; gap: var(--wc-space-6); padding-top: var(--wc-space-7); }
+  .home .display { font-size: clamp(2.5rem, 11vw, 5.5rem); max-width: 11ch; }
+  .start { display: grid; gap: var(--wc-space-4); align-content: start; }
+  .start .btn { margin-top: var(--wc-space-2); }
+  .fine { font-size: var(--wc-size-small); color: var(--wc-ink-2); margin: 0; }
+  @media (min-width: 960px) {
+    .home { grid-template-columns: 1.15fr 1fr; gap: var(--wc-space-9); padding-top: var(--wc-space-9); align-items: start; }
+    .start { padding-top: var(--wc-space-3); }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="bar">
+    <a class="wordmark" href="home.html" aria-label="Wordcount home">
+      <picture><source srcset="../assets/wordmark-on-dark.svg" media="(prefers-color-scheme: dark)"><img src="../assets/wordmark.svg" alt="Wordcount" height="26"></picture>
+    </a>
+    <nav aria-label="Main"><a href="practice.html">Practice</a><a href="how-it-works.html">How it works</a></nav>
+  </header>
+
+  <main class="main" id="main">
+    <div class="home">
+      <div>
+        <h1 class="display">How many English words do you know?</h1>
+        <p class="lede">Pick the meaning of each word, or say you don't know it. You get one number, a likely range and your level. No sign-up.</p>
+      </div>
+
+      <form class="start" action="question-meaning.html">
+        <fieldset style="border:0;margin:0;padding:0">
+          <legend class="sr-only">Test length</legend>
+          <ul class="modes">
+            <li class="mode"><input type="radio" name="mode" id="m-quick" value="quick"><label for="m-quick"><span class="mode-name">Quick</span><span class="mode-meta">25 words, 3 min</span></label></li>
+            <li class="mode"><input type="radio" name="mode" id="m-standard" value="standard" checked><label for="m-standard"><span class="mode-name">Standard</span><span class="mode-meta">50 words, 6 min</span></label></li>
+            <li class="mode"><input type="radio" name="mode" id="m-precise" value="precise"><label for="m-precise"><span class="mode-name">Precise</span><span class="mode-meta">100 words, 12 min</span></label></li>
+            <li class="mode"><input type="radio" name="mode" id="m-adaptive" value="adaptive"><label for="m-adaptive"><span class="mode-name">Adaptive</span><span class="mode-meta">Stops when it's sure</span></label></li>
+          </ul>
+        </fieldset>
+        <button class="btn btn--block" type="submit">Start the Standard test</button>
+        <p class="fine">Longer tests give a narrower range.</p>
+        <a class="practice-link" href="practice.html"><b>Practice</b><span>Endless questions at your level</span></a>
+      </form>
+    </div>
+  </main>
+
+  <footer class="foot"><span>Your answers stay in your browser.</span><a href="how-it-works.html">Method and sources</a></footer>
+</div>
+<script>
+  // Mockup only: the start button names the chosen length.
+  const names = { quick: "Quick", standard: "Standard", precise: "Precise", adaptive: "Adaptive" };
+  document.querySelectorAll('input[name="mode"]').forEach(r => r.addEventListener('change', () => {
+    document.querySelector('.start .btn').textContent = `Start the ${names[r.value]} test`;
+  }));
+</script>
+<script>/* mockup only */ if (innerWidth >= 960) document.documentElement.classList.add("show-keys");</script>
+</body>
+</html>

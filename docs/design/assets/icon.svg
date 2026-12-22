@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Wordcount">
+  <!-- App icon: a tally of five on a highlighter-yellow tile. Full-bleed square;
+       platforms apply their own mask. Keep the tally inside the central 80%. -->
+  <rect width="512" height="512" fill="#FFE14D"/>
+  <g stroke="#1C1C1F" stroke-width="40" stroke-linecap="round" fill="none">
+    <path d="M160 148 V364"/>
+    <path d="M226 148 V364"/>
+    <path d="M292 148 V364"/>
+    <path d="M358 148 V364"/>
+    <path d="M118 338 L400 176"/>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wordcount share card, 1200 by 630</title>
+<style>
+  @font-face { font-family: "WC Display"; src: url(../assets/fonts/Wordcount-Display-ExtraBold.ttf); }
+  @font-face { font-family: "WC Text"; font-weight: 500; src: url(../assets/fonts/Wordcount-Text-Medium.ttf); }
+  @font-face { font-family: "WC Text"; font-weight: 700; src: url(../assets/fonts/Wordcount-Text-Bold.ttf); }
+  body { margin: 0; }
+
+</style>
+</head>
+<body>
+<!--
+  Every style below is inline and uses only what next/og (Satori) supports:
+  flex, absolute positioning, transform. Copy it into ImageResponse as is.
+  Variables: the score, its width-dependent marker, the level, the wordmark src.
+  Marker width = width of the number + 28px (formula in DESIGN.md, Share card).
+  The score needs position:relative, or the marker paints over it.
+-->
+<div id="card" style="display:flex;box-sizing:border-box;flex-direction:column;justify-content:space-between;position:relative;width:1200px;height:630px;padding:56px 64px;background:#ffffff;color:#1c1c1f;font-family:'WC Text';font-weight:500">
+  <div style="display:flex;justify-content:space-between;align-items:center">
+    <img src="../assets/wordmark.svg" width="245" height="54" alt="Wordcount">
+    <div style="display:flex;font-size:34px;color:#5d5d66">How many do you know?</div>
+  </div>
+  <div style="display:flex;flex-direction:column">
+    <div style="display:flex;font-size:40px;color:#5d5d66">I know about</div>
+    <div style="display:flex;position:relative;height:290px;margin-top:0">
+      <div style="display:flex;position:absolute;left:-14px;top:118px;width:648px;height:150px;background:#ffe14d;border-radius:10px 34px 14px 40px;transform:rotate(-1deg) skewX(-8deg)"></div>
+      <div id="score" style="display:flex;position:relative;font-family:'WC Display';font-weight:400;font-size:340px;line-height:280px;letter-spacing:-3.4px;margin-left:-14px">9,400</div>
+    </div>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:center">
+    <div style="display:flex;font-size:52px;font-weight:700;letter-spacing:-1px">English words</div>
+    <div style="display:flex;font-size:34px;font-weight:700;border:4px solid #1c1c1f;border-radius:40px;padding:10px 28px">C1 Advanced</div>
+  </div>
+</div>
+</body>
+</html>

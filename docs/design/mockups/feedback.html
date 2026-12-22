@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Question 12 of 50, answered, Wordcount</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="wordcount.css">
+
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="test-bar">
+      <a class="icon-btn" href="home.html" aria-label="Quit the test"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+      <div class="count">12 of 50</div>
+      <span></span>
+    </div>
+    <div class="progress-wrap"><div class="progress" role="progressbar" aria-label="Test progress" aria-valuemin="0" aria-valuemax="50" aria-valuenow="11"><span style="width:22%"></span></div></div>
+  </header>
+
+  <!-- Level test, wrong answer. Marks appear in place, nothing moves. After
+       1.4 s (0.6 s when right) the next question replaces it; a tap or any key skips the wait. -->
+  <main class="question" id="main">
+    <div class="prompt">
+      <span class="task">Pick the meaning</span>
+      <h1 class="word">meticulous</h1>
+      <span class="pos">adjective</span>
+      <p class="context">She kept <b>meticulous</b> notes of every meeting.</p>
+    </div>
+    <p class="sr-only" role="status">Wrong. The right answer is: very careful about every small detail.</p>
+    <div class="answers is-locked" role="group" aria-label="Answers">
+      <button class="option is-wrong" disabled><span class="key">1</span><span class="option-text">easily annoyed by other people</span><span class="verdict"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span class="sr-only">Wrong</span></span></button>
+      <button class="option is-right" disabled><span class="key">2</span><span class="option-text">very careful about every small detail</span><span class="verdict"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="sr-only">Right</span></span></button>
+      <button class="option is-dim" disabled><span class="key">3</span><span class="option-text">happy to take risks</span></button>
+      <button class="option is-dim" disabled><span class="key">4</span><span class="option-text">tired after a lot of work</span></button>
+      <button class="idk" style="visibility:hidden" disabled>I don't know</button>
+    </div>
+  </main>
+</div>
+<script>/* mockup only */ if (innerWidth >= 960) document.documentElement.classList.add("show-keys");</script>
+</body>
+</html>
