@@ -48,6 +48,54 @@
     "rev": 2
   },
   {
+    "lemma": "entangled",
+    "pos": "adj",
+    "rank": 13122,
+    "cefr": "C1",
+    "definition": "twisted together and hard to pull apart",
+    "context": "I thought it was entangled.",
+    "example": "The kite strings became so entangled that we had to cut them.",
+    "distractors": [
+      "scalar",
+      "monotonous",
+      "cursory"
+    ],
+    "synset": "oewn-00256448-s",
+    "rev": 3
+  },
+  {
+    "lemma": "grouse",
+    "pos": "noun",
+    "rank": 13182,
+    "cefr": "C2",
+    "definition": "a fat bird with feathered legs that people hunt for food",
+    "context": "He remembered the grouse.",
+    "example": "A startled grouse flew up from the heather as the hikers crossed the moor.",
+    "distractors": [
+      "cauldron",
+      "facelift",
+      "mica"
+    ],
+    "synset": "oewn-01797729-n",
+    "rev": 3
+  },
+  {
+    "lemma": "stabilizer",
+    "pos": "noun",
+    "rank": 13206,
+    "cefr": "C1",
+    "definition": "a device that keeps something such as a ship steady",
+    "context": "He remembered the stabilizer.",
+    "example": "The ship's stabilizer reduced the rolling, so fewer passengers felt sick in the rough sea.",
+    "distractors": [
+      "trawler",
+      "caterer",
+      "marauder"
+    ],
+    "synset": "oewn-04301350-n",
+    "rev": 3
+  },
+  {
     "lemma": "reagent",
     "pos": "noun",
     "rank": 13213,
@@ -78,6 +126,22 @@
     ],
     "synset": "oewn-06776955-n",
     "rev": 2
+  },
+  {
+    "lemma": "ard",
+    "pos": "noun",
+    "rank": 13307,
+    "cefr": "C2",
+    "definition": "a simple early farm tool pulled by animals to cut lines in soil",
+    "context": "They talked about the ard.",
+    "example": "The farmer walked behind two oxen as they pulled a wooden ard through the dry soil.",
+    "distractors": [
+      "centipede",
+      "crustacean",
+      "roux"
+    ],
+    "synset": "oewn-92444425-n",
+    "rev": 3
   },
   {
     "lemma": "prenatal",
@@ -160,6 +224,22 @@
     "rev": 1
   },
   {
+    "lemma": "pout",
+    "pos": "verb",
+    "rank": 13442,
+    "cefr": "C1",
+    "definition": "to push out the lips to show anger or sadness",
+    "context": "I saw her pout.",
+    "example": "The little boy began to pout when his father said there would be no ice cream.",
+    "distractors": [
+      "divest",
+      "whiten",
+      "excommunicate"
+    ],
+    "synset": "oewn-00034751-v",
+    "rev": 3
+  },
+  {
     "lemma": "cantor",
     "pos": "noun",
     "rank": 13443,
@@ -224,6 +304,38 @@
     "rev": 2
   },
   {
+    "lemma": "streetcar",
+    "pos": "noun",
+    "rank": 13524,
+    "cefr": "B2",
+    "definition": "an electric passenger vehicle that runs on rails through a city",
+    "context": "He remembered the streetcar.",
+    "example": "We took the streetcar downtown and watched the shops pass as it rolled along its rails.",
+    "distractors": [
+      "sleet",
+      "gynecology",
+      "agate"
+    ],
+    "synset": "oewn-04342573-n",
+    "rev": 3
+  },
+  {
+    "lemma": "divest",
+    "pos": "verb",
+    "rank": 13532,
+    "cefr": "C2",
+    "definition": "to get rid of a business or investment by selling it",
+    "context": "They had to divest it.",
+    "example": "The company decided to divest its hotel business and use the money to build ships.",
+    "distractors": [
+      "redact",
+      "quash",
+      "disassemble"
+    ],
+    "synset": "oewn-02318886-v",
+    "rev": 3
+  },
+  {
     "lemma": "asymmetric",
     "pos": "adj",
     "rank": 13585,
@@ -240,6 +352,38 @@
     "rev": 2
   },
   {
+    "lemma": "sedentary",
+    "pos": "adj",
+    "rank": 13616,
+    "cefr": "C1",
+    "definition": "involving a lot of sitting and little exercise",
+    "context": "She called it sedentary.",
+    "example": "She has a sedentary job at a desk, so she goes running every evening.",
+    "distractors": [
+      "cautionary",
+      "nosy",
+      "rheumatoid"
+    ],
+    "synset": "oewn-00034685-s",
+    "rev": 3
+  },
+  {
+    "lemma": "stylistic",
+    "pos": "adj",
+    "rank": 13622,
+    "cefr": "C1",
+    "definition": "connected with how something is written or designed, rather than its content",
+    "context": "I thought it was stylistic.",
+    "example": "The editor made only stylistic changes, such as shortening sentences, and left the facts alone.",
+    "distractors": [
+      "asymmetric",
+      "grayish",
+      "homesick"
+    ],
+    "synset": "oewn-02025510-s",
+    "rev": 3
+  },
+  {
     "lemma": "touchy",
     "pos": "adj",
     "rank": 13627,
@@ -254,6 +398,22 @@
     ],
     "synset": "oewn-02113789-s",
     "rev": 1
+  },
+  {
+    "lemma": "inseparable",
+    "pos": "adj",
+    "rank": 13689,
+    "cefr": "C1",
+    "definition": "always together and impossible to pull apart",
+    "context": "She called it inseparable.",
+    "example": "The two friends were inseparable at school and even spent their holidays together.",
+    "distractors": [
+      "debatable",
+      "sedentary",
+      "pungent"
+    ],
+    "synset": "oewn-00789728-s",
+    "rev": 3
   },
   {
     "lemma": "brownish",
@@ -288,6 +448,22 @@
     "rev": 2
   },
   {
+    "lemma": "invariant",
+    "pos": "adj",
+    "rank": 13825,
+    "cefr": "C2",
+    "definition": "always staying the same, even when other things change",
+    "context": "I thought it was invariant.",
+    "example": "The order of the steps is invariant, so you must always start with the first one.",
+    "distractors": [
+      "xenophobic",
+      "minuscule",
+      "wishful"
+    ],
+    "synset": "oewn-02516074-s",
+    "rev": 3
+  },
+  {
     "lemma": "centimetre",
     "pos": "noun",
     "rank": 13829,
@@ -318,6 +494,22 @@
     ],
     "synset": "oewn-11522520-n",
     "rev": 2
+  },
+  {
+    "lemma": "brunt",
+    "pos": "noun",
+    "rank": 13864,
+    "cefr": "C1",
+    "definition": "the main force of something bad",
+    "context": "She told me about the brunt.",
+    "example": "The houses on the beach took the brunt of the storm, while those inland had little damage.",
+    "distractors": [
+      "deluge",
+      "dram",
+      "aeronautics"
+    ],
+    "synset": "oewn-05042867-n",
+    "rev": 3
   },
   {
     "lemma": "quash",
@@ -382,5 +574,37 @@
     ],
     "synset": "oewn-00830651-n",
     "rev": 1
+  },
+  {
+    "lemma": "cauldron",
+    "pos": "noun",
+    "rank": 13981,
+    "cefr": "C1",
+    "definition": "a large round metal pot for boiling things over a fire",
+    "context": "He remembered the cauldron.",
+    "example": "The soup bubbled in a huge black cauldron hanging over the fire.",
+    "distractors": [
+      "bosh",
+      "plop",
+      "aeronautics"
+    ],
+    "synset": "oewn-02942602-n",
+    "rev": 3
+  },
+  {
+    "lemma": "actuality",
+    "pos": "noun",
+    "rank": 14000,
+    "cefr": "C2",
+    "definition": "the state of being real, rather than imagined or possible",
+    "context": "They talked about the actuality.",
+    "example": "He seemed confident, but in actuality he was very nervous about the speech.",
+    "distractors": [
+      "eatery",
+      "preservative",
+      "selenium"
+    ],
+    "synset": "oewn-13978104-n",
+    "rev": 3
   }
 ]

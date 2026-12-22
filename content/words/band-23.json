@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "qualitatively",
+    "pos": "adv",
+    "rank": 22005,
+    "cefr": "C2",
+    "definition": "in a way that concerns what something is like, rather than its amount",
+    "context": "They did it qualitatively.",
+    "example": "The researchers studied the interviews qualitatively, looking at what people felt instead of counting their answers.",
+    "distractors": [
+      "extravagantly",
+      "sensitively",
+      "precariously"
+    ],
+    "synset": "oewn-00438569-r",
+    "rev": 3
+  },
+  {
     "lemma": "scrupulous",
     "pos": "adj",
     "rank": 22012,
@@ -48,6 +64,22 @@
     "rev": 2
   },
   {
+    "lemma": "faun",
+    "pos": "noun",
+    "rank": 22061,
+    "cefr": "C2",
+    "definition": "an imaginary creature that is half man and half goat",
+    "context": "They talked about the faun.",
+    "example": "In the old story, a faun with small horns plays music for the animals of the forest.",
+    "distractors": [
+      "scamp",
+      "deportee",
+      "applet"
+    ],
+    "synset": "oewn-09561868-n",
+    "rev": 3
+  },
+  {
     "lemma": "inoffensive",
     "pos": "adj",
     "rank": 22161,
@@ -80,6 +112,22 @@
     "rev": 1
   },
   {
+    "lemma": "cahoot",
+    "pos": "noun",
+    "rank": 22254,
+    "cefr": "C2",
+    "definition": "a secret partnership, usually to do something wrong or illegal",
+    "context": "He remembered the cahoot.",
+    "example": "The guard was in cahoots with the thieves and had left the back door open for them.",
+    "distractors": [
+      "insole",
+      "kiloton",
+      "sayonara"
+    ],
+    "synset": "oewn-07191771-n",
+    "rev": 3
+  },
+  {
     "lemma": "anarchic",
     "pos": "adj",
     "rank": 22285,
@@ -94,6 +142,38 @@
     ],
     "synset": "oewn-00602836-s",
     "rev": 2
+  },
+  {
+    "lemma": "undesired",
+    "pos": "adj",
+    "rank": 22349,
+    "cefr": "C1",
+    "definition": "that someone would prefer to avoid or be without",
+    "context": "She called it undesired.",
+    "example": "The medicine worked, but it had the undesired effect of making her sleepy all day.",
+    "distractors": [
+      "canonized",
+      "sensitized",
+      "unscripted"
+    ],
+    "synset": "oewn-02539339-s",
+    "rev": 3
+  },
+  {
+    "lemma": "unscripted",
+    "pos": "adj",
+    "rank": 22352,
+    "cefr": "C1",
+    "definition": "said or done without any words prepared earlier",
+    "context": "I thought it was unscripted.",
+    "example": "The actor forgot his lines, and his unscripted reply got the biggest laugh of the night.",
+    "distractors": [
+      "undesired",
+      "kindhearted",
+      "trophic"
+    ],
+    "synset": "oewn-02221046-a",
+    "rev": 3
   },
   {
     "lemma": "surveil",
@@ -176,6 +256,22 @@
     "rev": 1
   },
   {
+    "lemma": "antimony",
+    "pos": "noun",
+    "rank": 22429,
+    "cefr": "C2",
+    "definition": "a shiny grey metal that breaks easily, often mixed with other metals",
+    "context": "She told me about the antimony.",
+    "example": "Antimony is added to lead to make the metal harder, for example in batteries.",
+    "distractors": [
+      "hypochondriac",
+      "reuptake",
+      "clamshell"
+    ],
+    "synset": "oewn-14652846-n",
+    "rev": 3
+  },
+  {
     "lemma": "precariously",
     "pos": "adv",
     "rank": 22466,
@@ -208,6 +304,38 @@
     "rev": 2
   },
   {
+    "lemma": "sheepskin",
+    "pos": "noun",
+    "rank": 22496,
+    "cefr": "B2",
+    "definition": "an animal hide with the wool still on, used for coats and rugs",
+    "context": "She told me about the sheepskin.",
+    "example": "His old coat was lined with sheepskin, so he stayed warm even in the snow.",
+    "distractors": [
+      "pachinko",
+      "presidium",
+      "prefab"
+    ],
+    "synset": "oewn-14787687-n",
+    "rev": 3
+  },
+  {
+    "lemma": "insole",
+    "pos": "noun",
+    "rank": 22516,
+    "cefr": "C1",
+    "definition": "the layer inside a shoe that your foot rests on",
+    "context": "She told me about the insole.",
+    "example": "His feet hurt after long walks, so he put a softer insole in each boot.",
+    "distractors": [
+      "cahoot",
+      "pharmacopoeia",
+      "subgenus"
+    ],
+    "synset": "oewn-03578999-n",
+    "rev": 3
+  },
+  {
     "lemma": "biotin",
     "pos": "noun",
     "rank": 22574,
@@ -222,6 +350,22 @@
     ],
     "synset": "oewn-15117217-n",
     "rev": 2
+  },
+  {
+    "lemma": "econometrics",
+    "pos": "noun",
+    "rank": 22590,
+    "cefr": "C2",
+    "definition": "the use of mathematics and statistics to study money, trade and business data",
+    "context": "She told me about the econometrics.",
+    "example": "In her econometrics course, she used statistics to test how prices affect what people buy.",
+    "distractors": [
+      "antimony",
+      "lobotomy",
+      "clef"
+    ],
+    "synset": "oewn-06159919-n",
+    "rev": 3
   },
   {
     "lemma": "godliness",
@@ -256,6 +400,22 @@
     "rev": 2
   },
   {
+    "lemma": "disfigurement",
+    "pos": "noun",
+    "rank": 22711,
+    "cefr": "C2",
+    "definition": "a lasting mark or injury that spoils the way someone looks",
+    "context": "He remembered the disfigurement.",
+    "example": "The accident left him with a disfigurement on one cheek, and strangers sometimes stared at the deep scar.",
+    "distractors": [
+      "merriment",
+      "kismet",
+      "carillon"
+    ],
+    "synset": "oewn-04698526-n",
+    "rev": 3
+  },
+  {
     "lemma": "canonized",
     "pos": "adj",
     "rank": 22721,
@@ -272,6 +432,38 @@
     "rev": 2
   },
   {
+    "lemma": "cerebrospinal",
+    "pos": "adj",
+    "rank": 22722,
+    "cefr": "C2",
+    "definition": "connected with the brain and the nerves running down the back",
+    "context": "She called it cerebrospinal.",
+    "example": "The doctor tested the cerebrospinal fluid, which surrounds the brain and protects it from knocks.",
+    "distractors": [
+      "elegiac",
+      "ambidextrous",
+      "sardonic"
+    ],
+    "synset": "oewn-02699849-a",
+    "rev": 3
+  },
+  {
+    "lemma": "overcompensate",
+    "pos": "verb",
+    "rank": 22793,
+    "cefr": "C2",
+    "definition": "to try so hard to hide a weakness that you go to the opposite extreme",
+    "context": "They tend to overcompensate.",
+    "example": "He feels shy at parties, so he tends to overcompensate by talking loudly all evening.",
+    "distractors": [
+      "vacillate",
+      "innervate",
+      "snivel"
+    ],
+    "synset": "oewn-02678648-v",
+    "rev": 3
+  },
+  {
     "lemma": "sty",
     "pos": "noun",
     "rank": 22822,
@@ -286,6 +478,38 @@
     ],
     "synset": "oewn-04353506-n",
     "rev": 2
+  },
+  {
+    "lemma": "preserver",
+    "pos": "noun",
+    "rank": 22824,
+    "cefr": "C1",
+    "definition": "a person who keeps something safe from harm or loss",
+    "context": "He remembered the preserver.",
+    "example": "She was a preserver of old songs, writing them down before they could be forgotten.",
+    "distractors": [
+      "improver",
+      "rejoinder",
+      "faun"
+    ],
+    "synset": "oewn-10486484-n",
+    "rev": 3
+  },
+  {
+    "lemma": "deify",
+    "pos": "verb",
+    "rank": 22859,
+    "cefr": "C2",
+    "definition": "to treat someone as a god",
+    "context": "They wanted to deify him.",
+    "example": "Some ancient peoples would deify their kings after death and build temples to them.",
+    "distractors": [
+      "enfranchise",
+      "imbibe",
+      "evangelize"
+    ],
+    "synset": "oewn-00546220-v",
+    "rev": 3
   },
   {
     "lemma": "clef",
@@ -318,6 +542,38 @@
     ],
     "synset": "oewn-00107316-r",
     "rev": 1
+  },
+  {
+    "lemma": "merriment",
+    "pos": "noun",
+    "rank": 22911,
+    "cefr": "C1",
+    "definition": "a feeling of happy fun, often with laughter",
+    "context": "I asked about the merriment.",
+    "example": "Sounds of merriment came from the kitchen, where everyone was laughing at grandfather's jokes.",
+    "distractors": [
+      "rectification",
+      "disfigurement",
+      "dalliance"
+    ],
+    "synset": "oewn-07544633-n",
+    "rev": 3
+  },
+  {
+    "lemma": "trophic",
+    "pos": "adj",
+    "rank": 22937,
+    "cefr": "C2",
+    "definition": "connected with how living things get their food",
+    "context": "They said it was trophic.",
+    "example": "Plants are at the lowest trophic level, and the animals that eat them are one step higher.",
+    "distractors": [
+      "unscripted",
+      "vociferous",
+      "heritable"
+    ],
+    "synset": "oewn-02956339-a",
+    "rev": 3
   },
   {
     "lemma": "unbuttoned",

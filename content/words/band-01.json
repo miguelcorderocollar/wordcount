@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "mean",
+    "pos": "adj",
+    "rank": 100,
+    "cefr": "A2",
+    "definition": "not kind, wanting to hurt or upset other people",
+    "context": "It seemed mean to me.",
+    "example": "It was mean of him to laugh at her drawing in front of everyone.",
+    "distractors": [
+      "perfect",
+      "straight",
+      "active"
+    ],
+    "synset": "oewn-01592194-s",
+    "rev": 3
+  },
+  {
     "lemma": "team",
     "pos": "noun",
     "rank": 133,
@@ -160,6 +176,70 @@
     "rev": 2
   },
   {
+    "lemma": "kid",
+    "pos": "noun",
+    "rank": 298,
+    "cefr": "A2",
+    "definition": "a child or young person, in everyday speech",
+    "context": "I asked about the kid.",
+    "example": "When I was a kid, I played outside with my friends every afternoon.",
+    "distractors": [
+      "household",
+      "north",
+      "tire"
+    ],
+    "synset": "oewn-09937051-n",
+    "rev": 3
+  },
+  {
+    "lemma": "least",
+    "pos": "adj",
+    "rank": 351,
+    "cefr": "A2",
+    "definition": "smallest in amount or degree",
+    "context": "I thought it was least.",
+    "example": "Of the three workers, Tom had the least experience, so he asked the most questions.",
+    "distractors": [
+      "close",
+      "various",
+      "similar"
+    ],
+    "synset": "oewn-01560454-a",
+    "rev": 3
+  },
+  {
+    "lemma": "university",
+    "pos": "noun",
+    "rank": 364,
+    "cefr": "A1",
+    "definition": "a place where people study for degrees when they have finished school",
+    "context": "He remembered the university.",
+    "example": "She is studying medicine at a university in the north of the country.",
+    "distractors": [
+      "dog",
+      "north",
+      "crown"
+    ],
+    "synset": "oewn-08303490-n",
+    "rev": 3
+  },
+  {
+    "lemma": "often",
+    "pos": "adv",
+    "rank": 380,
+    "cefr": "A1",
+    "definition": "many times, or a lot of the time",
+    "context": "They did it often.",
+    "example": "We often eat at that small restaurant because it is close to our home.",
+    "distractors": [
+      "either",
+      "closely",
+      "actually"
+    ],
+    "synset": "oewn-00035445-r",
+    "rev": 3
+  },
+  {
     "lemma": "south",
     "pos": "noun",
     "rank": 389,
@@ -192,6 +272,22 @@
     "rev": 2
   },
   {
+    "lemma": "north",
+    "pos": "noun",
+    "rank": 446,
+    "cefr": "A1",
+    "definition": "the direction on your left when you face the rising sun",
+    "context": "She told me about the north.",
+    "example": "The birds fly south in winter and return to the north in spring.",
+    "distractors": [
+      "poll",
+      "university",
+      "dog"
+    ],
+    "synset": "oewn-13857626-n",
+    "rev": 3
+  },
+  {
     "lemma": "position",
     "pos": "noun",
     "rank": 456,
@@ -208,6 +304,70 @@
     "rev": 1
   },
   {
+    "lemma": "either",
+    "pos": "adv",
+    "rank": 465,
+    "cefr": "A2",
+    "definition": "also, used when adding to a statement that says no",
+    "context": "They didn't do it either.",
+    "example": "I don't like coffee, and my brother doesn't like it either.",
+    "distractors": [
+      "often",
+      "recently",
+      "however"
+    ],
+    "synset": "oewn-00025252-r",
+    "rev": 3
+  },
+  {
+    "lemma": "march",
+    "pos": "verb",
+    "rank": 506,
+    "cefr": "B1",
+    "definition": "to walk with firm, regular steps in a group, as soldiers do",
+    "context": "I saw them march.",
+    "example": "The soldiers had to march ten miles in the rain before they could rest.",
+    "distractors": [
+      "imagine",
+      "distinguish",
+      "agree"
+    ],
+    "synset": "oewn-02000767-v",
+    "rev": 3
+  },
+  {
+    "lemma": "dog",
+    "pos": "noun",
+    "rank": 542,
+    "cefr": "A1",
+    "definition": "a common animal kept as a pet or used to guard homes",
+    "context": "He remembered the dog.",
+    "example": "Our dog barks and runs to the door whenever someone rings the bell.",
+    "distractors": [
+      "stretch",
+      "port",
+      "language"
+    ],
+    "synset": "oewn-02086723-n",
+    "rev": 3
+  },
+  {
+    "lemma": "agree",
+    "pos": "verb",
+    "rank": 557,
+    "cefr": "A1",
+    "definition": "to have the same opinion as someone else",
+    "context": "They seemed to agree with us.",
+    "example": "I agree with you that the first film was much better than the second.",
+    "distractors": [
+      "reveal",
+      "struggle",
+      "deserve"
+    ],
+    "synset": "oewn-00807038-v",
+    "rev": 3
+  },
+  {
     "lemma": "similar",
     "pos": "adj",
     "rank": 619,
@@ -222,6 +382,38 @@
     ],
     "synset": "oewn-02078824-a",
     "rev": 2
+  },
+  {
+    "lemma": "perfect",
+    "pos": "adj",
+    "rank": 623,
+    "cefr": "A2",
+    "definition": "so good that it has no mistakes or faults",
+    "context": "I thought it was perfect.",
+    "example": "She answered every question correctly and got a perfect score on the test.",
+    "distractors": [
+      "mean",
+      "straight",
+      "similar"
+    ],
+    "synset": "oewn-01753804-a",
+    "rev": 3
+  },
+  {
+    "lemma": "likely",
+    "pos": "adj",
+    "rank": 640,
+    "cefr": "B1",
+    "definition": "expected to happen or be true",
+    "context": "I thought it was likely.",
+    "example": "Dark clouds are coming this way, so rain is likely this afternoon.",
+    "distractors": [
+      "various",
+      "least",
+      "selected"
+    ],
+    "synset": "oewn-01414308-a",
+    "rev": 3
   },
   {
     "lemma": "science",
@@ -288,6 +480,22 @@
     "rev": 1
   },
   {
+    "lemma": "various",
+    "pos": "adj",
+    "rank": 768,
+    "cefr": "B1",
+    "definition": "several and different from each other",
+    "context": "I thought it was various.",
+    "example": "The shop sells shirts in various colours, from pale yellow to dark green.",
+    "distractors": [
+      "least",
+      "likely",
+      "confident"
+    ],
+    "synset": "oewn-02074895-s",
+    "rev": 3
+  },
+  {
     "lemma": "involved",
     "pos": "adj",
     "rank": 811,
@@ -352,6 +560,22 @@
     "rev": 1
   },
   {
+    "lemma": "straight",
+    "pos": "adj",
+    "rank": 926,
+    "cefr": "A2",
+    "definition": "going in one direction with no bends or curves",
+    "context": "It seemed straight to me.",
+    "example": "Use a ruler to draw a straight line from one corner to the other.",
+    "distractors": [
+      "mean",
+      "perfect",
+      "likely"
+    ],
+    "synset": "oewn-02318575-a",
+    "rev": 3
+  },
+  {
     "lemma": "interview",
     "pos": "noun",
     "rank": 940,
@@ -382,5 +606,37 @@
     ],
     "synset": "oewn-13993683-n",
     "rev": 2
+  },
+  {
+    "lemma": "recently",
+    "pos": "adv",
+    "rank": 977,
+    "cefr": "A2",
+    "definition": "not long ago",
+    "context": "They did it recently.",
+    "example": "They recently moved to a new flat, so there are still boxes everywhere.",
+    "distractors": [
+      "slowly",
+      "closely",
+      "often"
+    ],
+    "synset": "oewn-00108184-r",
+    "rev": 3
+  },
+  {
+    "lemma": "reveal",
+    "pos": "verb",
+    "rank": 993,
+    "cefr": "B1",
+    "definition": "to let people know something that was secret",
+    "context": "They wanted to reveal it.",
+    "example": "After weeks of silence, she decided to reveal the name of the winner.",
+    "distractors": [
+      "agree",
+      "obtain",
+      "assume"
+    ],
+    "synset": "oewn-00935783-v",
+    "rev": 3
   }
 ]

@@ -80,6 +80,22 @@
     "rev": 2
   },
   {
+    "lemma": "convulse",
+    "pos": "verb",
+    "rank": 20224,
+    "cefr": "C2",
+    "definition": "to shake suddenly and violently without being able to stop",
+    "context": "He began to convulse.",
+    "example": "The patient had a high fever and began to convulse, so the nurse called for help.",
+    "distractors": [
+      "scrounge",
+      "surveil",
+      "overstay"
+    ],
+    "synset": "oewn-01894081-v",
+    "rev": 3
+  },
+  {
     "lemma": "carjack",
     "pos": "verb",
     "rank": 20258,
@@ -110,6 +126,22 @@
     ],
     "synset": "oewn-02683801-n",
     "rev": 2
+  },
+  {
+    "lemma": "aerodrome",
+    "pos": "noun",
+    "rank": 20271,
+    "cefr": "C2",
+    "definition": "a small airport, mainly for private or military planes",
+    "context": "I asked about the aerodrome.",
+    "example": "The flying club keeps its three light planes at a small aerodrome outside the town.",
+    "distractors": [
+      "insole",
+      "waif",
+      "applet"
+    ],
+    "synset": "oewn-02695091-n",
+    "rev": 3
   },
   {
     "lemma": "fearlessly",
@@ -144,6 +176,22 @@
     "rev": 1
   },
   {
+    "lemma": "bung",
+    "pos": "noun",
+    "rank": 20367,
+    "cefr": "C2",
+    "definition": "a rubber or wooden stopper for the hole in a barrel",
+    "context": "She told me about the bung.",
+    "example": "He pulled the bung out of the barrel and the wine poured into the jug.",
+    "distractors": [
+      "swordfish",
+      "broomstick",
+      "aerodrome"
+    ],
+    "synset": "oewn-02923032-n",
+    "rev": 3
+  },
+  {
     "lemma": "plover",
     "pos": "noun",
     "rank": 20411,
@@ -160,6 +208,22 @@
     "rev": 2
   },
   {
+    "lemma": "zoologist",
+    "pos": "noun",
+    "rank": 20421,
+    "cefr": "B2",
+    "definition": "a scientist who studies animals",
+    "context": "They talked about the zoologist.",
+    "example": "The zoologist spent two years in the forest watching how gorillas care for their young.",
+    "distractors": [
+      "tormentor",
+      "consternation",
+      "boozer"
+    ],
+    "synset": "oewn-10825826-n",
+    "rev": 3
+  },
+  {
     "lemma": "disobedient",
     "pos": "adj",
     "rank": 20444,
@@ -174,6 +238,22 @@
     ],
     "synset": "oewn-01618017-a",
     "rev": 1
+  },
+  {
+    "lemma": "swordfish",
+    "pos": "noun",
+    "rank": 20474,
+    "cefr": "C1",
+    "definition": "a large sea creature with a very long, pointed upper jaw",
+    "context": "He remembered the swordfish.",
+    "example": "The fishermen caught a huge swordfish, and its long, sharp bill almost cut the net.",
+    "distractors": [
+      "antimony",
+      "megabyte",
+      "agglomeration"
+    ],
+    "synset": "oewn-02632346-n",
+    "rev": 3
   },
   {
     "lemma": "unroll",
@@ -256,6 +336,38 @@
     "rev": 2
   },
   {
+    "lemma": "bulbous",
+    "pos": "adj",
+    "rank": 20594,
+    "cefr": "C2",
+    "definition": "having a fat, round shape that sticks out",
+    "context": "She called it bulbous.",
+    "example": "The clown wore huge shoes and a bulbous red nose.",
+    "distractors": [
+      "vociferous",
+      "ambidextrous",
+      "trophic"
+    ],
+    "synset": "oewn-02049227-s",
+    "rev": 3
+  },
+  {
+    "lemma": "curative",
+    "pos": "adj",
+    "rank": 20600,
+    "cefr": "C2",
+    "definition": "able to make a sick person healthy",
+    "context": "I thought it was curative.",
+    "example": "For centuries, people visited the hot springs because they believed the water had curative powers.",
+    "distractors": [
+      "dastardly",
+      "lamentable",
+      "unscripted"
+    ],
+    "synset": "oewn-01169487-s",
+    "rev": 3
+  },
+  {
     "lemma": "ectopic",
     "pos": "adj",
     "rank": 20606,
@@ -286,6 +398,22 @@
     ],
     "synset": "oewn-01817522-s",
     "rev": 2
+  },
+  {
+    "lemma": "megabyte",
+    "pos": "noun",
+    "rank": 20696,
+    "cefr": "B1",
+    "definition": "a unit of computer storage, enough for about one million letters of text",
+    "context": "He remembered the megabyte.",
+    "example": "The photo is only one megabyte in size, so you can easily send it by email.",
+    "distractors": [
+      "prefab",
+      "sheepskin",
+      "presidium"
+    ],
+    "synset": "oewn-13649707-n",
+    "rev": 3
   },
   {
     "lemma": "snatcher",
@@ -320,6 +448,38 @@
     "rev": 2
   },
   {
+    "lemma": "wheelbase",
+    "pos": "noun",
+    "rank": 20812,
+    "cefr": "C2",
+    "definition": "the distance between the front and back axles of a vehicle",
+    "context": "She told me about the wheelbase.",
+    "example": "A car with a long wheelbase usually gives a smoother ride and more leg room.",
+    "distractors": [
+      "anthracite",
+      "mechanization",
+      "deportee"
+    ],
+    "synset": "oewn-05094380-n",
+    "rev": 3
+  },
+  {
+    "lemma": "broomstick",
+    "pos": "noun",
+    "rank": 20853,
+    "cefr": "B2",
+    "definition": "the long handle of a brush used for sweeping floors",
+    "context": "He remembered the broomstick.",
+    "example": "In children's stories, witches fly through the night sky on a broomstick.",
+    "distractors": [
+      "bung",
+      "sayonara",
+      "scamp"
+    ],
+    "synset": "oewn-02910407-n",
+    "rev": 3
+  },
+  {
     "lemma": "committal",
     "pos": "noun",
     "rank": 20886,
@@ -336,6 +496,38 @@
     "rev": 2
   },
   {
+    "lemma": "dastardly",
+    "pos": "adj",
+    "rank": 20892,
+    "cefr": "C2",
+    "definition": "evil and lacking the courage to act openly",
+    "context": "They said it was dastardly.",
+    "example": "In the film, a dastardly villain poisons the king and lets an innocent servant take the blame.",
+    "distractors": [
+      "vociferous",
+      "bulbous",
+      "tsarist"
+    ],
+    "synset": "oewn-00266631-s",
+    "rev": 3
+  },
+  {
+    "lemma": "raspy",
+    "pos": "adj",
+    "rank": 20929,
+    "cefr": "C2",
+    "definition": "rough and harsh, like the voice of someone with a sore throat",
+    "context": "I thought it was raspy.",
+    "example": "After shouting all through the match, he could only speak in a raspy whisper.",
+    "distractors": [
+      "sardonic",
+      "elegiac",
+      "undesired"
+    ],
+    "synset": "oewn-00300342-s",
+    "rev": 3
+  },
+  {
     "lemma": "ulcerative",
     "pos": "adj",
     "rank": 20940,
@@ -350,6 +542,54 @@
     ],
     "synset": "oewn-03154304-a",
     "rev": 1
+  },
+  {
+    "lemma": "yore",
+    "pos": "noun",
+    "rank": 20953,
+    "cefr": "C2",
+    "definition": "the distant past, as described in old stories",
+    "context": "They talked about the yore.",
+    "example": "The old man loved to tell tales of yore about knights, dragons and brave kings.",
+    "distractors": [
+      "orthography",
+      "tactician",
+      "solemnity"
+    ],
+    "synset": "oewn-15146030-n",
+    "rev": 3
+  },
+  {
+    "lemma": "lawman",
+    "pos": "noun",
+    "rank": 20962,
+    "cefr": "C2",
+    "definition": "a sheriff or police officer, especially in the old American West",
+    "context": "She told me about the lawman.",
+    "example": "In the old western, a brave lawman rides into town to arrest a gang of bank robbers.",
+    "distractors": [
+      "swordfish",
+      "bung",
+      "broomstick"
+    ],
+    "synset": "oewn-84105775-n",
+    "rev": 3
+  },
+  {
+    "lemma": "tactician",
+    "pos": "noun",
+    "rank": 20976,
+    "cefr": "C1",
+    "definition": "a person skilled at planning how to win",
+    "context": "She told me about the tactician.",
+    "example": "The coach is a clever tactician who changes his team's formation to surprise each opponent.",
+    "distractors": [
+      "midstream",
+      "yore",
+      "faun"
+    ],
+    "synset": "oewn-10707852-n",
+    "rev": 3
   },
   {
     "lemma": "keystroke",

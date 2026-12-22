@@ -1,5 +1,37 @@
 [
   {
+    "lemma": "waif",
+    "pos": "noun",
+    "rank": 23001,
+    "cefr": "C2",
+    "definition": "a thin, poor child who has no home or family",
+    "context": "They talked about the waif.",
+    "example": "In the story, a kind baker takes in a hungry waif who has been sleeping in the street.",
+    "distractors": [
+      "cottontail",
+      "deportee",
+      "scamp"
+    ],
+    "synset": "oewn-10782743-n",
+    "rev": 3
+  },
+  {
+    "lemma": "weekender",
+    "pos": "noun",
+    "rank": 23003,
+    "cefr": "C1",
+    "definition": "a person who visits a place from Friday or Saturday until Sunday",
+    "context": "She told me about the weekender.",
+    "example": "The village is quiet until Friday evening, when the first weekender arrives from the city.",
+    "distractors": [
+      "bullfighter",
+      "pinner",
+      "rapeseed"
+    ],
+    "synset": "oewn-10792140-n",
+    "rev": 3
+  },
+  {
     "lemma": "angiogenesis",
     "pos": "noun",
     "rank": 23023,
@@ -14,6 +46,38 @@
     ],
     "synset": "oewn-13453165-n",
     "rev": 2
+  },
+  {
+    "lemma": "legalisation",
+    "pos": "noun",
+    "rank": 23045,
+    "cefr": "C1",
+    "definition": "the act of changing the rules of a country to allow something",
+    "context": "She told me about the legalisation.",
+    "example": "Since the legalisation of electric scooters on public roads, many more people ride them to work.",
+    "distractors": [
+      "stigmatization",
+      "weekender",
+      "flotsam"
+    ],
+    "synset": "oewn-01197870-n",
+    "rev": 3
+  },
+  {
+    "lemma": "applet",
+    "pos": "noun",
+    "rank": 23123,
+    "cefr": "C2",
+    "definition": "a small computer program that runs inside a larger one",
+    "context": "They talked about the applet.",
+    "example": "The web page used a small applet to let visitors play chess in their browser.",
+    "distractors": [
+      "midstream",
+      "blain",
+      "blacktop"
+    ],
+    "synset": "oewn-06582823-n",
+    "rev": 3
   },
   {
     "lemma": "undignified",
@@ -96,6 +160,22 @@
     "rev": 1
   },
   {
+    "lemma": "heritable",
+    "pos": "adj",
+    "rank": 23334,
+    "cefr": "C2",
+    "definition": "able to be passed from parents to their children",
+    "context": "They said it was heritable.",
+    "example": "Eye colour is heritable, so children often have the same colour as one of their parents.",
+    "distractors": [
+      "adoptable",
+      "burry",
+      "unexplainable"
+    ],
+    "synset": "oewn-01316883-a",
+    "rev": 3
+  },
+  {
     "lemma": "reflexively",
     "pos": "adv",
     "rank": 23360,
@@ -112,6 +192,22 @@
     "rev": 2
   },
   {
+    "lemma": "sensitively",
+    "pos": "adv",
+    "rank": 23363,
+    "cefr": "B2",
+    "definition": "in a way that shows care for other people's feelings",
+    "context": "They did it sensitively.",
+    "example": "The teacher spoke sensitively to the boy about his poor marks, careful not to upset him.",
+    "distractors": [
+      "extravagantly",
+      "qualitatively",
+      "credibly"
+    ],
+    "synset": "oewn-00379694-r",
+    "rev": 3
+  },
+  {
     "lemma": "innervate",
     "pos": "verb",
     "rank": 23391,
@@ -126,6 +222,22 @@
     ],
     "synset": "oewn-02231488-v",
     "rev": 2
+  },
+  {
+    "lemma": "sensitized",
+    "pos": "adj",
+    "rank": 23463,
+    "cefr": "C2",
+    "definition": "having become likely to react badly to a particular substance",
+    "context": "They said it was sensitized.",
+    "example": "After years of working with the glue, his sensitized skin turned red whenever he touched it.",
+    "distractors": [
+      "umpteenth",
+      "sunless",
+      "neurobiological"
+    ],
+    "synset": "oewn-02369499-s",
+    "rev": 3
   },
   {
     "lemma": "toucan",
@@ -158,6 +270,38 @@
     ],
     "synset": "oewn-01653140-s",
     "rev": 1
+  },
+  {
+    "lemma": "lamentable",
+    "pos": "adj",
+    "rank": 23512,
+    "cefr": "C2",
+    "definition": "very bad and deserving regret or disappointment",
+    "context": "She called it lamentable.",
+    "example": "The house was in a lamentable state, with broken windows and water running down the walls.",
+    "distractors": [
+      "returnable",
+      "heritable",
+      "vociferous"
+    ],
+    "synset": "oewn-01130672-s",
+    "rev": 3
+  },
+  {
+    "lemma": "midstream",
+    "pos": "noun",
+    "rank": 23517,
+    "cefr": "C2",
+    "definition": "the part of a river far from both banks",
+    "context": "I asked about the midstream.",
+    "example": "The boat stopped in midstream, too far from either bank for anyone to jump off.",
+    "distractors": [
+      "whetstone",
+      "chambermaid",
+      "waif"
+    ],
+    "synset": "oewn-09377408-n",
+    "rev": 3
   },
   {
     "lemma": "stargazer",
@@ -224,6 +368,22 @@
     "rev": 2
   },
   {
+    "lemma": "extravagantly",
+    "pos": "adv",
+    "rank": 23640,
+    "cefr": "C1",
+    "definition": "in a way that costs or uses far more than necessary",
+    "context": "They did it extravagantly.",
+    "example": "They spent extravagantly on the wedding and were still paying for it five years later.",
+    "distractors": [
+      "sensitively",
+      "qualitatively",
+      "greedily"
+    ],
+    "synset": "oewn-00337069-r",
+    "rev": 3
+  },
+  {
     "lemma": "rapeseed",
     "pos": "noun",
     "rank": 23676,
@@ -238,6 +398,38 @@
     ],
     "synset": "oewn-11900364-n",
     "rev": 2
+  },
+  {
+    "lemma": "presidium",
+    "pos": "noun",
+    "rank": 23703,
+    "cefr": "C2",
+    "definition": "a permanent committee that acts for a larger governing body in communist countries",
+    "context": "I asked about the presidium.",
+    "example": "When the full assembly was not meeting, the presidium made decisions in its place.",
+    "distractors": [
+      "curlew",
+      "hypochondriac",
+      "reuptake"
+    ],
+    "synset": "oewn-08344320-n",
+    "rev": 3
+  },
+  {
+    "lemma": "vacillate",
+    "pos": "verb",
+    "rank": 23711,
+    "cefr": "C2",
+    "definition": "to keep changing your mind and be unable to decide",
+    "context": "They began to vacillate.",
+    "example": "He continued to vacillate between the two jobs until both companies had chosen somebody else.",
+    "distractors": [
+      "instantiate",
+      "overcompensate",
+      "fluoridate"
+    ],
+    "synset": "oewn-02711906-v",
+    "rev": 3
   },
   {
     "lemma": "largesse",
@@ -272,6 +464,22 @@
     "rev": 2
   },
   {
+    "lemma": "vociferous",
+    "pos": "adj",
+    "rank": 23842,
+    "cefr": "C2",
+    "definition": "expressing opinions or complaints loudly and with force",
+    "context": "They said it was vociferous.",
+    "example": "The plan to close the library met vociferous protests from parents, who shouted throughout the meeting.",
+    "distractors": [
+      "returnable",
+      "lamentable",
+      "ambidextrous"
+    ],
+    "synset": "oewn-01926766-s",
+    "rev": 3
+  },
+  {
     "lemma": "tallow",
     "pos": "noun",
     "rank": 23873,
@@ -304,6 +512,22 @@
     "rev": 2
   },
   {
+    "lemma": "prefab",
+    "pos": "noun",
+    "rank": 23910,
+    "cefr": "C2",
+    "definition": "a building made in sections in a factory and quickly put together elsewhere",
+    "context": "She told me about the prefab.",
+    "example": "Their first home was a prefab that arrived on a truck and was put together in two days.",
+    "distractors": [
+      "pachinko",
+      "poinsettia",
+      "lockstep"
+    ],
+    "synset": "oewn-04005422-n",
+    "rev": 3
+  },
+  {
     "lemma": "titration",
     "pos": "noun",
     "rank": 23915,
@@ -318,6 +542,22 @@
     ],
     "synset": "oewn-00649480-n",
     "rev": 1
+  },
+  {
+    "lemma": "mapper",
+    "pos": "noun",
+    "rank": 23928,
+    "cefr": "C1",
+    "definition": "a person who makes drawings showing where places are",
+    "context": "He remembered the mapper.",
+    "example": "The mapper walked every path in the valley and marked each one on her drawing.",
+    "distractors": [
+      "welter",
+      "kindergartner",
+      "weekender"
+    ],
+    "synset": "oewn-10462147-n",
+    "rev": 3
   },
   {
     "lemma": "commercialism",

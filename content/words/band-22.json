@@ -96,6 +96,54 @@
     "rev": 2
   },
   {
+    "lemma": "agglomeration",
+    "pos": "noun",
+    "rank": 21131,
+    "cefr": "C2",
+    "definition": "a large group of different things gathered together in no neat order",
+    "context": "They talked about the agglomeration.",
+    "example": "The old town is an agglomeration of shops, houses and workshops built in many different styles.",
+    "distractors": [
+      "legalisation",
+      "disfigurement",
+      "romper"
+    ],
+    "synset": "oewn-07975883-n",
+    "rev": 3
+  },
+  {
+    "lemma": "viewfinder",
+    "pos": "noun",
+    "rank": 21144,
+    "cefr": "C1",
+    "definition": "the part of a camera you look through to frame a picture",
+    "context": "He remembered the viewfinder.",
+    "example": "He looked through the viewfinder and moved back until the whole family was in the picture.",
+    "distractors": [
+      "sandpiper",
+      "preserver",
+      "miler"
+    ],
+    "synset": "oewn-03345668-n",
+    "rev": 3
+  },
+  {
+    "lemma": "scrounge",
+    "pos": "verb",
+    "rank": 21145,
+    "cefr": "C2",
+    "definition": "to get something for free by asking others instead of paying",
+    "context": "He tried to scrounge it.",
+    "example": "He never buys his own lunch and always tries to scrounge a sandwich from his colleagues.",
+    "distractors": [
+      "snivel",
+      "convulse",
+      "surveil"
+    ],
+    "synset": "oewn-02275010-v",
+    "rev": 3
+  },
+  {
     "lemma": "hydride",
     "pos": "noun",
     "rank": 21163,
@@ -160,6 +208,22 @@
     "rev": 1
   },
   {
+    "lemma": "miler",
+    "pos": "noun",
+    "rank": 21318,
+    "cefr": "C2",
+    "definition": "an athlete who races over a distance of about 1.6 kilometres",
+    "context": "He remembered the miler.",
+    "example": "As a miler, she trained for both speed and strength so she could finish four laps fast.",
+    "distractors": [
+      "mapper",
+      "preserver",
+      "mechanization"
+    ],
+    "synset": "oewn-10335219-n",
+    "rev": 3
+  },
+  {
     "lemma": "boozer",
     "pos": "noun",
     "rank": 21348,
@@ -192,6 +256,38 @@
     "rev": 1
   },
   {
+    "lemma": "tormentor",
+    "pos": "noun",
+    "rank": 21445,
+    "cefr": "C1",
+    "definition": "a cruel person who keeps making someone suffer",
+    "context": "They talked about the tormentor.",
+    "example": "The boy finally stood up to his tormentor, who had bullied him every day for a year.",
+    "distractors": [
+      "merriment",
+      "orthography",
+      "solemnity"
+    ],
+    "synset": "oewn-10735654-n",
+    "rev": 3
+  },
+  {
+    "lemma": "romper",
+    "pos": "noun",
+    "rank": 21457,
+    "cefr": "C1",
+    "definition": "a one-piece item of clothing for a baby or small child",
+    "context": "She told me about the romper.",
+    "example": "She dressed the baby in a cotton romper that closed with buttons between the legs.",
+    "distractors": [
+      "viewfinder",
+      "bullfighter",
+      "weekender"
+    ],
+    "synset": "oewn-04111864-n",
+    "rev": 3
+  },
+  {
     "lemma": "thimble",
     "pos": "noun",
     "rank": 21477,
@@ -206,6 +302,54 @@
     ],
     "synset": "oewn-04430980-n",
     "rev": 2
+  },
+  {
+    "lemma": "orthography",
+    "pos": "noun",
+    "rank": 21491,
+    "cefr": "C2",
+    "definition": "the system of spelling used in a language",
+    "context": "She told me about the orthography.",
+    "example": "Spanish orthography is quite regular, so learners can usually read new words aloud correctly.",
+    "distractors": [
+      "dalliance",
+      "tupelo",
+      "midstream"
+    ],
+    "synset": "oewn-06362609-n",
+    "rev": 3
+  },
+  {
+    "lemma": "tupelo",
+    "pos": "noun",
+    "rank": 21568,
+    "cefr": "C2",
+    "definition": "a North American tree that grows in wet ground",
+    "context": "They talked about the tupelo.",
+    "example": "The leaves of the tupelo at the edge of the swamp turn bright red in autumn.",
+    "distractors": [
+      "waif",
+      "applet",
+      "subgenus"
+    ],
+    "synset": "oewn-12360900-n",
+    "rev": 3
+  },
+  {
+    "lemma": "evangelize",
+    "pos": "verb",
+    "rank": 21613,
+    "cefr": "C2",
+    "definition": "to try to persuade people to become Christians",
+    "context": "They wanted to evangelize them.",
+    "example": "The missionaries travelled from village to village to evangelize the people and build churches.",
+    "distractors": [
+      "deify",
+      "vacillate",
+      "castigate"
+    ],
+    "synset": "oewn-00387061-v",
+    "rev": 3
   },
   {
     "lemma": "firebrand",
@@ -256,6 +400,38 @@
     "rev": 2
   },
   {
+    "lemma": "unexplainable",
+    "pos": "adj",
+    "rank": 21708,
+    "cefr": "C1",
+    "definition": "so strange that nobody can find a reason for it",
+    "context": "They said it was unexplainable.",
+    "example": "The lights went on by themselves every night, which seemed completely unexplainable to the family.",
+    "distractors": [
+      "heritable",
+      "returnable",
+      "sensitized"
+    ],
+    "synset": "oewn-00943377-s",
+    "rev": 3
+  },
+  {
+    "lemma": "solemnity",
+    "pos": "noun",
+    "rank": 21716,
+    "cefr": "C1",
+    "definition": "the quality of being very serious and formal",
+    "context": "He remembered the solemnity.",
+    "example": "The solemnity of the ceremony made even the youngest children sit quietly.",
+    "distractors": [
+      "whetstone",
+      "tormentor",
+      "alkalinity"
+    ],
+    "synset": "oewn-04655183-n",
+    "rev": 3
+  },
+  {
     "lemma": "looper",
     "pos": "noun",
     "rank": 21727,
@@ -304,6 +480,22 @@
     "rev": 2
   },
   {
+    "lemma": "anthracite",
+    "pos": "noun",
+    "rank": 21790,
+    "cefr": "C2",
+    "definition": "a very hard kind of coal that burns slowly with little smoke",
+    "context": "She told me about the anthracite.",
+    "example": "They heated the house with anthracite because it burned for hours and made very little smoke.",
+    "distractors": [
+      "flotsam",
+      "curlew",
+      "clamshell"
+    ],
+    "synset": "oewn-14839091-n",
+    "rev": 3
+  },
+  {
     "lemma": "raglan",
     "pos": "noun",
     "rank": 21833,
@@ -318,6 +510,38 @@
     ],
     "synset": "oewn-04053370-n",
     "rev": 2
+  },
+  {
+    "lemma": "sardonic",
+    "pos": "adj",
+    "rank": 21837,
+    "cefr": "C2",
+    "definition": "showing a cruel or bitter sense of humour, with no respect",
+    "context": "She called it sardonic.",
+    "example": "\"What a brilliant plan,\" she said with a sardonic smile as the boat began to sink.",
+    "distractors": [
+      "cerebrospinal",
+      "sensitized",
+      "undesired"
+    ],
+    "synset": "oewn-02086960-s",
+    "rev": 3
+  },
+  {
+    "lemma": "sandpiper",
+    "pos": "noun",
+    "rank": 21875,
+    "cefr": "C2",
+    "definition": "a small shore bird with long legs and a thin bill",
+    "context": "He remembered the sandpiper.",
+    "example": "A sandpiper ran along the edge of the waves, pushing its bill into the mud for food.",
+    "distractors": [
+      "viewfinder",
+      "mapper",
+      "weekender"
+    ],
+    "synset": "oewn-02028713-n",
+    "rev": 3
   },
   {
     "lemma": "castigate",
@@ -366,6 +590,38 @@
     ],
     "synset": "oewn-10214880-n",
     "rev": 2
+  },
+  {
+    "lemma": "mechanization",
+    "pos": "noun",
+    "rank": 21920,
+    "cefr": "C1",
+    "definition": "the replacement of human or animal labour with powered equipment",
+    "context": "She told me about the mechanization.",
+    "example": "The mechanization of farming meant that one tractor could do the work of many people and horses.",
+    "distractors": [
+      "legalisation",
+      "infliction",
+      "cahoot"
+    ],
+    "synset": "oewn-00103277-n",
+    "rev": 3
+  },
+  {
+    "lemma": "ajar",
+    "pos": "adj",
+    "rank": 21943,
+    "cefr": "C1",
+    "definition": "open by only a small amount",
+    "context": "I thought it was ajar.",
+    "example": "The door was ajar, and through the narrow gap I could hear them talking.",
+    "distractors": [
+      "umpteenth",
+      "burry",
+      "lamentable"
+    ],
+    "synset": "oewn-01657043-s",
+    "rev": 3
   },
   {
     "lemma": "credibly",

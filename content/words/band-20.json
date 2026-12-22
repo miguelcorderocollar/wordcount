@@ -112,6 +112,38 @@
     "rev": 2
   },
   {
+    "lemma": "plaything",
+    "pos": "noun",
+    "rank": 19135,
+    "cefr": "C1",
+    "definition": "an object used for fun, like a doll or a ball",
+    "context": "She told me about the plaything.",
+    "example": "The cat ignored its expensive new plaything and chased a piece of paper instead.",
+    "distractors": [
+      "nihilism",
+      "sandpiper",
+      "dateline"
+    ],
+    "synset": "oewn-03971038-n",
+    "rev": 3
+  },
+  {
+    "lemma": "riparian",
+    "pos": "adj",
+    "rank": 19138,
+    "cefr": "C2",
+    "definition": "relating to the banks of a river",
+    "context": "They said it was riparian.",
+    "example": "Riparian trees such as willows hold the soil together and keep the river bank from washing away.",
+    "distractors": [
+      "raspy",
+      "chuffed",
+      "trophic"
+    ],
+    "synset": "oewn-02950609-a",
+    "rev": 3
+  },
+  {
     "lemma": "yeshiva",
     "pos": "noun",
     "rank": 19193,
@@ -144,6 +176,22 @@
     "rev": 1
   },
   {
+    "lemma": "houseboat",
+    "pos": "noun",
+    "rank": 19213,
+    "cefr": "C1",
+    "definition": "a vessel on the water that people live in",
+    "context": "I asked about the houseboat.",
+    "example": "They sold their flat and moved to a houseboat on a canal in Amsterdam.",
+    "distractors": [
+      "aerodrome",
+      "tupelo",
+      "faun"
+    ],
+    "synset": "oewn-03550650-n",
+    "rev": 3
+  },
+  {
     "lemma": "tussle",
     "pos": "noun",
     "rank": 19226,
@@ -160,6 +208,22 @@
     "rev": 1
   },
   {
+    "lemma": "egotistical",
+    "pos": "adj",
+    "rank": 19257,
+    "cefr": "C1",
+    "definition": "thinking you are better and more important than other people",
+    "context": "She called it egotistical.",
+    "example": "He is so egotistical that he turns every conversation into a story about his own success.",
+    "distractors": [
+      "cerebrospinal",
+      "sardonic",
+      "unexplainable"
+    ],
+    "synset": "oewn-02105974-s",
+    "rev": 3
+  },
+  {
     "lemma": "reductive",
     "pos": "adj",
     "rank": 19280,
@@ -174,6 +238,22 @@
     ],
     "synset": "oewn-00050666-s",
     "rev": 2
+  },
+  {
+    "lemma": "skeet",
+    "pos": "noun",
+    "rank": 19297,
+    "cefr": "C2",
+    "definition": "a sport of shooting at clay targets thrown into the air",
+    "context": "He remembered the skeet.",
+    "example": "He practises skeet at the club every Sunday and can now hit most of the clay discs.",
+    "distractors": [
+      "insole",
+      "cahoot",
+      "lawman"
+    ],
+    "synset": "oewn-00125162-n",
+    "rev": 3
   },
   {
     "lemma": "promontory",
@@ -208,6 +288,38 @@
     "rev": 2
   },
   {
+    "lemma": "nihilism",
+    "pos": "noun",
+    "rank": 19400,
+    "cefr": "C2",
+    "definition": "the belief that life has no meaning and no moral rules matter",
+    "context": "He remembered the nihilism.",
+    "example": "After years of disappointment he sank into nihilism, insisting that nothing people did had any value.",
+    "distractors": [
+      "exterminator",
+      "viewfinder",
+      "romper"
+    ],
+    "synset": "oewn-13996767-n",
+    "rev": 3
+  },
+  {
+    "lemma": "imbibe",
+    "pos": "verb",
+    "rank": 19482,
+    "cefr": "C2",
+    "definition": "to drink something, especially alcohol",
+    "context": "They wanted to imbibe it.",
+    "example": "The guests had imbibed plenty of wine by midnight, so they all took taxis home.",
+    "distractors": [
+      "deify",
+      "energise",
+      "unbox"
+    ],
+    "synset": "oewn-01172332-v",
+    "rev": 3
+  },
+  {
     "lemma": "voluptuous",
     "pos": "adj",
     "rank": 19570,
@@ -222,6 +334,22 @@
     ],
     "synset": "oewn-02146404-s",
     "rev": 2
+  },
+  {
+    "lemma": "exterminator",
+    "pos": "noun",
+    "rank": 19595,
+    "cefr": "C1",
+    "definition": "a worker paid to kill insects, rats or other pests in buildings",
+    "context": "They talked about the exterminator.",
+    "example": "When they found cockroaches in the kitchen, they called an exterminator to get rid of them.",
+    "distractors": [
+      "antimony",
+      "tormentor",
+      "anthracite"
+    ],
+    "synset": "oewn-10094127-n",
+    "rev": 3
   },
   {
     "lemma": "energise",
@@ -272,6 +400,22 @@
     "rev": 2
   },
   {
+    "lemma": "gunnery",
+    "pos": "noun",
+    "rank": 19688,
+    "cefr": "C2",
+    "definition": "the skill of firing heavy military weapons",
+    "context": "They talked about the gunnery.",
+    "example": "The sailors spent the morning on gunnery practice, firing at targets floating far out at sea.",
+    "distractors": [
+      "tactician",
+      "yore",
+      "solemnity"
+    ],
+    "synset": "oewn-03474955-n",
+    "rev": 3
+  },
+  {
     "lemma": "ouster",
     "pos": "noun",
     "rank": 19700,
@@ -318,6 +462,102 @@
     ],
     "synset": "oewn-02652176-n",
     "rev": 1
+  },
+  {
+    "lemma": "hyperventilate",
+    "pos": "verb",
+    "rank": 19771,
+    "cefr": "C2",
+    "definition": "to breathe much faster and deeper than normal, often in panic",
+    "context": "He began to hyperventilate.",
+    "example": "She began to hyperventilate before the exam, so her teacher told her to take slow breaths.",
+    "distractors": [
+      "vacillate",
+      "overspend",
+      "overcompensate"
+    ],
+    "synset": "oewn-00002942-v",
+    "rev": 3
+  },
+  {
+    "lemma": "solute",
+    "pos": "noun",
+    "rank": 19779,
+    "cefr": "C2",
+    "definition": "a substance, such as salt, that has mixed completely into a liquid",
+    "context": "She told me about the solute.",
+    "example": "In salt water, the salt is the solute and the water is the solvent.",
+    "distractors": [
+      "nihilism",
+      "wheelbase",
+      "houseboat"
+    ],
+    "synset": "oewn-15072416-n",
+    "rev": 3
+  },
+  {
+    "lemma": "overspend",
+    "pos": "verb",
+    "rank": 19806,
+    "cefr": "B2",
+    "definition": "to use more money than you planned or can afford",
+    "context": "They tend to overspend.",
+    "example": "It is easy to overspend at the sales, so I always take a list and a fixed budget.",
+    "distractors": [
+      "scrounge",
+      "convulse",
+      "hyperventilate"
+    ],
+    "synset": "oewn-02272572-v",
+    "rev": 3
+  },
+  {
+    "lemma": "encircling",
+    "pos": "adj",
+    "rank": 19823,
+    "cefr": "C1",
+    "definition": "surrounding something on all sides",
+    "context": "It seemed encircling to me.",
+    "example": "The castle was protected by an encircling wall with only one gate.",
+    "distractors": [
+      "ajar",
+      "dastardly",
+      "tatty"
+    ],
+    "synset": "oewn-00332989-s",
+    "rev": 3
+  },
+  {
+    "lemma": "grabber",
+    "pos": "noun",
+    "rank": 19827,
+    "cefr": "C1",
+    "definition": "a person or device that quickly takes hold of things",
+    "context": "She told me about the grabber.",
+    "example": "My little brother is a real grabber and always takes the biggest piece of cake first.",
+    "distractors": [
+      "preserver",
+      "miler",
+      "romper"
+    ],
+    "synset": "oewn-10160203-n",
+    "rev": 3
+  },
+  {
+    "lemma": "dateline",
+    "pos": "noun",
+    "rank": 19926,
+    "cefr": "C2",
+    "definition": "the place and day printed at the start of a news report",
+    "context": "I asked about the dateline.",
+    "example": "The dateline at the top of the article showed that it had been written in Cairo on Monday.",
+    "distractors": [
+      "megabyte",
+      "econometrics",
+      "sheepskin"
+    ],
+    "synset": "oewn-06360400-n",
+    "rev": 3
   },
   {
     "lemma": "chuffed",

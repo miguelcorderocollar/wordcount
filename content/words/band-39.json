@@ -32,6 +32,22 @@
     "rev": 2
   },
   {
+    "lemma": "unattractiveness",
+    "pos": "noun",
+    "rank": 38136,
+    "cefr": "C1",
+    "definition": "the quality of being unpleasant to look at",
+    "context": "She told me about the unattractiveness.",
+    "example": "Despite the unattractiveness of the grey building, people love the friendly cafe inside it.",
+    "distractors": [
+      "engrossment",
+      "demander",
+      "disjuncture"
+    ],
+    "synset": "oewn-04698824-n",
+    "rev": 3
+  },
+  {
     "lemma": "expostulate",
     "pos": "verb",
     "rank": 38153,
@@ -96,6 +112,38 @@
     "rev": 1
   },
   {
+    "lemma": "participial",
+    "pos": "adj",
+    "rank": 38240,
+    "cefr": "C2",
+    "definition": "formed from a verb but often used like an adjective",
+    "context": "I thought it was participial.",
+    "example": "In the phrase \"a broken window\", the word \"broken\" is a participial adjective.",
+    "distractors": [
+      "limnological",
+      "ascetical",
+      "arbitrable"
+    ],
+    "synset": "oewn-03108560-a",
+    "rev": 3
+  },
+  {
+    "lemma": "substitutable",
+    "pos": "adj",
+    "rank": 38266,
+    "cefr": "C2",
+    "definition": "able to be used in place of something else",
+    "context": "She called it substitutable.",
+    "example": "Butter and oil are often substitutable in this cake, so use whichever one you have.",
+    "distractors": [
+      "arbitrable",
+      "irremovable",
+      "uncorrectable"
+    ],
+    "synset": "oewn-00920882-s",
+    "rev": 3
+  },
+  {
     "lemma": "chelonian",
     "pos": "adj",
     "rank": 38285,
@@ -112,6 +160,22 @@
     "rev": 2
   },
   {
+    "lemma": "epiphenomenon",
+    "pos": "noun",
+    "rank": 38286,
+    "cefr": "C2",
+    "definition": "a secondary effect that happens alongside the main process",
+    "context": "He remembered the epiphenomenon.",
+    "example": "He saw the noise of the engine as a mere epiphenomenon, a by-product of its real work.",
+    "distractors": [
+      "electrocardiograph",
+      "extensiveness",
+      "electromyogram"
+    ],
+    "synset": "oewn-11474152-n",
+    "rev": 3
+  },
+  {
     "lemma": "analyzable",
     "pos": "adj",
     "rank": 38304,
@@ -126,6 +190,38 @@
     ],
     "synset": "oewn-02184301-s",
     "rev": 1
+  },
+  {
+    "lemma": "ascetical",
+    "pos": "adj",
+    "rank": 38306,
+    "cefr": "C2",
+    "definition": "living a strict, simple life without pleasures, often for religious reasons",
+    "context": "It seemed ascetical to me.",
+    "example": "The monks followed an ascetical way of life, with plain food, hard beds and long hours of prayer.",
+    "distractors": [
+      "azygos",
+      "participial",
+      "limnological"
+    ],
+    "synset": "oewn-02654828-a",
+    "rev": 3
+  },
+  {
+    "lemma": "deconsecrate",
+    "pos": "verb",
+    "rank": 38321,
+    "cefr": "C2",
+    "definition": "to officially end the holy status of a church or other place",
+    "context": "They wanted to deconsecrate it.",
+    "example": "The bishop agreed to deconsecrate the old chapel so that it could be turned into a library.",
+    "distractors": [
+      "dandify",
+      "expostulate",
+      "reinsure"
+    ],
+    "synset": "oewn-00868726-v",
+    "rev": 3
   },
   {
     "lemma": "origanum",
@@ -176,6 +272,38 @@
     "rev": 2
   },
   {
+    "lemma": "coexistent",
+    "pos": "adj",
+    "rank": 38440,
+    "cefr": "C2",
+    "definition": "present at the same time as something else",
+    "context": "They said it was coexistent.",
+    "example": "The two coexistent traditions have shaped the town's festivals for hundreds of years.",
+    "distractors": [
+      "percipient",
+      "irreproducible",
+      "unmarred"
+    ],
+    "synset": "oewn-02386915-s",
+    "rev": 3
+  },
+  {
+    "lemma": "electromyogram",
+    "pos": "noun",
+    "rank": 38444,
+    "cefr": "C2",
+    "definition": "a chart showing the tiny currents produced by working muscles",
+    "context": "He remembered the electromyogram.",
+    "example": "The electromyogram showed that the muscles in his left arm were responding too weakly.",
+    "distractors": [
+      "electrocautery",
+      "darnel",
+      "counterplan"
+    ],
+    "synset": "oewn-07017538-n",
+    "rev": 3
+  },
+  {
     "lemma": "lamasery",
     "pos": "noun",
     "rank": 38464,
@@ -208,6 +336,38 @@
     "rev": 2
   },
   {
+    "lemma": "polysynthetic",
+    "pos": "adj",
+    "rank": 38484,
+    "cefr": "C2",
+    "definition": "using very long words built from many small meaningful parts",
+    "context": "It seemed polysynthetic to me.",
+    "example": "In a polysynthetic language, a single long word can say what English needs a whole sentence to say.",
+    "distractors": [
+      "aphotic",
+      "eulogistic",
+      "multinucleate"
+    ],
+    "synset": "oewn-00112829-s",
+    "rev": 3
+  },
+  {
+    "lemma": "thyrotoxicosis",
+    "pos": "noun",
+    "rank": 38507,
+    "cefr": "C2",
+    "definition": "an illness caused by too much of a hormone made in the neck",
+    "context": "He remembered the thyrotoxicosis.",
+    "example": "Her fast heartbeat and weight loss were signs of thyrotoxicosis, so the doctor checked her hormone levels.",
+    "distractors": [
+      "exteriorization",
+      "corvee",
+      "cyclothymia"
+    ],
+    "synset": "oewn-14144249-n",
+    "rev": 3
+  },
+  {
     "lemma": "bootblack",
     "pos": "noun",
     "rank": 38552,
@@ -238,6 +398,38 @@
     ],
     "synset": "oewn-07851799-n",
     "rev": 2
+  },
+  {
+    "lemma": "darnel",
+    "pos": "noun",
+    "rank": 38562,
+    "cefr": "C2",
+    "definition": "a wild grass that grows as a weed among wheat",
+    "context": "They talked about the darnel.",
+    "example": "The farmer pulled the darnel out of his wheat field before its seeds could spoil the harvest.",
+    "distractors": [
+      "laelia",
+      "yellowthroat",
+      "thyrsus"
+    ],
+    "synset": "oewn-12145700-n",
+    "rev": 3
+  },
+  {
+    "lemma": "electrocautery",
+    "pos": "noun",
+    "rank": 38568,
+    "cefr": "C2",
+    "definition": "the burning of body tissue with a heated medical instrument",
+    "context": "He remembered the electrocautery.",
+    "example": "The doctor removed the small wart by electrocautery, using a hot needle to destroy the tissue.",
+    "distractors": [
+      "ribaldry",
+      "paratyphoid",
+      "suprematist"
+    ],
+    "synset": "oewn-00698987-n",
+    "rev": 3
   },
   {
     "lemma": "sensualist",
@@ -304,6 +496,38 @@
     "rev": 1
   },
   {
+    "lemma": "unmarred",
+    "pos": "adj",
+    "rank": 38764,
+    "cefr": "C2",
+    "definition": "in perfect condition, with nothing spoiling it",
+    "context": "I thought it was unmarred.",
+    "example": "After the storm, the fresh snow lay smooth and unmarred by a single footprint.",
+    "distractors": [
+      "limnological",
+      "participial",
+      "ascetical"
+    ],
+    "synset": "oewn-00247880-a",
+    "rev": 3
+  },
+  {
+    "lemma": "dandify",
+    "pos": "verb",
+    "rank": 38818,
+    "cefr": "C2",
+    "definition": "to dress someone in very elegant clothes that attract attention",
+    "context": "They wanted to dandify him.",
+    "example": "His cousins tried to dandify him for the wedding with a silk scarf, white gloves and a cane.",
+    "distractors": [
+      "expostulate",
+      "deconsecrate",
+      "unloose"
+    ],
+    "synset": "oewn-00051659-v",
+    "rev": 3
+  },
+  {
     "lemma": "denticulate",
     "pos": "adj",
     "rank": 38821,
@@ -350,6 +574,38 @@
     ],
     "synset": "oewn-14567937-n",
     "rev": 2
+  },
+  {
+    "lemma": "unsparingly",
+    "pos": "adv",
+    "rank": 38905,
+    "cefr": "C2",
+    "definition": "in a severe way that shows no mercy",
+    "context": "They did it unsparingly.",
+    "example": "The critic wrote unsparingly about the film, listing every weakness in its story and acting.",
+    "distractors": [
+      "girlishly",
+      "tautly",
+      "meagerly"
+    ],
+    "synset": "oewn-00448330-r",
+    "rev": 3
+  },
+  {
+    "lemma": "disjuncture",
+    "pos": "noun",
+    "rank": 38948,
+    "cefr": "C2",
+    "definition": "a lack of connection between two things",
+    "context": "He remembered the disjuncture.",
+    "example": "There is a clear disjuncture between what the company promises and what its customers receive.",
+    "distractors": [
+      "stableman",
+      "unattractiveness",
+      "forepart"
+    ],
+    "synset": "oewn-14441101-n",
+    "rev": 3
   },
   {
     "lemma": "paronychia",

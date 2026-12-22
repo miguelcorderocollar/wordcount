@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "enigmatic",
+    "pos": "adj",
+    "rank": 14022,
+    "cefr": "C1",
+    "definition": "mysterious and hard to understand",
+    "context": "It seemed enigmatic to me.",
+    "example": "She gave an enigmatic smile, and nobody could tell what she was thinking.",
+    "distractors": [
+      "pectoral",
+      "unholy",
+      "xenophobic"
+    ],
+    "synset": "oewn-00536744-s",
+    "rev": 3
+  },
+  {
     "lemma": "tenacity",
     "pos": "noun",
     "rank": 14041,
@@ -14,6 +30,70 @@
     ],
     "synset": "oewn-04871746-n",
     "rev": 1
+  },
+  {
+    "lemma": "wishful",
+    "pos": "adj",
+    "rank": 14048,
+    "cefr": "C1",
+    "definition": "based on what someone hopes for, rather than on facts",
+    "context": "I thought it was wishful.",
+    "example": "Expecting sunshine all week was wishful thinking, as the forecast had promised rain.",
+    "distractors": [
+      "minuscule",
+      "scalar",
+      "rheumatoid"
+    ],
+    "synset": "oewn-00891011-a",
+    "rev": 3
+  },
+  {
+    "lemma": "redact",
+    "pos": "verb",
+    "rank": 14061,
+    "cefr": "C2",
+    "definition": "to hide or remove secret parts of a document before sharing it",
+    "context": "They had to redact it.",
+    "example": "The office will redact all names and addresses before it releases the letters.",
+    "distractors": [
+      "contravene",
+      "disclaim",
+      "excommunicate"
+    ],
+    "synset": "oewn-00200761-v",
+    "rev": 3
+  },
+  {
+    "lemma": "preservative",
+    "pos": "noun",
+    "rank": 14081,
+    "cefr": "C1",
+    "definition": "a substance added to food to stop it going bad",
+    "context": "She told me about the preservative.",
+    "example": "This bread contains no preservative, so it goes mouldy after a few days.",
+    "distractors": [
+      "mourner",
+      "radon",
+      "plop"
+    ],
+    "synset": "oewn-15022096-n",
+    "rev": 3
+  },
+  {
+    "lemma": "aeronautics",
+    "pos": "noun",
+    "rank": 14133,
+    "cefr": "C1",
+    "definition": "the science of designing, building and flying planes",
+    "context": "He remembered the aeronautics.",
+    "example": "She studied aeronautics because she had always dreamed of designing faster and safer planes.",
+    "distractors": [
+      "spangle",
+      "eatery",
+      "dram"
+    ],
+    "synset": "oewn-06106520-n",
+    "rev": 3
   },
   {
     "lemma": "custodial",
@@ -48,6 +128,22 @@
     "rev": 1
   },
   {
+    "lemma": "irradiation",
+    "pos": "noun",
+    "rank": 14231,
+    "cefr": "C2",
+    "definition": "the process of exposing something to X-rays or similar energy",
+    "context": "They talked about the irradiation.",
+    "example": "Irradiation of the spices kills harmful bacteria without heating them.",
+    "distractors": [
+      "dispensation",
+      "prospector",
+      "cynic"
+    ],
+    "synset": "oewn-14601298-n",
+    "rev": 3
+  },
+  {
     "lemma": "thoroughbred",
     "pos": "noun",
     "rank": 14235,
@@ -62,6 +158,38 @@
     ],
     "synset": "oewn-02385883-n",
     "rev": 1
+  },
+  {
+    "lemma": "whiten",
+    "pos": "verb",
+    "rank": 14256,
+    "cefr": "B2",
+    "definition": "to become the colour of snow",
+    "context": "I saw it whiten.",
+    "example": "His beard began to whiten when he was fifty, and now it looks like snow.",
+    "distractors": [
+      "expunge",
+      "stiffen",
+      "peruse"
+    ],
+    "synset": "oewn-00281071-v",
+    "rev": 3
+  },
+  {
+    "lemma": "catchment",
+    "pos": "noun",
+    "rank": 14257,
+    "cefr": "C2",
+    "definition": "an area of land from which rain flows into one river or lake",
+    "context": "I asked about the catchment.",
+    "example": "Heavy rain across the whole catchment caused the river to rise quickly.",
+    "distractors": [
+      "tensor",
+      "kelp",
+      "centipede"
+    ],
+    "synset": "oewn-02986812-n",
+    "rev": 3
   },
   {
     "lemma": "bistro",
@@ -94,6 +222,22 @@
     ],
     "synset": "oewn-05521732-n",
     "rev": 2
+  },
+  {
+    "lemma": "tensor",
+    "pos": "noun",
+    "rank": 14333,
+    "cefr": "C2",
+    "definition": "a mathematical object that extends the idea of a vector to more dimensions",
+    "context": "She told me about the tensor.",
+    "example": "In physics, a tensor can describe how forces act in different directions inside a solid object.",
+    "distractors": [
+      "catchment",
+      "prospector",
+      "mahatma"
+    ],
+    "synset": "oewn-05873065-n",
+    "rev": 3
   },
   {
     "lemma": "zig",
@@ -224,6 +368,54 @@
     "rev": 2
   },
   {
+    "lemma": "mahatma",
+    "pos": "noun",
+    "rank": 14557,
+    "cefr": "C2",
+    "definition": "a title of respect in India for a wise and holy teacher",
+    "context": "I asked about the mahatma.",
+    "example": "The villagers called the old teacher a mahatma because of his wisdom and his love for all people.",
+    "distractors": [
+      "polygamy",
+      "bosh",
+      "acetone"
+    ],
+    "synset": "oewn-10301593-n",
+    "rev": 3
+  },
+  {
+    "lemma": "polygamy",
+    "pos": "noun",
+    "rank": 14604,
+    "cefr": "C1",
+    "definition": "the practice of having more than one husband or wife at once",
+    "context": "She told me about the polygamy.",
+    "example": "In societies that allow polygamy, a man may have two or three wives.",
+    "distractors": [
+      "ard",
+      "wristwatch",
+      "eyeglasses"
+    ],
+    "synset": "oewn-13990322-n",
+    "rev": 3
+  },
+  {
+    "lemma": "unholy",
+    "pos": "adj",
+    "rank": 14614,
+    "cefr": "C1",
+    "definition": "wicked, as if coming from the devil",
+    "context": "I thought it was unholy.",
+    "example": "In the old story, a wizard makes an unholy bargain with a demon to live forever.",
+    "distractors": [
+      "infertile",
+      "nether",
+      "cursory"
+    ],
+    "synset": "oewn-01136015-s",
+    "rev": 3
+  },
+  {
     "lemma": "flak",
     "pos": "noun",
     "rank": 14648,
@@ -256,6 +448,38 @@
     "rev": 2
   },
   {
+    "lemma": "xenophobic",
+    "pos": "adj",
+    "rank": 14740,
+    "cefr": "C1",
+    "definition": "showing hatred or fear of people from other countries",
+    "context": "They said it was xenophobic.",
+    "example": "The club was criticized for its xenophobic rule against foreign members.",
+    "distractors": [
+      "stylistic",
+      "apical",
+      "femoral"
+    ],
+    "synset": "oewn-00081983-s",
+    "rev": 3
+  },
+  {
+    "lemma": "eavesdrop",
+    "pos": "verb",
+    "rank": 14766,
+    "cefr": "C1",
+    "definition": "to listen secretly to other people's conversation",
+    "context": "I saw him eavesdrop.",
+    "example": "He stood behind the door to eavesdrop on his sisters as they planned his birthday party.",
+    "distractors": [
+      "whiten",
+      "stiffen",
+      "disassemble"
+    ],
+    "synset": "oewn-02194160-v",
+    "rev": 3
+  },
+  {
     "lemma": "stalwart",
     "pos": "noun",
     "rank": 14768,
@@ -286,6 +510,22 @@
     ],
     "synset": "oewn-10229332-n",
     "rev": 2
+  },
+  {
+    "lemma": "eatery",
+    "pos": "noun",
+    "rank": 14825,
+    "cefr": "C1",
+    "definition": "an informal place such as a cafe that serves meals",
+    "context": "I asked about the eatery.",
+    "example": "They had lunch at a small eatery near the station that serves cheap noodles.",
+    "distractors": [
+      "selenium",
+      "mica",
+      "preservative"
+    ],
+    "synset": "oewn-04088393-n",
+    "rev": 3
   },
   {
     "lemma": "acacia",
@@ -336,6 +576,22 @@
     "rev": 2
   },
   {
+    "lemma": "peruse",
+    "pos": "verb",
+    "rank": 14906,
+    "cefr": "C2",
+    "definition": "to read something slowly and with care",
+    "context": "She wanted to peruse it.",
+    "example": "He sat down to peruse the contract, checking every line before he signed it.",
+    "distractors": [
+      "eavesdrop",
+      "expunge",
+      "whiten"
+    ],
+    "synset": "oewn-02157242-v",
+    "rev": 3
+  },
+  {
     "lemma": "foretell",
     "pos": "verb",
     "rank": 14910,
@@ -366,5 +622,21 @@
     ],
     "synset": "oewn-09504166-n",
     "rev": 2
+  },
+  {
+    "lemma": "rheumatoid",
+    "pos": "adj",
+    "rank": 15000,
+    "cefr": "C2",
+    "definition": "connected with a disease that makes joints swell and hurt",
+    "context": "It seemed rheumatoid to me.",
+    "example": "Because of her rheumatoid arthritis, her finger joints are swollen and painful in the mornings.",
+    "distractors": [
+      "minuscule",
+      "meandering",
+      "wishful"
+    ],
+    "synset": "oewn-01177339-s",
+    "rev": 3
   }
 ]

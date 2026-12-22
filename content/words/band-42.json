@@ -1,5 +1,85 @@
 [
   {
+    "lemma": "aphotic",
+    "pos": "adj",
+    "rank": 41032,
+    "cefr": "C2",
+    "definition": "without light, especially in deep water that the sun cannot reach",
+    "context": "I thought it was aphotic.",
+    "example": "Plants cannot grow in the aphotic zone of the ocean, where there is almost no sunlight.",
+    "distractors": [
+      "propaedeutic",
+      "satyrical",
+      "polysynthetic"
+    ],
+    "synset": "oewn-00274767-s",
+    "rev": 3
+  },
+  {
+    "lemma": "athetosis",
+    "pos": "noun",
+    "rank": 41034,
+    "cefr": "C2",
+    "definition": "a condition causing slow, twisting movements that somebody cannot control",
+    "context": "She told me about the athetosis.",
+    "example": "Because of his athetosis, his fingers twisted slowly even when he tried to keep them still.",
+    "distractors": [
+      "barratry",
+      "counterplan",
+      "yellowthroat"
+    ],
+    "synset": "oewn-14132420-n",
+    "rev": 3
+  },
+  {
+    "lemma": "bladderwort",
+    "pos": "noun",
+    "rank": 41041,
+    "cefr": "C2",
+    "definition": "a water plant that catches tiny creatures in small traps",
+    "context": "They talked about the bladderwort.",
+    "example": "The bladderwort floats in the pond and sucks tiny insects into the little traps on its leaves.",
+    "distractors": [
+      "assimilator",
+      "saprophyte",
+      "barratry"
+    ],
+    "synset": "oewn-12893218-n",
+    "rev": 3
+  },
+  {
+    "lemma": "meagerly",
+    "pos": "adv",
+    "rank": 41093,
+    "cefr": "C2",
+    "definition": "in a way that provides very little",
+    "context": "It was done meagerly.",
+    "example": "The workers were meagerly paid and could hardly afford to buy enough food.",
+    "distractors": [
+      "girlishly",
+      "grandiosely",
+      "disbelievingly"
+    ],
+    "synset": "oewn-00398603-r",
+    "rev": 3
+  },
+  {
+    "lemma": "corvee",
+    "pos": "noun",
+    "rank": 41165,
+    "cefr": "C2",
+    "definition": "the unpaid work that people once had to do for their lord",
+    "context": "I asked about the corvee.",
+    "example": "Under the corvee, peasants had to repair the lord's roads for several days each year without pay.",
+    "distractors": [
+      "frogmouth",
+      "lymphangioma",
+      "spearpoint"
+    ],
+    "synset": "oewn-00622566-n",
+    "rev": 3
+  },
+  {
     "lemma": "dowitcher",
     "pos": "noun",
     "rank": 41173,
@@ -32,6 +112,38 @@
     "rev": 2
   },
   {
+    "lemma": "laelia",
+    "pos": "noun",
+    "rank": 41201,
+    "cefr": "C2",
+    "definition": "a tropical American plant with large, bright flowers in many colours",
+    "context": "They talked about the laelia.",
+    "example": "She grew a laelia, a kind of orchid, in her greenhouse, and its large purple flowers opened every autumn.",
+    "distractors": [
+      "lusciousness",
+      "prolificacy",
+      "corvee"
+    ],
+    "synset": "oewn-12090517-n",
+    "rev": 3
+  },
+  {
+    "lemma": "propaedeutic",
+    "pos": "adj",
+    "rank": 41224,
+    "cefr": "C2",
+    "definition": "giving basic knowledge needed for more advanced study",
+    "context": "It seemed propaedeutic to me.",
+    "example": "New students take a propaedeutic course in logic before they begin studying philosophy in depth.",
+    "distractors": [
+      "justificatory",
+      "eulogistic",
+      "percipient"
+    ],
+    "synset": "oewn-00127702-s",
+    "rev": 3
+  },
+  {
     "lemma": "squilla",
     "pos": "noun",
     "rank": 41238,
@@ -46,6 +158,22 @@
     ],
     "synset": "oewn-01993157-n",
     "rev": 2
+  },
+  {
+    "lemma": "barratry",
+    "pos": "noun",
+    "rank": 41273,
+    "cefr": "C2",
+    "definition": "the crime of repeatedly starting court cases without good reason",
+    "context": "I asked about the barratry.",
+    "example": "The lawyer was accused of barratry after pushing dozens of people to start pointless court cases.",
+    "distractors": [
+      "yellowthroat",
+      "saprophyte",
+      "pignut"
+    ],
+    "synset": "oewn-00766696-n",
+    "rev": 3
   },
   {
     "lemma": "filaria",
@@ -96,6 +224,22 @@
     "rev": 1
   },
   {
+    "lemma": "percipient",
+    "pos": "adj",
+    "rank": 41346,
+    "cefr": "C2",
+    "definition": "quick to notice and understand things",
+    "context": "She called it percipient.",
+    "example": "A percipient teacher, she noticed at once that the quiet boy was unhappy.",
+    "distractors": [
+      "placatory",
+      "softish",
+      "misogynous"
+    ],
+    "synset": "oewn-00775175-s",
+    "rev": 3
+  },
+  {
     "lemma": "typification",
     "pos": "noun",
     "rank": 41381,
@@ -144,6 +288,22 @@
     "rev": 1
   },
   {
+    "lemma": "unicyclist",
+    "pos": "noun",
+    "rank": 41483,
+    "cefr": "C1",
+    "definition": "one who rides a vehicle that has a single wheel",
+    "context": "I asked about the unicyclist.",
+    "example": "The unicyclist kept her balance on one wheel while throwing and catching five balls.",
+    "distractors": [
+      "courtliness",
+      "extensiveness",
+      "eulogist"
+    ],
+    "synset": "oewn-10757768-n",
+    "rev": 3
+  },
+  {
     "lemma": "warrener",
     "pos": "noun",
     "rank": 41487,
@@ -158,6 +318,22 @@
     ],
     "synset": "oewn-10788173-n",
     "rev": 1
+  },
+  {
+    "lemma": "spearpoint",
+    "pos": "noun",
+    "rank": 41565,
+    "cefr": "C2",
+    "definition": "the sharp end of a long weapon used for throwing or stabbing",
+    "context": "He remembered the spearpoint.",
+    "example": "The archaeologists found a stone spearpoint that ancient hunters had fixed to a wooden pole.",
+    "distractors": [
+      "paratyphoid",
+      "laelia",
+      "ovolo"
+    ],
+    "synset": "oewn-04278481-n",
+    "rev": 3
   },
   {
     "lemma": "sprag",
@@ -256,6 +432,22 @@
     "rev": 2
   },
   {
+    "lemma": "multinucleate",
+    "pos": "adj",
+    "rank": 41782,
+    "cefr": "C2",
+    "definition": "having more than one control centre in a single cell",
+    "context": "They said it was multinucleate.",
+    "example": "Muscle fibres are multinucleate because each one forms when many separate cells join together.",
+    "distractors": [
+      "airsick",
+      "aphotic",
+      "uncorrectable"
+    ],
+    "synset": "oewn-02893771-a",
+    "rev": 3
+  },
+  {
     "lemma": "stormproof",
     "pos": "adj",
     "rank": 41819,
@@ -288,6 +480,38 @@
     "rev": 2
   },
   {
+    "lemma": "counterplan",
+    "pos": "noun",
+    "rank": 41872,
+    "cefr": "C2",
+    "definition": "a proposal put forward as a rival to one already suggested",
+    "context": "He remembered the counterplan.",
+    "example": "When the council proposed closing the park, residents presented a counterplan to keep it open.",
+    "distractors": [
+      "courtliness",
+      "playday",
+      "porringer"
+    ],
+    "synset": "oewn-05916985-n",
+    "rev": 3
+  },
+  {
+    "lemma": "demander",
+    "pos": "noun",
+    "rank": 41878,
+    "cefr": "C2",
+    "definition": "one who asks for something very firmly",
+    "context": "They talked about the demander.",
+    "example": "He was a constant demander of attention, always calling out until somebody listened to him.",
+    "distractors": [
+      "porringer",
+      "engrossment",
+      "forepart"
+    ],
+    "synset": "oewn-10021240-n",
+    "rev": 3
+  },
+  {
     "lemma": "limitedly",
     "pos": "adv",
     "rank": 41903,
@@ -302,6 +526,22 @@
     ],
     "synset": "oewn-00131535-r",
     "rev": 2
+  },
+  {
+    "lemma": "lymphangioma",
+    "pos": "noun",
+    "rank": 41907,
+    "cefr": "C2",
+    "definition": "a harmless growth made of vessels that carry clear body fluid",
+    "context": "She told me about the lymphangioma.",
+    "example": "The doctor explained that the soft lump on the baby's neck was a lymphangioma and not cancer.",
+    "distractors": [
+      "athetosis",
+      "unicyclist",
+      "bladderwort"
+    ],
+    "synset": "oewn-14271436-n",
+    "rev": 3
   },
   {
     "lemma": "scallopini",
@@ -350,6 +590,22 @@
     ],
     "synset": "oewn-05173060-n",
     "rev": 2
+  },
+  {
+    "lemma": "courtliness",
+    "pos": "noun",
+    "rank": 41991,
+    "cefr": "C2",
+    "definition": "the quality of having very polite and elegant manners",
+    "context": "They talked about the courtliness.",
+    "example": "With old-fashioned courtliness, he bowed, took her coat and offered her the best chair.",
+    "distractors": [
+      "demander",
+      "unprofitability",
+      "assimilator"
+    ],
+    "synset": "oewn-04820532-n",
+    "rev": 3
   },
   {
     "lemma": "decollete",

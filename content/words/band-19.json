@@ -80,6 +80,22 @@
     "rev": 1
   },
   {
+    "lemma": "auger",
+    "pos": "noun",
+    "rank": 18315,
+    "cefr": "C2",
+    "definition": "a tool with a twisting blade for making deep holes",
+    "context": "He remembered the auger.",
+    "example": "He used an auger to drill holes in the ground for the fence posts.",
+    "distractors": [
+      "chowder",
+      "miler",
+      "reenactment"
+    ],
+    "synset": "oewn-02761495-n",
+    "rev": 3
+  },
+  {
     "lemma": "rapporteur",
     "pos": "noun",
     "rank": 18326,
@@ -128,6 +144,22 @@
     "rev": 2
   },
   {
+    "lemma": "disclaim",
+    "pos": "verb",
+    "rank": 18375,
+    "cefr": "C2",
+    "definition": "to say that you are not responsible for something",
+    "context": "They tried to disclaim it.",
+    "example": "The hotel disclaimed all responsibility for items stolen from the guests' rooms.",
+    "distractors": [
+      "scrounge",
+      "convulse",
+      "evangelize"
+    ],
+    "synset": "oewn-00759420-v",
+    "rev": 3
+  },
+  {
     "lemma": "hysterectomy",
     "pos": "noun",
     "rank": 18396,
@@ -174,6 +206,22 @@
     ],
     "synset": "oewn-01679675-v",
     "rev": 2
+  },
+  {
+    "lemma": "wristwatch",
+    "pos": "noun",
+    "rank": 18422,
+    "cefr": "B1",
+    "definition": "a small clock worn on a strap around the lower arm",
+    "context": "She told me about the wristwatch.",
+    "example": "He looked at his wristwatch and saw that the train was already ten minutes late.",
+    "distractors": [
+      "dateline",
+      "lawman",
+      "wheelbase"
+    ],
+    "synset": "oewn-04615227-n",
+    "rev": 3
   },
   {
     "lemma": "honoree",
@@ -240,6 +288,102 @@
     "rev": 2
   },
   {
+    "lemma": "chowder",
+    "pos": "noun",
+    "rank": 18589,
+    "cefr": "C2",
+    "definition": "a thick soup made with milk, potatoes and often fish",
+    "context": "I asked about the chowder.",
+    "example": "On cold evenings, the restaurant by the harbour serves hot clam chowder with fresh bread.",
+    "distractors": [
+      "preschooler",
+      "sandpiper",
+      "auger"
+    ],
+    "synset": "oewn-07603012-n",
+    "rev": 3
+  },
+  {
+    "lemma": "tantalize",
+    "pos": "verb",
+    "rank": 18621,
+    "cefr": "C2",
+    "definition": "to tease someone with something they want but cannot have",
+    "context": "It seemed to tantalize them.",
+    "example": "The smell of fresh bread tantalized the hungry children as they waited outside the closed bakery.",
+    "distractors": [
+      "empathize",
+      "pucker",
+      "evangelize"
+    ],
+    "synset": "oewn-00852181-v",
+    "rev": 3
+  },
+  {
+    "lemma": "acetone",
+    "pos": "noun",
+    "rank": 18629,
+    "cefr": "C2",
+    "definition": "a clear liquid that burns easily, used to remove nail polish",
+    "context": "They talked about the acetone.",
+    "example": "She dipped some cotton in acetone and wiped the red polish off her nails.",
+    "distractors": [
+      "broomstick",
+      "plaything",
+      "skeet"
+    ],
+    "synset": "oewn-14624684-n",
+    "rev": 3
+  },
+  {
+    "lemma": "eyeglasses",
+    "pos": "noun",
+    "rank": 18650,
+    "cefr": "B1",
+    "definition": "a pair of lenses in a frame, worn to see better",
+    "context": "She told me about the eyeglasses.",
+    "example": "Grandpa cannot read the newspaper without his eyeglasses, and he is always losing them.",
+    "distractors": [
+      "miso",
+      "swordfish",
+      "anthracite"
+    ],
+    "synset": "oewn-04279164-n",
+    "rev": 3
+  },
+  {
+    "lemma": "recyclable",
+    "pos": "adj",
+    "rank": 18715,
+    "cefr": "B2",
+    "definition": "able to be processed and made into new products",
+    "context": "She called it recyclable.",
+    "example": "Glass bottles are recyclable, so please put them in the green bin and not in the rubbish.",
+    "distractors": [
+      "unexplainable",
+      "healthful",
+      "heritable"
+    ],
+    "synset": "oewn-02506224-s",
+    "rev": 3
+  },
+  {
+    "lemma": "reenactment",
+    "pos": "noun",
+    "rank": 18737,
+    "cefr": "C1",
+    "definition": "a performance that shows how a past event happened",
+    "context": "She told me about the reenactment.",
+    "example": "Hundreds of people in old uniforms took part in a reenactment of the famous battle.",
+    "distractors": [
+      "merriment",
+      "mechanization",
+      "disfigurement"
+    ],
+    "synset": "oewn-00552950-n",
+    "rev": 3
+  },
+  {
     "lemma": "splat",
     "pos": "noun",
     "rank": 18738,
@@ -288,6 +432,22 @@
     "rev": 1
   },
   {
+    "lemma": "preschooler",
+    "pos": "noun",
+    "rank": 18814,
+    "cefr": "B2",
+    "definition": "a child of about three or four",
+    "context": "She told me about the preschooler.",
+    "example": "The museum has a play area where preschoolers can paint while their older brothers and sisters take a tour.",
+    "distractors": [
+      "grabber",
+      "gunnery",
+      "zoologist"
+    ],
+    "synset": "oewn-10485626-n",
+    "rev": 3
+  },
+  {
     "lemma": "wheelbarrow",
     "pos": "noun",
     "rank": 18888,
@@ -318,6 +478,38 @@
     ],
     "synset": "oewn-00992003-s",
     "rev": 2
+  },
+  {
+    "lemma": "tatty",
+    "pos": "adj",
+    "rank": 18899,
+    "cefr": "C2",
+    "definition": "old, worn and in poor condition",
+    "context": "I thought it was tatty.",
+    "example": "He refused to throw away his tatty old slippers, even though they were full of holes.",
+    "distractors": [
+      "ajar",
+      "drowsy",
+      "riparian"
+    ],
+    "synset": "oewn-02593481-s",
+    "rev": 3
+  },
+  {
+    "lemma": "archway",
+    "pos": "noun",
+    "rank": 18905,
+    "cefr": "C1",
+    "definition": "an entrance or passage with a curved top",
+    "context": "He remembered the archway.",
+    "example": "We walked through a stone archway into a quiet garden behind the church.",
+    "distractors": [
+      "tactician",
+      "houseboat",
+      "orthography"
+    ],
+    "synset": "oewn-02737222-n",
+    "rev": 3
   },
   {
     "lemma": "battlefront",
@@ -352,6 +544,22 @@
     "rev": 2
   },
   {
+    "lemma": "miso",
+    "pos": "noun",
+    "rank": 18955,
+    "cefr": "C1",
+    "definition": "a salty paste made from soya beans, used in Japanese cooking",
+    "context": "I asked about the miso.",
+    "example": "She stirred a spoonful of miso into the hot water to make a simple soup.",
+    "distractors": [
+      "eyeglasses",
+      "bung",
+      "tupelo"
+    ],
+    "synset": "oewn-07873146-n",
+    "rev": 3
+  },
+  {
     "lemma": "unbeknownst",
     "pos": "adv",
     "rank": 18973,
@@ -366,6 +574,22 @@
     ],
     "synset": "oewn-00486260-r",
     "rev": 2
+  },
+  {
+    "lemma": "voracious",
+    "pos": "adj",
+    "rank": 18977,
+    "cefr": "C2",
+    "definition": "wanting to eat huge amounts of food",
+    "context": "I thought it was voracious.",
+    "example": "Caterpillars are voracious eaters and can strip a plant of its leaves in a few days.",
+    "distractors": [
+      "bulbous",
+      "curative",
+      "lustrous"
+    ],
+    "synset": "oewn-00010745-s",
+    "rev": 3
   },
   {
     "lemma": "strangulation",

@@ -23,6 +23,7 @@ About 85 words per agent works well. Batches so far:
 | --- | ---: | ---: | ---: | ---: |
 | 1 (pilot) | 336 | 8 | 16, plus a blind retest and a fixer | 1.33M |
 | 2 | 679 | 16 | 9 | 1.31M |
+| 3 | 683 | 8 | 9 | 1.00M |
 
 Never change a published word's `rev`, and never give a word a wrong option from
 a later revision: old challenge links depend on both.

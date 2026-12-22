@@ -32,6 +32,54 @@
     "rev": 2
   },
   {
+    "lemma": "electrocardiograph",
+    "pos": "noun",
+    "rank": 40117,
+    "cefr": "C2",
+    "definition": "a machine that records the activity of the heart",
+    "context": "They talked about the electrocardiograph.",
+    "example": "The nurse connected him to an electrocardiograph to check whether his heart was beating normally.",
+    "distractors": [
+      "insidiousness",
+      "yellowthroat",
+      "laelia"
+    ],
+    "synset": "oewn-02966939-n",
+    "rev": 3
+  },
+  {
+    "lemma": "forcemeat",
+    "pos": "noun",
+    "rank": 40126,
+    "cefr": "C2",
+    "definition": "a mixture of seasoned meat cut very small, often used as stuffing",
+    "context": "He remembered the forcemeat.",
+    "example": "The cook filled the chicken with a forcemeat of finely chopped pork, onions and herbs.",
+    "distractors": [
+      "cyclothymia",
+      "thyrsus",
+      "frogmouth"
+    ],
+    "synset": "oewn-07694885-n",
+    "rev": 3
+  },
+  {
+    "lemma": "irascibility",
+    "pos": "noun",
+    "rank": 40143,
+    "cefr": "C2",
+    "definition": "a tendency to become angry very easily",
+    "context": "They talked about the irascibility.",
+    "example": "His irascibility was well known, and even a small mistake could make him shout.",
+    "distractors": [
+      "porringer",
+      "demander",
+      "nescience"
+    ],
+    "synset": "oewn-07568015-n",
+    "rev": 3
+  },
+  {
     "lemma": "kurrajong",
     "pos": "noun",
     "rank": 40146,
@@ -80,6 +128,22 @@
     "rev": 1
   },
   {
+    "lemma": "paratyphoid",
+    "pos": "noun",
+    "rank": 40174,
+    "cefr": "C2",
+    "definition": "a serious infection with fever, spread by bacteria in food or water",
+    "context": "I asked about the paratyphoid.",
+    "example": "Several travellers caught paratyphoid from dirty water and had a high fever for days.",
+    "distractors": [
+      "corvee",
+      "forcemeat",
+      "bladderwort"
+    ],
+    "synset": "oewn-14162020-n",
+    "rev": 3
+  },
+  {
     "lemma": "zygomorphic",
     "pos": "adj",
     "rank": 40233,
@@ -112,6 +176,22 @@
     "rev": 2
   },
   {
+    "lemma": "eulogistic",
+    "pos": "adj",
+    "rank": 40270,
+    "cefr": "C2",
+    "definition": "full of formal praise for somebody or something",
+    "context": "They said it was eulogistic.",
+    "example": "The newspaper printed a eulogistic article that praised the retired teacher's long career.",
+    "distractors": [
+      "propaedeutic",
+      "justificatory",
+      "hadal"
+    ],
+    "synset": "oewn-00909321-s",
+    "rev": 3
+  },
+  {
     "lemma": "insidiousness",
     "pos": "noun",
     "rank": 40286,
@@ -128,6 +208,54 @@
     "rev": 2
   },
   {
+    "lemma": "ovolo",
+    "pos": "noun",
+    "rank": 40305,
+    "cefr": "C2",
+    "definition": "a rounded decorative edge, shaped like a quarter of a circle",
+    "context": "I asked about the ovolo.",
+    "example": "The carpenter cut an ovolo along the edge of the shelf to give it a soft, rounded shape.",
+    "distractors": [
+      "lymphangioma",
+      "confutation",
+      "thyrsus"
+    ],
+    "synset": "oewn-03872399-n",
+    "rev": 3
+  },
+  {
+    "lemma": "azygos",
+    "pos": "adj",
+    "rank": 40351,
+    "cefr": "C2",
+    "definition": "existing alone in the body, rather than as one of two",
+    "context": "She called it azygos.",
+    "example": "The azygos vein runs up the right side of the spine and has no matching vein opposite.",
+    "distractors": [
+      "airsick",
+      "multinucleate",
+      "aphotic"
+    ],
+    "synset": "oewn-02222035-s",
+    "rev": 3
+  },
+  {
+    "lemma": "forepart",
+    "pos": "noun",
+    "rank": 40379,
+    "cefr": "C2",
+    "definition": "the front section of something",
+    "context": "I asked about the forepart.",
+    "example": "The forepart of the ship was damaged when it hit the rocks, but the back was fine.",
+    "distractors": [
+      "nescience",
+      "bondwoman",
+      "irascibility"
+    ],
+    "synset": "oewn-08591019-n",
+    "rev": 3
+  },
+  {
     "lemma": "hogget",
     "pos": "noun",
     "rank": 40381,
@@ -142,6 +270,22 @@
     ],
     "synset": "oewn-02415433-n",
     "rev": 1
+  },
+  {
+    "lemma": "irreproducible",
+    "pos": "adj",
+    "rank": 40389,
+    "cefr": "C2",
+    "definition": "impossible to copy or make happen in the same way twice",
+    "context": "It seemed irreproducible to me.",
+    "example": "Other laboratories repeated the experiment many times, but the surprising result proved irreproducible.",
+    "distractors": [
+      "azygos",
+      "aphotic",
+      "multinucleate"
+    ],
+    "synset": "oewn-01874252-a",
+    "rev": 3
   },
   {
     "lemma": "modiolus",
@@ -192,6 +336,38 @@
     "rev": 1
   },
   {
+    "lemma": "thyrsus",
+    "pos": "noun",
+    "rank": 40449,
+    "cefr": "C2",
+    "definition": "a staff with a pine cone on top, carried by Bacchus",
+    "context": "They talked about the thyrsus.",
+    "example": "In the painting, the wine god Bacchus holds a thyrsus, a long staff topped with a pine cone.",
+    "distractors": [
+      "athetosis",
+      "laelia",
+      "spearpoint"
+    ],
+    "synset": "oewn-13153515-n",
+    "rev": 3
+  },
+  {
+    "lemma": "exteriorization",
+    "pos": "noun",
+    "rank": 40507,
+    "cefr": "C2",
+    "definition": "the expression of inner thoughts or feelings in a form others can see",
+    "context": "I asked about the exteriorization.",
+    "example": "For her, painting was an exteriorization of feelings that she could never put into words.",
+    "distractors": [
+      "expectoration",
+      "confutation",
+      "tawdriness"
+    ],
+    "synset": "oewn-00934439-n",
+    "rev": 3
+  },
+  {
     "lemma": "ectotherm",
     "pos": "noun",
     "rank": 40597,
@@ -208,6 +384,22 @@
     "rev": 2
   },
   {
+    "lemma": "hadal",
+    "pos": "adj",
+    "rank": 40607,
+    "cefr": "C2",
+    "definition": "relating to the very deepest parts of the ocean",
+    "context": "I thought it was hadal.",
+    "example": "Special equipment is needed to study hadal fish, which live more than six thousand metres down.",
+    "distractors": [
+      "satyrical",
+      "eulogistic",
+      "irreproducible"
+    ],
+    "synset": "oewn-02985938-a",
+    "rev": 3
+  },
+  {
     "lemma": "petaloid",
     "pos": "adj",
     "rank": 40636,
@@ -222,6 +414,22 @@
     ],
     "synset": "oewn-02787303-a",
     "rev": 2
+  },
+  {
+    "lemma": "girlishly",
+    "pos": "adv",
+    "rank": 40709,
+    "cefr": "C2",
+    "definition": "in the manner of a young female",
+    "context": "She did it girlishly.",
+    "example": "My grandmother laughed girlishly as she remembered dancing in the rain when she was twelve.",
+    "distractors": [
+      "meagerly",
+      "patrilineally",
+      "autocratically"
+    ],
+    "synset": "oewn-00108663-r",
+    "rev": 3
   },
   {
     "lemma": "omphalocele",
@@ -320,6 +528,22 @@
     "rev": 2
   },
   {
+    "lemma": "cyclothymia",
+    "pos": "noun",
+    "rank": 40816,
+    "cefr": "C2",
+    "definition": "a long-lasting condition with repeated mild changes between high and low moods",
+    "context": "They talked about the cyclothymia.",
+    "example": "Because of his cyclothymia, he moved between mildly low and unusually cheerful periods for years.",
+    "distractors": [
+      "exteriorization",
+      "forcemeat",
+      "paratyphoid"
+    ],
+    "synset": "oewn-14416267-n",
+    "rev": 3
+  },
+  {
     "lemma": "patrilineally",
     "pos": "adv",
     "rank": 40863,
@@ -352,6 +576,22 @@
     "rev": 2
   },
   {
+    "lemma": "uncorrectable",
+    "pos": "adj",
+    "rank": 40899,
+    "cefr": "C2",
+    "definition": "impossible to put right",
+    "context": "I thought it was uncorrectable.",
+    "example": "The error in the printed books was uncorrectable, so the publisher had to print them all afresh.",
+    "distractors": [
+      "misogynous",
+      "placatory",
+      "percipient"
+    ],
+    "synset": "oewn-00638592-s",
+    "rev": 3
+  },
+  {
     "lemma": "chukker",
     "pos": "noun",
     "rank": 40927,
@@ -366,6 +606,22 @@
     ],
     "synset": "oewn-15280452-n",
     "rev": 1
+  },
+  {
+    "lemma": "engrossment",
+    "pos": "noun",
+    "rank": 40945,
+    "cefr": "C2",
+    "definition": "the state of giving something all your attention",
+    "context": "She told me about the engrossment.",
+    "example": "Such was her engrossment in the novel that she never heard the doorbell ring.",
+    "distractors": [
+      "courtliness",
+      "insidiousness",
+      "playday"
+    ],
+    "synset": "oewn-05708052-n",
+    "rev": 3
   },
   {
     "lemma": "gentlemanlike",

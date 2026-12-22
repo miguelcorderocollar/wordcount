@@ -60,8 +60,7 @@ an S-curve. For band *b* (its middle at *b* - 0.5):
 assumptions, not measured values. We compute the probability of every
 combination of theta, slope and g on a grid, starting from equal odds for every
 vocabulary size. The size shown is the average, and the range holds 90% of the
-probability. Sizes are rounded to 50 below 1,000, to 100 below 10,000 and to
-500 above, so the display never looks more exact than the test.
+probability. Sizes are rounded to 100.
 
 ## Which word comes next
 

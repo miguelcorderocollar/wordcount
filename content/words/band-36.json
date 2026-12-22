@@ -64,6 +64,22 @@
     "rev": 2
   },
   {
+    "lemma": "pleomorphic",
+    "pos": "adj",
+    "rank": 35108,
+    "cefr": "C2",
+    "definition": "able to take several different shapes or forms",
+    "context": "She called it pleomorphic.",
+    "example": "The bacteria are pleomorphic, looking like rods in one sample and round balls in another.",
+    "distractors": [
+      "undiplomatic",
+      "cuneate",
+      "cylindric"
+    ],
+    "synset": "oewn-02791643-a",
+    "rev": 3
+  },
+  {
     "lemma": "polyatomic",
     "pos": "adj",
     "rank": 35110,
@@ -80,6 +96,22 @@
     "rev": 1
   },
   {
+    "lemma": "unobjectionable",
+    "pos": "adj",
+    "rank": 35139,
+    "cefr": "C2",
+    "definition": "acceptable because it gives nobody a reason to complain",
+    "context": "She called it unobjectionable.",
+    "example": "The hotel room was plain but unobjectionable, with clean sheets and pale walls.",
+    "distractors": [
+      "pentavalent",
+      "substitutable",
+      "undiplomatic"
+    ],
+    "synset": "oewn-01631816-s",
+    "rev": 3
+  },
+  {
     "lemma": "barbette",
     "pos": "noun",
     "rank": 35166,
@@ -94,6 +126,54 @@
     ],
     "synset": "oewn-02794408-n",
     "rev": 1
+  },
+  {
+    "lemma": "noiselessly",
+    "pos": "adv",
+    "rank": 35251,
+    "cefr": "C1",
+    "definition": "in a way that makes no sound",
+    "context": "She did it noiselessly.",
+    "example": "The cat crept noiselessly across the floor, and the bird never heard it coming.",
+    "distractors": [
+      "raggedly",
+      "unsparingly",
+      "unworthily"
+    ],
+    "synset": "oewn-00464818-r",
+    "rev": 3
+  },
+  {
+    "lemma": "trichinosis",
+    "pos": "noun",
+    "rank": 35276,
+    "cefr": "C2",
+    "definition": "a disease caused by tiny worms in undercooked meat, especially pork",
+    "context": "He remembered the trichinosis.",
+    "example": "Cooking pork until it is hot all the way through prevents trichinosis.",
+    "distractors": [
+      "chilblains",
+      "secateurs",
+      "acromion"
+    ],
+    "synset": "oewn-14373941-n",
+    "rev": 3
+  },
+  {
+    "lemma": "premie",
+    "pos": "noun",
+    "rank": 35280,
+    "cefr": "C1",
+    "definition": "a baby born several weeks too early",
+    "context": "They talked about the premie.",
+    "example": "The premie weighed only two kilos and spent her first month in a special hospital unit.",
+    "distractors": [
+      "stableman",
+      "litterbug",
+      "electrocautery"
+    ],
+    "synset": "oewn-10485017-n",
+    "rev": 3
   },
   {
     "lemma": "rorqual",
@@ -128,6 +208,22 @@
     "rev": 1
   },
   {
+    "lemma": "denazification",
+    "pos": "noun",
+    "rank": 35336,
+    "cefr": "C2",
+    "definition": "the removal of fascist officials from public life in Germany after 1945",
+    "context": "She told me about the denazification.",
+    "example": "During denazification, many German officials and teachers had to answer questions about their past.",
+    "distractors": [
+      "theologist",
+      "pelter",
+      "trichinosis"
+    ],
+    "synset": "oewn-13482925-n",
+    "rev": 3
+  },
+  {
     "lemma": "disfranchisement",
     "pos": "noun",
     "rank": 35338,
@@ -142,6 +238,22 @@
     ],
     "synset": "oewn-01024766-n",
     "rev": 2
+  },
+  {
+    "lemma": "nomadism",
+    "pos": "noun",
+    "rank": 35363,
+    "cefr": "C2",
+    "definition": "a way of life in which people move around without a fixed home",
+    "context": "I asked about the nomadism.",
+    "example": "Nomadism suits these dry lands, where families must keep moving to find grass for their animals.",
+    "distractors": [
+      "benzoquinone",
+      "clevis",
+      "elasmobranch"
+    ],
+    "synset": "oewn-92417571-n",
+    "rev": 3
   },
   {
     "lemma": "poinciana",
@@ -160,6 +272,38 @@
     "rev": 2
   },
   {
+    "lemma": "termer",
+    "pos": "noun",
+    "rank": 35427,
+    "cefr": "C2",
+    "definition": "a person who holds a post for a fixed period",
+    "context": "She told me about the termer.",
+    "example": "As a second termer, the mayor already knew how the city council worked.",
+    "distractors": [
+      "barkeeper",
+      "pelter",
+      "splasher"
+    ],
+    "synset": "oewn-10721816-n",
+    "rev": 3
+  },
+  {
+    "lemma": "convulsively",
+    "pos": "adv",
+    "rank": 35467,
+    "cefr": "C2",
+    "definition": "with sudden, violent shaking that the body cannot control",
+    "context": "She did it convulsively.",
+    "example": "He was sobbing convulsively, his shoulders jerking with every breath.",
+    "distractors": [
+      "noiselessly",
+      "unworthily",
+      "coquettishly"
+    ],
+    "synset": "oewn-00199961-r",
+    "rev": 3
+  },
+  {
     "lemma": "impetuosity",
     "pos": "noun",
     "rank": 35495,
@@ -174,6 +318,38 @@
     ],
     "synset": "oewn-04670087-n",
     "rev": 1
+  },
+  {
+    "lemma": "placket",
+    "pos": "noun",
+    "rank": 35517,
+    "cefr": "C2",
+    "definition": "a slit in clothing, often with buttons, that makes it easier to put on",
+    "context": "They talked about the placket.",
+    "example": "The shirt's placket was torn, so the top two buttons would not close.",
+    "distractors": [
+      "thyrotoxicosis",
+      "benzoquinone",
+      "elasmobranch"
+    ],
+    "synset": "oewn-03960177-n",
+    "rev": 3
+  },
+  {
+    "lemma": "gatepost",
+    "pos": "noun",
+    "rank": 35569,
+    "cefr": "B2",
+    "definition": "an upright support beside the entrance to a garden or field",
+    "context": "She told me about the gatepost.",
+    "example": "The driver turned too sharply and scraped the car against the gatepost.",
+    "distractors": [
+      "darnel",
+      "raunch",
+      "panjandrum"
+    ],
+    "synset": "oewn-03433259-n",
+    "rev": 3
   },
   {
     "lemma": "caecal",
@@ -336,6 +512,38 @@
     "rev": 2
   },
   {
+    "lemma": "flypaper",
+    "pos": "noun",
+    "rank": 35750,
+    "cefr": "C1",
+    "definition": "a sticky strip hung up to catch insects",
+    "context": "He remembered the flypaper.",
+    "example": "By evening, the flypaper hanging in the kitchen was black with trapped insects.",
+    "distractors": [
+      "termer",
+      "unattractiveness",
+      "barkeeper"
+    ],
+    "synset": "oewn-14896723-n",
+    "rev": 3
+  },
+  {
+    "lemma": "joviality",
+    "pos": "noun",
+    "rank": 35763,
+    "cefr": "C2",
+    "definition": "a cheerful and friendly nature",
+    "context": "She told me about the joviality.",
+    "example": "His joviality made him popular, and people always laughed when he was around.",
+    "distractors": [
+      "factuality",
+      "propinquity",
+      "premie"
+    ],
+    "synset": "oewn-04660714-n",
+    "rev": 3
+  },
+  {
     "lemma": "lightless",
     "pos": "adj",
     "rank": 35766,
@@ -352,6 +560,54 @@
     "rev": 2
   },
   {
+    "lemma": "obligatorily",
+    "pos": "adv",
+    "rank": 35775,
+    "cefr": "C2",
+    "definition": "in a way that is demanded by a rule or law",
+    "context": "It was done obligatorily.",
+    "example": "In some countries, voting is not a free choice, and every adult is obligatorily registered by law.",
+    "distractors": [
+      "macroscopically",
+      "spuriously",
+      "convulsively"
+    ],
+    "synset": "oewn-00416660-r",
+    "rev": 3
+  },
+  {
+    "lemma": "raunch",
+    "pos": "noun",
+    "rank": 35796,
+    "cefr": "C2",
+    "definition": "a rude quality in jokes, songs or shows that offends good taste",
+    "context": "He remembered the raunch.",
+    "example": "The comedian cut the raunch from his act when he performed for families.",
+    "distractors": [
+      "plantlet",
+      "gatepost",
+      "electromyogram"
+    ],
+    "synset": "oewn-04824511-n",
+    "rev": 3
+  },
+  {
+    "lemma": "exfiltrate",
+    "pos": "verb",
+    "rank": 35844,
+    "cefr": "C2",
+    "definition": "to take people or data secretly out of a guarded place",
+    "context": "They wanted to exfiltrate it.",
+    "example": "The hackers managed to exfiltrate thousands of customer files before anyone noticed.",
+    "distractors": [
+      "deconsecrate",
+      "reinsure",
+      "dandify"
+    ],
+    "synset": "oewn-02078726-v",
+    "rev": 3
+  },
+  {
     "lemma": "acromion",
     "pos": "noun",
     "rank": 35858,
@@ -366,5 +622,21 @@
     ],
     "synset": "oewn-05287864-n",
     "rev": 2
+  },
+  {
+    "lemma": "chilblains",
+    "pos": "noun",
+    "rank": 35879,
+    "cefr": "C2",
+    "definition": "a painful red swelling of fingers or toes caused by cold",
+    "context": "I asked about the chilblains.",
+    "example": "After weeks in an unheated house, she had chilblains on her toes that itched all night.",
+    "distractors": [
+      "faille",
+      "poinciana",
+      "thymosin"
+    ],
+    "synset": "oewn-14207004-n",
+    "rev": 3
   }
 ]
