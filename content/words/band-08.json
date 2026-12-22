@@ -8,9 +8,9 @@
     "context": "She called it frightened.",
     "example": "The frightened child hid under the bed when she heard the loud thunder.",
     "distractors": [
-      "unsafe",
-      "hourly",
-      "improper"
+      "touchy",
+      "apologetic",
+      "manic"
     ],
     "synset": "oewn-00080219-s",
     "rev": 2
@@ -24,9 +24,9 @@
     "context": "I asked about the duct.",
     "example": "Cool air flows through a metal duct in the ceiling to every room in the office.",
     "distractors": [
-      "spruce",
-      "voodoo",
-      "hamburger"
+      "catheter",
+      "piston",
+      "canal"
     ],
     "synset": "oewn-03258101-n",
     "rev": 3
@@ -40,9 +40,9 @@
     "context": "They talked about the tribune.",
     "example": "The poor citizens of Rome asked their tribune to stop the unfair law.",
     "distractors": [
-      "hairstyle",
-      "bison",
-      "bristle"
+      "sultan",
+      "arbiter",
+      "cardinal"
     ],
     "synset": "oewn-10748480-n",
     "rev": 3
@@ -56,9 +56,9 @@
     "context": "I asked about the onset.",
     "example": "Drink plenty of water and rest at the onset of a cold.",
     "distractors": [
-      "ding",
+      "climax",
       "downfall",
-      "lieu"
+      "outage"
     ],
     "synset": "oewn-07340590-n",
     "rev": 3
@@ -72,9 +72,9 @@
     "context": "He remembered the mayo.",
     "example": "I spread some mayo on the bread before adding the chicken and lettuce.",
     "distractors": [
-      "voicemail",
-      "excursion",
-      "barrage"
+      "custard",
+      "roux",
+      "syrup"
     ],
     "synset": "oewn-07850483-n",
     "rev": 2
@@ -88,9 +88,9 @@
     "context": "It seemed auburn to me.",
     "example": "Her long auburn hair looked almost red in the evening sun.",
     "distractors": [
-      "unconditional",
-      "glacial",
-      "directional"
+      "khaki",
+      "milky",
+      "funky"
     ],
     "synset": "oewn-00370893-s",
     "rev": 2
@@ -104,9 +104,9 @@
     "context": "He wanted to char it.",
     "example": "Turn the peppers over the flame until you char the skin, then peel it off.",
     "distractors": [
-      "seduce",
-      "cosplay",
-      "supersede"
+      "detonate",
+      "whiten",
+      "stiffen"
     ],
     "synset": "oewn-00380111-v",
     "rev": 3
@@ -120,9 +120,9 @@
     "context": "She called it vanished.",
     "example": "Old photographs are all that remain of the vanished village beneath the lake.",
     "distractors": [
-      "adept",
-      "renal",
-      "censored"
+      "undiscovered",
+      "submerged",
+      "archaic"
     ],
     "synset": "oewn-00931655-s",
     "rev": 3
@@ -136,9 +136,9 @@
     "context": "He remembered the vogue.",
     "example": "Large round glasses were the vogue that year, and every shop window was full of them.",
     "distractors": [
-      "goodwill",
-      "restroom",
-      "kilogram"
+      "hairstyle",
+      "decor",
+      "lifestyle"
     ],
     "synset": "oewn-05758160-n",
     "rev": 2
@@ -152,9 +152,9 @@
     "context": "I asked about the piston.",
     "example": "Burning fuel pushes the piston down inside the cylinder, and this movement turns the wheels of the car.",
     "distractors": [
-      "broccoli",
-      "outage",
-      "finch"
+      "roller",
+      "electrode",
+      "lathe"
     ],
     "synset": "oewn-03955226-n",
     "rev": 2
@@ -168,9 +168,9 @@
     "context": "They talked about the clipper.",
     "example": "The barber used an electric clipper to cut the hair at the back of his neck very short.",
     "distractors": [
-      "vocalist",
-      "superpower",
-      "anthropologist"
+      "chainsaw",
+      "spade",
+      "bristle"
     ],
     "synset": "oewn-03048919-n",
     "rev": 1
@@ -184,9 +184,9 @@
     "context": "I thought it was emphasized.",
     "example": "Read the sentence aloud and say the emphasized word more loudly than the others.",
     "distractors": [
-      "accustomed",
-      "unconditional",
-      "frightened"
+      "censored",
+      "unveiled",
+      "transcribed"
     ],
     "synset": "oewn-02327443-s",
     "rev": 2
@@ -200,9 +200,9 @@
     "context": "She called it hourly.",
     "example": "There is an hourly bus to the airport, so if you miss the two o'clock, take the three o'clock.",
     "distractors": [
-      "fuzzy",
-      "monumental",
-      "victorious"
+      "timely",
+      "synchronized",
+      "lifelong"
     ],
     "synset": "oewn-01975876-s",
     "rev": 1
@@ -216,9 +216,9 @@
     "context": "They did not overdose.",
     "example": "People can overdose by accident if they take two different medicines that contain the same painkiller.",
     "distractors": [
-      "utilise",
-      "unfold",
-      "subside"
+      "abstain",
+      "misplace",
+      "toil"
     ],
     "synset": "oewn-00085106-v",
     "rev": 1
@@ -232,9 +232,9 @@
     "context": "He remembered the heater.",
     "example": "The bedroom was so cold that we switched on the electric heater before going to bed.",
     "distractors": [
-      "binder",
-      "folly",
-      "caste"
+      "cauldron",
+      "duct",
+      "piston"
     ],
     "synset": "oewn-03513245-n",
     "rev": 2
@@ -248,9 +248,9 @@
     "context": "They talked about the ding.",
     "example": "We heard the ding of the lift, and then its doors opened.",
     "distractors": [
-      "reluctance",
-      "onset",
-      "clutter"
+      "cadence",
+      "waveform",
+      "trumpet"
     ],
     "synset": "oewn-07397857-n",
     "rev": 3
@@ -264,9 +264,9 @@
     "context": "It seemed sane to me.",
     "example": "The doctors agreed that he was sane and understood exactly what he was doing.",
     "distractors": [
-      "electromagnetic",
-      "funky",
-      "involuntary"
+      "adept",
+      "alert",
+      "spacy"
     ],
     "synset": "oewn-02080847-a",
     "rev": 3
@@ -280,9 +280,9 @@
     "context": "He remembered the breakup.",
     "example": "After the breakup with her boyfriend, she moved out of their flat and stayed with her sister.",
     "distractors": [
-      "eternity",
-      "solace",
-      "meteorology"
+      "discord",
+      "polygamy",
+      "downfall"
     ],
     "synset": "oewn-00216181-n",
     "rev": 1
@@ -296,9 +296,9 @@
     "context": "They wanted to legalize it.",
     "example": "The country voted to legalize the sale of raw milk, which had been banned for years.",
     "distractors": [
-      "seduce",
-      "char",
-      "cosplay"
+      "supersede",
+      "deport",
+      "entrust"
     ],
     "synset": "oewn-02487025-v",
     "rev": 3
@@ -312,9 +312,9 @@
     "context": "She told me about the paddy.",
     "example": "The farmers stood in the flooded paddy, planting young rice in long, straight rows.",
     "distractors": [
-      "sultan",
-      "moustache",
-      "miscarriage"
+      "grassland",
+      "catchment",
+      "dairy"
     ],
     "synset": "oewn-08631804-n",
     "rev": 2
@@ -328,9 +328,9 @@
     "context": "I asked about the torque.",
     "example": "A longer spanner gives you more torque, so it is easier to turn a tight bolt.",
     "distractors": [
-      "stature",
-      "mythology",
-      "watermelon"
+      "conductivity",
+      "wavelength",
+      "speed"
     ],
     "synset": "oewn-11540135-n",
     "rev": 3
@@ -344,9 +344,9 @@
     "context": "He remembered the appropriation.",
     "example": "The artist complained about the company's appropriation of her designs, which it had printed on shirts without asking.",
     "distractors": [
-      "estimation",
-      "decomposition",
-      "hangover"
+      "evaluation",
+      "conservation",
+      "interference"
     ],
     "synset": "oewn-00084795-n",
     "rev": 2
@@ -360,9 +360,9 @@
     "context": "They talked about the goodwill.",
     "example": "As a gesture of goodwill, our new neighbours brought us a cake on the day we moved in.",
     "distractors": [
-      "vogue",
-      "fleece",
-      "restroom"
+      "solace",
+      "enjoyment",
+      "gratification"
     ],
     "synset": "oewn-04647713-n",
     "rev": 2
@@ -376,9 +376,9 @@
     "context": "It seemed unsafe to me.",
     "example": "The old bridge is unsafe, so the council has closed it until it can be repaired.",
     "distractors": [
-      "pediatric",
-      "milky",
-      "underway"
+      "improper",
+      "expendable",
+      "undefined"
     ],
     "synset": "oewn-02066198-a",
     "rev": 2
@@ -392,9 +392,9 @@
     "context": "She told me about the mythology.",
     "example": "In Greek mythology, Zeus was the king of the gods and threw lightning from the sky.",
     "distractors": [
-      "watershed",
-      "torque",
-      "clump"
+      "voodoo",
+      "metaphysics",
+      "heresy"
     ],
     "synset": "oewn-07994846-n",
     "rev": 3
@@ -408,9 +408,9 @@
     "context": "I asked about the sultan.",
     "example": "The sultan ruled his lands from a grand palace beside the sea, as his father had done.",
     "distractors": [
-      "mayo",
-      "ballroom",
-      "paddy"
+      "tribune",
+      "mahatma",
+      "hajji"
     ],
     "synset": "oewn-10693754-n",
     "rev": 2
@@ -424,9 +424,9 @@
     "context": "They said it was fuzzy.",
     "example": "The photo was so fuzzy that we could not tell who was standing by the door.",
     "distractors": [
-      "satisfactory",
-      "victorious",
-      "fertile"
+      "minuscule",
+      "asymmetric",
+      "transparent"
     ],
     "synset": "oewn-00785203-s",
     "rev": 1
@@ -440,9 +440,9 @@
     "context": "They talked about the torpedo.",
     "example": "The submarine fired a torpedo, which sped through the water towards the empty target ship.",
     "distractors": [
-      "midterm",
-      "lotus",
-      "ding"
+      "tanker",
+      "piston",
+      "canister"
     ],
     "synset": "oewn-04463707-n",
     "rev": 3
@@ -456,9 +456,9 @@
     "context": "She told me about the puck.",
     "example": "The player hit the puck across the ice and past the goalkeeper to win the hockey match.",
     "distractors": [
-      "climax",
-      "auntie",
-      "neutron"
+      "tire",
+      "spangle",
+      "torpedo"
     ],
     "synset": "oewn-04025935-n",
     "rev": 1
@@ -472,9 +472,9 @@
     "context": "They talked about the moustache.",
     "example": "He shaved off his beard but kept the thick moustache on his upper lip.",
     "distractors": [
-      "tyranny",
-      "heresy",
-      "outage"
+      "bristle",
+      "hairstyle",
+      "fleece"
     ],
     "synset": "oewn-05269684-n",
     "rev": 2
@@ -488,9 +488,9 @@
     "context": "He remembered the decor.",
     "example": "The restaurant has simple decor, with white walls, wooden tables and a few green plants.",
     "distractors": [
-      "superpower",
-      "piston",
-      "tyranny"
+      "vogue",
+      "veneer",
+      "hairstyle"
     ],
     "synset": "oewn-03584524-n",
     "rev": 2
@@ -504,9 +504,9 @@
     "context": "I asked about the climax.",
     "example": "The film reaches its climax when the two brothers finally meet face to face on the bridge.",
     "distractors": [
-      "discord",
-      "pretext",
-      "meatball"
+      "onset",
+      "outcome",
+      "watershed"
     ],
     "synset": "oewn-07431643-n",
     "rev": 1
@@ -520,9 +520,9 @@
     "context": "They wanted to equate them.",
     "example": "Many people equate money with happiness, but some of the richest people I know are miserable.",
     "distractors": [
-      "emanate",
-      "toil",
-      "rebind"
+      "distinguish",
+      "assume",
+      "affix"
     ],
     "synset": "oewn-00655291-v",
     "rev": 2
@@ -536,9 +536,9 @@
     "context": "They did it evenly.",
     "example": "Divide the dough evenly between the two tins so that both cakes are the same size.",
     "distractors": [
-      "wrongly",
-      "wisely",
-      "uphill"
+      "cleanly",
+      "strictly",
+      "closely"
     ],
     "synset": "oewn-00333793-r",
     "rev": 3
@@ -552,9 +552,9 @@
     "context": "I thought it was funky.",
     "example": "She wore funky purple boots and a jacket covered in bright patches.",
     "distractors": [
-      "sane",
-      "astronomical",
-      "cinematic"
+      "playful",
+      "comical",
+      "fuzzy"
     ],
     "synset": "oewn-00612141-s",
     "rev": 3
@@ -568,9 +568,9 @@
     "context": "He remembered the wavelength.",
     "example": "Red light has a longer wavelength than blue light, so its peaks are further apart.",
     "distractors": [
-      "hairstyle",
-      "duct",
-      "grassland"
+      "waveform",
+      "torque",
+      "cadence"
     ],
     "synset": "oewn-05093476-n",
     "rev": 3
@@ -584,9 +584,9 @@
     "context": "I thought it was accustomed.",
     "example": "After ten years in Norway, she was accustomed to long, dark winters and hardly noticed them.",
     "distractors": [
-      "emphasized",
-      "frightened",
-      "pediatric"
+      "adept",
+      "dependent",
+      "obedient"
     ],
     "synset": "oewn-00491482-s",
     "rev": 2
@@ -600,9 +600,9 @@
     "context": "He remembered the lotus.",
     "example": "A pink lotus opened its petals above the still water of the temple pond.",
     "distractors": [
-      "facet",
-      "tandem",
-      "torpedo"
+      "dandelion",
+      "cactus",
+      "flax"
     ],
     "synset": "oewn-11737868-n",
     "rev": 3
@@ -616,9 +616,9 @@
     "context": "They talked about the electrode.",
     "example": "The nurse stuck an electrode to his chest so that the machine could record his heart's electrical signals.",
     "distractors": [
-      "robotics",
-      "crease",
-      "puck"
+      "piston",
+      "proton",
+      "catheter"
     ],
     "synset": "oewn-03279707-n",
     "rev": 1
@@ -632,9 +632,9 @@
     "context": "He tried to seduce her.",
     "example": "In the film, a handsome spy tries to seduce a rich widow with compliments and candlelit dinners.",
     "distractors": [
+      "inspire",
       "entrust",
-      "formulate",
-      "redirect"
+      "despise"
     ],
     "synset": "oewn-01431211-v",
     "rev": 3

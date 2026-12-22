@@ -8,9 +8,9 @@
     "context": "They used to venerate him.",
     "example": "Followers of the religion venerate the saint and travel for days to pray at her grave.",
     "distractors": [
-      "smatter",
-      "flay",
-      "tiptoe"
+      "evangelize",
+      "empathize",
+      "castigate"
     ],
     "synset": "oewn-01782485-v",
     "rev": 1
@@ -24,9 +24,9 @@
     "context": "They talked about the poncho.",
     "example": "She pulled a warm wool poncho over her head and went out into the cold.",
     "distractors": [
-      "gonorrhea",
-      "vestry",
-      "thrombosis"
+      "raglan",
+      "romper",
+      "sundress"
     ],
     "synset": "oewn-03987232-n",
     "rev": 2
@@ -40,9 +40,9 @@
     "context": "I asked about the looter.",
     "example": "After the flood, a looter was caught carrying televisions out of an empty shop.",
     "distractors": [
-      "ouster",
-      "homemaker",
-      "molybdenum"
+      "kidnapper",
+      "snatcher",
+      "exploiter"
     ],
     "synset": "oewn-10462744-n",
     "rev": 2
@@ -56,9 +56,9 @@
     "context": "She called it nether.",
     "example": "The heating never reached the nether regions of the castle, so the cellars were always freezing.",
     "distractors": [
-      "emotive",
-      "voracious",
-      "unsubstantiated"
+      "apical",
+      "bottomless",
+      "ascending"
     ],
     "synset": "oewn-02450336-s",
     "rev": 3
@@ -72,9 +72,9 @@
     "context": "She told me about the dispensation.",
     "example": "The student was given a special dispensation to take the exam a week later than everyone else.",
     "distractors": [
-      "agglomeration",
-      "preschooler",
-      "sleet"
+      "committal",
+      "rectification",
+      "legalisation"
     ],
     "synset": "oewn-01144335-n",
     "rev": 3
@@ -88,9 +88,9 @@
     "context": "They wanted to monopolize it.",
     "example": "Please don't monopolize the computer all evening, because your sister needs to use it too.",
     "distractors": [
-      "carjack",
-      "unroll",
-      "overstay"
+      "undersell",
+      "divest",
+      "plunder"
     ],
     "synset": "oewn-02447411-v",
     "rev": 2
@@ -104,9 +104,9 @@
     "context": "She told me about the homemaker.",
     "example": "After years as a homemaker raising three children, she went back to work in an office.",
     "distractors": [
-      "adjuster",
-      "looter",
-      "plover"
+      "housekeeper",
+      "innkeeper",
+      "preschooler"
     ],
     "synset": "oewn-10209395-n",
     "rev": 2
@@ -120,9 +120,9 @@
     "context": "She called it femoral.",
     "example": "The femoral artery carries blood down through the upper leg.",
     "distractors": [
-      "apical",
-      "egotistical",
-      "bulbous"
+      "pectoral",
+      "cerebrospinal",
+      "renal"
     ],
     "synset": "oewn-02736753-a",
     "rev": 3
@@ -136,8 +136,8 @@
     "context": "They talked about the radon.",
     "example": "They tested the cellar for radon, a gas that can cause lung cancer over many years.",
     "distractors": [
-      "solute",
-      "gunnery",
+      "fluorine",
+      "monoxide",
       "acetone"
     ],
     "synset": "oewn-14676283-n",
@@ -152,9 +152,9 @@
     "context": "It seemed emotive to me.",
     "example": "Closing the village school is an emotive issue, and many parents cried at the meeting.",
     "distractors": [
-      "inoffensive",
-      "unexplored",
-      "reductive"
+      "vociferous",
+      "expectant",
+      "apologetic"
     ],
     "synset": "oewn-00857434-s",
     "rev": 2
@@ -168,9 +168,9 @@
     "context": "It seemed unexplored to me.",
     "example": "Much of the deep ocean is still unexplored, so scientists often find new animals there.",
     "distractors": [
-      "chuffed",
-      "reductive",
-      "healthful"
+      "inhospitable",
+      "unexplainable",
+      "undefined"
     ],
     "synset": "oewn-01380745-s",
     "rev": 2
@@ -184,9 +184,9 @@
     "context": "She called it unsubstantiated.",
     "example": "The newspaper apologised for printing unsubstantiated claims that it could not support with any evidence.",
     "distractors": [
-      "encircling",
-      "emotive",
-      "unscripted"
+      "counterintuitive",
+      "unfeasible",
+      "undefined"
     ],
     "synset": "oewn-02362155-s",
     "rev": 3
@@ -200,9 +200,9 @@
     "context": "She told me about the kelp.",
     "example": "The divers swam through a forest of kelp that rose from the sea floor to the surface.",
     "distractors": [
-      "swordfish",
-      "bung",
-      "skeet"
+      "mycelium",
+      "flax",
+      "crustacean"
     ],
     "synset": "oewn-01406098-n",
     "rev": 3
@@ -216,9 +216,9 @@
     "context": "She tried to empathize with him.",
     "example": "Having lost a job himself, he could empathize with workers who were worried about the future.",
     "distractors": [
+      "venerate",
       "tantalize",
-      "contravene",
-      "monopolize"
+      "evangelize"
     ],
     "synset": "oewn-00595453-v",
     "rev": 3
@@ -232,9 +232,9 @@
     "context": "He remembered the faerie.",
     "example": "In the old story, a faerie with silver wings grants the girl three wishes.",
     "distractors": [
-      "keyhole",
-      "promontory",
-      "physiotherapy"
+      "faun",
+      "waif",
+      "hypnotist"
     ],
     "synset": "oewn-09563541-n",
     "rev": 2
@@ -248,9 +248,9 @@
     "context": "It seemed apical to me.",
     "example": "Cutting off the apical bud at the top of the stem makes the plant grow wider.",
     "distractors": [
-      "femoral",
-      "compositional",
-      "dastardly"
+      "nether",
+      "ascending",
+      "radiating"
     ],
     "synset": "oewn-02449388-s",
     "rev": 3
@@ -264,9 +264,9 @@
     "context": "He remembered the physiotherapy.",
     "example": "After breaking her leg, she needed months of physiotherapy before she could walk normally again.",
     "distractors": [
-      "keystroke",
-      "hysterectomy",
-      "battlefront"
+      "immunization",
+      "biofeedback",
+      "irradiation"
     ],
     "synset": "oewn-00701253-n",
     "rev": 2
@@ -280,9 +280,9 @@
     "context": "It was done posthumously.",
     "example": "Her last novel was published posthumously, a year after her death.",
     "distractors": [
-      "foolishly",
-      "organically",
-      "comically"
+      "prematurely",
+      "figuratively",
+      "unbeknownst"
     ],
     "synset": "oewn-00425509-r",
     "rev": 3
@@ -296,9 +296,9 @@
     "context": "He remembered the meringue.",
     "example": "She covered the lemon pie with meringue and baked it until the top turned golden.",
     "distractors": [
-      "faerie",
-      "ribosome",
-      "hotshot"
+      "custard",
+      "roux",
+      "poi"
     ],
     "synset": "oewn-07636749-n",
     "rev": 2
@@ -312,9 +312,9 @@
     "context": "She called it presumptuous.",
     "example": "It was presumptuous of him to invite himself to stay for the whole week.",
     "distractors": [
-      "postoperative",
-      "anorexic",
-      "aberrant"
+      "nosy",
+      "touchy",
+      "fanatical"
     ],
     "synset": "oewn-00207288-s",
     "rev": 2
@@ -328,9 +328,9 @@
     "context": "They talked about the gam.",
     "example": "From the boat we watched a gam of about twenty whales swimming slowly north together.",
     "distractors": [
-      "despot",
-      "caw",
-      "dystopia"
+      "coppice",
+      "clump",
+      "presidium"
     ],
     "synset": "oewn-08011194-n",
     "rev": 1
@@ -344,9 +344,9 @@
     "context": "I thought it was compositional.",
     "example": "The painter made a compositional change, moving the tree to the left to balance the picture.",
     "distractors": [
-      "capacitive",
-      "scrupulous",
-      "disobedient"
+      "hierarchical",
+      "doctrinal",
+      "directional"
     ],
     "synset": "oewn-01334411-s",
     "rev": 1
@@ -360,9 +360,9 @@
     "context": "They said it was infertile.",
     "example": "Tests showed that the bull was infertile, so the farmer bought another one for breeding.",
     "distractors": [
-      "riparian",
-      "unsubstantiated",
-      "nether"
+      "anorexic",
+      "illegitimate",
+      "heritable"
     ],
     "synset": "oewn-01005778-a",
     "rev": 3
@@ -376,9 +376,9 @@
     "context": "They talked about the thrombosis.",
     "example": "Sitting still on a long flight can raise the risk of thrombosis in the legs.",
     "distractors": [
-      "rapporteur",
-      "gonorrhea",
-      "poncho"
+      "angiogenesis",
+      "hypothermia",
+      "spasm"
     ],
     "synset": "oewn-14125557-n",
     "rev": 2
@@ -392,9 +392,9 @@
     "context": "She told me about the caw.",
     "example": "With a loud caw, the crow warned the other birds that a cat was near.",
     "distractors": [
-      "despot",
-      "purveyor",
-      "mote"
+      "cluck",
+      "plop",
+      "splat"
     ],
     "synset": "oewn-07393282-n",
     "rev": 1
@@ -408,9 +408,9 @@
     "context": "He remembered the despot.",
     "example": "The despot put anyone who disagreed with him in prison and took their land.",
     "distractors": [
-      "mote",
-      "caw",
-      "gam"
+      "marauder",
+      "zealot",
+      "firebrand"
     ],
     "synset": "oewn-10754955-n",
     "rev": 1
@@ -424,9 +424,9 @@
     "context": "They had to flay it.",
     "example": "The hunters used sharp knives to flay the deer so that they could make leather from its hide.",
     "distractors": [
-      "tiptoe",
-      "smatter",
-      "castigate"
+      "disassemble",
+      "pucker",
+      "writhe"
     ],
     "synset": "oewn-01277221-v",
     "rev": 1
@@ -440,9 +440,9 @@
     "context": "They wanted to expunge it.",
     "example": "The judge agreed to expunge the offence from his record, so employers would never see it.",
     "distractors": [
-      "imbibe",
-      "disclaim",
-      "denominate"
+      "quash",
+      "annotate",
+      "disclaim"
     ],
     "synset": "oewn-01552202-v",
     "rev": 3
@@ -456,9 +456,9 @@
     "context": "He remembered the keyhole.",
     "example": "He bent down and looked through the keyhole to see who was in the room.",
     "distractors": [
-      "sweatshop",
-      "midline",
-      "raglan"
+      "viewfinder",
+      "archway",
+      "bung"
     ],
     "synset": "oewn-03619991-n",
     "rev": 2
@@ -472,9 +472,9 @@
     "context": "They talked about the adjuster.",
     "example": "The insurance company sent an adjuster to look at the damaged roof and work out the payment.",
     "distractors": [
-      "thrombosis",
-      "plover",
-      "homemaker"
+      "underwriter",
+      "arbiter",
+      "rapporteur"
     ],
     "synset": "oewn-09789352-n",
     "rev": 2
@@ -488,9 +488,9 @@
     "context": "He remembered the shad.",
     "example": "Every spring, shad leave the ocean and swim up the river to lay their eggs.",
     "distractors": [
-      "parsonage",
-      "thimble",
-      "hydride"
+      "sardine",
+      "flathead",
+      "guppy"
     ],
     "synset": "oewn-02533052-n",
     "rev": 2
@@ -504,9 +504,9 @@
     "context": "I thought it was exploitative.",
     "example": "The workers complained about exploitative employers who paid them almost nothing for long hours.",
     "distractors": [
-      "recyclable",
+      "egotistical",
       "presumptuous",
-      "curative"
+      "xenophobic"
     ],
     "synset": "oewn-01873718-s",
     "rev": 3
@@ -520,9 +520,9 @@
     "context": "They talked about the leprechaun.",
     "example": "In the old Irish tale, a leprechaun tricks a farmer who is trying to steal his gold.",
     "distractors": [
-      "guppy",
-      "honoree",
-      "innkeeper"
+      "faun",
+      "scamp",
+      "hypnotist"
     ],
     "synset": "oewn-09564545-n",
     "rev": 1
@@ -536,9 +536,9 @@
     "context": "He remembered the agate.",
     "example": "She wore a ring made of polished agate, with thin stripes of brown, white and orange.",
     "distractors": [
-      "broomstick",
-      "kelp",
-      "aerodrome"
+      "mica",
+      "calcite",
+      "anthracite"
     ],
     "synset": "oewn-14732393-n",
     "rev": 3
@@ -552,9 +552,9 @@
     "context": "It seemed to contravene it.",
     "example": "The factory was fined because its waste system contravened safety regulations.",
     "distractors": [
-      "disclaim",
-      "overspend",
-      "empathize"
+      "counteract",
+      "quash",
+      "supersede"
     ],
     "synset": "oewn-02573062-v",
     "rev": 3
@@ -568,9 +568,9 @@
     "context": "They talked about the hotshot.",
     "example": "The firm hired a young hotshot who had won every sales prize at her last company.",
     "distractors": [
-      "mumps",
-      "throe",
-      "meringue"
+      "showman",
+      "stalwart",
+      "firebrand"
     ],
     "synset": "oewn-09781932-n",
     "rev": 2
@@ -584,9 +584,9 @@
     "context": "He remembered the sleet.",
     "example": "The snow turned to sleet as it got warmer, and we came home cold and wet.",
     "distractors": [
-      "agate",
-      "lawman",
-      "wristwatch"
+      "chinook",
+      "deluge",
+      "slurry"
     ],
     "synset": "oewn-11528369-n",
     "rev": 3
@@ -600,9 +600,9 @@
     "context": "He remembered the purveyor.",
     "example": "The restaurant buys its cheese from a local purveyor that also supplies several hotels.",
     "distractors": [
-      "appropriateness",
-      "denunciation",
-      "strangulation"
+      "innkeeper",
+      "prospector",
+      "underwriter"
     ],
     "synset": "oewn-10514884-n",
     "rev": 1
@@ -616,9 +616,9 @@
     "context": "It began to pucker.",
     "example": "The lemon was so sour that it made her lips pucker.",
     "distractors": [
-      "convulse",
-      "hyperventilate",
-      "overspend"
+      "stiffen",
+      "flutter",
+      "writhe"
     ],
     "synset": "oewn-01281618-v",
     "rev": 3

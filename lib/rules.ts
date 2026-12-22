@@ -102,6 +102,18 @@ export function checkWriting(w: Omit<Word, "distractors">, list: WordList): stri
   return errors;
 }
 
+/** Why `o` can't be a wrong option for `w`, or null. Whether it is close enough, but not also right, is for people and agents to judge. */
+export function distractorProblem(w: Word, o: Word): string | null {
+  if (o.lemma === w.lemma) return `${o.lemma} is the word itself`;
+  if (o.pos !== w.pos) return `distractor ${o.lemma} is a ${o.pos}`;
+  if (o.synset === w.synset) return `distractor ${o.lemma} means the same`;
+  const gap = Math.abs(bandOf(o.rank) - bandOf(w.rank));
+  if (gap > DISTRACTOR_BANDS) return `distractor ${o.lemma} is ${gap} bands away`;
+  if (root(o.lemma) === root(w.lemma)) return `distractor ${o.lemma} has the same root`;
+  if (sharedRoots(w.lemma, o.definition).length) return `the definition of ${o.lemma} contains the word's root`;
+  return null;
+}
+
 /** Validate the whole bank. Returns "lemma: problem" lines. */
 export function checkBank(raw: unknown[], list: WordList): { words: Word[]; errors: string[] } {
   const errors: string[] = [];
@@ -125,12 +137,8 @@ export function checkBank(raw: unknown[], list: WordList): { words: Word[]; erro
       const o = byLemma.get(d);
       if (!o) fail(`distractor ${d} isn't in the bank`);
       else {
-        if (o.pos !== w.pos) fail(`distractor ${d} is a ${o.pos}`);
-        if (o.rev > w.rev) fail(`distractor ${d} is newer than the word`);
-        const gap = Math.abs(bandOf(o.rank) - bandOf(w.rank));
-        if (gap > DISTRACTOR_BANDS) fail(`distractor ${d} is ${gap} bands away`);
-        if (root(o.lemma) === root(w.lemma)) fail(`distractor ${d} has the same root`);
-        if (sharedRoots(w.lemma, o.definition).length) fail(`the definition of ${d} contains the word's root`);
+        const why = distractorProblem(w, o);
+        if (why) fail(why);
       }
     }
   }

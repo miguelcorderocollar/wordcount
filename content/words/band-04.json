@@ -8,9 +8,9 @@
     "context": "She told me about the fortune.",
     "example": "She made a fortune selling her company and never had to work again.",
     "distractors": [
-      "biology",
-      "hen",
-      "tier"
+      "dividend",
+      "investment",
+      "buck"
     ],
     "synset": "oewn-13392111-n",
     "rev": 2
@@ -24,9 +24,9 @@
     "context": "She told me about the destination.",
     "example": "After ten hours on the road, we finally reached our destination and unpacked the car.",
     "distractors": [
-      "limitation",
-      "illustration",
-      "evaluation"
+      "position",
+      "berth",
+      "terrain"
     ],
     "synset": "oewn-08585406-n",
     "rev": 2
@@ -40,9 +40,9 @@
     "context": "They talked about the pig.",
     "example": "The farmer keeps one fat pig that loves to roll in the mud.",
     "distractors": [
-      "policeman",
-      "trumpet",
-      "entrepreneur"
+      "buffalo",
+      "hen",
+      "bison"
     ],
     "synset": "oewn-02398058-n",
     "rev": 3
@@ -56,9 +56,9 @@
     "context": "She called it intellectual.",
     "example": "Chess is an intellectual challenge, because players must think many moves ahead.",
     "distractors": [
-      "entertaining",
-      "absurd",
-      "transparent"
+      "abstract",
+      "liberal",
+      "sane"
     ],
     "synset": "oewn-01784888-s",
     "rev": 2
@@ -72,9 +72,9 @@
     "context": "She told me about the scenario.",
     "example": "In the worst scenario, the storm would close the airport for three days.",
     "distractors": [
-      "convenience",
-      "homicide",
-      "innings"
+      "proposal",
+      "biography",
+      "outcome"
     ],
     "synset": "oewn-06768822-n",
     "rev": 3
@@ -88,9 +88,9 @@
     "context": "I asked about the barrel.",
     "example": "The wine is kept in a wooden barrel for two years before it is put into bottles.",
     "distractors": [
-      "sausage",
-      "mall",
-      "diva"
+      "canister",
+      "tanker",
+      "lantern"
     ],
     "synset": "oewn-02798192-n",
     "rev": 1
@@ -104,9 +104,9 @@
     "context": "She told me about the mall.",
     "example": "We spent the rainy afternoon at the mall, going from shop to shop without getting wet.",
     "distractors": [
-      "barrel",
-      "clause",
-      "phenomenon"
+      "theater",
+      "suburb",
+      "ballroom"
     ],
     "synset": "oewn-03971750-n",
     "rev": 1
@@ -120,9 +120,9 @@
     "context": "She told me about the defender.",
     "example": "She is known as a defender of animals and speaks up whenever they are treated badly.",
     "distractors": [
-      "intent",
-      "vet",
-      "architect"
+      "contributor",
+      "champ",
+      "nominee"
     ],
     "synset": "oewn-09637714-n",
     "rev": 3
@@ -136,9 +136,9 @@
     "context": "He remembered the lifestyle.",
     "example": "She changed to a healthier lifestyle, with more exercise, better food and plenty of sleep.",
     "distractors": [
-      "liquor",
-      "statue",
-      "griffin"
+      "outlook",
+      "vogue",
+      "lifetime"
     ],
     "synset": "oewn-04937809-n",
     "rev": 2
@@ -152,9 +152,9 @@
     "context": "He remembered the conservation.",
     "example": "The conservation of forests helps to protect the many animals that live there.",
     "distractors": [
-      "excitement",
-      "detention",
-      "persecution"
+      "biology",
+      "persecution",
+      "evaluation"
     ],
     "synset": "oewn-00820935-n",
     "rev": 3
@@ -169,8 +169,8 @@
     "example": "Young birds are completely dependent on their parents for food.",
     "distractors": [
       "selfish",
-      "sunny",
-      "abstract"
+      "accustomed",
+      "confident"
     ],
     "synset": "oewn-00729216-a",
     "rev": 3
@@ -184,9 +184,9 @@
     "context": "It seemed unlikely to me.",
     "example": "Rain is unlikely today because there is not a single cloud in the sky.",
     "distractors": [
-      "emerging",
-      "hourly",
-      "superior"
+      "likely",
+      "absurd",
+      "misleading"
     ],
     "synset": "oewn-01415272-a",
     "rev": 1
@@ -200,9 +200,9 @@
     "context": "She told me about the architect.",
     "example": "The architect showed us her drawings of the new library before building work began.",
     "distractors": [
-      "ramp",
-      "dairy",
-      "fatigue"
+      "archaeologist",
+      "tailor",
+      "entrepreneur"
     ],
     "synset": "oewn-09824898-n",
     "rev": 3
@@ -216,9 +216,9 @@
     "context": "She told me about the intent.",
     "example": "He took the wrong coat by mistake and had no intent to steal it.",
     "distractors": [
-      "defender",
-      "awe",
-      "syrup"
+      "pretext",
+      "outlook",
+      "outcome"
     ],
     "synset": "oewn-05991037-n",
     "rev": 3
@@ -232,9 +232,9 @@
     "context": "I asked about the canal.",
     "example": "Boats carried coal along the canal that workers had dug between the two cities.",
     "distractors": [
-      "injection",
-      "conservation",
-      "ethic"
+      "port",
+      "duct",
+      "reef"
     ],
     "synset": "oewn-02950684-n",
     "rev": 3
@@ -248,9 +248,9 @@
     "context": "They wanted it to cease.",
     "example": "The noise from the building site did not cease until late in the evening.",
     "distractors": [
-      "woo",
+      "depart",
       "relax",
-      "behave"
+      "retain"
     ],
     "synset": "oewn-02615799-v",
     "rev": 3
@@ -264,9 +264,9 @@
     "context": "They said it was remarkable.",
     "example": "He made a remarkable recovery and was running again only a month after the operation.",
     "distractors": [
-      "feminine",
-      "intellectual",
-      "unveiled"
+      "prestigious",
+      "entertaining",
+      "unlikely"
     ],
     "synset": "oewn-01683076-s",
     "rev": 3
@@ -280,9 +280,9 @@
     "context": "I asked about the armor.",
     "example": "The knight's armor was so heavy that he needed help to get on his horse.",
     "distractors": [
-      "liquor",
-      "tractor",
-      "supervisor"
+      "crown",
+      "torpedo",
+      "scarf"
     ],
     "synset": "oewn-02742673-n",
     "rev": 2
@@ -296,9 +296,9 @@
     "context": "He remembered the mineral.",
     "example": "Salt is a mineral that people have dug out of the ground for thousands of years.",
     "distractors": [
-      "cardinal",
-      "fraction",
-      "roller"
+      "plastic",
+      "monoxide",
+      "debris"
     ],
     "synset": "oewn-14686753-n",
     "rev": 2
@@ -312,9 +312,9 @@
     "context": "He remembered the chili.",
     "example": "I added one red chili to the soup, and it made my mouth burn.",
     "distractors": [
-      "barrel",
-      "lifestyle",
-      "scarf"
+      "broccoli",
+      "watermelon",
+      "nacho"
     ],
     "synset": "oewn-07737201-n",
     "rev": 2
@@ -328,9 +328,9 @@
     "context": "They talked about the phenomenon.",
     "example": "Lightning is a natural phenomenon that people tried to explain long before they understood electricity.",
     "distractors": [
-      "clause",
-      "tin",
-      "hedge"
+      "magic",
+      "catalyst",
+      "abstraction"
     ],
     "synset": "oewn-00034512-n",
     "rev": 1
@@ -344,9 +344,9 @@
     "context": "I asked about the ethic.",
     "example": "The company was built on an ethic of honesty and respect for its workers.",
     "distractors": [
-      "gram",
-      "civilization",
-      "contributor"
+      "heresy",
+      "stereotype",
+      "outlook"
     ],
     "synset": "oewn-05964886-n",
     "rev": 3
@@ -360,9 +360,9 @@
     "context": "They behave like that.",
     "example": "He is usually calm, but he started to behave strangely when I mentioned the letter.",
     "distractors": [
-      "flourish",
-      "leap",
-      "hurry"
+      "practise",
+      "engage",
+      "aspire"
     ],
     "synset": "oewn-00010428-v",
     "rev": 2
@@ -376,9 +376,9 @@
     "context": "I asked about the evaluation.",
     "example": "After a careful evaluation of all three designs, the team chose the cheapest one.",
     "distractors": [
-      "destination",
-      "armor",
-      "decoration"
+      "inquiry",
+      "conservation",
+      "improvement"
     ],
     "synset": "oewn-00876484-n",
     "rev": 2
@@ -392,9 +392,9 @@
     "context": "They wanted to utilize it.",
     "example": "The farm utilizes rain collected from the roof to water its vegetables in summer.",
     "distractors": [
-      "punch",
-      "overdose",
-      "unfold"
+      "obtain",
+      "formulate",
+      "practise"
     ],
     "synset": "oewn-01161188-v",
     "rev": 1
@@ -408,9 +408,9 @@
     "context": "They talked about the equality.",
     "example": "The school believes in equality, so boys and girls have the same classes and the same chances.",
     "distractors": [
-      "rapper",
-      "sustainability",
-      "reef"
+      "peace",
+      "affiliation",
+      "discord"
     ],
     "synset": "oewn-13969940-n",
     "rev": 1
@@ -424,9 +424,9 @@
     "context": "I asked about the entrepreneur.",
     "example": "The young entrepreneur started her company with a small loan and one employee.",
     "distractors": [
-      "ditch",
-      "pig",
-      "dairy"
+      "contributor",
+      "supervisor",
+      "architect"
     ],
     "synset": "oewn-10080160-n",
     "rev": 3
@@ -440,8 +440,8 @@
     "context": "He remembered the tier.",
     "example": "The wedding cake was so tall that the top tier nearly touched the lamp.",
     "distractors": [
-      "cemetery",
-      "nominee",
+      "ramp",
+      "segment",
       "brace"
     ],
     "synset": "oewn-04441039-n",
@@ -456,9 +456,9 @@
     "context": "They did it actively.",
     "example": "She is actively looking for a new job and sends out letters every day.",
     "distractors": [
-      "strictly",
-      "typically",
-      "either"
+      "professionally",
+      "visibly",
+      "strictly"
     ],
     "synset": "oewn-00079883-r",
     "rev": 3
@@ -472,9 +472,9 @@
     "context": "They talked about the diva.",
     "example": "The opera house was full because the great diva was singing there for the last time.",
     "distractors": [
-      "terrain",
-      "apparatus",
-      "equality"
+      "rapper",
+      "champ",
+      "nun"
     ],
     "synset": "oewn-10491317-n",
     "rev": 1
@@ -488,9 +488,9 @@
     "context": "He remembered the statue.",
     "example": "In the middle of the square stands a stone statue of a lion.",
     "distractors": [
-      "nun",
-      "decoration",
-      "supervisor"
+      "illustration",
+      "cathedral",
+      "crown"
     ],
     "synset": "oewn-04313985-n",
     "rev": 2
@@ -504,9 +504,9 @@
     "context": "She told me about the biology.",
     "example": "In biology we learned how plants use sunlight to make their own food.",
     "distractors": [
-      "statute",
-      "vessel",
-      "fortune"
+      "economics",
+      "robotics",
+      "conservation"
     ],
     "synset": "oewn-06047178-n",
     "rev": 2
@@ -520,9 +520,9 @@
     "context": "I asked about the limitation.",
     "example": "The main limitation of this phone is its battery, which lasts only three hours.",
     "distractors": [
-      "destination",
-      "illustration",
-      "evaluation"
+      "interference",
+      "breakdown",
+      "differential"
     ],
     "synset": "oewn-05854882-n",
     "rev": 2
@@ -536,9 +536,9 @@
     "context": "She called it abstract.",
     "example": "Time is an abstract idea, so it is hard to explain to small children.",
     "distractors": [
-      "selfish",
-      "sunny",
-      "dimensional"
+      "intellectual",
+      "fuzzy",
+      "transparent"
     ],
     "synset": "oewn-00011776-a",
     "rev": 3
@@ -552,9 +552,9 @@
     "context": "They had to hurry.",
     "example": "We need to hurry, because the last train leaves in five minutes.",
     "distractors": [
-      "behave",
-      "misunderstand",
-      "deport"
+      "depart",
+      "struggle",
+      "leap"
     ],
     "synset": "oewn-00460453-v",
     "rev": 2
@@ -568,9 +568,9 @@
     "context": "They wanted to depart.",
     "example": "The train will depart from platform two at exactly nine o'clock.",
     "distractors": [
-      "boycott",
-      "hurry",
-      "utilize"
+      "deport",
+      "trespass",
+      "redirect"
     ],
     "synset": "oewn-02012411-v",
     "rev": 3
@@ -584,9 +584,9 @@
     "context": "She told me about the illustration.",
     "example": "Each page of the children's book has a colourful illustration of what happens in the story.",
     "distractors": [
-      "fraction",
-      "rover",
-      "limitation"
+      "biography",
+      "decoration",
+      "screenplay"
     ],
     "synset": "oewn-03566525-n",
     "rev": 2
@@ -600,9 +600,9 @@
     "context": "She told me about the suburb.",
     "example": "They live in a quiet suburb and take the train to the city centre every morning.",
     "distractors": [
-      "handicap",
-      "cigar",
-      "interference"
+      "grassland",
+      "cemetery",
+      "terrain"
     ],
     "synset": "oewn-08571977-n",
     "rev": 2
@@ -616,9 +616,9 @@
     "context": "She told me about the excitement.",
     "example": "The children could not hide their excitement on the night before the trip.",
     "distractors": [
-      "canal",
-      "detention",
-      "turnover"
+      "awe",
+      "fright",
+      "fascination"
     ],
     "synset": "oewn-07543600-n",
     "rev": 3
@@ -632,9 +632,9 @@
     "context": "It seemed emerging to me.",
     "example": "The festival gives emerging artists a chance to show their work before they are well known.",
     "distractors": [
-      "superior",
-      "unlikely",
-      "fuzzy"
+      "underway",
+      "timely",
+      "foreseeable"
     ],
     "synset": "oewn-01737331-s",
     "rev": 1

@@ -8,9 +8,9 @@
     "context": "They talked about the mydriasis.",
     "example": "The eye drops cause mydriasis, so your pupils will stay large for several hours.",
     "distractors": [
-      "dishrag",
-      "washerman",
-      "praenomen"
+      "farsightedness",
+      "bronchospasm",
+      "phimosis"
     ],
     "synset": "oewn-00867757-n",
     "rev": 2
@@ -24,9 +24,9 @@
     "context": "I thought it was allegoric.",
     "example": "In this allegoric painting, the old man stands for time and the child for hope.",
     "distractors": [
-      "casuistic",
-      "petaloid",
-      "bracteate"
+      "eulogistic",
+      "digressive",
+      "justificatory"
     ],
     "synset": "oewn-01988981-s",
     "rev": 2
@@ -40,9 +40,9 @@
     "context": "They talked about the electrocardiograph.",
     "example": "The nurse connected him to an electrocardiograph to check whether his heart was beating normally.",
     "distractors": [
-      "insidiousness",
-      "yellowthroat",
-      "laelia"
+      "electrometer",
+      "electromyogram",
+      "electrocautery"
     ],
     "synset": "oewn-02966939-n",
     "rev": 3
@@ -56,9 +56,9 @@
     "context": "He remembered the forcemeat.",
     "example": "The cook filled the chicken with a forcemeat of finely chopped pork, onions and herbs.",
     "distractors": [
-      "cyclothymia",
-      "thyrsus",
-      "frogmouth"
+      "bordelaise",
+      "scallopini",
+      "horseflesh"
     ],
     "synset": "oewn-07694885-n",
     "rev": 3
@@ -72,9 +72,9 @@
     "context": "They talked about the irascibility.",
     "example": "His irascibility was well known, and even a small mistake could make him shout.",
     "distractors": [
-      "porringer",
-      "demander",
-      "nescience"
+      "impetuosity",
+      "spitefulness",
+      "squeamishness"
     ],
     "synset": "oewn-07568015-n",
     "rev": 3
@@ -88,9 +88,9 @@
     "context": "They talked about the kurrajong.",
     "example": "During the drought, the farmer cut branches from a kurrajong so that his cattle could eat the leaves.",
     "distractors": [
-      "omphalocele",
-      "sprag",
-      "hogget"
+      "pignut",
+      "elemi",
+      "kalmia"
     ],
     "synset": "oewn-12217211-n",
     "rev": 1
@@ -104,9 +104,9 @@
     "context": "I thought it was nonracial.",
     "example": "The club has always been nonracial, welcoming players of every background and skin colour.",
     "distractors": [
-      "diametrical",
-      "petaloid",
-      "specifiable"
+      "misogynous",
+      "unobjectionable",
+      "pantropical"
     ],
     "synset": "oewn-01934780-a",
     "rev": 2
@@ -120,9 +120,9 @@
     "context": "She called it pantropical.",
     "example": "The plant is pantropical, growing wild in the warm parts of Africa, Asia and the Americas.",
     "distractors": [
-      "costate",
-      "tertian",
-      "subacid"
+      "limnological",
+      "hadal",
+      "katabatic"
     ],
     "synset": "oewn-02452871-s",
     "rev": 1
@@ -136,9 +136,9 @@
     "context": "I asked about the paratyphoid.",
     "example": "Several travellers caught paratyphoid from dirty water and had a high fever for days.",
     "distractors": [
-      "corvee",
-      "forcemeat",
-      "bladderwort"
+      "trichinosis",
+      "filariasis",
+      "rubeola"
     ],
     "synset": "oewn-14162020-n",
     "rev": 3
@@ -152,9 +152,9 @@
     "context": "They said it was zygomorphic.",
     "example": "An orchid is zygomorphic: its left and right sides match, but its top and bottom do not.",
     "distractors": [
-      "auscultatory",
-      "gentlemanlike",
-      "unhewn"
+      "pleomorphic",
+      "monotypic",
+      "cuneate"
     ],
     "synset": "oewn-02383265-a",
     "rev": 1
@@ -168,9 +168,9 @@
     "context": "I asked about the archosaur.",
     "example": "The fossil belonged to an early archosaur, a distant relative of both modern crocodiles and birds.",
     "distractors": [
-      "almandine",
-      "pignut",
-      "inula"
+      "elasmobranch",
+      "lagomorph",
+      "rorqual"
     ],
     "synset": "oewn-01698322-n",
     "rev": 2
@@ -184,9 +184,9 @@
     "context": "They said it was eulogistic.",
     "example": "The newspaper printed a eulogistic article that praised the retired teacher's long career.",
     "distractors": [
-      "propaedeutic",
+      "placatory",
       "justificatory",
-      "hadal"
+      "allegoric"
     ],
     "synset": "oewn-00909321-s",
     "rev": 3
@@ -200,9 +200,9 @@
     "context": "I asked about the insidiousness.",
     "example": "The insidiousness of the disease is that patients feel well until serious damage has been done.",
     "distractors": [
-      "unprofitability",
-      "mydriasis",
-      "ambitiousness"
+      "spitefulness",
+      "tawdriness",
+      "murkiness"
     ],
     "synset": "oewn-05173787-n",
     "rev": 2
@@ -216,9 +216,9 @@
     "context": "I asked about the ovolo.",
     "example": "The carpenter cut an ovolo along the edge of the shelf to give it a soft, rounded shape.",
     "distractors": [
-      "lymphangioma",
-      "confutation",
-      "thyrsus"
+      "barbette",
+      "faille",
+      "icosahedron"
     ],
     "synset": "oewn-03872399-n",
     "rev": 3
@@ -232,9 +232,9 @@
     "context": "She called it azygos.",
     "example": "The azygos vein runs up the right side of the spine and has no matching vein opposite.",
     "distractors": [
-      "airsick",
-      "multinucleate",
-      "aphotic"
+      "zygomorphic",
+      "apocrine",
+      "caecal"
     ],
     "synset": "oewn-02222035-s",
     "rev": 3
@@ -248,9 +248,9 @@
     "context": "I asked about the forepart.",
     "example": "The forepart of the ship was damaged when it hit the rocks, but the back was fine.",
     "distractors": [
-      "nescience",
-      "bondwoman",
-      "irascibility"
+      "landside",
+      "handgrip",
+      "coastland"
     ],
     "synset": "oewn-08591019-n",
     "rev": 3
@@ -264,9 +264,9 @@
     "context": "They talked about the hogget.",
     "example": "At about a year old, the animal was no longer a lamb but a hogget.",
     "distractors": [
-      "asepsis",
-      "chukker",
-      "stinkhorn"
+      "hinny",
+      "lagomorph",
+      "vaquita"
     ],
     "synset": "oewn-02415433-n",
     "rev": 1
@@ -280,9 +280,9 @@
     "context": "It seemed irreproducible to me.",
     "example": "Other laboratories repeated the experiment many times, but the surprising result proved irreproducible.",
     "distractors": [
-      "azygos",
-      "aphotic",
-      "multinucleate"
+      "irremovable",
+      "uncorrectable",
+      "unsurpassable"
     ],
     "synset": "oewn-01874252-a",
     "rev": 3
@@ -296,9 +296,9 @@
     "context": "I asked about the modiolus.",
     "example": "The scan showed the modiolus, the bony core around which the spiral tube of the inner ear winds.",
     "distractors": [
-      "ectotherm",
-      "rubeola",
-      "archosaur"
+      "acromion",
+      "nasopharynx",
+      "albuginea"
     ],
     "synset": "oewn-05330283-n",
     "rev": 2
@@ -312,9 +312,9 @@
     "context": "I asked about the nomogram.",
     "example": "By laying a ruler across the nomogram, the nurse read the correct dose from the third scale.",
     "distractors": [
-      "filaria",
-      "roundedness",
-      "prolificacy"
+      "electromyogram",
+      "electrometer",
+      "tangram"
     ],
     "synset": "oewn-03833256-n",
     "rev": 2
@@ -328,9 +328,9 @@
     "context": "She called it subacid.",
     "example": "The fruit has a pleasant subacid flavour, much milder than the sharp taste of a lemon.",
     "distractors": [
-      "pantropical",
-      "tertian",
-      "gentlemanlike"
+      "softish",
+      "vaporous",
+      "polyatomic"
     ],
     "synset": "oewn-02378251-s",
     "rev": 1
@@ -344,9 +344,9 @@
     "context": "They talked about the thyrsus.",
     "example": "In the painting, the wine god Bacchus holds a thyrsus, a long staff topped with a pine cone.",
     "distractors": [
-      "athetosis",
-      "laelia",
-      "spearpoint"
+      "spearpoint",
+      "epee",
+      "stinkhorn"
     ],
     "synset": "oewn-13153515-n",
     "rev": 3
@@ -360,9 +360,9 @@
     "context": "I asked about the exteriorization.",
     "example": "For her, painting was an exteriorization of feelings that she could never put into words.",
     "distractors": [
-      "expectoration",
-      "confutation",
-      "tawdriness"
+      "cathexis",
+      "emendation",
+      "typification"
     ],
     "synset": "oewn-00934439-n",
     "rev": 3
@@ -376,9 +376,9 @@
     "context": "She told me about the ectotherm.",
     "example": "A lizard is an ectotherm, so it lies in the sun to warm its body.",
     "distractors": [
-      "washerman",
-      "southernwood",
-      "devotedness"
+      "hinny",
+      "saprophyte",
+      "lagomorph"
     ],
     "synset": "oewn-01318072-n",
     "rev": 2
@@ -392,9 +392,9 @@
     "context": "I thought it was hadal.",
     "example": "Special equipment is needed to study hadal fish, which live more than six thousand metres down.",
     "distractors": [
-      "satyrical",
-      "eulogistic",
-      "irreproducible"
+      "surficial",
+      "limnological",
+      "katabatic"
     ],
     "synset": "oewn-02985938-a",
     "rev": 3
@@ -408,9 +408,9 @@
     "context": "She called it petaloid.",
     "example": "The plant's bright petaloid leaves are often mistaken for the flower itself.",
     "distractors": [
-      "distrait",
-      "stormproof",
-      "decollete"
+      "bracteate",
+      "denticulate",
+      "cuneate"
     ],
     "synset": "oewn-02787303-a",
     "rev": 2
@@ -424,9 +424,9 @@
     "context": "She did it girlishly.",
     "example": "My grandmother laughed girlishly as she remembered dancing in the rain when she was twelve.",
     "distractors": [
-      "meagerly",
-      "patrilineally",
-      "autocratically"
+      "primly",
+      "bashfully",
+      "jovially"
     ],
     "synset": "oewn-00108663-r",
     "rev": 3
@@ -440,9 +440,9 @@
     "context": "I asked about the omphalocele.",
     "example": "The baby was born with an omphalocele, so surgeons moved the bowel back inside and closed the opening.",
     "distractors": [
-      "teliospore",
-      "kurrajong",
-      "schottische"
+      "lymphangioma",
+      "paronychia",
+      "athetosis"
     ],
     "synset": "oewn-14320991-n",
     "rev": 1
@@ -456,9 +456,9 @@
     "context": "She told me about the switchman.",
     "example": "The switchman pulled the lever, and the freight train rolled safely onto the side track.",
     "distractors": [
-      "squilla",
-      "calx",
-      "jackscrew"
+      "stableman",
+      "washerman",
+      "macer"
     ],
     "synset": "oewn-10704021-n",
     "rev": 2
@@ -472,9 +472,9 @@
     "context": "They talked about the washerman.",
     "example": "Every Monday the washerman collected the family's dirty clothes and returned them clean and folded.",
     "distractors": [
-      "ectotherm",
-      "noontide",
-      "rissole"
+      "bootblack",
+      "barkeeper",
+      "stableman"
     ],
     "synset": "oewn-10788752-n",
     "rev": 2
@@ -488,9 +488,9 @@
     "context": "I asked about the almandine.",
     "example": "The ring held a dark red almandine that glowed almost purple in the evening light.",
     "distractors": [
-      "modiolus",
-      "nomogram",
-      "scallopini"
+      "wolframite",
+      "limonite",
+      "vanadate"
     ],
     "synset": "oewn-14700647-n",
     "rev": 2
@@ -504,9 +504,9 @@
     "context": "I thought it was bracteate.",
     "example": "The plant is bracteate, with a small green leaf growing just under each of its flowers.",
     "distractors": [
-      "allegoric",
-      "specifiable",
-      "antithetic"
+      "petaloid",
+      "adaxial",
+      "cuneate"
     ],
     "synset": "oewn-02680321-a",
     "rev": 2
@@ -520,9 +520,9 @@
     "context": "I asked about the confutation.",
     "example": "Her essay was a careful confutation of the theory, showing the error in each of its claims.",
     "distractors": [
-      "typification",
-      "frequentative",
-      "prosthodontist"
+      "emendation",
+      "entailment",
+      "counterplan"
     ],
     "synset": "oewn-07215765-n",
     "rev": 2
@@ -536,9 +536,9 @@
     "context": "They talked about the cyclothymia.",
     "example": "Because of his cyclothymia, he moved between mildly low and unusually cheerful periods for years.",
     "distractors": [
-      "exteriorization",
-      "forcemeat",
-      "paratyphoid"
+      "athetosis",
+      "thyrotoxicosis",
+      "ataraxia"
     ],
     "synset": "oewn-14416267-n",
     "rev": 3
@@ -552,9 +552,9 @@
     "context": "It was done patrilineally.",
     "example": "In that society land passes patrilineally, from a father to his sons and then to their sons.",
     "distractors": [
-      "limitedly",
-      "disbelievingly",
-      "unfashionably"
+      "imperially",
+      "girlishly",
+      "anachronistically"
     ],
     "synset": "oewn-00393801-r",
     "rev": 2
@@ -568,9 +568,9 @@
     "context": "He remembered the praenomen.",
     "example": "Roman families used so few first names that many men shared the praenomen Marcus.",
     "distractors": [
-      "washerman",
-      "dishrag",
-      "hogget"
+      "qoph",
+      "frequentative",
+      "vulgarism"
     ],
     "synset": "oewn-06348964-n",
     "rev": 2
@@ -584,9 +584,9 @@
     "context": "I thought it was uncorrectable.",
     "example": "The error in the printed books was uncorrectable, so the publisher had to print them all afresh.",
     "distractors": [
-      "misogynous",
-      "placatory",
-      "percipient"
+      "irremovable",
+      "irreproducible",
+      "insupportable"
     ],
     "synset": "oewn-00638592-s",
     "rev": 3
@@ -600,9 +600,9 @@
     "context": "He remembered the chukker.",
     "example": "The polo players changed horses after each chukker, so that no animal became too tired.",
     "distractors": [
-      "warrener",
-      "pilferer",
-      "germander"
+      "playday",
+      "schottische",
+      "ninepin"
     ],
     "synset": "oewn-15280452-n",
     "rev": 1
@@ -616,9 +616,9 @@
     "context": "She told me about the engrossment.",
     "example": "Such was her engrossment in the novel that she never heard the doorbell ring.",
     "distractors": [
-      "courtliness",
-      "insidiousness",
-      "playday"
+      "ataraxia",
+      "disinterestedness",
+      "diffidence"
     ],
     "synset": "oewn-05708052-n",
     "rev": 3
@@ -632,9 +632,9 @@
     "context": "She called it gentlemanlike.",
     "example": "In a gentlemanlike gesture, he stood up and politely offered the old lady his seat.",
     "distractors": [
-      "auscultatory",
-      "zygomorphic",
-      "subacid"
+      "undiplomatic",
+      "placatory",
+      "ascetical"
     ],
     "synset": "oewn-01955395-s",
     "rev": 1

@@ -8,9 +8,9 @@
     "context": "She told me about the flavivirus.",
     "example": "The illness is caused by a flavivirus that passes to people through mosquito bites.",
     "distractors": [
-      "kalmia",
-      "origanum",
-      "coquetry"
+      "lyssavirus",
+      "parvo",
+      "filaria"
     ],
     "synset": "oewn-01335436-n",
     "rev": 2
@@ -24,9 +24,9 @@
     "context": "I asked about the camarilla.",
     "example": "The young king made few decisions himself, as a camarilla of scheming advisers controlled him from behind the scenes.",
     "distractors": [
-      "eyeshade",
-      "ninepin",
-      "melasma"
+      "jati",
+      "paratroops",
+      "eparchy"
     ],
     "synset": "oewn-08258719-n",
     "rev": 2
@@ -40,9 +40,9 @@
     "context": "I asked about the nasopharynx.",
     "example": "The nurse pushed a thin swab through his nostril until it reached the nasopharynx at the back.",
     "distractors": [
-      "urokinase",
-      "antiquark",
-      "impetuosity"
+      "naris",
+      "acromion",
+      "modiolus"
     ],
     "synset": "oewn-05536487-n",
     "rev": 1
@@ -56,9 +56,9 @@
     "context": "I thought it was opaline.",
     "example": "The inside of the shell had an opaline shine, with pink and green moving across the white.",
     "distractors": [
-      "overfull",
-      "chelonian",
-      "profitless"
+      "contrasty",
+      "piebald",
+      "microcrystalline"
     ],
     "synset": "oewn-00282886-s",
     "rev": 2
@@ -72,9 +72,9 @@
     "context": "She called it pleomorphic.",
     "example": "The bacteria are pleomorphic, looking like rods in one sample and round balls in another.",
     "distractors": [
-      "undiplomatic",
-      "cuneate",
-      "cylindric"
+      "monotypic",
+      "zygomorphic",
+      "multinucleate"
     ],
     "synset": "oewn-02791643-a",
     "rev": 3
@@ -88,9 +88,9 @@
     "context": "She called it polyatomic.",
     "example": "Ammonia is a polyatomic molecule because it contains one nitrogen atom and three hydrogen atoms.",
     "distractors": [
+      "pentavalent",
       "univalent",
-      "zygomorphic",
-      "analyzable"
+      "multinucleate"
     ],
     "synset": "oewn-02896380-a",
     "rev": 1
@@ -104,9 +104,9 @@
     "context": "She called it unobjectionable.",
     "example": "The hotel room was plain but unobjectionable, with clean sheets and pale walls.",
     "distractors": [
-      "pentavalent",
-      "substitutable",
-      "undiplomatic"
+      "placatory",
+      "accommodative",
+      "unmarred"
     ],
     "synset": "oewn-01631816-s",
     "rev": 3
@@ -120,9 +120,9 @@
     "context": "They talked about the barbette.",
     "example": "From the barbette, the soldiers could fire their cannon over the fort's wall in almost any direction.",
     "distractors": [
-      "wolframite",
-      "pollinium",
-      "sensualist"
+      "matchlock",
+      "outfall",
+      "gatepost"
     ],
     "synset": "oewn-02794408-n",
     "rev": 1
@@ -136,9 +136,9 @@
     "context": "She did it noiselessly.",
     "example": "The cat crept noiselessly across the floor, and the bird never heard it coming.",
     "distractors": [
-      "raggedly",
-      "unsparingly",
-      "unworthily"
+      "bashfully",
+      "pensively",
+      "tautly"
     ],
     "synset": "oewn-00464818-r",
     "rev": 3
@@ -152,9 +152,9 @@
     "context": "He remembered the trichinosis.",
     "example": "Cooking pork until it is hot all the way through prevents trichinosis.",
     "distractors": [
-      "chilblains",
-      "secateurs",
-      "acromion"
+      "filariasis",
+      "paratyphoid",
+      "osteomyelitis"
     ],
     "synset": "oewn-14373941-n",
     "rev": 3
@@ -168,9 +168,9 @@
     "context": "They talked about the premie.",
     "example": "The premie weighed only two kilos and spent her first month in a special hospital unit.",
     "distractors": [
-      "stableman",
-      "litterbug",
-      "electrocautery"
+      "grandnephew",
+      "internee",
+      "termer"
     ],
     "synset": "oewn-10485017-n",
     "rev": 3
@@ -184,9 +184,9 @@
     "context": "They talked about the rorqual.",
     "example": "The throat of a rorqual stretches like a balloon as the whale takes in a huge mouthful of water.",
     "distractors": [
-      "lyssavirus",
-      "mudskipper",
-      "bordelaise"
+      "vaquita",
+      "elasmobranch",
+      "redfish"
     ],
     "synset": "oewn-02066991-n",
     "rev": 2
@@ -200,9 +200,9 @@
     "context": "She told me about the anamnesis.",
     "example": "During the anamnesis, the patient told the doctor about her childhood asthma and two earlier operations.",
     "distractors": [
-      "electrometer",
-      "cathexis",
-      "inhabitation"
+      "auscultation",
+      "urinalysis",
+      "electromyogram"
     ],
     "synset": "oewn-06527288-n",
     "rev": 1
@@ -216,9 +216,9 @@
     "context": "She told me about the denazification.",
     "example": "During denazification, many German officials and teachers had to answer questions about their past.",
     "distractors": [
-      "theologist",
-      "pelter",
-      "trichinosis"
+      "disfranchisement",
+      "expatriation",
+      "neoconservatism"
     ],
     "synset": "oewn-13482925-n",
     "rev": 3
@@ -232,9 +232,9 @@
     "context": "He remembered the disfranchisement.",
     "example": "The new residency rule led to the disfranchisement of thousands of citizens, who could no longer vote.",
     "distractors": [
-      "phlebitis",
-      "underlayment",
-      "druidism"
+      "denazification",
+      "expatriation",
+      "novation"
     ],
     "synset": "oewn-01024766-n",
     "rev": 2
@@ -248,9 +248,9 @@
     "context": "I asked about the nomadism.",
     "example": "Nomadism suits these dry lands, where families must keep moving to find grass for their animals.",
     "distractors": [
-      "benzoquinone",
-      "clevis",
-      "elasmobranch"
+      "inhabitation",
+      "expatriation",
+      "monarchism"
     ],
     "synset": "oewn-92417571-n",
     "rev": 3
@@ -264,9 +264,9 @@
     "context": "She told me about the poinciana.",
     "example": "Every summer the poinciana beside the beach house was covered in flaming red flowers.",
     "distractors": [
-      "densitometry",
-      "groundfish",
-      "bomblet"
+      "kalmia",
+      "laelia",
+      "freesia"
     ],
     "synset": "oewn-12510320-n",
     "rev": 2
@@ -280,9 +280,9 @@
     "context": "She told me about the termer.",
     "example": "As a second termer, the mayor already knew how the city council worked.",
     "distractors": [
-      "barkeeper",
-      "pelter",
-      "splasher"
+      "macer",
+      "ganger",
+      "borderer"
     ],
     "synset": "oewn-10721816-n",
     "rev": 3
@@ -296,9 +296,9 @@
     "context": "She did it convulsively.",
     "example": "He was sobbing convulsively, his shoulders jerking with every breath.",
     "distractors": [
-      "noiselessly",
-      "unworthily",
-      "coquettishly"
+      "raggedly",
+      "tautly",
+      "chaotically"
     ],
     "synset": "oewn-00199961-r",
     "rev": 3
@@ -312,9 +312,9 @@
     "context": "She told me about the impetuosity.",
     "example": "With typical impetuosity, he quit his job one morning without having any idea what to do next.",
     "distractors": [
-      "electrometer",
-      "backslider",
-      "exosphere"
+      "irascibility",
+      "forcefulness",
+      "ambitiousness"
     ],
     "synset": "oewn-04670087-n",
     "rev": 1
@@ -328,9 +328,9 @@
     "context": "They talked about the placket.",
     "example": "The shirt's placket was torn, so the top two buttons would not close.",
     "distractors": [
-      "thyrotoxicosis",
-      "benzoquinone",
-      "elasmobranch"
+      "riband",
+      "pompon",
+      "faille"
     ],
     "synset": "oewn-03960177-n",
     "rev": 3
@@ -344,9 +344,9 @@
     "context": "She told me about the gatepost.",
     "example": "The driver turned too sharply and scraped the car against the gatepost.",
     "distractors": [
-      "darnel",
-      "raunch",
-      "panjandrum"
+      "doorframe",
+      "handgrip",
+      "soffit"
     ],
     "synset": "oewn-03433259-n",
     "rev": 3
@@ -360,9 +360,9 @@
     "context": "They said it was caecal.",
     "example": "The scan showed a caecal swelling close to the point where the small intestine joins the large one.",
     "distractors": [
-      "diametrical",
-      "denticulate",
-      "chelonian"
+      "genitourinary",
+      "pulmonic",
+      "patellar"
     ],
     "synset": "oewn-02695479-a",
     "rev": 2
@@ -376,9 +376,9 @@
     "context": "They talked about the backslider.",
     "example": "He had given up smoking for a year, but he became a backslider after one stressful week.",
     "distractors": [
-      "chatterer",
-      "impetuosity",
-      "canalisation"
+      "pilferer",
+      "loiterer",
+      "ruiner"
     ],
     "synset": "oewn-10530832-n",
     "rev": 1
@@ -392,9 +392,9 @@
     "context": "I asked about the coastland.",
     "example": "The flat coastland is often flooded when storms push the sea over the beaches.",
     "distractors": [
-      "splitsville",
-      "gourde",
-      "lamasery"
+      "fenland",
+      "polder",
+      "streambed"
     ],
     "synset": "oewn-09271305-n",
     "rev": 2
@@ -408,9 +408,9 @@
     "context": "He remembered the coxcomb.",
     "example": "The young coxcomb spent hours at the mirror, admiring his fine clothes and expecting everyone to praise him.",
     "distractors": [
-      "barbette",
-      "murkiness",
-      "hinny"
+      "panjandrum",
+      "sensualist",
+      "chatterer"
     ],
     "synset": "oewn-09993020-n",
     "rev": 1
@@ -424,9 +424,9 @@
     "context": "She called it describable.",
     "example": "The taste was strange and hardly describable, so I told him to try it himself.",
     "distractors": [
-      "profitless",
-      "digressive",
-      "opaline"
+      "analyzable",
+      "decomposable",
+      "substitutable"
     ],
     "synset": "oewn-00946806-s",
     "rev": 2
@@ -440,9 +440,9 @@
     "context": "It seemed digressive to me.",
     "example": "His digressive lecture on bridges included long stories about his holidays and his favourite soup.",
     "distractors": [
-      "overfull",
-      "caecal",
-      "polyatomic"
+      "euphemistic",
+      "undiplomatic",
+      "allegoric"
     ],
     "synset": "oewn-00771957-s",
     "rev": 2
@@ -456,9 +456,9 @@
     "context": "She told me about the druidism.",
     "example": "Little is known for certain about druidism, because the Celtic priests did not write down their beliefs.",
     "distractors": [
-      "indivisibility",
-      "sectionalism",
-      "philistinism"
+      "monarchism",
+      "neoclassicism",
+      "nomadism"
     ],
     "synset": "oewn-06234593-n",
     "rev": 2
@@ -472,9 +472,9 @@
     "context": "They talked about the estriol.",
     "example": "Levels of estriol in the mother's blood rise steadily during pregnancy and fall after the birth.",
     "distractors": [
-      "coxcomb",
-      "guerdon",
-      "canalisation"
+      "thymosin",
+      "ghrelin",
+      "urokinase"
     ],
     "synset": "oewn-14774801-n",
     "rev": 1
@@ -488,9 +488,9 @@
     "context": "I asked about the phlebitis.",
     "example": "After weeks in bed she developed phlebitis, and the vein in her leg became red and sore.",
     "distractors": [
-      "camarilla",
-      "bootblack",
-      "coastland"
+      "arteriosclerosis",
+      "myocarditis",
+      "osteomyelitis"
     ],
     "synset": "oewn-14376295-n",
     "rev": 2
@@ -504,9 +504,9 @@
     "context": "They talked about the secateurs.",
     "example": "He used a pair of secateurs to cut the dead stems off the rose bush.",
     "distractors": [
-      "bomblet",
-      "acromion",
-      "poinciana"
+      "swage",
+      "icepick",
+      "jackscrew"
     ],
     "synset": "oewn-04170591-n",
     "rev": 2
@@ -520,9 +520,9 @@
     "context": "He remembered the flypaper.",
     "example": "By evening, the flypaper hanging in the kitchen was black with trapped insects.",
     "distractors": [
-      "termer",
-      "unattractiveness",
-      "barkeeper"
+      "underlayment",
+      "chlorpyrifos",
+      "dustpan"
     ],
     "synset": "oewn-14896723-n",
     "rev": 3
@@ -536,9 +536,9 @@
     "context": "She told me about the joviality.",
     "example": "His joviality made him popular, and people always laughed when he was around.",
     "distractors": [
-      "factuality",
-      "propinquity",
-      "premie"
+      "whimsicality",
+      "courtliness",
+      "impetuosity"
     ],
     "synset": "oewn-04660714-n",
     "rev": 3
@@ -552,9 +552,9 @@
     "context": "She called it lightless.",
     "example": "They felt their way along the walls of the lightless cave after their torches had failed.",
     "distractors": [
-      "weensy",
-      "describable",
-      "pulmonic"
+      "noiseless",
+      "opaline",
+      "vaporous"
     ],
     "synset": "oewn-00276851-s",
     "rev": 2
@@ -568,9 +568,9 @@
     "context": "It was done obligatorily.",
     "example": "In some countries, voting is not a free choice, and every adult is obligatorily registered by law.",
     "distractors": [
-      "macroscopically",
-      "spuriously",
-      "convulsively"
+      "illegitimately",
+      "advisedly",
+      "autocratically"
     ],
     "synset": "oewn-00416660-r",
     "rev": 3
@@ -584,9 +584,9 @@
     "context": "He remembered the raunch.",
     "example": "The comedian cut the raunch from his act when he performed for families.",
     "distractors": [
-      "plantlet",
-      "gatepost",
-      "electromyogram"
+      "raillery",
+      "balderdash",
+      "spitefulness"
     ],
     "synset": "oewn-04824511-n",
     "rev": 3
@@ -600,9 +600,9 @@
     "context": "They wanted to exfiltrate it.",
     "example": "The hackers managed to exfiltrate thousands of customer files before anyone noticed.",
     "distractors": [
-      "deconsecrate",
-      "reinsure",
-      "dandify"
+      "finagle",
+      "suborn",
+      "disinter"
     ],
     "synset": "oewn-02078726-v",
     "rev": 3
@@ -616,9 +616,9 @@
     "context": "They talked about the acromion.",
     "example": "The doctor pressed on the acromion, the hard bump at the top of her shoulder, to find the sore spot.",
     "distractors": [
-      "greenshank",
-      "needlecraft",
-      "groundfish"
+      "modiolus",
+      "nasopharynx",
+      "albuginea"
     ],
     "synset": "oewn-05287864-n",
     "rev": 2
@@ -632,9 +632,9 @@
     "context": "I asked about the chilblains.",
     "example": "After weeks in an unheated house, she had chilblains on her toes that itched all night.",
     "distractors": [
-      "faille",
-      "poinciana",
-      "thymosin"
+      "paronychia",
+      "phlebitis",
+      "melasma"
     ],
     "synset": "oewn-14207004-n",
     "rev": 3

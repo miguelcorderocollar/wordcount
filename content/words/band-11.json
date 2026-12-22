@@ -8,9 +8,9 @@
     "context": "They said it was renal.",
     "example": "Patients with renal disease may need a machine to clean their blood.",
     "distractors": [
-      "comical",
-      "colossal",
-      "adept"
+      "gastrointestinal",
+      "pectoral",
+      "femoral"
     ],
     "synset": "oewn-02894903-a",
     "rev": 3
@@ -24,9 +24,9 @@
     "context": "They saw it accrue.",
     "example": "If you leave the money in the bank, interest will accrue every month.",
     "distractors": [
-      "abstain",
-      "divest",
-      "bask"
+      "dwindle",
+      "emanate",
+      "divest"
     ],
     "synset": "oewn-00155677-v",
     "rev": 3
@@ -40,9 +40,9 @@
     "context": "They talked about the shortlist.",
     "example": "Eighty people applied for the job, but only four made the shortlist and were interviewed.",
     "distractors": [
-      "humanist",
-      "understatement",
-      "extremity"
+      "constituency",
+      "nominee",
+      "assortment"
     ],
     "synset": "oewn-06507616-n",
     "rev": 2
@@ -56,9 +56,9 @@
     "context": "I asked about the voodoo.",
     "example": "In Haiti, voodoo ceremonies often include drumming and dancing to call the spirits.",
     "distractors": [
-      "physique",
-      "voicemail",
-      "grouse"
+      "heresy",
+      "mythology",
+      "metaphysics"
     ],
     "synset": "oewn-06255946-n",
     "rev": 3
@@ -72,9 +72,9 @@
     "context": "They wanted to plunder it.",
     "example": "The pirates came ashore to plunder the village, and they carried away everything of value.",
     "distractors": [
-      "emanate",
-      "quash",
-      "hasten"
+      "trespass",
+      "purge",
+      "fortify"
     ],
     "synset": "oewn-02349564-v",
     "rev": 2
@@ -88,9 +88,9 @@
     "context": "I asked about the barrage.",
     "example": "After the announcement, the manager faced a barrage of questions and hardly had time to answer.",
     "distractors": [
-      "chesterfield",
-      "heresy",
-      "custard"
+      "denunciation",
+      "voicemail",
+      "hyperbole"
     ],
     "synset": "oewn-07097633-n",
     "rev": 2
@@ -104,9 +104,9 @@
     "context": "They talked about the miscarriage.",
     "example": "After her miscarriage, the doctor told her that she could still have a healthy baby later.",
     "distractors": [
-      "assortment",
-      "deluge",
-      "ukulele"
+      "thrombosis",
+      "immunization",
+      "spasm"
     ],
     "synset": "oewn-00231342-n",
     "rev": 2
@@ -120,9 +120,9 @@
     "context": "He remembered the annexation.",
     "example": "The annexation of the island meant that its people suddenly had to follow another country's laws.",
     "distractors": [
-      "abstraction",
-      "ard",
-      "understatement"
+      "persecution",
+      "dispersion",
+      "tyranny"
     ],
     "synset": "oewn-00079356-n",
     "rev": 3
@@ -136,9 +136,9 @@
     "context": "She told me about the watermelon.",
     "example": "On hot afternoons we sat outside eating slices of cold watermelon and spitting out the seeds.",
     "distractors": [
-      "cauldron",
-      "bison",
-      "spasm"
+      "broccoli",
+      "chili",
+      "custard"
     ],
     "synset": "oewn-07772927-n",
     "rev": 3
@@ -152,9 +152,9 @@
     "context": "She told me about the hanger.",
     "example": "Please put your coat on a hanger instead of throwing it over the chair.",
     "distractors": [
-      "canister",
-      "stabilizer",
-      "unveiling"
+      "binder",
+      "bristle",
+      "divider"
     ],
     "synset": "oewn-03495985-n",
     "rev": 3
@@ -168,9 +168,9 @@
     "context": "It seemed illegitimate to me.",
     "example": "The duke never married her mother, so as an illegitimate daughter she could not inherit his title.",
     "distractors": [
-      "archival",
-      "beheaded",
-      "brownish"
+      "prenatal",
+      "infertile",
+      "inseparable"
     ],
     "synset": "oewn-01410437-a",
     "rev": 1
@@ -184,9 +184,9 @@
     "context": "They talked about the paranoia.",
     "example": "His paranoia grew so strong that he believed all his neighbours were secretly plotting against him.",
     "distractors": [
-      "shortlist",
-      "lac",
-      "centimetre"
+      "agitation",
+      "daze",
+      "aversion"
     ],
     "synset": "oewn-14421794-n",
     "rev": 2
@@ -200,9 +200,9 @@
     "context": "They saw it flutter.",
     "example": "We watched the little flags flutter in the breeze above the market.",
     "distractors": [
-      "annotate",
-      "counteract",
-      "plunder"
+      "tiptoe",
+      "writhe",
+      "leap"
     ],
     "synset": "oewn-01882712-v",
     "rev": 3
@@ -216,9 +216,9 @@
     "context": "I asked about the reluctance.",
     "example": "She agreed to sing, but her reluctance was clear from the way she walked slowly to the stage.",
     "distractors": [
-      "grandeur",
-      "aeronautics",
-      "voodoo"
+      "inclination",
+      "candor",
+      "agitation"
     ],
     "synset": "oewn-04653300-n",
     "rev": 3
@@ -233,8 +233,8 @@
     "example": "As winter went on, the family watched their supply of firewood dwindle to a few logs.",
     "distractors": [
       "accrue",
-      "whiten",
-      "bask"
+      "supersede",
+      "stiffen"
     ],
     "synset": "oewn-00268567-v",
     "rev": 3
@@ -248,9 +248,9 @@
     "context": "She called it monstrous.",
     "example": "In the story, a monstrous creature with three heads and rotting skin frightens everyone who sees it.",
     "distractors": [
-      "acidic",
-      "illegitimate",
-      "bureaucratic"
+      "dismal",
+      "disconcerting",
+      "hurtful"
     ],
     "synset": "oewn-00223219-s",
     "rev": 1
@@ -264,9 +264,9 @@
     "context": "I asked about the abstraction.",
     "example": "Freedom can seem like an abstraction until you think of real choices in your own life.",
     "distractors": [
-      "agitation",
-      "irradiation",
-      "annexation"
+      "connotation",
+      "stereotype",
+      "actuality"
     ],
     "synset": "oewn-05862715-n",
     "rev": 3
@@ -280,9 +280,9 @@
     "context": "He remembered the heresy.",
     "example": "The church said his new teaching was heresy because it went against its oldest beliefs.",
     "distractors": [
-      "barrage",
-      "concerto",
-      "nacho"
+      "voodoo",
+      "polygamy",
+      "pretext"
     ],
     "synset": "oewn-05989297-n",
     "rev": 2
@@ -296,9 +296,9 @@
     "context": "It will supersede them.",
     "example": "Digital cameras began to supersede film cameras around the end of the 1990s.",
     "distractors": [
-      "affix",
-      "pout",
-      "counteract"
+      "counteract",
+      "contravene",
+      "quash"
     ],
     "synset": "oewn-02410532-v",
     "rev": 3
@@ -312,9 +312,9 @@
     "context": "They said it was bureaucratic.",
     "example": "Getting a permit is a bureaucratic process, with six forms to fill in and four offices to visit.",
     "distractors": [
-      "acidic",
-      "barbaric",
-      "monstrous"
+      "hierarchical",
+      "gubernatorial",
+      "doctrinal"
     ],
     "synset": "oewn-03063024-a",
     "rev": 1
@@ -328,9 +328,9 @@
     "context": "He remembered the lac.",
     "example": "Workers scrape the lac that the insects leave on branches and use it to make varnish.",
     "distractors": [
-      "chainsaw",
-      "tort",
-      "pedigree"
+      "lube",
+      "slurry",
+      "preservative"
     ],
     "synset": "oewn-14725304-n",
     "rev": 2
@@ -344,9 +344,9 @@
     "context": "I asked about the anthropologist.",
     "example": "The anthropologist lived in the village for two years to study the people's customs and beliefs.",
     "distractors": [
-      "vocalist",
-      "bistro",
-      "solace"
+      "archaeologist",
+      "humanist",
+      "prospector"
     ],
     "synset": "oewn-09815764-n",
     "rev": 1
@@ -360,9 +360,9 @@
     "context": "He remembered the voicemail.",
     "example": "She did not pick up, so I left a message on her voicemail asking her to call back.",
     "distractors": [
-      "lube",
-      "valet",
-      "workflow"
+      "playback",
+      "screenplay",
+      "interference"
     ],
     "synset": "oewn-06283265-n",
     "rev": 2
@@ -376,9 +376,9 @@
     "context": "They talked about the pedigree.",
     "example": "The breeder showed us the puppy's pedigree, which listed its ancestors for five generations.",
     "distractors": [
-      "meatball",
-      "paranoia",
-      "citadel"
+      "biography",
+      "caste",
+      "thoroughbred"
     ],
     "synset": "oewn-04931084-n",
     "rev": 2
@@ -392,9 +392,9 @@
     "context": "They said it was glacial.",
     "example": "The deep valley was formed by glacial ice that slowly cut through the rock.",
     "distractors": [
-      "hierarchical",
-      "analogous",
-      "directional"
+      "inertial",
+      "submerged",
+      "transatlantic"
     ],
     "synset": "oewn-02746751-a",
     "rev": 2
@@ -408,9 +408,9 @@
     "context": "It was visibly like that.",
     "example": "She was visibly nervous before her speech, and everyone could see her hands shaking.",
     "distractors": [
-      "prematurely",
-      "professionally",
-      "experimentally"
+      "figuratively",
+      "cleanly",
+      "evenly"
     ],
     "synset": "oewn-00384120-r",
     "rev": 1
@@ -424,9 +424,9 @@
     "context": "They went uphill.",
     "example": "We cycled uphill for an hour and then enjoyed an easy ride back to the valley.",
     "distractors": [
-      "wrongly",
-      "cleanly",
-      "evenly"
+      "remotely",
+      "evenly",
+      "cleanly"
     ],
     "synset": "oewn-00492608-r",
     "rev": 3
@@ -440,9 +440,9 @@
     "context": "They said it was directional.",
     "example": "Follow the directional signs, and the arrows will lead you from the station to the museum.",
     "distractors": [
-      "dismal",
-      "glacial",
-      "custodial"
+      "dimensional",
+      "inertial",
+      "ascending"
     ],
     "synset": "oewn-02724710-a",
     "rev": 2
@@ -456,9 +456,9 @@
     "context": "It seemed censored to me.",
     "example": "The censored version of the letter had thick black lines over the soldier's location.",
     "distractors": [
-      "analogous",
-      "synchronized",
-      "entangled"
+      "transcribed",
+      "unsubstantiated",
+      "unveiled"
     ],
     "synset": "oewn-00319840-a",
     "rev": 3
@@ -472,9 +472,9 @@
     "context": "It began to subside.",
     "example": "Once the pain began to subside, he was able to stand up and walk slowly to the car.",
     "distractors": [
-      "utilise",
-      "foretell",
-      "tiptoe"
+      "accrue",
+      "stiffen",
+      "supersede"
     ],
     "synset": "oewn-00233328-v",
     "rev": 1
@@ -488,9 +488,9 @@
     "context": "He wanted to abstain from it.",
     "example": "His doctor told him to abstain from alcohol until he finished the medicine.",
     "distractors": [
-      "accrue",
-      "supersede",
-      "pout"
+      "disclaim",
+      "exclude",
+      "counteract"
     ],
     "synset": "oewn-01198570-v",
     "rev": 3
@@ -504,9 +504,9 @@
     "context": "I thought it was colossal.",
     "example": "Visitors feel tiny beside the colossal stone statues, which are over 20 metres tall.",
     "distractors": [
-      "renal",
-      "submerged",
-      "comical"
+      "minuscule",
+      "bottomless",
+      "chunky"
     ],
     "synset": "oewn-01387664-s",
     "rev": 3
@@ -520,9 +520,9 @@
     "context": "It seemed adept to me.",
     "example": "After years in busy kitchens, she is adept at preparing several dishes at once.",
     "distractors": [
-      "milky",
-      "colossal",
-      "sedentary"
+      "inventive",
+      "accustomed",
+      "confident"
     ],
     "synset": "oewn-02234002-s",
     "rev": 3
@@ -536,9 +536,9 @@
     "context": "He remembered the meatball.",
     "example": "Grandma rolled the minced beef into a meatball and dropped it into the hot tomato sauce.",
     "distractors": [
-      "metabolite",
-      "codex",
-      "fob"
+      "hamburger",
+      "sausage",
+      "nacho"
     ],
     "synset": "oewn-07887412-n",
     "rev": 1
@@ -552,9 +552,9 @@
     "context": "I asked about the understatement.",
     "example": "Saying the mountain is quite tall is an understatement, because it is the highest in the world.",
     "distractors": [
-      "footer",
-      "shortlist",
-      "humanist"
+      "hyperbole",
+      "connotation",
+      "pretext"
     ],
     "synset": "oewn-06771774-n",
     "rev": 2
@@ -568,9 +568,9 @@
     "context": "He remembered the citadel.",
     "example": "When the enemy entered the city, the people ran up the hill to the citadel and shut its heavy gates.",
     "distractors": [
-      "meatball",
-      "codex",
-      "flax"
+      "cathedral",
+      "archway",
+      "seaport"
     ],
     "synset": "oewn-02809273-n",
     "rev": 1
@@ -584,9 +584,9 @@
     "context": "They said it was analogous.",
     "example": "The heart is analogous to a pump, because both push liquid through a system of tubes.",
     "distractors": [
-      "monstrous",
-      "asymmetric",
-      "forceful"
+      "synchronized",
+      "inseparable",
+      "asymmetric"
     ],
     "synset": "oewn-02079377-s",
     "rev": 2
@@ -600,9 +600,9 @@
     "context": "It seemed archaic to me.",
     "example": "The office still uses an archaic filing system with paper cards from the 1950s.",
     "distractors": [
-      "manic",
-      "synchronized",
-      "transatlantic"
+      "archival",
+      "tatty",
+      "aboriginal"
     ],
     "synset": "oewn-01643372-s",
     "rev": 3
@@ -616,9 +616,9 @@
     "context": "It seemed foreseeable to me.",
     "example": "The flood was foreseeable, since the river had been rising for days.",
     "distractors": [
-      "inseparable",
-      "archaic",
-      "involuntary"
+      "debatable",
+      "wishful",
+      "undiscovered"
     ],
     "synset": "oewn-01847614-s",
     "rev": 3

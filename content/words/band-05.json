@@ -8,9 +8,9 @@
     "context": "They talked about the grandmother.",
     "example": "My grandmother often tells me funny stories about my father when he was a boy.",
     "distractors": [
-      "instructor",
-      "assertion",
-      "enjoyment"
+      "auntie",
+      "mommy",
+      "housekeeper"
     ],
     "synset": "oewn-10162267-n",
     "rev": 2
@@ -24,9 +24,9 @@
     "context": "They tried to elevate it.",
     "example": "The doctor told her to elevate her injured foot by resting it on a pillow.",
     "distractors": [
-      "formulate",
       "leap",
-      "refresh"
+      "fortify",
+      "redirect"
     ],
     "synset": "oewn-01978076-v",
     "rev": 3
@@ -40,9 +40,9 @@
     "context": "They did it strictly.",
     "example": "The no-phones rule is strictly enforced, and anyone who breaks it must leave the room.",
     "distractors": [
-      "remotely",
+      "professionally",
       "wisely",
-      "actually"
+      "blatantly"
     ],
     "synset": "oewn-00471219-r",
     "rev": 2
@@ -56,9 +56,9 @@
     "context": "He remembered the buffalo.",
     "example": "The farmer used a buffalo with huge curved horns to pull the plough through the wet field.",
     "distractors": [
-      "calcium",
-      "puck",
-      "climax"
+      "pig",
+      "ferret",
+      "hen"
     ],
     "synset": "oewn-02410605-n",
     "rev": 1
@@ -72,9 +72,9 @@
     "context": "I saw her leap.",
     "example": "The cat can leap from the floor to the top of the cupboard.",
     "distractors": [
-      "refresh",
-      "flourish",
-      "embed"
+      "flutter",
+      "march",
+      "elevate"
     ],
     "synset": "oewn-01967949-v",
     "rev": 2
@@ -88,9 +88,9 @@
     "context": "I asked about the instructor.",
     "example": "My driving instructor showed me how to park the car in a small space.",
     "distractors": [
-      "debris",
-      "blossom",
-      "terrain"
+      "supervisor",
+      "umpire",
+      "vet"
     ],
     "synset": "oewn-10713754-n",
     "rev": 1
@@ -104,9 +104,9 @@
     "context": "She told me about the breakdown.",
     "example": "We arrived two hours late because the bus had a breakdown on the motorway.",
     "distractors": [
-      "vet",
-      "champ",
-      "gram"
+      "downfall",
+      "onset",
+      "climax"
     ],
     "synset": "oewn-07435916-n",
     "rev": 3
@@ -120,9 +120,9 @@
     "context": "He remembered the cardinal.",
     "example": "The cardinal, dressed in red, travelled to Rome to help choose the next pope.",
     "distractors": [
-      "differential",
-      "interference",
-      "moustache"
+      "nun",
+      "tribune",
+      "sultan"
     ],
     "synset": "oewn-09913595-n",
     "rev": 2
@@ -136,9 +136,9 @@
     "context": "I thought it was mere.",
     "example": "The repair took a mere five minutes, although we had expected to wait all day.",
     "distractors": [
-      "absurd",
-      "lifelong",
-      "auburn"
+      "least",
+      "satisfactory",
+      "abstract"
     ],
     "synset": "oewn-01103400-s",
     "rev": 2
@@ -152,9 +152,9 @@
     "context": "They talked about the nominee.",
     "example": "Each nominee for the prize was invited to the ceremony, but only one could win.",
     "distractors": [
-      "ounce",
-      "grandmother",
-      "ballroom"
+      "champ",
+      "contributor",
+      "mayor"
     ],
     "synset": "oewn-09909143-n",
     "rev": 2
@@ -168,9 +168,9 @@
     "context": "She told me about the vet.",
     "example": "We took our cat to the vet because she had stopped eating.",
     "distractors": [
-      "ramp",
-      "nipple",
-      "mommy"
+      "tailor",
+      "anthropologist",
+      "housekeeper"
     ],
     "synset": "oewn-10769383-n",
     "rev": 3
@@ -184,9 +184,9 @@
     "context": "It seemed to refresh them.",
     "example": "A cold shower will refresh you after a long walk in the heat.",
     "distractors": [
-      "misunderstand",
-      "deport",
-      "shrug"
+      "inspire",
+      "fortify",
+      "flourish"
     ],
     "synset": "oewn-00164252-v",
     "rev": 2
@@ -200,9 +200,9 @@
     "context": "He remembered the cemetery.",
     "example": "Every spring the family visits the cemetery to put flowers on their grandfather's grave.",
     "distractors": [
-      "outlook",
-      "ounce",
-      "nominee"
+      "cathedral",
+      "paddy",
+      "landscape"
     ],
     "synset": "oewn-08538806-n",
     "rev": 2
@@ -216,9 +216,9 @@
     "context": "I asked about the injection.",
     "example": "The nurse gave him an injection in the arm to stop the pain.",
     "distractors": [
-      "probation",
-      "affiliation",
-      "civilization"
+      "serum",
+      "catheter",
+      "evaluation"
     ],
     "synset": "oewn-00698618-n",
     "rev": 3
@@ -232,9 +232,9 @@
     "context": "They said it was entertaining.",
     "example": "The film was so entertaining that the children never once looked away from the screen.",
     "distractors": [
-      "intensive",
-      "misleading",
-      "lifelong"
+      "playful",
+      "inventive",
+      "funky"
     ],
     "synset": "oewn-01347192-s",
     "rev": 2
@@ -248,9 +248,9 @@
     "context": "She called it selfish.",
     "example": "It was selfish of him to eat the whole cake without offering anyone a piece.",
     "distractors": [
-      "sunny",
-      "abstract",
-      "funky"
+      "hurtful",
+      "dependent",
+      "confident"
     ],
     "synset": "oewn-02105605-a",
     "rev": 3
@@ -264,9 +264,9 @@
     "context": "He remembered the supervisor.",
     "example": "If you have a problem with a task, ask your supervisor before you continue.",
     "distractors": [
-      "tailor",
-      "tractor",
-      "mineral"
+      "instructor",
+      "nominee",
+      "entrepreneur"
     ],
     "synset": "oewn-10696316-n",
     "rev": 2
@@ -280,9 +280,9 @@
     "context": "He remembered the dairy.",
     "example": "The cows at the dairy are milked twice a day, early in the morning and at night.",
     "distractors": [
-      "vet",
-      "breakdown",
-      "champ"
+      "paddy",
+      "cream",
+      "grassland"
     ],
     "synset": "oewn-03164201-n",
     "rev": 3
@@ -296,9 +296,9 @@
     "context": "He remembered the tin.",
     "example": "Steel cans are covered with a thin layer of tin to stop them from rusting.",
     "distractors": [
-      "clause",
-      "hedge",
-      "phenomenon"
+      "calcium",
+      "plastic",
+      "lac"
     ],
     "synset": "oewn-14683034-n",
     "rev": 1
@@ -312,9 +312,9 @@
     "context": "She told me about the clause.",
     "example": "The sentence \"I stayed home because it rained\" has two parts, and each one is a clause.",
     "distractors": [
-      "stereotype",
-      "lantern",
-      "sausage"
+      "word",
+      "assertion",
+      "connotation"
     ],
     "synset": "oewn-06325134-n",
     "rev": 1
@@ -328,9 +328,9 @@
     "context": "He remembered the civilization.",
     "example": "The ancient civilization built great cities, made laws and wrote down its history.",
     "distractors": [
-      "injection",
-      "regiment",
-      "contributor"
+      "superpower",
+      "caste",
+      "mythology"
     ],
     "synset": "oewn-08128749-n",
     "rev": 3
@@ -344,9 +344,9 @@
     "context": "She called it invisible.",
     "example": "The glass door was so clean that it was almost invisible, and I walked straight into it.",
     "distractors": [
-      "unlikely",
-      "satisfactory",
-      "emerging"
+      "transparent",
+      "fuzzy",
+      "abstract"
     ],
     "synset": "oewn-02527322-a",
     "rev": 1
@@ -360,9 +360,9 @@
     "context": "They talked about the gram.",
     "example": "A paper clip weighs about one gram, so a thousand of them weigh a kilo.",
     "distractors": [
-      "relevance",
-      "catalyst",
-      "policeman"
+      "kilogram",
+      "fraction",
+      "photon"
     ],
     "synset": "oewn-13745822-n",
     "rev": 3
@@ -376,9 +376,9 @@
     "context": "I asked about the decoration.",
     "example": "The only decoration in the plain white room was a vase of dried flowers.",
     "distractors": [
-      "appropriation",
-      "fraction",
-      "differential"
+      "illustration",
+      "crown",
+      "hem"
     ],
     "synset": "oewn-03174056-n",
     "rev": 2
@@ -392,9 +392,9 @@
     "context": "She told me about the rapper.",
     "example": "The rapper spoke so fast over the beat that I could not catch all the rhymes.",
     "distractors": [
-      "reef",
-      "stereotype",
-      "hedge"
+      "diva",
+      "reporter",
+      "reader"
     ],
     "synset": "oewn-10527075-n",
     "rev": 1
@@ -408,9 +408,9 @@
     "context": "I asked about the ditch.",
     "example": "The car slid off the icy road and ended up in a ditch full of water.",
     "distractors": [
-      "dividend",
-      "innings",
-      "wrestler"
+      "canal",
+      "hedge",
+      "duct"
     ],
     "synset": "oewn-03218956-n",
     "rev": 3
@@ -424,9 +424,9 @@
     "context": "I thought it was sunny.",
     "example": "It was a warm, sunny day, so we had lunch in the garden.",
     "distractors": [
-      "selfish",
-      "mere",
-      "sane"
+      "dismal",
+      "glacial",
+      "milky"
     ],
     "synset": "oewn-85737845-s",
     "rev": 3
@@ -440,9 +440,9 @@
     "context": "I asked about the outlook.",
     "example": "Living abroad changed her outlook and made her more open to new ideas.",
     "distractors": [
-      "cemetery",
-      "brace",
-      "vogue"
+      "lifestyle",
+      "ethic",
+      "intent"
     ],
     "synset": "oewn-06205574-n",
     "rev": 2
@@ -456,9 +456,9 @@
     "context": "They talked about the champ.",
     "example": "The crowd cheered as the new tennis champ lifted the silver cup.",
     "distractors": [
-      "fatigue",
-      "torpedo",
-      "constituency"
+      "nominee",
+      "coach",
+      "wrestler"
     ],
     "synset": "oewn-09926157-n",
     "rev": 3
@@ -472,9 +472,9 @@
     "context": "He remembered the roller.",
     "example": "He painted the whole wall in ten minutes by using a roller instead of a brush.",
     "distractors": [
-      "rover",
-      "tailor",
-      "serum"
+      "piston",
+      "tire",
+      "tractor"
     ],
     "synset": "oewn-04108591-n",
     "rev": 2
@@ -488,9 +488,9 @@
     "context": "I asked about the dividend.",
     "example": "The company had a good year and paid a dividend to everyone who owned its shares.",
     "distractors": [
-      "flank",
-      "tribune",
-      "ditch"
+      "investment",
+      "turnover",
+      "differential"
     ],
     "synset": "oewn-13429196-n",
     "rev": 3
@@ -504,9 +504,9 @@
     "context": "They said it was intensive.",
     "example": "After an intensive two-week course, with lessons all day, he could hold a simple conversation in Spanish.",
     "distractors": [
-      "automotive",
-      "entertaining",
-      "mere"
+      "forceful",
+      "manic",
+      "timely"
     ],
     "synset": "oewn-01516027-s",
     "rev": 2
@@ -520,9 +520,9 @@
     "context": "I asked about the fraction.",
     "example": "The teacher cut a cake into four pieces to explain the fraction three quarters.",
     "distractors": [
-      "decoration",
-      "griffin",
-      "piston"
+      "statistic",
+      "estimation",
+      "ounce"
     ],
     "synset": "oewn-13754218-n",
     "rev": 2
@@ -536,9 +536,9 @@
     "context": "She told me about the convenience.",
     "example": "Many people shop online for the convenience of having food brought to their door.",
     "distractors": [
-      "biography",
-      "torque",
-      "lotus"
+      "efficiency",
+      "sustainability",
+      "relevance"
     ],
     "synset": "oewn-04725839-n",
     "rev": 3
@@ -552,9 +552,9 @@
     "context": "I asked about the regiment.",
     "example": "His grandfather served in the same regiment for twenty years and became its commander.",
     "distractors": [
-      "kindness",
-      "cathedral",
-      "injection"
+      "squad",
+      "fort",
+      "constituency"
     ],
     "synset": "oewn-08230738-n",
     "rev": 3
@@ -568,9 +568,9 @@
     "context": "I asked about the brace.",
     "example": "He wore a brace on his knee for a month to keep it steady after the accident.",
     "distractors": [
-      "outlook",
-      "statute",
-      "mayo"
+      "hanger",
+      "binder",
+      "roller"
     ],
     "synset": "oewn-02890450-n",
     "rev": 2
@@ -584,9 +584,9 @@
     "context": "They said it was dimensional.",
     "example": "The engineers made a dimensional check to be sure the parts had the right length and width.",
     "distractors": [
-      "baked",
-      "prestigious",
-      "feminine"
+      "directional",
+      "electromagnetic",
+      "hierarchical"
     ],
     "synset": "oewn-02996534-a",
     "rev": 3
@@ -600,9 +600,9 @@
     "context": "They might misunderstand him.",
     "example": "Speak clearly so that nobody can misunderstand your instructions and do the wrong thing.",
     "distractors": [
-      "aspire",
-      "purge",
-      "rewrite"
+      "assume",
+      "misplace",
+      "distinguish"
     ],
     "synset": "oewn-00621541-v",
     "rev": 2
@@ -616,9 +616,9 @@
     "context": "I asked about the liquor.",
     "example": "The restaurant serves beer and wine, but it has no licence to sell liquor such as vodka.",
     "distractors": [
-      "cardinal",
-      "decor",
-      "roller"
+      "syrup",
+      "cream",
+      "serum"
     ],
     "synset": "oewn-07917827-n",
     "rev": 2
@@ -632,9 +632,9 @@
     "context": "He remembered the cathedral.",
     "example": "Visitors come from far away to see the tall towers and coloured windows of the cathedral.",
     "distractors": [
-      "cardinal",
-      "kindness",
-      "convenience"
+      "citadel",
+      "fort",
+      "cemetery"
     ],
     "synset": "oewn-02987658-n",
     "rev": 3

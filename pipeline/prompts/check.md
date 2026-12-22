@@ -18,9 +18,10 @@ For every entry, ask:
    close, ban that distractor.
 3. **Giveaway?** Does the definition share a visible root, prefix meaning or
    spelling with the word that the distractors don't? Is the right answer the
-   odd one out (the only animal, the only long one)? For verbs
-   and adverbs: does the context do more than show the grammar? (Contexts of
-   nouns and adjectives are fixed by a script; ignore them.)
+   odd one out (the only animal, the only long one)? Would someone with a vague
+   idea of the word rule out all three others at a glance? For verbs and
+   adverbs: does the context do more than show the grammar? (Contexts of nouns
+   and adjectives are fixed by a script; ignore them.)
 4. **Unclear or too hard?** Would a B2 learner who knows the word be confused by
    the definition?
 

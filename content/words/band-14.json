@@ -8,9 +8,9 @@
     "context": "They talked about the custard.",
     "example": "Grandma poured warm custard, made with fresh milk and eggs, over the apple pie.",
     "distractors": [
-      "grimace",
-      "bevel",
-      "shad"
+      "meringue",
+      "syrup",
+      "mayo"
     ],
     "synset": "oewn-07634613-n",
     "rev": 2
@@ -24,9 +24,9 @@
     "context": "She told me about the fob.",
     "example": "His keys hung from a leather fob with his initials on it, so they were easy to find.",
     "distractors": [
-      "chinook",
-      "takedown",
-      "dandelion"
+      "wristwatch",
+      "spangle",
+      "hanger"
     ],
     "synset": "oewn-03379824-n",
     "rev": 1
@@ -40,9 +40,9 @@
     "context": "I asked about the cadence.",
     "example": "The steady cadence of the soldiers' marching feet could be heard from far away.",
     "distractors": [
-      "sardine",
-      "slurry",
-      "genitalia"
+      "waveform",
+      "wavelength",
+      "undertone"
     ],
     "synset": "oewn-04999057-n",
     "rev": 2
@@ -56,9 +56,9 @@
     "context": "I thought it was entangled.",
     "example": "The kite strings became so entangled that we had to cut them.",
     "distractors": [
-      "scalar",
-      "monotonous",
-      "cursory"
+      "meandering",
+      "encircling",
+      "submerged"
     ],
     "synset": "oewn-00256448-s",
     "rev": 3
@@ -72,9 +72,9 @@
     "context": "He remembered the grouse.",
     "example": "A startled grouse flew up from the heather as the hikers crossed the moor.",
     "distractors": [
-      "cauldron",
-      "facelift",
-      "mica"
+      "finch",
+      "coot",
+      "plover"
     ],
     "synset": "oewn-01797729-n",
     "rev": 3
@@ -88,9 +88,9 @@
     "context": "He remembered the stabilizer.",
     "example": "The ship's stabilizer reduced the rolling, so fewer passengers felt sick in the rough sea.",
     "distractors": [
-      "trawler",
-      "caterer",
-      "marauder"
+      "piston",
+      "divider",
+      "lathe"
     ],
     "synset": "oewn-04301350-n",
     "rev": 3
@@ -104,9 +104,9 @@
     "context": "I asked about the reagent.",
     "example": "When the chemist added the reagent to the sample, it turned blue, showing that starch was present.",
     "distractors": [
-      "undertone",
-      "lathe",
-      "conductivity"
+      "preservative",
+      "solute",
+      "monomer"
     ],
     "synset": "oewn-14803141-n",
     "rev": 1
@@ -120,9 +120,9 @@
     "context": "She told me about the footer.",
     "example": "The page number and the date are printed in the footer, just below the main text.",
     "distractors": [
-      "monomer",
-      "divider",
-      "underwriter"
+      "dateline",
+      "hem",
+      "chevron"
     ],
     "synset": "oewn-06776955-n",
     "rev": 2
@@ -136,9 +136,9 @@
     "context": "They talked about the ard.",
     "example": "The farmer walked behind two oxen as they pulled a wooden ard through the dry soil.",
     "distractors": [
-      "centipede",
-      "crustacean",
-      "roux"
+      "spade",
+      "auger",
+      "tractor"
     ],
     "synset": "oewn-92444425-n",
     "rev": 3
@@ -152,9 +152,9 @@
     "context": "I thought it was prenatal.",
     "example": "During her pregnancy she went to regular prenatal checks to make sure the baby was growing well.",
     "distractors": [
-      "fanatical",
-      "recombinant",
-      "obedient"
+      "postoperative",
+      "pediatric",
+      "illegitimate"
     ],
     "synset": "oewn-00130175-a",
     "rev": 2
@@ -168,9 +168,9 @@
     "context": "It seemed transcribed to me.",
     "example": "The transcribed interviews filled over two hundred pages, because every spoken word had been typed out.",
     "distractors": [
-      "undefined",
-      "undiscovered",
-      "asymmetric"
+      "censored",
+      "emphasized",
+      "synchronized"
     ],
     "synset": "oewn-01426060-s",
     "rev": 2
@@ -184,9 +184,9 @@
     "context": "They wanted to sightsee.",
     "example": "We had one free day in Rome to sightsee, so we visited the old temples and churches.",
     "distractors": [
-      "writhe",
-      "extrude",
-      "embattle"
+      "trespass",
+      "overstay",
+      "bask"
     ],
     "synset": "oewn-01847846-v",
     "rev": 2
@@ -200,9 +200,9 @@
     "context": "She told me about the dragonfly.",
     "example": "A blue dragonfly flew low over the pond, its four clear wings shining in the sun.",
     "distractors": [
-      "divider",
-      "footer",
-      "visor"
+      "centipede",
+      "looper",
+      "finch"
     ],
     "synset": "oewn-02271095-n",
     "rev": 2
@@ -216,9 +216,9 @@
     "context": "He remembered the conductivity.",
     "example": "Copper is used for electrical wires because its high conductivity lets current flow through easily.",
     "distractors": [
-      "thoroughbred",
-      "fob",
-      "immunization"
+      "torque",
+      "acidity",
+      "wavelength"
     ],
     "synset": "oewn-11533251-n",
     "rev": 1
@@ -232,9 +232,9 @@
     "context": "I saw her pout.",
     "example": "The little boy began to pout when his father said there would be no ice cream.",
     "distractors": [
-      "divest",
-      "whiten",
-      "excommunicate"
+      "shrug",
+      "writhe",
+      "flutter"
     ],
     "synset": "oewn-00034751-v",
     "rev": 3
@@ -248,9 +248,9 @@
     "context": "They talked about the cantor.",
     "example": "The cantor had a beautiful voice, and everyone in the synagogue listened as he sang the prayers.",
     "distractors": [
-      "agitator",
-      "underwriter",
-      "visor"
+      "mahatma",
+      "hajji",
+      "sultan"
     ],
     "synset": "oewn-09911316-n",
     "rev": 2
@@ -264,9 +264,9 @@
     "context": "I thought it was khaki.",
     "example": "The soldiers wore khaki uniforms that were hard to see against the dry, dusty ground.",
     "distractors": [
-      "doctrinal",
-      "faceless",
-      "disconcerting"
+      "grayish",
+      "auburn",
+      "milky"
     ],
     "synset": "oewn-00377883-s",
     "rev": 1
@@ -280,9 +280,9 @@
     "context": "They talked about the slowdown.",
     "example": "The factory cut its working hours during the slowdown, when far fewer orders were coming in.",
     "distractors": [
-      "tenacity",
-      "seaport",
-      "bistro"
+      "outage",
+      "downfall",
+      "rut"
     ],
     "synset": "oewn-01069501-n",
     "rev": 1
@@ -296,9 +296,9 @@
     "context": "They said it was unifying.",
     "example": "Music was a unifying force in the school, bringing together students who had never spoken to each other.",
     "distractors": [
+      "synchronized",
       "radiating",
-      "intoxicating",
-      "prenatal"
+      "hierarchical"
     ],
     "synset": "oewn-00335750-s",
     "rev": 2
@@ -312,9 +312,9 @@
     "context": "He remembered the streetcar.",
     "example": "We took the streetcar downtown and watched the shops pass as it rolled along its rails.",
     "distractors": [
-      "sleet",
-      "gynecology",
-      "agate"
+      "tandem",
+      "tractor",
+      "houseboat"
     ],
     "synset": "oewn-04342573-n",
     "rev": 3
@@ -328,9 +328,9 @@
     "context": "They had to divest it.",
     "example": "The company decided to divest its hotel business and use the money to build ships.",
     "distractors": [
-      "redact",
-      "quash",
-      "disassemble"
+      "accrue",
+      "monopolize",
+      "plunder"
     ],
     "synset": "oewn-02318886-v",
     "rev": 3
@@ -344,9 +344,9 @@
     "context": "She called it asymmetric.",
     "example": "Her new haircut is asymmetric, with one side reaching her shoulder and the other ending above her ear.",
     "distractors": [
-      "holographic",
-      "spacy",
-      "radiating"
+      "invariant",
+      "bulbous",
+      "hierarchical"
     ],
     "synset": "oewn-02382167-a",
     "rev": 2
@@ -360,9 +360,9 @@
     "context": "She called it sedentary.",
     "example": "She has a sedentary job at a desk, so she goes running every evening.",
     "distractors": [
-      "cautionary",
-      "nosy",
-      "rheumatoid"
+      "drowsy",
+      "monotonous",
+      "lifelong"
     ],
     "synset": "oewn-00034685-s",
     "rev": 3
@@ -376,9 +376,9 @@
     "context": "I thought it was stylistic.",
     "example": "The editor made only stylistic changes, such as shortening sentences, and left the facts alone.",
     "distractors": [
-      "asymmetric",
-      "grayish",
-      "homesick"
+      "cinematic",
+      "doctrinal",
+      "archival"
     ],
     "synset": "oewn-02025510-s",
     "rev": 3
@@ -392,9 +392,9 @@
     "context": "She called it touchy.",
     "example": "He is touchy about his age, so even a friendly joke about birthdays makes him angry.",
     "distractors": [
-      "drowsy",
-      "brownish",
-      "chunky"
+      "nosy",
+      "hurtful",
+      "manic"
     ],
     "synset": "oewn-02113789-s",
     "rev": 1
@@ -408,9 +408,9 @@
     "context": "She called it inseparable.",
     "example": "The two friends were inseparable at school and even spent their holidays together.",
     "distractors": [
-      "debatable",
-      "sedentary",
-      "pungent"
+      "lifelong",
+      "unconditional",
+      "synchronized"
     ],
     "synset": "oewn-00789728-s",
     "rev": 3
@@ -424,9 +424,9 @@
     "context": "I thought it was brownish.",
     "example": "The old pages had turned brownish, as if someone had spilled weak tea on them.",
     "distractors": [
-      "expendable",
-      "bottomless",
-      "inertial"
+      "grayish",
+      "verdant",
+      "milky"
     ],
     "synset": "oewn-00373173-s",
     "rev": 1
@@ -440,9 +440,9 @@
     "context": "It seemed debatable to me.",
     "example": "Whether the new design is better than the old one is debatable, as many customers still prefer the original.",
     "distractors": [
-      "transcribed",
-      "unifying",
-      "expendable"
+      "misleading",
+      "foreseeable",
+      "undefined"
     ],
     "synset": "oewn-01923165-s",
     "rev": 2
@@ -456,9 +456,9 @@
     "context": "I thought it was invariant.",
     "example": "The order of the steps is invariant, so you must always start with the first one.",
     "distractors": [
-      "xenophobic",
-      "minuscule",
-      "wishful"
+      "inherent",
+      "asymmetric",
+      "lifelong"
     ],
     "synset": "oewn-02516074-s",
     "rev": 3
@@ -472,9 +472,9 @@
     "context": "I asked about the centimetre.",
     "example": "The insect was only one centimetre long, about the width of my little finger.",
     "distractors": [
-      "zealot",
-      "chesterfield",
-      "poi"
+      "kilogram",
+      "ounce",
+      "megabyte"
     ],
     "synset": "oewn-13680636-n",
     "rev": 2
@@ -488,9 +488,9 @@
     "context": "I asked about the deluge.",
     "example": "The deluge lasted only an hour, but it left the streets deep under water.",
     "distractors": [
-      "stalwart",
-      "genitalia",
-      "ukulele"
+      "sleet",
+      "chinook",
+      "outage"
     ],
     "synset": "oewn-11522520-n",
     "rev": 2
@@ -504,9 +504,9 @@
     "context": "She told me about the brunt.",
     "example": "The houses on the beach took the brunt of the storm, while those inland had little damage.",
     "distractors": [
-      "deluge",
-      "dram",
-      "aeronautics"
+      "onset",
+      "climax",
+      "throe"
     ],
     "synset": "oewn-05042867-n",
     "rev": 3
@@ -520,9 +520,9 @@
     "context": "They wanted to quash it.",
     "example": "The higher court decided to quash the ruling because the first judge had made a serious mistake.",
     "distractors": [
-      "writhe",
-      "sightsee",
-      "monopolize"
+      "contravene",
+      "legalize",
+      "supersede"
     ],
     "synset": "oewn-02483482-v",
     "rev": 2
@@ -536,9 +536,9 @@
     "context": "I asked about the chesterfield.",
     "example": "Two guests sat on the old leather chesterfield, resting their elbows on its high, rounded arms.",
     "distractors": [
-      "rune",
-      "hypothermia",
-      "custard"
+      "divider",
+      "poncho",
+      "hanger"
     ],
     "synset": "oewn-03018803-n",
     "rev": 2
@@ -552,9 +552,9 @@
     "context": "They talked about the sardine.",
     "example": "He opened the tin, took out a sardine and ate it on a piece of toast.",
     "distractors": [
-      "cadence",
-      "milieu",
-      "ukulele"
+      "shad",
+      "guppy",
+      "flathead"
     ],
     "synset": "oewn-02535233-n",
     "rev": 2
@@ -568,9 +568,9 @@
     "context": "They talked about the immunization.",
     "example": "Thanks to the immunization of nearly all children, measles has become rare in this region.",
     "distractors": [
-      "conductivity",
-      "reagent",
-      "melatonin"
+      "physiotherapy",
+      "irradiation",
+      "hysterectomy"
     ],
     "synset": "oewn-00830651-n",
     "rev": 1
@@ -584,9 +584,9 @@
     "context": "He remembered the cauldron.",
     "example": "The soup bubbled in a huge black cauldron hanging over the fire.",
     "distractors": [
-      "bosh",
-      "plop",
-      "aeronautics"
+      "canister",
+      "lantern",
+      "heater"
     ],
     "synset": "oewn-02942602-n",
     "rev": 3
@@ -600,9 +600,9 @@
     "context": "They talked about the actuality.",
     "example": "He seemed confident, but in actuality he was very nervous about the speech.",
     "distractors": [
-      "eatery",
-      "preservative",
-      "selenium"
+      "abstraction",
+      "eternity",
+      "relevance"
     ],
     "synset": "oewn-13978104-n",
     "rev": 3

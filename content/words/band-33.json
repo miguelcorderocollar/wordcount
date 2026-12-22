@@ -8,9 +8,9 @@
     "context": "She called it microcrystalline.",
     "example": "The rock looks smooth because it is microcrystalline, and its grains only show up under a microscope.",
     "distractors": [
-      "demagogic",
-      "hilar",
-      "looseleaf"
+      "polyatomic",
+      "opaline",
+      "pleomorphic"
     ],
     "synset": "oewn-00270107-s",
     "rev": 2
@@ -24,9 +24,9 @@
     "context": "She told me about the polytetrafluoroethylene.",
     "example": "The pan is coated with polytetrafluoroethylene, so eggs slide off it without sticking.",
     "distractors": [
-      "orison",
-      "anchorite",
-      "parvo"
+      "acetaldehyde",
+      "benzoquinone",
+      "blacktop"
     ],
     "synset": "oewn-14620578-n",
     "rev": 2
@@ -40,9 +40,9 @@
     "context": "She told me about the feticide.",
     "example": "The old law book treated feticide as a separate crime from the killing of a child.",
     "distractors": [
-      "itraconazole",
-      "horseflesh",
-      "cartage"
+      "infliction",
+      "splenectomy",
+      "stigmatization"
     ],
     "synset": "oewn-00232182-n",
     "rev": 3
@@ -56,9 +56,9 @@
     "context": "They wanted to masculinize it.",
     "example": "The designers tried to masculinize the perfume bottle with dark metal and sharp edges to attract male buyers.",
     "distractors": [
+      "dandify",
       "mollycoddle",
-      "disinter",
-      "reface"
+      "homogenise"
     ],
     "synset": "oewn-00567972-v",
     "rev": 1
@@ -72,9 +72,9 @@
     "context": "He remembered the chlorpyrifos.",
     "example": "The farmer stopped spraying chlorpyrifos on his fruit trees and found a safer way to control insects.",
     "distractors": [
-      "diffidence",
-      "auscultation",
-      "splenectomy"
+      "acetaldehyde",
+      "itraconazole",
+      "benzoquinone"
     ],
     "synset": "oewn-14834636-n",
     "rev": 2
@@ -88,9 +88,9 @@
     "context": "They wanted to channelize it.",
     "example": "Engineers decided to channelize the stream so that boats could pass and floods would drain faster.",
     "distractors": [
-      "universalize",
-      "demyelinate",
-      "putrefy"
+      "fluoridate",
+      "sparge",
+      "reface"
     ],
     "synset": "oewn-01760865-v",
     "rev": 3
@@ -104,9 +104,9 @@
     "context": "They wanted to homogenise it.",
     "example": "The machine is used to homogenise the paint so that the colour is even throughout.",
     "distractors": [
-      "channelize",
-      "demyelinate",
-      "sparge"
+      "reunify",
+      "sparge",
+      "magnetise"
     ],
     "synset": "oewn-00458055-v",
     "rev": 3
@@ -120,9 +120,9 @@
     "context": "I asked about the streambed.",
     "example": "In summer the water dries up, and you can walk along the rocky streambed.",
     "distractors": [
-      "filthiness",
-      "antiarrhythmic",
-      "forcefulness"
+      "outfall",
+      "sandbank",
+      "fenland"
     ],
     "synset": "oewn-09471839-n",
     "rev": 2
@@ -136,9 +136,9 @@
     "context": "They talked about the cryptanalysis.",
     "example": "Her skill in cryptanalysis helped the team read messages that the enemy thought were safe.",
     "distractors": [
-      "orthogonality",
-      "icosahedron",
-      "cosmogony"
+      "cosmogony",
+      "cytology",
+      "densitometry"
     ],
     "synset": "oewn-06182218-n",
     "rev": 3
@@ -152,9 +152,9 @@
     "context": "She told me about the parvo.",
     "example": "The vet gave the puppy an injection to protect it against parvo.",
     "distractors": [
-      "chlorpyrifos",
-      "phimosis",
-      "melasma"
+      "lyssavirus",
+      "flavivirus",
+      "trichinosis"
     ],
     "synset": "oewn-01343824-n",
     "rev": 2
@@ -168,9 +168,9 @@
     "context": "I asked about the potsherd.",
     "example": "The students found a painted potsherd that had once been part of an ancient bowl.",
     "distractors": [
-      "hryvnia",
-      "lorikeet",
-      "icepick"
+      "flotsam",
+      "phial",
+      "whetstone"
     ],
     "synset": "oewn-03998794-n",
     "rev": 2
@@ -184,9 +184,9 @@
     "context": "I asked about the emendation.",
     "example": "The editor's only emendation was to change one wrong word in the old poem.",
     "distractors": [
-      "antidiabetic",
-      "flypaper",
-      "streambed"
+      "confutation",
+      "abridgment",
+      "redefinition"
     ],
     "synset": "oewn-01252795-n",
     "rev": 3
@@ -200,9 +200,9 @@
     "context": "He remembered the hryvnia.",
     "example": "She changed her euros into hryvnia before taking the train to Kyiv.",
     "distractors": [
-      "gristmill",
-      "farrago",
-      "punnet"
+      "riyal",
+      "gourde",
+      "kilocalorie"
     ],
     "synset": "oewn-13725256-n",
     "rev": 2
@@ -217,8 +217,8 @@
     "example": "The class was heterogenous, with students of many ages, languages and levels of experience.",
     "distractors": [
       "monotypic",
-      "apocrine",
-      "katabatic"
+      "coexistent",
+      "transposable"
     ],
     "synset": "oewn-01202280-a",
     "rev": 3
@@ -232,9 +232,9 @@
     "context": "They talked about the icosahedron.",
     "example": "The die used in this game is an icosahedron, with a number from one to twenty on each face.",
     "distractors": [
-      "cosmogony",
-      "basileus",
-      "coastland"
+      "catenary",
+      "tangram",
+      "ovolo"
     ],
     "synset": "oewn-13938916-n",
     "rev": 2
@@ -248,9 +248,9 @@
     "context": "He remembered the paratroops.",
     "example": "The paratroops jumped from the plane one by one and floated down to the field.",
     "distractors": [
-      "bronchospasm",
-      "streambed",
-      "equipage"
+      "camarilla",
+      "insurrectionist",
+      "argosy"
     ],
     "synset": "oewn-08407331-n",
     "rev": 2
@@ -264,9 +264,9 @@
     "context": "I thought it was pinstriped.",
     "example": "The banker wore a dark blue pinstriped suit with narrow white lines.",
     "distractors": [
-      "opaline",
-      "unschooled",
-      "caecal"
+      "piebald",
+      "unbleached",
+      "unadorned"
     ],
     "synset": "oewn-01794382-s",
     "rev": 2
@@ -280,9 +280,9 @@
     "context": "They talked about the rigatoni.",
     "example": "The thick tomato sauce filled the tubes of rigatoni on her plate.",
     "distractors": [
-      "parvo",
-      "efflorescence",
-      "ctenophore"
+      "bordelaise",
+      "rissole",
+      "terrine"
     ],
     "synset": "oewn-07716093-n",
     "rev": 2
@@ -296,9 +296,9 @@
     "context": "It seemed surficial to me.",
     "example": "The geologists mapped the surficial deposits of sand and gravel before drilling deeper.",
     "distractors": [
-      "irremediable",
-      "insupportable",
-      "heterogenous"
+      "hadal",
+      "limnological",
+      "loamy"
     ],
     "synset": "oewn-02816921-a",
     "rev": 3
@@ -312,9 +312,9 @@
     "context": "He remembered the orison.",
     "example": "The monk knelt before the altar and whispered his evening orison to God.",
     "distractors": [
-      "grandnephew",
-      "hyson",
-      "frippery"
+      "recessional",
+      "felicitation",
+      "balderdash"
     ],
     "synset": "oewn-07203790-n",
     "rev": 1
@@ -328,9 +328,9 @@
     "context": "She told me about the expectorant.",
     "example": "The pharmacist suggested an expectorant to loosen the mucus in his chest.",
     "distractors": [
-      "neoclassicism",
-      "chilblains",
-      "sheepherder"
+      "antiarrhythmic",
+      "antidiabetic",
+      "dapsone"
     ],
     "synset": "oewn-03309550-n",
     "rev": 3
@@ -344,9 +344,9 @@
     "context": "It can demyelinate them.",
     "example": "Some diseases demyelinate nerves, which slows the signals between the brain and the body.",
     "distractors": [
-      "palpitate",
-      "exfiltrate",
-      "deoxygenate"
+      "strangulate",
+      "deoxygenate",
+      "reface"
     ],
     "synset": "oewn-01761040-v",
     "rev": 3
@@ -360,9 +360,9 @@
     "context": "I asked about the itraconazole.",
     "example": "The doctor prescribed itraconazole for the fungus that had turned his toenails yellow.",
     "distractors": [
-      "kilocalorie",
-      "horseflesh",
-      "epee"
+      "dapsone",
+      "labetalol",
+      "gemfibrozil"
     ],
     "synset": "oewn-03593855-n",
     "rev": 3
@@ -376,9 +376,9 @@
     "context": "It seemed mazy to me.",
     "example": "We got lost in the mazy lanes of the old town, where every corner looked the same.",
     "distractors": [
-      "voidable",
-      "lexicographical",
-      "unacquainted"
+      "vaporous",
+      "abstruse",
+      "digressive"
     ],
     "synset": "oewn-02186248-s",
     "rev": 1
@@ -392,9 +392,9 @@
     "context": "She told me about the anchorite.",
     "example": "The anchorite spent forty years alone in a small stone room, praying and speaking to almost nobody.",
     "distractors": [
-      "anamnesis",
-      "prepuce",
-      "fadeout"
+      "presbyter",
+      "misanthrope",
+      "animist"
     ],
     "synset": "oewn-10538719-n",
     "rev": 1
@@ -408,9 +408,9 @@
     "context": "She told me about the auscultation.",
     "example": "During auscultation, the doctor placed the stethoscope on his chest and heard an unusual sound in his heart.",
     "distractors": [
-      "monarchism",
-      "squeamishness",
-      "macer"
+      "urinalysis",
+      "echolocation",
+      "densitometry"
     ],
     "synset": "oewn-00878220-n",
     "rev": 2
@@ -424,9 +424,9 @@
     "context": "They talked about the cosmogony.",
     "example": "Her book on cosmogony compares scientific ideas and ancient stories about how the universe began.",
     "distractors": [
-      "largeness",
-      "icosahedron",
-      "hryvnia"
+      "cryptanalysis",
+      "cytology",
+      "druidism"
     ],
     "synset": "oewn-06107802-n",
     "rev": 2
@@ -440,9 +440,9 @@
     "context": "It seemed demagogic to me.",
     "example": "His demagogic speech offered no facts, only simple slogans meant to make the crowd angry and afraid.",
     "distractors": [
-      "isentropic",
-      "symbolical",
-      "pulmonic"
+      "eulogistic",
+      "undiplomatic",
+      "misanthropic"
     ],
     "synset": "oewn-03072187-a",
     "rev": 2
@@ -456,9 +456,9 @@
     "context": "He remembered the orthogonality.",
     "example": "The builder checked the orthogonality of the walls by measuring the angle in each corner.",
     "distractors": [
-      "joviality",
-      "crudity",
-      "emendation"
+      "propinquity",
+      "indivisibility",
+      "tautness"
     ],
     "synset": "oewn-05079247-n",
     "rev": 3
@@ -472,9 +472,9 @@
     "context": "I thought it was symbolical.",
     "example": "The white bird in the painting is symbolical, because it stands for peace.",
     "distractors": [
-      "bifocal",
-      "meningeal",
-      "isentropic"
+      "alliterative",
+      "euphemistic",
+      "representable"
     ],
     "synset": "oewn-01989251-s",
     "rev": 2
@@ -488,9 +488,9 @@
     "context": "He remembered the housebuilder.",
     "example": "The housebuilder plans to finish forty new homes on the site by next spring.",
     "distractors": [
-      "termer",
-      "vulcanization",
-      "sheepherder"
+      "bookbinder",
+      "preservationist",
+      "glassblower"
     ],
     "synset": "oewn-10201287-n",
     "rev": 3
@@ -504,9 +504,9 @@
     "context": "I asked about the somite.",
     "example": "Each somite of the worm looks almost the same as the one in front of it.",
     "distractors": [
-      "raunch",
-      "clevis",
-      "neoconservatism"
+      "ectoderm",
+      "acromion",
+      "hydroid"
     ],
     "synset": "oewn-02668442-n",
     "rev": 3
@@ -520,9 +520,9 @@
     "context": "I did it advisedly.",
     "example": "She called the plan a disaster, and she used the word advisedly, having studied every detail first.",
     "distractors": [
-      "incontrovertibly",
-      "skywards",
-      "anachronistically"
+      "tactfully",
+      "dispassionately",
+      "rashly"
     ],
     "synset": "oewn-00062868-r",
     "rev": 1
@@ -536,9 +536,9 @@
     "context": "They wanted to deoxygenate it.",
     "example": "Rotting weeds can deoxygenate a pond so badly that the fish die.",
     "distractors": [
-      "strangulate",
-      "exfiltrate",
-      "homogenise"
+      "fluoridate",
+      "sparge",
+      "putrefy"
     ],
     "synset": "oewn-02370072-v",
     "rev": 3
@@ -552,9 +552,9 @@
     "context": "She told me about the diffidence.",
     "example": "Because of her diffidence, she rarely spoke in meetings, even when she knew the right answer.",
     "distractors": [
-      "anchorite",
-      "urokinase",
-      "coxcomb"
+      "smugness",
+      "irascibility",
+      "squeamishness"
     ],
     "synset": "oewn-07538525-n",
     "rev": 1
@@ -568,9 +568,9 @@
     "context": "They talked about the industrialism.",
     "example": "With the rise of industrialism, many families left their farms to work in city factories.",
     "distractors": [
-      "nomadism",
-      "trichinosis",
-      "neoclassicism"
+      "neoconservatism",
+      "monarchism",
+      "sectionalism"
     ],
     "synset": "oewn-08381684-n",
     "rev": 3
@@ -584,9 +584,9 @@
     "context": "I thought it was representable.",
     "example": "Every whole number is representable as a series of ones and zeros.",
     "distractors": [
-      "unsurpassable",
-      "voidable",
-      "insurable"
+      "analyzable",
+      "transposable",
+      "substitutable"
     ],
     "synset": "oewn-00946890-s",
     "rev": 2
@@ -600,9 +600,9 @@
     "context": "They talked about the splenectomy.",
     "example": "After a splenectomy, patients need extra vaccines because the body fights some infections less well.",
     "distractors": [
-      "barbette",
-      "frippery",
-      "farad"
+      "electrocautery",
+      "auscultation",
+      "urinalysis"
     ],
     "synset": "oewn-00689022-n",
     "rev": 1
@@ -616,9 +616,9 @@
     "context": "They said it was voidable.",
     "example": "Because he was only sixteen when he signed, the contract was voidable, and he chose to cancel it.",
     "distractors": [
-      "mazy",
-      "lexicographical",
-      "unacquainted"
+      "arbitrable",
+      "insurable",
+      "unalienable"
     ],
     "synset": "oewn-01764805-s",
     "rev": 1
@@ -632,9 +632,9 @@
     "context": "I asked about the vulcanization.",
     "example": "Without vulcanization, rubber tyres would turn sticky in summer and crack in winter.",
     "distractors": [
-      "expatriation",
-      "denazification",
-      "expectorant"
+      "canalisation",
+      "electrocautery",
+      "densitometry"
     ],
     "synset": "oewn-13595118-n",
     "rev": 3

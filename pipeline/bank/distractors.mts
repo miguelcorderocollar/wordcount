@@ -31,7 +31,11 @@ export function rankDistractors(w: Entry, pool: readonly Entry[], used: Readonly
     .map((x) => x.o);
 }
 
-/** Fill in every missing distractor. `banned` holds "word/distractor" pairs a checker turned down. */
+/**
+ * Fill in every missing distractor. For new words these are only placeholders:
+ * they ignore meaning, so they are easy to rule out. options.mts replaces them.
+ * `banned` holds "word/distractor" pairs a checker turned down.
+ */
 export function fillDistractors(words: Entry[], banned: ReadonlySet<string> = new Set()): Word[] {
   const used = new Map<string, number>();
   const known = new Set(words.map((w) => w.lemma));

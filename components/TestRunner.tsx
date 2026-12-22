@@ -86,7 +86,7 @@ export function TestRunner({ mode, challenge }: { mode: ModeSlug; challenge?: st
           upcoming.current = () => setView({ q, bands, picked: null, intro: next.length % BLOCK === 0 });
         }
       }, 30);
-      timer.current = window.setTimeout(advance, outcome === RIGHT ? 600 : 1400);
+      timer.current = window.setTimeout(advance, outcome === RIGHT ? 600 : 2400);
     },
     [session, view, answers, advance, router, challenge],
   );

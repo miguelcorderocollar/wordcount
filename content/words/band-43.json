@@ -8,9 +8,9 @@
     "context": "She told me about the frogmouth.",
     "example": "The frogmouth sat still all day, looking like a broken branch, then hunted insects at night.",
     "distractors": [
-      "saprophyte",
-      "rubeola",
-      "laelia"
+      "dowitcher",
+      "yellowthroat",
+      "greenshank"
     ],
     "synset": "oewn-01839713-n",
     "rev": 3
@@ -24,9 +24,9 @@
     "context": "She told me about the germander.",
     "example": "She planted germander around the herb garden and cut it into a neat, low hedge.",
     "distractors": [
-      "omphalocele",
-      "wolframite",
-      "stinkhorn"
+      "southernwood",
+      "stonecrop",
+      "inula"
     ],
     "synset": "oewn-12890238-n",
     "rev": 1
@@ -40,9 +40,9 @@
     "context": "I asked about the saprophyte.",
     "example": "This mushroom is a saprophyte, getting all its food from the dead leaves on the forest floor.",
     "distractors": [
-      "ambitiousness",
-      "pignut",
-      "inula"
+      "bladderwort",
+      "ectotherm",
+      "filaria"
     ],
     "synset": "oewn-13144923-n",
     "rev": 2
@@ -56,9 +56,9 @@
     "context": "They said it was airsick.",
     "example": "The flight was so bumpy that several passengers felt airsick and asked for paper bags.",
     "distractors": [
-      "softish",
-      "placatory",
-      "justificatory"
+      "distrait",
+      "unanimated",
+      "tertian"
     ],
     "synset": "oewn-02553445-s",
     "rev": 3
@@ -72,9 +72,9 @@
     "context": "I asked about the ambitiousness.",
     "example": "Her ambitiousness was clear from the start, as she planned to run the company before she was thirty.",
     "distractors": [
-      "unprofitability",
-      "pilferer",
-      "jackscrew"
+      "impetuosity",
+      "courtliness",
+      "prolificacy"
     ],
     "synset": "oewn-04843499-n",
     "rev": 2
@@ -88,9 +88,9 @@
     "context": "He remembered the bondwoman.",
     "example": "The story tells of a bondwoman who worked without pay until she finally won her freedom.",
     "distractors": [
-      "nescience",
-      "forepart",
-      "lusciousness"
+      "peeress",
+      "stableman",
+      "washerman"
     ],
     "synset": "oewn-09884474-n",
     "rev": 3
@@ -104,9 +104,9 @@
     "context": "He remembered the calx.",
     "example": "The early chemist heated the metal until only a dull calx remained at the bottom of the dish.",
     "distractors": [
-      "filaria",
-      "stonecrop",
-      "ninepin"
+      "limonite",
+      "benzoquinone",
+      "vanadate"
     ],
     "synset": "oewn-14814055-n",
     "rev": 2
@@ -120,9 +120,9 @@
     "context": "She told me about the jackscrew.",
     "example": "The builders placed a jackscrew under each corner and slowly turned them to raise the old house.",
     "distractors": [
-      "scallopini",
-      "squilla",
-      "southernwood"
+      "sprag",
+      "swage",
+      "clevis"
     ],
     "synset": "oewn-03596215-n",
     "rev": 2
@@ -136,9 +136,9 @@
     "context": "I thought it was justificatory.",
     "example": "The report included a justificatory section explaining why the extra spending had been necessary.",
     "distractors": [
-      "softish",
       "placatory",
-      "airsick"
+      "eulogistic",
+      "casuistic"
     ],
     "synset": "oewn-00927031-s",
     "rev": 3
@@ -152,8 +152,8 @@
     "context": "They wanted to unweave it.",
     "example": "She noticed a mistake in the pattern and had to unweave the last few rows of the rug.",
     "distractors": [
+      "unloose",
       "miscreate",
-      "federalise",
       "bouse"
     ],
     "synset": "oewn-01521954-v",
@@ -168,9 +168,9 @@
     "context": "They said it was costate.",
     "example": "The shell is costate, with strong raised ribs running from the top to the outer edge.",
     "distractors": [
-      "auscultatory",
-      "analyzable",
-      "pantropical"
+      "denticulate",
+      "bracteate",
+      "petaloid"
     ],
     "synset": "oewn-02028877-s",
     "rev": 1
@@ -184,9 +184,9 @@
     "context": "I asked about the devotedness.",
     "example": "His devotedness to his wife was plain to everyone, for he visited her in hospital every single day.",
     "distractors": [
-      "unprofitability",
-      "frequentative",
-      "typification"
+      "courtliness",
+      "ambitiousness",
+      "disinterestedness"
     ],
     "synset": "oewn-07559879-n",
     "rev": 2
@@ -200,9 +200,9 @@
     "context": "She told me about the porringer.",
     "example": "The child ate warm soup from a silver porringer, holding it by its little handle.",
     "distractors": [
-      "playday",
-      "demander",
-      "nescience"
+      "punnet",
+      "dishrag",
+      "icepick"
     ],
     "synset": "oewn-03991117-n",
     "rev": 3
@@ -216,9 +216,9 @@
     "context": "She did it remorsefully.",
     "example": "\"I should never have lied to you,\" she said remorsefully, with tears in her eyes.",
     "distractors": [
-      "grandiosely",
-      "sketchily",
-      "unrepentantly"
+      "disbelievingly",
+      "unrepentantly",
+      "bashfully"
     ],
     "synset": "oewn-00219478-r",
     "rev": 1
@@ -232,9 +232,9 @@
     "context": "She told me about the tawdriness.",
     "example": "The tawdriness of the hotel, with its plastic gold and fake jewels, disappointed the guests.",
     "distractors": [
-      "prosthodontist",
-      "exteriorization",
-      "assimilator"
+      "philistinism",
+      "whimsicality",
+      "murkiness"
     ],
     "synset": "oewn-04825931-n",
     "rev": 3
@@ -248,9 +248,9 @@
     "context": "I thought it was unanimated.",
     "example": "The speaker's unanimated voice sent half of the audience to sleep within ten minutes.",
     "distractors": [
-      "bracteate",
-      "unvented",
-      "uncombed"
+      "distrait",
+      "unreasoning",
+      "softish"
     ],
     "synset": "oewn-00120219-a",
     "rev": 2
@@ -264,9 +264,9 @@
     "context": "They talked about the whimsicality.",
     "example": "With typical whimsicality, he painted his front door with purple spots and named it Gerald.",
     "distractors": [
-      "cellularity",
-      "prosthodontist",
-      "wolframite"
+      "joviality",
+      "squeamishness",
+      "expansiveness"
     ],
     "synset": "oewn-04679198-n",
     "rev": 2
@@ -280,9 +280,9 @@
     "context": "They wanted to federalise it.",
     "example": "The plan was to federalise the small states, giving them a shared government but keeping their local laws.",
     "distractors": [
-      "unweave",
-      "miscreate",
-      "factorize"
+      "reinsure",
+      "deracinate",
+      "deconsecrate"
     ],
     "synset": "oewn-00369847-v",
     "rev": 2
@@ -296,9 +296,9 @@
     "context": "She told me about the raillery.",
     "example": "The old friends' raillery about each other's cooking kept everyone at the table laughing.",
     "distractors": [
-      "stinkhorn",
-      "asepsis",
-      "vulgarism"
+      "ribaldry",
+      "coquetry",
+      "confutation"
     ],
     "synset": "oewn-06790633-n",
     "rev": 1
@@ -312,9 +312,9 @@
     "context": "He remembered the assimilator.",
     "example": "She was a quick assimilator of new ideas and soon understood everything her teacher explained.",
     "distractors": [
-      "yellowthroat",
-      "bondwoman",
-      "bladderwort"
+      "theologist",
+      "demander",
+      "vitalist"
     ],
     "synset": "oewn-10271476-n",
     "rev": 3
@@ -329,8 +329,8 @@
     "example": "He seemed distrait at dinner, worrying about his exam results and missing half of what we said.",
     "distractors": [
       "unanimated",
-      "specifiable",
-      "auscultatory"
+      "digressive",
+      "airsick"
     ],
     "synset": "oewn-00166720-s",
     "rev": 2
@@ -344,9 +344,9 @@
     "context": "They talked about the pilferer.",
     "example": "The office pilferer took pens, tea bags and coins, but never anything expensive.",
     "distractors": [
-      "warrener",
-      "germander",
-      "vulgarism"
+      "loiterer",
+      "litterbug",
+      "backslider"
     ],
     "synset": "oewn-10635720-n",
     "rev": 1
@@ -360,9 +360,9 @@
     "context": "I asked about the prosthodontist.",
     "example": "After losing two teeth in a fall, he saw a prosthodontist, who fitted him with new ones.",
     "distractors": [
-      "devotedness",
-      "whimsicality",
-      "righthander"
+      "phytologist",
+      "theologist",
+      "washerman"
     ],
     "synset": "oewn-10478262-n",
     "rev": 2
@@ -376,9 +376,9 @@
     "context": "I thought it was softish.",
     "example": "The pears were already softish, so we decided to eat them that evening.",
     "distractors": [
-      "misogynous",
-      "airsick",
-      "propaedeutic"
+      "weensy",
+      "thready",
+      "subacid"
     ],
     "synset": "oewn-01158389-s",
     "rev": 3
@@ -392,9 +392,9 @@
     "context": "He remembered the yellowthroat.",
     "example": "A yellowthroat sang from the reeds, showing its bright chest and olive-coloured back.",
     "distractors": [
-      "athetosis",
-      "prolificacy",
-      "electrocardiograph"
+      "frogmouth",
+      "dowitcher",
+      "greenshank"
     ],
     "synset": "oewn-01573317-n",
     "rev": 3
@@ -408,9 +408,9 @@
     "context": "I asked about the nescience.",
     "example": "He admitted his complete nescience of modern physics and asked her to explain the basics.",
     "distractors": [
-      "bondwoman",
-      "forepart",
-      "playday"
+      "disinterestedness",
+      "ataraxia",
+      "factuality"
     ],
     "synset": "oewn-05997628-n",
     "rev": 3
@@ -424,9 +424,9 @@
     "context": "I thought it was specifiable.",
     "example": "The job has no specifiable end date, because nobody can say exactly how long the repairs will take.",
     "distractors": [
-      "unanimated",
-      "costate",
-      "distrait"
+      "substitutable",
+      "decomposable",
+      "arbitrable"
     ],
     "synset": "oewn-01276143-s",
     "rev": 2
@@ -441,8 +441,8 @@
     "example": "He bent down to unloose the knots in the rope that held the boat.",
     "distractors": [
       "unweave",
-      "miscreate",
-      "federalise"
+      "bouse",
+      "exfiltrate"
     ],
     "synset": "oewn-01287762-v",
     "rev": 3
@@ -456,9 +456,9 @@
     "context": "I asked about the lusciousness.",
     "example": "The lusciousness of the ripe peaches made us eat them all before we got home.",
     "distractors": [
-      "assimilator",
-      "unicyclist",
-      "frogmouth"
+      "tawdriness",
+      "roundedness",
+      "prolificacy"
     ],
     "synset": "oewn-05002958-n",
     "rev": 3
@@ -473,8 +473,8 @@
     "example": "Working in a hurry, the potter managed to miscreate every bowl, and none of them would stand straight.",
     "distractors": [
       "unweave",
-      "federalise",
-      "deracinate"
+      "dandify",
+      "deconsecrate"
     ],
     "synset": "oewn-00703342-v",
     "rev": 2
@@ -488,9 +488,9 @@
     "context": "I asked about the stinkhorn.",
     "example": "We smelled the stinkhorn before we saw it, standing among the leaves and covered in flies.",
     "distractors": [
-      "cathexis",
-      "schottische",
-      "raillery"
+      "teliospore",
+      "southernwood",
+      "bladderwort"
     ],
     "synset": "oewn-13061063-n",
     "rev": 1
@@ -504,8 +504,8 @@
     "context": "She told me about the vulgarism.",
     "example": "The teacher told him to replace the vulgarism in his essay with a more polite word.",
     "distractors": [
-      "pilferer",
-      "germander",
+      "frequentative",
+      "praenomen",
       "raillery"
     ],
     "synset": "oewn-07139048-n",
@@ -520,9 +520,9 @@
     "context": "They said it was placatory.",
     "example": "He gave her a placatory smile and quickly apologized for arriving so late.",
     "distractors": [
-      "softish",
-      "misogynous",
-      "subacid"
+      "undiplomatic",
+      "eulogistic",
+      "justificatory"
     ],
     "synset": "oewn-00763371-s",
     "rev": 3
@@ -536,9 +536,9 @@
     "context": "They talked about the righthander.",
     "example": "As a righthander, she found it almost impossible to write neatly with her left hand.",
     "distractors": [
-      "dowitcher",
-      "germander",
-      "southernwood"
+      "pelter",
+      "unicyclist",
+      "switchman"
     ],
     "synset": "oewn-10550534-n",
     "rev": 2
@@ -552,9 +552,9 @@
     "context": "I thought it was auscultatory.",
     "example": "Using a stethoscope, the doctor made an auscultatory check of the patient's heart and lungs.",
     "distractors": [
-      "unhewn",
-      "costate",
-      "gentlemanlike"
+      "pulmonic",
+      "caecal",
+      "thalamocortical"
     ],
     "synset": "oewn-02660919-a",
     "rev": 1
@@ -568,9 +568,9 @@
     "context": "They said it was misogynous.",
     "example": "Readers today are often shocked by the misogynous remarks about wives in the old book.",
     "distractors": [
-      "uncorrectable",
-      "percipient",
-      "placatory"
+      "undiplomatic",
+      "satyrical",
+      "unreasoning"
     ],
     "synset": "oewn-01141816-s",
     "rev": 3
@@ -584,9 +584,9 @@
     "context": "He remembered the playday.",
     "example": "The school held a playday in June, with races, games and no lessons at all.",
     "distractors": [
-      "bondwoman",
-      "porringer",
-      "nescience"
+      "noontide",
+      "chukker",
+      "splitsville"
     ],
     "synset": "oewn-15163560-n",
     "rev": 3
@@ -600,9 +600,9 @@
     "context": "He remembered the rubeola.",
     "example": "The child had a fever and red spots, and the doctor said it was rubeola, or measles.",
     "distractors": [
-      "teliospore",
-      "righthander",
-      "whimsicality"
+      "paratyphoid",
+      "chilblains",
+      "trichinosis"
     ],
     "synset": "oewn-14146526-n",
     "rev": 2
@@ -616,9 +616,9 @@
     "context": "It seemed satyrical to me.",
     "example": "The statue had a satyrical face, with pointed ears, small horns and a goat's beard.",
     "distractors": [
-      "nonracial",
-      "justificatory",
-      "hadal"
+      "chelonian",
+      "eulogistic",
+      "allegoric"
     ],
     "synset": "oewn-03125549-a",
     "rev": 3
@@ -632,9 +632,9 @@
     "context": "They talked about the southernwood.",
     "example": "She brushed past the southernwood by the gate, and its sharp, lemony smell filled the air.",
     "distractors": [
-      "jackscrew",
-      "calx",
-      "rubeola"
+      "germander",
+      "origanum",
+      "kalmia"
     ],
     "synset": "oewn-11949760-n",
     "rev": 2
