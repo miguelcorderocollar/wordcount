@@ -19,7 +19,9 @@ copy their wording: definitions must be your own.
   that are easier than the word itself. Clear enough that someone who knows the
   word picks it at once, and specific enough that it fits no near-synonym
   better. Never use the word, its root or a relative of it ("husky" for
-  "huskiness"). Lower case, no final full stop. Verbs start with "to ". Nouns
+  "huskiness"), and don't spell out its parts: no "again" for a re- word, no "too
+  much" for over-, no "after" for post-, no "not" for un- or ir-, no "person" cue
+  that only fits a -man word. Say what it means in another way. Lower case, no final full stop. Verbs start with "to ". Nouns
   start with "a", "an", "the", "one", "either" or "any" ("the state of...", "a
   powder used..."), so no option stands out. No
   labels like "a type of thing", no "or/and" lists of synonyms, no hints about

@@ -327,10 +327,10 @@ button { font: inherit; color: inherit; }
 .bands-legend i.dr { background: var(--wc-mark); }
 .bands-callout { margin: var(--wc-space-3) 0 0; }
 
-/* Comparison: reference groups on one 0–40k scale, you marked in yellow. */
+/* Comparison: reference groups on one 0–43k scale, you marked in yellow. */
 .compare { list-style: none; margin: 0; padding: 0; }
 .compare li {
-  display: grid; grid-template-columns: 7.25rem 1fr 3.25rem; align-items: center; gap: var(--wc-space-3);
+  display: grid; grid-template-columns: 7.25rem 1fr 3.5rem; align-items: center; gap: var(--wc-space-3);
   padding: 10px 0; border-bottom: 1px solid var(--wc-line); font-size: 0.9375rem;
 }
 .compare .val { text-align: right; font-variant-numeric: tabular-nums; color: var(--wc-ink-2); }
