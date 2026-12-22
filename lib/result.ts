@@ -9,5 +9,6 @@ export const readResult = cache((code: string) => {
   const result = decodeResult(code);
   if (!result) return null;
   const estimate = new Model(result.answers).estimate();
-  return { result, estimate, ...headline(estimate), level: levelFor(estimate.first5k) };
+  const h = headline(estimate);
+  return { result, estimate, ...h, level: levelFor(h.size) };
 });

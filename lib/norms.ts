@@ -16,15 +16,24 @@ export const NATIVES = [
 
 export type Level = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
 
-/** Words known among the 5,000 most frequent, by CEFR level: Milton (2010), XK_LEX English test. */
-export const LEVELS: readonly { level: Level; name: string; from: number; to: number }[] = [
-  { level: "A1", name: "Beginner", from: 0, to: 1500 },
-  { level: "A2", name: "Elementary", from: 1500, to: 2500 },
-  { level: "B1", name: "Intermediate", from: 2750, to: 3250 },
-  { level: "B2", name: "Upper intermediate", from: 3250, to: 3750 },
-  { level: "C1", name: "Advanced", from: 3750, to: 4500 },
-  { level: "C2", name: "Proficient", from: 4500, to: 5000 },
+/**
+ * Learners by CEFR level. `from` is where the level starts for the label;
+ * `low`-`high` is what the studies found.
+ *
+ * A1 to B1: Meara & Milton (2003), in Milton (2010), Table 5. Their test covers
+ * the 5,000 most common words, nearly all that learners at these levels know.
+ * B1's top and B2 to C2: median sizes by IELTS band from testyourvocab.com
+ * (46,877 learners), with IELTS's own mapping of bands to the CEFR (7 to 8 is
+ * C1, 8.5 and up is C2).
+ */
+export const LEVELS: readonly { level: Level; name: string; from: number; low: number; high: number }[] = [
+  { level: "A1", name: "Beginner", from: 0, low: 0, high: 1500 },
+  { level: "A2", name: "Elementary", from: 1500, low: 1500, high: 2500 },
+  { level: "B1", name: "Intermediate", from: 2750, low: 2750, high: 5500 },
+  { level: "B2", name: "Upper intermediate", from: 6000, low: 6000, high: 7400 },
+  { level: "C1", name: "Advanced", from: 8400, low: 8400, high: 13300 },
+  { level: "C2", name: "Proficient", from: 18200, low: 18200, high: 26800 },
 ];
 
-/** Milton leaves 2,500 to 2,750 open; we count it as A2, so a level is never given too early. */
-export const levelFor = (first5k: number) => LEVELS.findLast((l) => first5k >= l.from)!;
+/** The highest level whose starting size you reach. In a gap between two levels you get the lower one. */
+export const levelFor = (size: number) => LEVELS.findLast((l) => size >= l.from) ?? LEVELS[0];

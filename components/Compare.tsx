@@ -12,7 +12,7 @@ export function Compare({ rows, max }: { rows: CompareRow[]; max: number }) {
           <span>{r.name}</span>
           <span className="rail" aria-hidden="true">
             {r.low !== undefined && r.high !== undefined && <span className="range" style={{ left: at(r.low), width: `${((r.high - r.low) / max) * 100}%` }} />}
-            {(!r.label || r.you) && <span className="dot" style={{ left: at(r.value) }} />}
+            {!r.label && <span className="dot" style={{ left: at(r.value) }} />}
           </span>
           <span className="val">{r.label ?? fmt(r.value)}</span>
         </li>

@@ -69,8 +69,6 @@ export type Estimate = {
   high: number;
   /** Estimated share known in each band, 0-1. */
   curve: number[];
-  /** Words known among the 5,000 most frequent (for the CEFR comparison). */
-  first5k: number;
 };
 
 export class Model {
@@ -140,7 +138,6 @@ export class Model {
       low: Math.min(quantile(0.05), mean),
       high: Math.max(quantile(0.95), mean),
       curve,
-      first5k: curve.slice(0, 5).reduce((a, k) => a + k * BAND_SIZE, 0),
     };
   }
 }

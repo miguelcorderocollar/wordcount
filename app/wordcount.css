@@ -66,7 +66,7 @@ button { font: inherit; color: inherit; }
   transform-origin: left center;
 }
 /* A marked single word needs air before it, or the stroke touches the previous word. */
-.display .mark { margin-left: 0.12em; }
+.display .mark { margin-left: 0.12em; margin-right: 0.14em; }
 .mark.is-drawing::before { animation: wc-swipe var(--wc-dur-slow) var(--wc-ease-marker) both; }
 /* Dark mode: light letters on yellow would not read, so the highlight covers
  * the whole word and the letters switch to ink (like the dark wordmark). */
@@ -447,4 +447,3 @@ button { font: inherit; color: inherit; }
 [tabindex="-1"]:focus { outline: none; box-shadow: none; }
 .answers button { font-size: inherit; }
 .scale-note { font-size: var(--wc-size-small); color: var(--wc-ink-2); margin: var(--wc-space-3) 0 0; }
-.compare + .h2, .scale-note + .h2 { margin-top: var(--wc-space-7); }
