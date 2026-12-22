@@ -1,0 +1,626 @@
+[
+  {
+    "lemma": "verdant",
+    "pos": "adj",
+    "rank": 20008,
+    "cefr": "C2",
+    "definition": "covered with fresh green plants or grass",
+    "context": "I thought it was verdant.",
+    "example": "After weeks of rain, the dry brown hills had turned into verdant fields full of flowers.",
+    "distractors": [
+      "flippant",
+      "rabbinical",
+      "anarchic"
+    ],
+    "synset": "oewn-00016685-s",
+    "rev": 2
+  },
+  {
+    "lemma": "underling",
+    "pos": "noun",
+    "rank": 20039,
+    "cefr": "C1",
+    "definition": "a person with a lower rank who takes orders from someone else",
+    "context": "He remembered the underling.",
+    "example": "The boss never made coffee himself; he always ordered an underling to do it.",
+    "distractors": [
+      "commercialism",
+      "godliness",
+      "otherness"
+    ],
+    "synset": "oewn-10689430-n",
+    "rev": 1
+  },
+  {
+    "lemma": "aberrant",
+    "pos": "adj",
+    "rank": 20090,
+    "cefr": "C2",
+    "definition": "different from what is normal or acceptable, usually in a worrying way",
+    "context": "It seemed aberrant to me.",
+    "example": "His aberrant behaviour worried his friends, because he had always been so calm and polite before.",
+    "distractors": [
+      "ectopic",
+      "disobedient",
+      "matey"
+    ],
+    "synset": "oewn-01600704-s",
+    "rev": 2
+  },
+  {
+    "lemma": "counterintuitive",
+    "pos": "adj",
+    "rank": 20115,
+    "cefr": "C1",
+    "definition": "opposite to what you would naturally expect to be true",
+    "context": "I thought it was counterintuitive.",
+    "example": "It sounds counterintuitive, but adding a new road can sometimes make the traffic worse.",
+    "distractors": [
+      "ulcerative",
+      "implacable",
+      "scrupulous"
+    ],
+    "synset": "oewn-01951521-s",
+    "rev": 1
+  },
+  {
+    "lemma": "ribosome",
+    "pos": "noun",
+    "rank": 20206,
+    "cefr": "C2",
+    "definition": "a tiny part of a living cell that makes proteins",
+    "context": "I asked about the ribosome.",
+    "example": "Each ribosome reads the instructions carried by RNA and uses them to build a protein for the cell.",
+    "distractors": [
+      "fishnet",
+      "pickaxe",
+      "woodsman"
+    ],
+    "synset": "oewn-05453970-n",
+    "rev": 2
+  },
+  {
+    "lemma": "convulse",
+    "pos": "verb",
+    "rank": 20224,
+    "cefr": "C2",
+    "definition": "to shake suddenly and violently without being able to stop",
+    "context": "He began to convulse.",
+    "example": "The patient had a high fever and began to convulse, so the nurse called for help.",
+    "distractors": [
+      "scrounge",
+      "surveil",
+      "overstay"
+    ],
+    "synset": "oewn-01894081-v",
+    "rev": 3
+  },
+  {
+    "lemma": "carjack",
+    "pos": "verb",
+    "rank": 20258,
+    "cefr": "C1",
+    "definition": "to steal a vehicle by using force or threats against its driver",
+    "context": "They tried to carjack him.",
+    "example": "Two men tried to carjack her at a red light, but she locked the doors and drove away.",
+    "distractors": [
+      "unroll",
+      "surveil",
+      "reword"
+    ],
+    "synset": "oewn-01475047-v",
+    "rev": 2
+  },
+  {
+    "lemma": "adjuvant",
+    "pos": "noun",
+    "rank": 20265,
+    "cefr": "C2",
+    "definition": "a substance added to a medicine or vaccine to make it work better",
+    "context": "She told me about the adjuvant.",
+    "example": "The vaccine contains an adjuvant that helps the body produce a stronger response to the virus.",
+    "distractors": [
+      "anticoagulant",
+      "hypnotist",
+      "mycelium"
+    ],
+    "synset": "oewn-02683801-n",
+    "rev": 2
+  },
+  {
+    "lemma": "aerodrome",
+    "pos": "noun",
+    "rank": 20271,
+    "cefr": "C2",
+    "definition": "a small airport, mainly for private or military planes",
+    "context": "I asked about the aerodrome.",
+    "example": "The flying club keeps its three light planes at a small aerodrome outside the town.",
+    "distractors": [
+      "insole",
+      "waif",
+      "applet"
+    ],
+    "synset": "oewn-02695091-n",
+    "rev": 3
+  },
+  {
+    "lemma": "fearlessly",
+    "pos": "adv",
+    "rank": 20289,
+    "cefr": "B2",
+    "definition": "in a brave way, without being afraid at all",
+    "context": "She did it fearlessly.",
+    "example": "The firefighter ran fearlessly into the burning house to rescue the old man.",
+    "distractors": [
+      "irresponsibly",
+      "rashly",
+      "greedily"
+    ],
+    "synset": "oewn-00201116-r",
+    "rev": 1
+  },
+  {
+    "lemma": "guppy",
+    "pos": "noun",
+    "rank": 20297,
+    "cefr": "C1",
+    "definition": "a tiny, often colourful fish that people keep in tanks at home",
+    "context": "He remembered the guppy.",
+    "example": "The smallest fish in our tank is a guppy with a bright orange tail.",
+    "distractors": [
+      "lyceum",
+      "underling",
+      "finality"
+    ],
+    "synset": "oewn-01451235-n",
+    "rev": 1
+  },
+  {
+    "lemma": "bung",
+    "pos": "noun",
+    "rank": 20367,
+    "cefr": "C2",
+    "definition": "a rubber or wooden stopper for the hole in a barrel",
+    "context": "She told me about the bung.",
+    "example": "He pulled the bung out of the barrel and the wine poured into the jug.",
+    "distractors": [
+      "swordfish",
+      "broomstick",
+      "aerodrome"
+    ],
+    "synset": "oewn-02923032-n",
+    "rev": 3
+  },
+  {
+    "lemma": "plover",
+    "pos": "noun",
+    "rank": 20411,
+    "cefr": "C2",
+    "definition": "a small bird with a short bill and long wings, often seen on shores",
+    "context": "They talked about the plover.",
+    "example": "We watched a plover run across the wet sand, stopping now and then to pick up a worm.",
+    "distractors": [
+      "irresponsibility",
+      "looper",
+      "committal"
+    ],
+    "synset": "oewn-02025995-n",
+    "rev": 2
+  },
+  {
+    "lemma": "zoologist",
+    "pos": "noun",
+    "rank": 20421,
+    "cefr": "B2",
+    "definition": "a scientist who studies animals",
+    "context": "They talked about the zoologist.",
+    "example": "The zoologist spent two years in the forest watching how gorillas care for their young.",
+    "distractors": [
+      "tormentor",
+      "consternation",
+      "boozer"
+    ],
+    "synset": "oewn-10825826-n",
+    "rev": 3
+  },
+  {
+    "lemma": "disobedient",
+    "pos": "adj",
+    "rank": 20444,
+    "cefr": "B2",
+    "definition": "refusing to do what someone in charge tells you",
+    "context": "I thought it was disobedient.",
+    "example": "The disobedient boy kept running in the corridor although his teacher had told him to stop.",
+    "distractors": [
+      "ulcerative",
+      "undignified",
+      "adulterous"
+    ],
+    "synset": "oewn-01618017-a",
+    "rev": 1
+  },
+  {
+    "lemma": "swordfish",
+    "pos": "noun",
+    "rank": 20474,
+    "cefr": "C1",
+    "definition": "a large sea creature with a very long, pointed upper jaw",
+    "context": "He remembered the swordfish.",
+    "example": "The fishermen caught a huge swordfish, and its long, sharp bill almost cut the net.",
+    "distractors": [
+      "antimony",
+      "megabyte",
+      "agglomeration"
+    ],
+    "synset": "oewn-02632346-n",
+    "rev": 3
+  },
+  {
+    "lemma": "unroll",
+    "pos": "verb",
+    "rank": 20503,
+    "cefr": "B2",
+    "definition": "to open something that was wound into a tube so it lies flat",
+    "context": "They wanted to unroll it.",
+    "example": "He had to unroll the carpet and put heavy books on the corners to keep it flat.",
+    "distractors": [
+      "carjack",
+      "innervate",
+      "undersell"
+    ],
+    "synset": "oewn-01526442-v",
+    "rev": 2
+  },
+  {
+    "lemma": "overstay",
+    "pos": "verb",
+    "rank": 20552,
+    "cefr": "C1",
+    "definition": "to remain somewhere longer than is allowed or wanted",
+    "context": "They didn't want to overstay.",
+    "example": "Visitors who overstay their visas may have to pay a fine when they leave the country.",
+    "distractors": [
+      "propound",
+      "overstretch",
+      "carjack"
+    ],
+    "synset": "oewn-02643550-v",
+    "rev": 2
+  },
+  {
+    "lemma": "lyceum",
+    "pos": "noun",
+    "rank": 20558,
+    "cefr": "C2",
+    "definition": "a public hall used for talks and concerts, especially in the past",
+    "context": "She told me about the lyceum.",
+    "example": "In the 1840s, townspeople filled the lyceum every week to hear visiting speakers and musicians.",
+    "distractors": [
+      "topside",
+      "meiosis",
+      "sandbank"
+    ],
+    "synset": "oewn-03704057-n",
+    "rev": 1
+  },
+  {
+    "lemma": "tsarist",
+    "pos": "adj",
+    "rank": 20569,
+    "cefr": "C1",
+    "definition": "connected with the emperors who ruled Russia before 1917",
+    "context": "She called it tsarist.",
+    "example": "The palace was built in tsarist Russia, long before the last emperor lost his throne.",
+    "distractors": [
+      "smokeless",
+      "physiologic",
+      "rabbinical"
+    ],
+    "synset": "oewn-02720779-a",
+    "rev": 2
+  },
+  {
+    "lemma": "fishnet",
+    "pos": "noun",
+    "rank": 20579,
+    "cefr": "C1",
+    "definition": "an open material with diamond-shaped holes, often used for stockings",
+    "context": "She told me about the fishnet.",
+    "example": "The dancers wore short black skirts and stockings made of fishnet, with their skin showing through the holes.",
+    "distractors": [
+      "largesse",
+      "ribosome",
+      "tallow"
+    ],
+    "synset": "oewn-03357474-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bulbous",
+    "pos": "adj",
+    "rank": 20594,
+    "cefr": "C2",
+    "definition": "having a fat, round shape that sticks out",
+    "context": "She called it bulbous.",
+    "example": "The clown wore huge shoes and a bulbous red nose.",
+    "distractors": [
+      "vociferous",
+      "ambidextrous",
+      "trophic"
+    ],
+    "synset": "oewn-02049227-s",
+    "rev": 3
+  },
+  {
+    "lemma": "curative",
+    "pos": "adj",
+    "rank": 20600,
+    "cefr": "C2",
+    "definition": "able to make a sick person healthy",
+    "context": "I thought it was curative.",
+    "example": "For centuries, people visited the hot springs because they believed the water had curative powers.",
+    "distractors": [
+      "dastardly",
+      "lamentable",
+      "unscripted"
+    ],
+    "synset": "oewn-01169487-s",
+    "rev": 3
+  },
+  {
+    "lemma": "ectopic",
+    "pos": "adj",
+    "rank": 20606,
+    "cefr": "C2",
+    "definition": "in medicine, found or happening in the wrong place in the body",
+    "context": "I thought it was ectopic.",
+    "example": "In an ectopic pregnancy, the egg starts to grow outside the womb, which can be very dangerous.",
+    "distractors": [
+      "philosophic",
+      "aberrant",
+      "matey"
+    ],
+    "synset": "oewn-02727885-a",
+    "rev": 2
+  },
+  {
+    "lemma": "lustrous",
+    "pos": "adj",
+    "rank": 20627,
+    "cefr": "C1",
+    "definition": "shining in a soft and attractive way",
+    "context": "They said it was lustrous.",
+    "example": "She brushed her long, lustrous hair until it shone in the light of the lamp.",
+    "distractors": [
+      "striate",
+      "rambunctious",
+      "verdant"
+    ],
+    "synset": "oewn-01817522-s",
+    "rev": 2
+  },
+  {
+    "lemma": "megabyte",
+    "pos": "noun",
+    "rank": 20696,
+    "cefr": "B1",
+    "definition": "a unit of computer storage, enough for about one million letters of text",
+    "context": "He remembered the megabyte.",
+    "example": "The photo is only one megabyte in size, so you can easily send it by email.",
+    "distractors": [
+      "prefab",
+      "sheepskin",
+      "presidium"
+    ],
+    "synset": "oewn-13649707-n",
+    "rev": 3
+  },
+  {
+    "lemma": "snatcher",
+    "pos": "noun",
+    "rank": 20728,
+    "cefr": "B2",
+    "definition": "a thief who grabs something from a person and runs away",
+    "context": "They talked about the snatcher.",
+    "example": "The snatcher pulled the bag from her shoulder and disappeared into the crowd before she could shout.",
+    "distractors": [
+      "kindergartner",
+      "stargazer",
+      "plover"
+    ],
+    "synset": "oewn-10635445-n",
+    "rev": 2
+  },
+  {
+    "lemma": "irresponsibility",
+    "pos": "noun",
+    "rank": 20773,
+    "cefr": "C1",
+    "definition": "the quality of being careless about your duties or the results of your actions",
+    "context": "He remembered the irresponsibility.",
+    "example": "Leaving a small child alone near the pool was an act of shocking irresponsibility.",
+    "distractors": [
+      "committal",
+      "snatcher",
+      "speciation"
+    ],
+    "synset": "oewn-04678103-n",
+    "rev": 2
+  },
+  {
+    "lemma": "wheelbase",
+    "pos": "noun",
+    "rank": 20812,
+    "cefr": "C2",
+    "definition": "the distance between the front and back axles of a vehicle",
+    "context": "She told me about the wheelbase.",
+    "example": "A car with a long wheelbase usually gives a smoother ride and more leg room.",
+    "distractors": [
+      "anthracite",
+      "mechanization",
+      "deportee"
+    ],
+    "synset": "oewn-05094380-n",
+    "rev": 3
+  },
+  {
+    "lemma": "broomstick",
+    "pos": "noun",
+    "rank": 20853,
+    "cefr": "B2",
+    "definition": "the long handle of a brush used for sweeping floors",
+    "context": "He remembered the broomstick.",
+    "example": "In children's stories, witches fly through the night sky on a broomstick.",
+    "distractors": [
+      "bung",
+      "sayonara",
+      "scamp"
+    ],
+    "synset": "oewn-02910407-n",
+    "rev": 3
+  },
+  {
+    "lemma": "committal",
+    "pos": "noun",
+    "rank": 20886,
+    "cefr": "C2",
+    "definition": "the official act of sending someone to a prison or mental hospital",
+    "context": "She told me about the committal.",
+    "example": "Two doctors had to examine the patient before the judge could order his committal to a mental hospital.",
+    "distractors": [
+      "anticoagulant",
+      "speciation",
+      "firebrand"
+    ],
+    "synset": "oewn-01168182-n",
+    "rev": 2
+  },
+  {
+    "lemma": "dastardly",
+    "pos": "adj",
+    "rank": 20892,
+    "cefr": "C2",
+    "definition": "evil and lacking the courage to act openly",
+    "context": "They said it was dastardly.",
+    "example": "In the film, a dastardly villain poisons the king and lets an innocent servant take the blame.",
+    "distractors": [
+      "vociferous",
+      "bulbous",
+      "tsarist"
+    ],
+    "synset": "oewn-00266631-s",
+    "rev": 3
+  },
+  {
+    "lemma": "raspy",
+    "pos": "adj",
+    "rank": 20929,
+    "cefr": "C2",
+    "definition": "rough and harsh, like the voice of someone with a sore throat",
+    "context": "I thought it was raspy.",
+    "example": "After shouting all through the match, he could only speak in a raspy whisper.",
+    "distractors": [
+      "sardonic",
+      "elegiac",
+      "undesired"
+    ],
+    "synset": "oewn-00300342-s",
+    "rev": 3
+  },
+  {
+    "lemma": "ulcerative",
+    "pos": "adj",
+    "rank": 20940,
+    "cefr": "C2",
+    "definition": "causing or having open sores on the skin or inside the body",
+    "context": "It seemed ulcerative to me.",
+    "example": "The ulcerative disease left painful open sores inside his stomach that took months to heal.",
+    "distractors": [
+      "unbuttoned",
+      "counterintuitive",
+      "capacitive"
+    ],
+    "synset": "oewn-03154304-a",
+    "rev": 1
+  },
+  {
+    "lemma": "yore",
+    "pos": "noun",
+    "rank": 20953,
+    "cefr": "C2",
+    "definition": "the distant past, as described in old stories",
+    "context": "They talked about the yore.",
+    "example": "The old man loved to tell tales of yore about knights, dragons and brave kings.",
+    "distractors": [
+      "orthography",
+      "tactician",
+      "solemnity"
+    ],
+    "synset": "oewn-15146030-n",
+    "rev": 3
+  },
+  {
+    "lemma": "lawman",
+    "pos": "noun",
+    "rank": 20962,
+    "cefr": "C2",
+    "definition": "a sheriff or police officer, especially in the old American West",
+    "context": "She told me about the lawman.",
+    "example": "In the old western, a brave lawman rides into town to arrest a gang of bank robbers.",
+    "distractors": [
+      "swordfish",
+      "bung",
+      "broomstick"
+    ],
+    "synset": "oewn-84105775-n",
+    "rev": 3
+  },
+  {
+    "lemma": "tactician",
+    "pos": "noun",
+    "rank": 20976,
+    "cefr": "C1",
+    "definition": "a person skilled at planning how to win",
+    "context": "She told me about the tactician.",
+    "example": "The coach is a clever tactician who changes his team's formation to surprise each opponent.",
+    "distractors": [
+      "midstream",
+      "yore",
+      "faun"
+    ],
+    "synset": "oewn-10707852-n",
+    "rev": 3
+  },
+  {
+    "lemma": "keystroke",
+    "pos": "noun",
+    "rank": 20979,
+    "cefr": "C1",
+    "definition": "a single press of a button when typing",
+    "context": "They talked about the keystroke.",
+    "example": "The program saves your work after every keystroke, so you never lose a single letter you type.",
+    "distractors": [
+      "cluck",
+      "angiogenesis",
+      "sty"
+    ],
+    "synset": "oewn-00350346-n",
+    "rev": 2
+  },
+  {
+    "lemma": "smatter",
+    "pos": "verb",
+    "rank": 20993,
+    "cefr": "C2",
+    "definition": "to speak a language with only a little knowledge of it",
+    "context": "He used to smatter it.",
+    "example": "She can smatter French well enough to order lunch, but she cannot follow a real conversation.",
+    "distractors": [
+      "waylay",
+      "castigate",
+      "venerate"
+    ],
+    "synset": "oewn-00965993-v",
+    "rev": 1
+  }
+]

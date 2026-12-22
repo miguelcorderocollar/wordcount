@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "diluent",
+    "pos": "noun",
+    "rank": 28006,
+    "cefr": "C2",
+    "definition": "a liquid added to another substance to make it thinner or weaker",
+    "context": "They talked about the diluent.",
+    "example": "The nurse mixed the powdered vaccine with the diluent before filling the needle.",
+    "distractors": [
+      "canoeist",
+      "intercessor",
+      "proprioception"
+    ],
+    "synset": "oewn-14859503-n",
+    "rev": 3
+  },
+  {
+    "lemma": "paca",
+    "pos": "noun",
+    "rank": 28026,
+    "cefr": "C2",
+    "definition": "a large rodent with brown fur, found in Central and South America",
+    "context": "He remembered the paca.",
+    "example": "At night the paca left its burrow by the river to look for fallen fruit in the forest.",
+    "distractors": [
+      "kyanite",
+      "moire",
+      "argosy"
+    ],
+    "synset": "oewn-02368953-n",
+    "rev": 3
+  },
+  {
+    "lemma": "sabot",
+    "pos": "noun",
+    "rank": 28032,
+    "cefr": "C2",
+    "definition": "a shoe cut from a single piece of wood",
+    "context": "She told me about the sabot.",
+    "example": "The farmer left one muddy sabot by the door, its wooden sole worn thin from years of work.",
+    "distractors": [
+      "riband",
+      "ectoderm",
+      "osteomyelitis"
+    ],
+    "synset": "oewn-04129672-n",
+    "rev": 3
+  },
+  {
+    "lemma": "patellar",
+    "pos": "adj",
+    "rank": 28097,
+    "cefr": "C2",
+    "definition": "connected with the bone at the front of the knee",
+    "context": "She called it patellar.",
+    "example": "The runner had patellar pain at the front of her knee whenever she climbed stairs.",
+    "distractors": [
+      "interrogatory",
+      "abstruse",
+      "leprous"
+    ],
+    "synset": "oewn-02872161-a",
+    "rev": 2
+  },
+  {
+    "lemma": "ringlet",
+    "pos": "noun",
+    "rank": 28170,
+    "cefr": "C1",
+    "definition": "a long curl of hair that hangs down",
+    "context": "She told me about the ringlet.",
+    "example": "A single ringlet of dark hair had come loose and hung beside her cheek.",
+    "distractors": [
+      "potsherd",
+      "elision",
+      "riyal"
+    ],
+    "synset": "oewn-89143529-n",
+    "rev": 2
+  },
+  {
+    "lemma": "rededicate",
+    "pos": "verb",
+    "rank": 28198,
+    "cefr": "C2",
+    "definition": "to give a building or monument back its special purpose in a ceremony",
+    "context": "They wanted to rededicate it.",
+    "example": "After the repairs, the town held a ceremony to rededicate the old chapel.",
+    "distractors": [
+      "universalize",
+      "magnetise",
+      "outmanoeuvre"
+    ],
+    "synset": "oewn-00889671-v",
+    "rev": 2
+  },
+  {
+    "lemma": "outfall",
+    "pos": "noun",
+    "rank": 28200,
+    "cefr": "C2",
+    "definition": "the place where a river, drain or sewer empties out",
+    "context": "They talked about the outfall.",
+    "example": "Swimming is banned near the outfall, where waste water from the town's drains flows into the sea.",
+    "distractors": [
+      "organza",
+      "saccade",
+      "myocarditis"
+    ],
+    "synset": "oewn-03865128-n",
+    "rev": 1
+  },
+  {
+    "lemma": "indifferently",
+    "pos": "adv",
+    "rank": 28249,
+    "cefr": "C1",
+    "definition": "in a way that shows no interest or concern",
+    "context": "They did it indifferently.",
+    "example": "He shrugged indifferently when she told him the good news, and went back to his phone.",
+    "distractors": [
+      "biochemically",
+      "illegitimately",
+      "abjectly"
+    ],
+    "synset": "oewn-00374152-r",
+    "rev": 2
+  },
+  {
+    "lemma": "oversubscribed",
+    "pos": "adj",
+    "rank": 28268,
+    "cefr": "C1",
+    "definition": "having more people wanting places or tickets than there are available",
+    "context": "It seemed oversubscribed to me.",
+    "example": "The course was oversubscribed, with ninety students applying for only thirty places.",
+    "distractors": [
+      "tubercular",
+      "backbreaking",
+      "facultative"
+    ],
+    "synset": "oewn-02267136-s",
+    "rev": 3
+  },
+  {
+    "lemma": "prettily",
+    "pos": "adv",
+    "rank": 28269,
+    "cefr": "B2",
+    "definition": "in an attractive and pleasing way",
+    "context": "It was done prettily.",
+    "example": "The table was prettily decorated with candles and small bunches of wild flowers.",
+    "distractors": [
+      "soberly",
+      "dispassionately",
+      "pensively"
+    ],
+    "synset": "oewn-00433289-r",
+    "rev": 3
+  },
+  {
+    "lemma": "rudderless",
+    "pos": "adj",
+    "rank": 28272,
+    "cefr": "C2",
+    "definition": "having no clear direction or leader",
+    "context": "They said it was rudderless.",
+    "example": "After the manager left, the team felt rudderless and nobody knew what to do next.",
+    "distractors": [
+      "dispirited",
+      "premenstrual",
+      "disunited"
+    ],
+    "synset": "oewn-01917033-s",
+    "rev": 2
+  },
+  {
+    "lemma": "blunderbuss",
+    "pos": "noun",
+    "rank": 28301,
+    "cefr": "C2",
+    "definition": "an old type of gun with a short, wide barrel that opens out",
+    "context": "He remembered the blunderbuss.",
+    "example": "The guard loaded his blunderbuss, and its wide mouth sent small metal balls flying in all directions.",
+    "distractors": [
+      "gigahertz",
+      "terrine",
+      "hyponatremia"
+    ],
+    "synset": "oewn-02859517-n",
+    "rev": 1
+  },
+  {
+    "lemma": "intercessor",
+    "pos": "noun",
+    "rank": 28329,
+    "cefr": "C2",
+    "definition": "a person who speaks to someone in power to help another",
+    "context": "I asked about the intercessor.",
+    "example": "Too afraid to face the king, the farmers asked the priest to be their intercessor.",
+    "distractors": [
+      "hyperpigmentation",
+      "animist",
+      "diluent"
+    ],
+    "synset": "oewn-09647729-n",
+    "rev": 3
+  },
+  {
+    "lemma": "corpulent",
+    "pos": "adj",
+    "rank": 28381,
+    "cefr": "C2",
+    "definition": "very fat",
+    "context": "It seemed corpulent to me.",
+    "example": "The corpulent old cook could hardly fit behind the counter of his tiny kitchen.",
+    "distractors": [
+      "noiseless",
+      "rudderless",
+      "dispirited"
+    ],
+    "synset": "oewn-00990368-s",
+    "rev": 3
+  },
+  {
+    "lemma": "mangy",
+    "pos": "adj",
+    "rank": 28412,
+    "cefr": "C1",
+    "definition": "dirty and in poor condition, with hair or fur missing in places",
+    "context": "They said it was mangy.",
+    "example": "A mangy old cat with patches of missing fur slept behind the restaurant.",
+    "distractors": [
+      "abstruse",
+      "meningeal",
+      "hilar"
+    ],
+    "synset": "oewn-02592707-s",
+    "rev": 2
+  },
+  {
+    "lemma": "rollerblading",
+    "pos": "noun",
+    "rank": 28443,
+    "cefr": "B1",
+    "definition": "the activity of moving on boots with a single line of wheels underneath",
+    "context": "He remembered the rollerblading.",
+    "example": "We went rollerblading in the park, and I fell twice before I learned how to stop.",
+    "distractors": [
+      "terrine",
+      "vetch",
+      "hyponatremia"
+    ],
+    "synset": "oewn-00449857-n",
+    "rev": 2
+  },
+  {
+    "lemma": "raffia",
+    "pos": "noun",
+    "rank": 28482,
+    "cefr": "C2",
+    "definition": "a material from palm leaves, used for making baskets, hats and mats",
+    "context": "I asked about the raffia.",
+    "example": "She learned to make baskets and hats from raffia during her stay on the island.",
+    "distractors": [
+      "cigarillo",
+      "doorframe",
+      "phagocyte"
+    ],
+    "synset": "oewn-12616066-n",
+    "rev": 2
+  },
+  {
+    "lemma": "apiary",
+    "pos": "noun",
+    "rank": 28488,
+    "cefr": "C2",
+    "definition": "a place where bees are kept",
+    "context": "They talked about the apiary.",
+    "example": "He put on his net and gloves before walking into the apiary to collect the honey.",
+    "distractors": [
+      "cryptanalysis",
+      "fenland",
+      "sabot"
+    ],
+    "synset": "oewn-02730351-n",
+    "rev": 3
+  },
+  {
+    "lemma": "abstruse",
+    "pos": "adj",
+    "rank": 28525,
+    "cefr": "C2",
+    "definition": "very difficult to understand because it is so deep or complicated",
+    "context": "She called it abstruse.",
+    "example": "The book was full of abstruse theories that even the professor found hard to explain.",
+    "distractors": [
+      "hilar",
+      "mangy",
+      "patellar"
+    ],
+    "synset": "oewn-00902519-s",
+    "rev": 2
+  },
+  {
+    "lemma": "argosy",
+    "pos": "noun",
+    "rank": 28528,
+    "cefr": "C2",
+    "definition": "a large ship used in the past to carry goods for trade",
+    "context": "They talked about the argosy.",
+    "example": "The argosy sailed into Venice loaded with silk and spices for the city's merchants.",
+    "distractors": [
+      "fieldstone",
+      "falchion",
+      "bedpan"
+    ],
+    "synset": "oewn-08403011-n",
+    "rev": 3
+  },
+  {
+    "lemma": "contemptuously",
+    "pos": "adv",
+    "rank": 28543,
+    "cefr": "C2",
+    "definition": "in a way that shows you think someone deserves no respect",
+    "context": "He did it contemptuously.",
+    "example": "She laughed contemptuously at his offer, as if he were too stupid to deserve an answer.",
+    "distractors": [
+      "sociologically",
+      "advisedly",
+      "entertainingly"
+    ],
+    "synset": "oewn-00080884-r",
+    "rev": 1
+  },
+  {
+    "lemma": "facultative",
+    "pos": "adj",
+    "rank": 28549,
+    "cefr": "C2",
+    "definition": "able to live in more than one set of conditions",
+    "context": "I thought it was facultative.",
+    "example": "These bacteria are facultative, so they grow both with oxygen and in places that have none.",
+    "distractors": [
+      "agog",
+      "seemly",
+      "surficial"
+    ],
+    "synset": "oewn-01622011-a",
+    "rev": 3
+  },
+  {
+    "lemma": "osteomyelitis",
+    "pos": "noun",
+    "rank": 28578,
+    "cefr": "C2",
+    "definition": "a painful swelling inside a bone, usually caused by bacteria",
+    "context": "I asked about the osteomyelitis.",
+    "example": "The wound on his foot led to osteomyelitis, and he needed weeks of antibiotics to clear the bone.",
+    "distractors": [
+      "bedsit",
+      "itraconazole",
+      "feticide"
+    ],
+    "synset": "oewn-14374895-n",
+    "rev": 3
+  },
+  {
+    "lemma": "unbleached",
+    "pos": "adj",
+    "rank": 28598,
+    "cefr": "C1",
+    "definition": "left in its natural colour, not made white with chemicals",
+    "context": "It seemed unbleached to me.",
+    "example": "The bag was made of unbleached cotton, so it had a soft cream colour.",
+    "distractors": [
+      "unimpaired",
+      "unflagging",
+      "pinstriped"
+    ],
+    "synset": "oewn-01575574-s",
+    "rev": 2
+  },
+  {
+    "lemma": "animist",
+    "pos": "noun",
+    "rank": 28610,
+    "cefr": "C2",
+    "definition": "a person who believes that plants, objects and natural things have spirits",
+    "context": "I asked about the animist.",
+    "example": "As an animist, he believed that every river, tree and stone had its own spirit.",
+    "distractors": [
+      "insurrectionist",
+      "raffia",
+      "doorframe"
+    ],
+    "synset": "oewn-09814109-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cottager",
+    "pos": "noun",
+    "rank": 28618,
+    "cefr": "C1",
+    "definition": "a person who lives in a small country house",
+    "context": "She told me about the cottager.",
+    "example": "Each cottager in the village kept a few chickens and grew vegetables behind the house.",
+    "distractors": [
+      "ruiner",
+      "receptivity",
+      "spitter"
+    ],
+    "synset": "oewn-09988079-n",
+    "rev": 2
+  },
+  {
+    "lemma": "terrine",
+    "pos": "noun",
+    "rank": 28643,
+    "cefr": "C2",
+    "definition": "a cold dish of chopped meat or fish cooked in a deep pot",
+    "context": "She told me about the terrine.",
+    "example": "For the first course, we had slices of cold duck terrine with toast and pickles.",
+    "distractors": [
+      "insurrectionist",
+      "groundling",
+      "blunderbuss"
+    ],
+    "synset": "oewn-07896188-n",
+    "rev": 1
+  },
+  {
+    "lemma": "fluoridate",
+    "pos": "verb",
+    "rank": 28645,
+    "cefr": "C2",
+    "definition": "to add a chemical to drinking water to help protect teeth",
+    "context": "They decided to fluoridate it.",
+    "example": "The town began to fluoridate its water, and dentists soon saw fewer children with bad teeth.",
+    "distractors": [
+      "deoxygenate",
+      "strangulate",
+      "rededicate"
+    ],
+    "synset": "oewn-00186306-v",
+    "rev": 3
+  },
+  {
+    "lemma": "dispassionately",
+    "pos": "adv",
+    "rank": 28689,
+    "cefr": "C2",
+    "definition": "in a calm, fair way, without letting personal feelings matter",
+    "context": "They did it dispassionately.",
+    "example": "A good judge looks at the facts dispassionately, even when the story is a sad one.",
+    "distractors": [
+      "prettily",
+      "contemptuously",
+      "crossways"
+    ],
+    "synset": "oewn-00318783-r",
+    "rev": 3
+  },
+  {
+    "lemma": "hyponatremia",
+    "pos": "noun",
+    "rank": 28774,
+    "cefr": "C2",
+    "definition": "a condition in which there is too little sodium in the blood",
+    "context": "I asked about the hyponatremia.",
+    "example": "The runner drank so much water during the race that she developed hyponatremia and needed salt.",
+    "distractors": [
+      "blunderbuss",
+      "gigahertz",
+      "diffidence"
+    ],
+    "synset": "oewn-14294675-n",
+    "rev": 1
+  },
+  {
+    "lemma": "phial",
+    "pos": "noun",
+    "rank": 28808,
+    "cefr": "C2",
+    "definition": "a small glass bottle, especially one for liquid medicine",
+    "context": "He remembered the phial.",
+    "example": "The nurse opened a tiny phial and poured three drops of the medicine into a glass of water.",
+    "distractors": [
+      "yeller",
+      "felicitation",
+      "specialness"
+    ],
+    "synset": "oewn-03929501-n",
+    "rev": 1
+  },
+  {
+    "lemma": "canoeist",
+    "pos": "noun",
+    "rank": 28810,
+    "cefr": "B2",
+    "definition": "a person who travels in a narrow, light boat using a paddle",
+    "context": "I asked about the canoeist.",
+    "example": "The canoeist lifted her paddle and let the river carry her past the rocks.",
+    "distractors": [
+      "animist",
+      "reinforcer",
+      "jati"
+    ],
+    "synset": "oewn-09910922-n",
+    "rev": 3
+  },
+  {
+    "lemma": "agog",
+    "pos": "adj",
+    "rank": 28822,
+    "cefr": "C2",
+    "definition": "very excited and eager to see or hear something",
+    "context": "They said it was agog.",
+    "example": "The children were agog as the magician slowly lifted the cloth from the box.",
+    "distractors": [
+      "piebald",
+      "wormy",
+      "crotchety"
+    ],
+    "synset": "oewn-00923033-s",
+    "rev": 3
+  },
+  {
+    "lemma": "backbreaking",
+    "pos": "adj",
+    "rank": 28826,
+    "cefr": "C1",
+    "definition": "needing so much physical effort that it leaves you very tired",
+    "context": "I thought it was backbreaking.",
+    "example": "Picking potatoes by hand all day is backbreaking work, and everyone slept well that night.",
+    "distractors": [
+      "transposable",
+      "oversubscribed",
+      "gangrenous"
+    ],
+    "synset": "oewn-00840083-s",
+    "rev": 3
+  },
+  {
+    "lemma": "organza",
+    "pos": "noun",
+    "rank": 28869,
+    "cefr": "C2",
+    "definition": "a thin, stiff, almost transparent cloth used for making formal dresses",
+    "context": "I asked about the organza.",
+    "example": "The wedding dress had a skirt of white organza, so light and stiff that it floated around her.",
+    "distractors": [
+      "aridity",
+      "stockroom",
+      "anchorite"
+    ],
+    "synset": "oewn-03860734-n",
+    "rev": 1
+  },
+  {
+    "lemma": "receptivity",
+    "pos": "noun",
+    "rank": 28878,
+    "cefr": "C1",
+    "definition": "the quality of being willing to listen to new ideas",
+    "context": "I asked about the receptivity.",
+    "example": "The teacher was pleased by the students' receptivity to her new way of teaching maths.",
+    "distractors": [
+      "phial",
+      "rulership",
+      "nullity"
+    ],
+    "synset": "oewn-04652377-n",
+    "rev": 2
+  },
+  {
+    "lemma": "yeller",
+    "pos": "noun",
+    "rank": 28912,
+    "cefr": "C1",
+    "definition": "a person who shouts a lot",
+    "context": "She told me about the yeller.",
+    "example": "Our old coach was a yeller, and you could hear his angry voice from across the field.",
+    "distractors": [
+      "minicomputer",
+      "bookbinding",
+      "outfall"
+    ],
+    "synset": "oewn-10553540-n",
+    "rev": 1
+  },
+  {
+    "lemma": "doorframe",
+    "pos": "noun",
+    "rank": 28913,
+    "cefr": "B2",
+    "definition": "the fixed wooden or metal border around the entrance to a room",
+    "context": "They talked about the doorframe.",
+    "example": "He was so tall that he hit his head on the doorframe as he entered the room.",
+    "distractors": [
+      "raffia",
+      "lory",
+      "alehouse"
+    ],
+    "synset": "oewn-03227425-n",
+    "rev": 2
+  },
+  {
+    "lemma": "switcheroo",
+    "pos": "noun",
+    "rank": 28919,
+    "cefr": "C2",
+    "definition": "a surprising or clever exchange of one thing for another",
+    "context": "He remembered the switcheroo.",
+    "example": "The magician pulled a quick switcheroo, and the coin in my hand was suddenly a button.",
+    "distractors": [
+      "owlet",
+      "beignet",
+      "dotage"
+    ],
+    "synset": "oewn-00197251-n",
+    "rev": 2
+  },
+  {
+    "lemma": "beignet",
+    "pos": "noun",
+    "rank": 28930,
+    "cefr": "C2",
+    "definition": "a piece of sweet fried dough covered with powdered sugar",
+    "context": "They talked about the beignet.",
+    "example": "She bit into the hot beignet and got powdered sugar all over her shirt.",
+    "distractors": [
+      "siskin",
+      "switcheroo",
+      "inkblot"
+    ],
+    "synset": "oewn-07655325-n",
+    "rev": 2
+  }
+]

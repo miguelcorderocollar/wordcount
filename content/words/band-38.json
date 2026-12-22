@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "thalamocortical",
+    "pos": "adj",
+    "rank": 37009,
+    "cefr": "C2",
+    "definition": "linking the brain's outer layer with a signal centre deep inside it",
+    "context": "I thought it was thalamocortical.",
+    "example": "Thalamocortical pathways carry signals from deep inside the brain to its outer layer.",
+    "distractors": [
+      "adaxial",
+      "nonracial",
+      "uncombed"
+    ],
+    "synset": "oewn-02994388-a",
+    "rev": 2
+  },
+  {
+    "lemma": "thready",
+    "pos": "adj",
+    "rank": 37010,
+    "cefr": "C2",
+    "definition": "long and very thin, like a fine string",
+    "context": "I thought it was thready.",
+    "example": "The old curtain had worn away until only a few thready strips of cloth were left.",
+    "distractors": [
+      "pentavalent",
+      "cylindric",
+      "irremovable"
+    ],
+    "synset": "oewn-02422647-s",
+    "rev": 3
+  },
+  {
+    "lemma": "thymosin",
+    "pos": "noun",
+    "rank": 37011,
+    "cefr": "C2",
+    "definition": "a hormone that helps the body develop cells that fight disease",
+    "context": "She told me about the thymosin.",
+    "example": "The body uses thymosin to help certain white blood cells develop and fight infection.",
+    "distractors": [
+      "roughcast",
+      "panjandrum",
+      "lymphangioma"
+    ],
+    "synset": "oewn-05420445-n",
+    "rev": 3
+  },
+  {
+    "lemma": "loiterer",
+    "pos": "noun",
+    "rank": 37029,
+    "cefr": "C1",
+    "definition": "a person who hangs around a place with no clear purpose",
+    "context": "They talked about the loiterer.",
+    "example": "The guard asked the loiterer by the station entrance to move on, since he was not waiting for a train.",
+    "distractors": [
+      "playgoer",
+      "mudskipper",
+      "densitometry"
+    ],
+    "synset": "oewn-10289929-n",
+    "rev": 2
+  },
+  {
+    "lemma": "pelter",
+    "pos": "noun",
+    "rank": 37041,
+    "cefr": "C2",
+    "definition": "a person who throws many things hard at a target",
+    "context": "I asked about the pelter.",
+    "example": "The snowball pelter hid behind a wall and hit every friend who walked past.",
+    "distractors": [
+      "extensiveness",
+      "splasher",
+      "darnel"
+    ],
+    "synset": "oewn-10433174-n",
+    "rev": 3
+  },
+  {
+    "lemma": "benzoquinone",
+    "pos": "noun",
+    "rank": 37048,
+    "cefr": "C2",
+    "definition": "a yellow chemical compound with a ring of carbon atoms, used in making dyes",
+    "context": "She told me about the benzoquinone.",
+    "example": "In the lab, the students made benzoquinone, which formed bright yellow crystals.",
+    "distractors": [
+      "forcemeat",
+      "plantlet",
+      "thyrotoxicosis"
+    ],
+    "synset": "oewn-15025540-n",
+    "rev": 3
+  },
+  {
+    "lemma": "deceivingly",
+    "pos": "adv",
+    "rank": 37058,
+    "cefr": "C1",
+    "definition": "in a way that gives a false idea",
+    "context": "It was done deceivingly.",
+    "example": "The lake looks deceivingly shallow, but it is more than thirty metres deep in the middle.",
+    "distractors": [
+      "tautly",
+      "patrilineally",
+      "limitedly"
+    ],
+    "synset": "oewn-00082498-r",
+    "rev": 2
+  },
+  {
+    "lemma": "densitometry",
+    "pos": "noun",
+    "rank": 37059,
+    "cefr": "C2",
+    "definition": "the process of measuring how much light a substance lets through",
+    "context": "They talked about the densitometry.",
+    "example": "The laboratory used densitometry to measure how dark each part of the photographic film was.",
+    "distractors": [
+      "inula",
+      "needlecraft",
+      "filaria"
+    ],
+    "synset": "oewn-01003950-n",
+    "rev": 2
+  },
+  {
+    "lemma": "overfull",
+    "pos": "adj",
+    "rank": 37098,
+    "cefr": "C1",
+    "definition": "containing more than there is proper room for",
+    "context": "I thought it was overfull.",
+    "example": "The overfull suitcase burst open at the airport, and clothes spilled all over the floor.",
+    "distractors": [
+      "bracteate",
+      "chelonian",
+      "contrasty"
+    ],
+    "synset": "oewn-01088855-s",
+    "rev": 2
+  },
+  {
+    "lemma": "tangram",
+    "pos": "noun",
+    "rank": 37113,
+    "cefr": "C1",
+    "definition": "a Chinese puzzle with seven flat pieces that are arranged to make shapes",
+    "context": "I asked about the tangram.",
+    "example": "The children moved the seven pieces of the tangram around until they formed the shape of a cat.",
+    "distractors": [
+      "switchman",
+      "motoneuron",
+      "nomogram"
+    ],
+    "synset": "oewn-04395661-n",
+    "rev": 2
+  },
+  {
+    "lemma": "tautly",
+    "pos": "adv",
+    "rank": 37114,
+    "cefr": "C2",
+    "definition": "in a tightly stretched way",
+    "context": "It was done tautly.",
+    "example": "The rope was pulled so tautly between the two trees that it hardly moved when he stood on it.",
+    "distractors": [
+      "deceivingly",
+      "patrilineally",
+      "limitedly"
+    ],
+    "synset": "oewn-00476787-r",
+    "rev": 2
+  },
+  {
+    "lemma": "mudskipper",
+    "pos": "noun",
+    "rank": 37139,
+    "cefr": "C2",
+    "definition": "a small tropical fish that can breathe and move about on land",
+    "context": "She told me about the mudskipper.",
+    "example": "At low tide we watched a mudskipper pull itself across the wet shore on its strong front fins.",
+    "distractors": [
+      "loiterer",
+      "eyeshade",
+      "almandine"
+    ],
+    "synset": "oewn-02622180-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cyprinid",
+    "pos": "noun",
+    "rank": 37148,
+    "cefr": "C2",
+    "definition": "a fish from a large river and lake family with no teeth in its jaws",
+    "context": "They talked about the cyprinid.",
+    "example": "The carp is a well-known cyprinid that lives in slow rivers and lakes and has no teeth in its jaws.",
+    "distractors": [
+      "wolframite",
+      "omphalocele",
+      "sprag"
+    ],
+    "synset": "oewn-01441762-n",
+    "rev": 1
+  },
+  {
+    "lemma": "gourde",
+    "pos": "noun",
+    "rank": 37206,
+    "cefr": "C2",
+    "definition": "the basic unit of money used in Haiti",
+    "context": "They talked about the gourde.",
+    "example": "When she landed in Haiti, she changed her dollars and learned how much a gourde was worth.",
+    "distractors": [
+      "splitsville",
+      "tautness",
+      "noontide"
+    ],
+    "synset": "oewn-13701378-n",
+    "rev": 2
+  },
+  {
+    "lemma": "murkiness",
+    "pos": "noun",
+    "rank": 37219,
+    "cefr": "C1",
+    "definition": "the quality of being dark, dirty or cloudy and hard to see through",
+    "context": "He remembered the murkiness.",
+    "example": "Because of the murkiness of the lake, the divers could hardly see their own hands.",
+    "distractors": [
+      "sensualist",
+      "pollinium",
+      "cyprinid"
+    ],
+    "synset": "oewn-04711046-n",
+    "rev": 1
+  },
+  {
+    "lemma": "plantlet",
+    "pos": "noun",
+    "rank": 37234,
+    "cefr": "C2",
+    "definition": "a tiny young flower, herb or tree, often grown from a cutting",
+    "context": "They talked about the plantlet.",
+    "example": "Each plantlet had just two leaves when the gardener moved it into its own pot.",
+    "distractors": [
+      "gemfibrozil",
+      "spearpoint",
+      "albuginea"
+    ],
+    "synset": "oewn-11551541-n",
+    "rev": 3
+  },
+  {
+    "lemma": "unworthily",
+    "pos": "adv",
+    "rank": 37272,
+    "cefr": "C2",
+    "definition": "in a shameful way that deserves no respect",
+    "context": "She did it unworthily.",
+    "example": "He felt he had behaved unworthily by letting his friend take the blame.",
+    "distractors": [
+      "girlishly",
+      "unsparingly",
+      "meagerly"
+    ],
+    "synset": "oewn-00492424-r",
+    "rev": 3
+  },
+  {
+    "lemma": "peeress",
+    "pos": "noun",
+    "rank": 37286,
+    "cefr": "C2",
+    "definition": "a woman who holds a noble title in Britain",
+    "context": "They talked about the peeress.",
+    "example": "The peeress inherited her title from her father and took his seat in the House of Lords.",
+    "distractors": [
+      "thymosin",
+      "epiphenomenon",
+      "francium"
+    ],
+    "synset": "oewn-10262488-n",
+    "rev": 3
+  },
+  {
+    "lemma": "canalisation",
+    "pos": "noun",
+    "rank": 37287,
+    "cefr": "C2",
+    "definition": "the process of turning a river into a man-made waterway",
+    "context": "I asked about the canalisation.",
+    "example": "After its canalisation, the once winding river ran straight and deep enough for large cargo boats.",
+    "distractors": [
+      "inhabitation",
+      "cathexis",
+      "electrometer"
+    ],
+    "synset": "oewn-01145128-n",
+    "rev": 1
+  },
+  {
+    "lemma": "cylindric",
+    "pos": "adj",
+    "rank": 37314,
+    "cefr": "C1",
+    "definition": "shaped like a tube or a can",
+    "context": "They said it was cylindric.",
+    "example": "The museum keeps the old map rolled up in a cylindric metal case.",
+    "distractors": [
+      "polysynthetic",
+      "propaedeutic",
+      "thready"
+    ],
+    "synset": "oewn-02053143-s",
+    "rev": 3
+  },
+  {
+    "lemma": "electrometer",
+    "pos": "noun",
+    "rank": 37318,
+    "cefr": "C2",
+    "definition": "an instrument that measures voltage while taking almost no current",
+    "context": "I asked about the electrometer.",
+    "example": "The scientist used an electrometer to measure the tiny voltage between the two charged metal plates.",
+    "distractors": [
+      "chukker",
+      "chatterer",
+      "warrener"
+    ],
+    "synset": "oewn-03281607-n",
+    "rev": 1
+  },
+  {
+    "lemma": "pentavalent",
+    "pos": "adj",
+    "rank": 37358,
+    "cefr": "C2",
+    "definition": "able to form five chemical bonds with other atoms",
+    "context": "She called it pentavalent.",
+    "example": "Phosphorus is pentavalent in this compound, so each of its atoms forms five bonds.",
+    "distractors": [
+      "coexistent",
+      "hadal",
+      "arbitrable"
+    ],
+    "synset": "oewn-03109847-a",
+    "rev": 3
+  },
+  {
+    "lemma": "underlayment",
+    "pos": "noun",
+    "rank": 37402,
+    "cefr": "C2",
+    "definition": "a sheet of soft or flat material placed beneath a carpet or other floor covering",
+    "context": "They talked about the underlayment.",
+    "example": "The workers put down a soft underlayment before fitting the carpet, to make the floor warmer and quieter.",
+    "distractors": [
+      "medfly",
+      "bordelaise",
+      "archosaur"
+    ],
+    "synset": "oewn-02971078-n",
+    "rev": 2
+  },
+  {
+    "lemma": "contrasty",
+    "pos": "adj",
+    "rank": 37447,
+    "cefr": "C2",
+    "definition": "having very strong differences between light and dark areas",
+    "context": "She called it contrasty.",
+    "example": "The midday sun made the photo too contrasty, with bright white faces against deep black shadows.",
+    "distractors": [
+      "tertian",
+      "analyzable",
+      "unhewn"
+    ],
+    "synset": "oewn-01025539-a",
+    "rev": 1
+  },
+  {
+    "lemma": "parathion",
+    "pos": "noun",
+    "rank": 37485,
+    "cefr": "C2",
+    "definition": "a very poisonous chemical used to kill insects on crops",
+    "context": "They talked about the parathion.",
+    "example": "Many countries have banned parathion because it poisoned farm workers as well as insects.",
+    "distractors": [
+      "bladderwort",
+      "athetosis",
+      "barratry"
+    ],
+    "synset": "oewn-15036781-n",
+    "rev": 3
+  },
+  {
+    "lemma": "unrepentantly",
+    "pos": "adv",
+    "rank": 37517,
+    "cefr": "C2",
+    "definition": "without feeling sorry for something bad you have done",
+    "context": "She did it unrepentantly.",
+    "example": "\"Yes, I ate the whole cake, and I would do it again,\" he said unrepentantly.",
+    "distractors": [
+      "plastically",
+      "sketchily",
+      "indefatigably"
+    ],
+    "synset": "oewn-00366712-r",
+    "rev": 1
+  },
+  {
+    "lemma": "splasher",
+    "pos": "noun",
+    "rank": 37526,
+    "cefr": "C2",
+    "definition": "a guard over a wheel that stops mud flying up",
+    "context": "She told me about the splasher.",
+    "example": "The old steam engine had a brass splasher over each of its large driving wheels.",
+    "distractors": [
+      "pelter",
+      "theologist",
+      "lagomorph"
+    ],
+    "synset": "oewn-04288709-n",
+    "rev": 3
+  },
+  {
+    "lemma": "greenshank",
+    "pos": "noun",
+    "rank": 37589,
+    "cefr": "C2",
+    "definition": "a large grey and white wading bird with long legs the colour of olives",
+    "context": "She told me about the greenshank.",
+    "example": "A greenshank walked through the shallow water on its long legs, looking for small fish.",
+    "distractors": [
+      "origanum",
+      "paronychia",
+      "modiolus"
+    ],
+    "synset": "oewn-02030551-n",
+    "rev": 2
+  },
+  {
+    "lemma": "lagomorph",
+    "pos": "noun",
+    "rank": 37605,
+    "cefr": "C2",
+    "definition": "an animal of the group that includes rabbits and hares",
+    "context": "They talked about the lagomorph.",
+    "example": "A rabbit is a lagomorph, although many people think it is a rodent.",
+    "distractors": [
+      "parathion",
+      "ribaldry",
+      "thyrsus"
+    ],
+    "synset": "oewn-02326101-n",
+    "rev": 3
+  },
+  {
+    "lemma": "propinquity",
+    "pos": "noun",
+    "rank": 37633,
+    "cefr": "C2",
+    "definition": "the state of being near someone or something in space",
+    "context": "I asked about the propinquity.",
+    "example": "Their friendship grew out of propinquity, since they had lived next door to each other for years.",
+    "distractors": [
+      "irascibility",
+      "factuality",
+      "engrossment"
+    ],
+    "synset": "oewn-05093074-n",
+    "rev": 3
+  },
+  {
+    "lemma": "coquettishly",
+    "pos": "adv",
+    "rank": 37695,
+    "cefr": "C2",
+    "definition": "in a teasing way meant to attract romantic interest",
+    "context": "She did it coquettishly.",
+    "example": "She smiled coquettishly at him over her fan and then looked away.",
+    "distractors": [
+      "unworthily",
+      "autocratically",
+      "primly"
+    ],
+    "synset": "oewn-00304406-r",
+    "rev": 3
+  },
+  {
+    "lemma": "philistinism",
+    "pos": "noun",
+    "rank": 37742,
+    "cefr": "C2",
+    "definition": "an attitude of caring about money and possessions but not art or culture",
+    "context": "They talked about the philistinism.",
+    "example": "The painter complained of the town's philistinism when it sold its only gallery to build a shopping centre.",
+    "distractors": [
+      "sectionalism",
+      "vanadate",
+      "expectoration"
+    ],
+    "synset": "oewn-14062792-n",
+    "rev": 2
+  },
+  {
+    "lemma": "unploughed",
+    "pos": "adj",
+    "rank": 37777,
+    "cefr": "C1",
+    "definition": "not yet turned over by a farmer to prepare for planting",
+    "context": "She called it unploughed.",
+    "example": "Wild flowers and long grass covered the unploughed field, while the farmer planted wheat in the others.",
+    "distractors": [
+      "uncombed",
+      "allegoric",
+      "unvented"
+    ],
+    "synset": "oewn-01838944-a",
+    "rev": 2
+  },
+  {
+    "lemma": "theologist",
+    "pos": "noun",
+    "rank": 37789,
+    "cefr": "C2",
+    "definition": "an expert in the study of God and religious belief",
+    "context": "She told me about the theologist.",
+    "example": "The theologist gave a talk on how different faiths understand the idea of God.",
+    "distractors": [
+      "vitalist",
+      "suprematist",
+      "splasher"
+    ],
+    "synset": "oewn-10725264-n",
+    "rev": 3
+  },
+  {
+    "lemma": "bouse",
+    "pos": "verb",
+    "rank": 37803,
+    "cefr": "C2",
+    "definition": "to pull or lift something heavy using ropes that run over wheels",
+    "context": "They tried to bouse it.",
+    "example": "The sailors had to bouse the heavy barrel up onto the deck with ropes and pulleys.",
+    "distractors": [
+      "expostulate",
+      "federalise",
+      "aquaplane"
+    ],
+    "synset": "oewn-01457724-v",
+    "rev": 2
+  },
+  {
+    "lemma": "labetalol",
+    "pos": "noun",
+    "rank": 37844,
+    "cefr": "C2",
+    "definition": "a drug used to bring down high blood pressure",
+    "context": "He remembered the labetalol.",
+    "example": "Her blood pressure was dangerously high, so the doctor gave her labetalol to lower it.",
+    "distractors": [
+      "electrocardiograph",
+      "epenthesis",
+      "peeress"
+    ],
+    "synset": "oewn-03635835-n",
+    "rev": 3
+  },
+  {
+    "lemma": "splitsville",
+    "pos": "noun",
+    "rank": 37873,
+    "cefr": "C2",
+    "definition": "the end of a marriage or romantic relationship",
+    "context": "He remembered the splitsville.",
+    "example": "After months of arguments, it was splitsville for the couple, and he moved out of their flat.",
+    "distractors": [
+      "gourde",
+      "mydriasis",
+      "dishrag"
+    ],
+    "synset": "oewn-00216401-n",
+    "rev": 2
+  },
+  {
+    "lemma": "eyeshade",
+    "pos": "noun",
+    "rank": 37895,
+    "cefr": "C2",
+    "definition": "a stiff curved piece worn on the forehead to block bright light",
+    "context": "I asked about the eyeshade.",
+    "example": "The old accountant wore a green eyeshade to protect himself from the bright lamp above his desk.",
+    "distractors": [
+      "stonecrop",
+      "ninepin",
+      "rissole"
+    ],
+    "synset": "oewn-02841963-n",
+    "rev": 2
+  },
+  {
+    "lemma": "backwoodsman",
+    "pos": "noun",
+    "rank": 37897,
+    "cefr": "C2",
+    "definition": "a person who lives in a wild forest far from any town",
+    "context": "He remembered the backwoodsman.",
+    "example": "The old backwoodsman hunted for his food and walked to the nearest town only twice a year.",
+    "distractors": [
+      "murkiness",
+      "exosphere",
+      "urokinase"
+    ],
+    "synset": "oewn-10132841-n",
+    "rev": 1
+  },
+  {
+    "lemma": "plastically",
+    "pos": "adv",
+    "rank": 37981,
+    "cefr": "C2",
+    "definition": "in a way that lets something be shaped without breaking",
+    "context": "It did this plastically.",
+    "example": "When heated, the metal bends plastically and keeps its new shape after it cools.",
+    "distractors": [
+      "unrepentantly",
+      "grandiosely",
+      "remorsefully"
+    ],
+    "synset": "oewn-00227180-r",
+    "rev": 1
+  }
+]

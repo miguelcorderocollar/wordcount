@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "frogmouth",
+    "pos": "noun",
+    "rank": 42003,
+    "cefr": "C2",
+    "definition": "a night bird of Asia and Australia with a very wide bill",
+    "context": "She told me about the frogmouth.",
+    "example": "The frogmouth sat still all day, looking like a broken branch, then hunted insects at night.",
+    "distractors": [
+      "saprophyte",
+      "rubeola",
+      "laelia"
+    ],
+    "synset": "oewn-01839713-n",
+    "rev": 3
+  },
+  {
+    "lemma": "germander",
+    "pos": "noun",
+    "rank": 42007,
+    "cefr": "C2",
+    "definition": "a small plant of the mint family, often grown as a low hedge",
+    "context": "She told me about the germander.",
+    "example": "She planted germander around the herb garden and cut it into a neat, low hedge.",
+    "distractors": [
+      "omphalocele",
+      "wolframite",
+      "stinkhorn"
+    ],
+    "synset": "oewn-12890238-n",
+    "rev": 1
+  },
+  {
+    "lemma": "saprophyte",
+    "pos": "noun",
+    "rank": 42051,
+    "cefr": "C2",
+    "definition": "a living thing that feeds on dead plants and animals",
+    "context": "I asked about the saprophyte.",
+    "example": "This mushroom is a saprophyte, getting all its food from the dead leaves on the forest floor.",
+    "distractors": [
+      "ambitiousness",
+      "pignut",
+      "inula"
+    ],
+    "synset": "oewn-13144923-n",
+    "rev": 2
+  },
+  {
+    "lemma": "airsick",
+    "pos": "adj",
+    "rank": 42080,
+    "cefr": "B2",
+    "definition": "feeling ill because of the movement of a plane",
+    "context": "They said it was airsick.",
+    "example": "The flight was so bumpy that several passengers felt airsick and asked for paper bags.",
+    "distractors": [
+      "softish",
+      "placatory",
+      "justificatory"
+    ],
+    "synset": "oewn-02553445-s",
+    "rev": 3
+  },
+  {
+    "lemma": "ambitiousness",
+    "pos": "noun",
+    "rank": 42082,
+    "cefr": "C1",
+    "definition": "the quality of wanting very much to be successful",
+    "context": "I asked about the ambitiousness.",
+    "example": "Her ambitiousness was clear from the start, as she planned to run the company before she was thirty.",
+    "distractors": [
+      "unprofitability",
+      "pilferer",
+      "jackscrew"
+    ],
+    "synset": "oewn-04843499-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bondwoman",
+    "pos": "noun",
+    "rank": 42093,
+    "cefr": "C2",
+    "definition": "one forced to work for an owner without pay or freedom",
+    "context": "He remembered the bondwoman.",
+    "example": "The story tells of a bondwoman who worked without pay until she finally won her freedom.",
+    "distractors": [
+      "nescience",
+      "forepart",
+      "lusciousness"
+    ],
+    "synset": "oewn-09884474-n",
+    "rev": 3
+  },
+  {
+    "lemma": "calx",
+    "pos": "noun",
+    "rank": 42095,
+    "cefr": "C2",
+    "definition": "the powder left after a metal or mineral has been strongly heated",
+    "context": "He remembered the calx.",
+    "example": "The early chemist heated the metal until only a dull calx remained at the bottom of the dish.",
+    "distractors": [
+      "filaria",
+      "stonecrop",
+      "ninepin"
+    ],
+    "synset": "oewn-14814055-n",
+    "rev": 2
+  },
+  {
+    "lemma": "jackscrew",
+    "pos": "noun",
+    "rank": 42129,
+    "cefr": "C2",
+    "definition": "a device for lifting heavy things, worked by turning a threaded metal rod",
+    "context": "She told me about the jackscrew.",
+    "example": "The builders placed a jackscrew under each corner and slowly turned them to raise the old house.",
+    "distractors": [
+      "scallopini",
+      "squilla",
+      "southernwood"
+    ],
+    "synset": "oewn-03596215-n",
+    "rev": 2
+  },
+  {
+    "lemma": "justificatory",
+    "pos": "adj",
+    "rank": 42131,
+    "cefr": "C2",
+    "definition": "giving good reasons for an action or belief",
+    "context": "I thought it was justificatory.",
+    "example": "The report included a justificatory section explaining why the extra spending had been necessary.",
+    "distractors": [
+      "softish",
+      "placatory",
+      "airsick"
+    ],
+    "synset": "oewn-00927031-s",
+    "rev": 3
+  },
+  {
+    "lemma": "unweave",
+    "pos": "verb",
+    "rank": 42191,
+    "cefr": "C1",
+    "definition": "to separate the crossed threads of a piece of cloth",
+    "context": "They wanted to unweave it.",
+    "example": "She noticed a mistake in the pattern and had to unweave the last few rows of the rug.",
+    "distractors": [
+      "miscreate",
+      "federalise",
+      "bouse"
+    ],
+    "synset": "oewn-01521954-v",
+    "rev": 2
+  },
+  {
+    "lemma": "costate",
+    "pos": "adj",
+    "rank": 42229,
+    "cefr": "C2",
+    "definition": "having ribs, or raised lines that look like them",
+    "context": "They said it was costate.",
+    "example": "The shell is costate, with strong raised ribs running from the top to the outer edge.",
+    "distractors": [
+      "auscultatory",
+      "analyzable",
+      "pantropical"
+    ],
+    "synset": "oewn-02028877-s",
+    "rev": 1
+  },
+  {
+    "lemma": "devotedness",
+    "pos": "noun",
+    "rank": 42237,
+    "cefr": "C1",
+    "definition": "the quality of being very loving and loyal to someone",
+    "context": "I asked about the devotedness.",
+    "example": "His devotedness to his wife was plain to everyone, for he visited her in hospital every single day.",
+    "distractors": [
+      "unprofitability",
+      "frequentative",
+      "typification"
+    ],
+    "synset": "oewn-07559879-n",
+    "rev": 2
+  },
+  {
+    "lemma": "porringer",
+    "pos": "noun",
+    "rank": 42296,
+    "cefr": "C2",
+    "definition": "a small shallow bowl, usually with a handle",
+    "context": "She told me about the porringer.",
+    "example": "The child ate warm soup from a silver porringer, holding it by its little handle.",
+    "distractors": [
+      "playday",
+      "demander",
+      "nescience"
+    ],
+    "synset": "oewn-03991117-n",
+    "rev": 3
+  },
+  {
+    "lemma": "remorsefully",
+    "pos": "adv",
+    "rank": 42302,
+    "cefr": "C1",
+    "definition": "in a way that shows deep regret for doing wrong",
+    "context": "She did it remorsefully.",
+    "example": "\"I should never have lied to you,\" she said remorsefully, with tears in her eyes.",
+    "distractors": [
+      "grandiosely",
+      "sketchily",
+      "unrepentantly"
+    ],
+    "synset": "oewn-00219478-r",
+    "rev": 1
+  },
+  {
+    "lemma": "tawdriness",
+    "pos": "noun",
+    "rank": 42314,
+    "cefr": "C2",
+    "definition": "the quality of being bright but cheap and in bad taste",
+    "context": "She told me about the tawdriness.",
+    "example": "The tawdriness of the hotel, with its plastic gold and fake jewels, disappointed the guests.",
+    "distractors": [
+      "prosthodontist",
+      "exteriorization",
+      "assimilator"
+    ],
+    "synset": "oewn-04825931-n",
+    "rev": 3
+  },
+  {
+    "lemma": "unanimated",
+    "pos": "adj",
+    "rank": 42323,
+    "cefr": "C1",
+    "definition": "dull and showing no energy or excitement",
+    "context": "I thought it was unanimated.",
+    "example": "The speaker's unanimated voice sent half of the audience to sleep within ten minutes.",
+    "distractors": [
+      "bracteate",
+      "unvented",
+      "uncombed"
+    ],
+    "synset": "oewn-00120219-a",
+    "rev": 2
+  },
+  {
+    "lemma": "whimsicality",
+    "pos": "noun",
+    "rank": 42335,
+    "cefr": "C2",
+    "definition": "the quality of acting on sudden, strange or funny ideas instead of reason",
+    "context": "They talked about the whimsicality.",
+    "example": "With typical whimsicality, he painted his front door with purple spots and named it Gerald.",
+    "distractors": [
+      "cellularity",
+      "prosthodontist",
+      "wolframite"
+    ],
+    "synset": "oewn-04679198-n",
+    "rev": 2
+  },
+  {
+    "lemma": "federalise",
+    "pos": "verb",
+    "rank": 42364,
+    "cefr": "C2",
+    "definition": "to join states under one central government while each keeps some powers",
+    "context": "They wanted to federalise it.",
+    "example": "The plan was to federalise the small states, giving them a shared government but keeping their local laws.",
+    "distractors": [
+      "unweave",
+      "miscreate",
+      "factorize"
+    ],
+    "synset": "oewn-00369847-v",
+    "rev": 2
+  },
+  {
+    "lemma": "raillery",
+    "pos": "noun",
+    "rank": 42406,
+    "cefr": "C2",
+    "definition": "a friendly exchange of jokes in which people make fun of each other",
+    "context": "She told me about the raillery.",
+    "example": "The old friends' raillery about each other's cooking kept everyone at the table laughing.",
+    "distractors": [
+      "stinkhorn",
+      "asepsis",
+      "vulgarism"
+    ],
+    "synset": "oewn-06790633-n",
+    "rev": 1
+  },
+  {
+    "lemma": "assimilator",
+    "pos": "noun",
+    "rank": 42438,
+    "cefr": "C2",
+    "definition": "one who takes in and absorbs new knowledge or ideas",
+    "context": "He remembered the assimilator.",
+    "example": "She was a quick assimilator of new ideas and soon understood everything her teacher explained.",
+    "distractors": [
+      "yellowthroat",
+      "bondwoman",
+      "bladderwort"
+    ],
+    "synset": "oewn-10271476-n",
+    "rev": 3
+  },
+  {
+    "lemma": "distrait",
+    "pos": "adj",
+    "rank": 42462,
+    "cefr": "C2",
+    "definition": "not paying attention because you are worried about something else",
+    "context": "She called it distrait.",
+    "example": "He seemed distrait at dinner, worrying about his exam results and missing half of what we said.",
+    "distractors": [
+      "unanimated",
+      "specifiable",
+      "auscultatory"
+    ],
+    "synset": "oewn-00166720-s",
+    "rev": 2
+  },
+  {
+    "lemma": "pilferer",
+    "pos": "noun",
+    "rank": 42507,
+    "cefr": "C2",
+    "definition": "a person who steals small things of little value",
+    "context": "They talked about the pilferer.",
+    "example": "The office pilferer took pens, tea bags and coins, but never anything expensive.",
+    "distractors": [
+      "warrener",
+      "germander",
+      "vulgarism"
+    ],
+    "synset": "oewn-10635720-n",
+    "rev": 1
+  },
+  {
+    "lemma": "prosthodontist",
+    "pos": "noun",
+    "rank": 42510,
+    "cefr": "C2",
+    "definition": "a dentist who specializes in replacing missing teeth with false ones",
+    "context": "I asked about the prosthodontist.",
+    "example": "After losing two teeth in a fall, he saw a prosthodontist, who fitted him with new ones.",
+    "distractors": [
+      "devotedness",
+      "whimsicality",
+      "righthander"
+    ],
+    "synset": "oewn-10478262-n",
+    "rev": 2
+  },
+  {
+    "lemma": "softish",
+    "pos": "adj",
+    "rank": 42524,
+    "cefr": "C1",
+    "definition": "fairly easy to press, rather than firm",
+    "context": "I thought it was softish.",
+    "example": "The pears were already softish, so we decided to eat them that evening.",
+    "distractors": [
+      "misogynous",
+      "airsick",
+      "propaedeutic"
+    ],
+    "synset": "oewn-01158389-s",
+    "rev": 3
+  },
+  {
+    "lemma": "yellowthroat",
+    "pos": "noun",
+    "rank": 42552,
+    "cefr": "C2",
+    "definition": "a small American bird with olive and bright golden feathers",
+    "context": "He remembered the yellowthroat.",
+    "example": "A yellowthroat sang from the reeds, showing its bright chest and olive-coloured back.",
+    "distractors": [
+      "athetosis",
+      "prolificacy",
+      "electrocardiograph"
+    ],
+    "synset": "oewn-01573317-n",
+    "rev": 3
+  },
+  {
+    "lemma": "nescience",
+    "pos": "noun",
+    "rank": 42631,
+    "cefr": "C2",
+    "definition": "a lack of knowledge",
+    "context": "I asked about the nescience.",
+    "example": "He admitted his complete nescience of modern physics and asked her to explain the basics.",
+    "distractors": [
+      "bondwoman",
+      "forepart",
+      "playday"
+    ],
+    "synset": "oewn-05997628-n",
+    "rev": 3
+  },
+  {
+    "lemma": "specifiable",
+    "pos": "adj",
+    "rank": 42649,
+    "cefr": "C2",
+    "definition": "able to be stated in an exact and detailed way",
+    "context": "I thought it was specifiable.",
+    "example": "The job has no specifiable end date, because nobody can say exactly how long the repairs will take.",
+    "distractors": [
+      "unanimated",
+      "costate",
+      "distrait"
+    ],
+    "synset": "oewn-01276143-s",
+    "rev": 2
+  },
+  {
+    "lemma": "unloose",
+    "pos": "verb",
+    "rank": 42660,
+    "cefr": "C2",
+    "definition": "to undo something that is tied or held tightly",
+    "context": "She tried to unloose it.",
+    "example": "He bent down to unloose the knots in the rope that held the boat.",
+    "distractors": [
+      "unweave",
+      "miscreate",
+      "federalise"
+    ],
+    "synset": "oewn-01287762-v",
+    "rev": 3
+  },
+  {
+    "lemma": "lusciousness",
+    "pos": "noun",
+    "rank": 42716,
+    "cefr": "C2",
+    "definition": "the quality of being delicious and full of juice",
+    "context": "I asked about the lusciousness.",
+    "example": "The lusciousness of the ripe peaches made us eat them all before we got home.",
+    "distractors": [
+      "assimilator",
+      "unicyclist",
+      "frogmouth"
+    ],
+    "synset": "oewn-05002958-n",
+    "rev": 3
+  },
+  {
+    "lemma": "miscreate",
+    "pos": "verb",
+    "rank": 42720,
+    "cefr": "C2",
+    "definition": "to make or shape something badly",
+    "context": "They seemed to miscreate it.",
+    "example": "Working in a hurry, the potter managed to miscreate every bowl, and none of them would stand straight.",
+    "distractors": [
+      "unweave",
+      "federalise",
+      "deracinate"
+    ],
+    "synset": "oewn-00703342-v",
+    "rev": 2
+  },
+  {
+    "lemma": "stinkhorn",
+    "pos": "noun",
+    "rank": 42756,
+    "cefr": "C2",
+    "definition": "a fungus with a tall stem and a very bad smell",
+    "context": "I asked about the stinkhorn.",
+    "example": "We smelled the stinkhorn before we saw it, standing among the leaves and covered in flies.",
+    "distractors": [
+      "cathexis",
+      "schottische",
+      "raillery"
+    ],
+    "synset": "oewn-13061063-n",
+    "rev": 1
+  },
+  {
+    "lemma": "vulgarism",
+    "pos": "noun",
+    "rank": 42773,
+    "cefr": "C2",
+    "definition": "a rude word that many people find offensive",
+    "context": "She told me about the vulgarism.",
+    "example": "The teacher told him to replace the vulgarism in his essay with a more polite word.",
+    "distractors": [
+      "pilferer",
+      "germander",
+      "raillery"
+    ],
+    "synset": "oewn-07139048-n",
+    "rev": 1
+  },
+  {
+    "lemma": "placatory",
+    "pos": "adj",
+    "rank": 42856,
+    "cefr": "C2",
+    "definition": "intended to make somebody less angry",
+    "context": "They said it was placatory.",
+    "example": "He gave her a placatory smile and quickly apologized for arriving so late.",
+    "distractors": [
+      "softish",
+      "misogynous",
+      "subacid"
+    ],
+    "synset": "oewn-00763371-s",
+    "rev": 3
+  },
+  {
+    "lemma": "righthander",
+    "pos": "noun",
+    "rank": 42866,
+    "cefr": "B2",
+    "definition": "a person whose stronger arm, used for writing, is not the left one",
+    "context": "They talked about the righthander.",
+    "example": "As a righthander, she found it almost impossible to write neatly with her left hand.",
+    "distractors": [
+      "dowitcher",
+      "germander",
+      "southernwood"
+    ],
+    "synset": "oewn-10550534-n",
+    "rev": 2
+  },
+  {
+    "lemma": "auscultatory",
+    "pos": "adj",
+    "rank": 42900,
+    "cefr": "C2",
+    "definition": "relating to listening to sounds inside the body, especially the heart",
+    "context": "I thought it was auscultatory.",
+    "example": "Using a stethoscope, the doctor made an auscultatory check of the patient's heart and lungs.",
+    "distractors": [
+      "unhewn",
+      "costate",
+      "gentlemanlike"
+    ],
+    "synset": "oewn-02660919-a",
+    "rev": 1
+  },
+  {
+    "lemma": "misogynous",
+    "pos": "adj",
+    "rank": 42950,
+    "cefr": "C2",
+    "definition": "showing hatred of women",
+    "context": "They said it was misogynous.",
+    "example": "Readers today are often shocked by the misogynous remarks about wives in the old book.",
+    "distractors": [
+      "uncorrectable",
+      "percipient",
+      "placatory"
+    ],
+    "synset": "oewn-01141816-s",
+    "rev": 3
+  },
+  {
+    "lemma": "playday",
+    "pos": "noun",
+    "rank": 42965,
+    "cefr": "C2",
+    "definition": "a time set aside for games and fun instead of work",
+    "context": "He remembered the playday.",
+    "example": "The school held a playday in June, with races, games and no lessons at all.",
+    "distractors": [
+      "bondwoman",
+      "porringer",
+      "nescience"
+    ],
+    "synset": "oewn-15163560-n",
+    "rev": 3
+  },
+  {
+    "lemma": "rubeola",
+    "pos": "noun",
+    "rank": 42979,
+    "cefr": "C2",
+    "definition": "an illness, common in children, that causes fever and red spots and spreads easily",
+    "context": "He remembered the rubeola.",
+    "example": "The child had a fever and red spots, and the doctor said it was rubeola, or measles.",
+    "distractors": [
+      "teliospore",
+      "righthander",
+      "whimsicality"
+    ],
+    "synset": "oewn-14146526-n",
+    "rev": 2
+  },
+  {
+    "lemma": "satyrical",
+    "pos": "adj",
+    "rank": 42980,
+    "cefr": "C2",
+    "definition": "like the half-man, half-goat creatures of Greek myth",
+    "context": "It seemed satyrical to me.",
+    "example": "The statue had a satyrical face, with pointed ears, small horns and a goat's beard.",
+    "distractors": [
+      "nonracial",
+      "justificatory",
+      "hadal"
+    ],
+    "synset": "oewn-03125549-a",
+    "rev": 3
+  },
+  {
+    "lemma": "southernwood",
+    "pos": "noun",
+    "rank": 42991,
+    "cefr": "C2",
+    "definition": "a European bush with thin, strong-smelling leaves, sometimes used in making beer",
+    "context": "They talked about the southernwood.",
+    "example": "She brushed past the southernwood by the gate, and its sharp, lemony smell filled the air.",
+    "distractors": [
+      "jackscrew",
+      "calx",
+      "rubeola"
+    ],
+    "synset": "oewn-11949760-n",
+    "rev": 2
+  }
+]

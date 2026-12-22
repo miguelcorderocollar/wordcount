@@ -1,0 +1,626 @@
+[
+  {
+    "lemma": "renal",
+    "pos": "adj",
+    "rank": 10006,
+    "cefr": "C2",
+    "definition": "relating to the kidneys",
+    "context": "They said it was renal.",
+    "example": "Patients with renal disease may need a machine to clean their blood.",
+    "distractors": [
+      "comical",
+      "colossal",
+      "adept"
+    ],
+    "synset": "oewn-02894903-a",
+    "rev": 3
+  },
+  {
+    "lemma": "accrue",
+    "pos": "verb",
+    "rank": 10027,
+    "cefr": "C2",
+    "definition": "to grow in amount over time, like interest on savings",
+    "context": "They saw it accrue.",
+    "example": "If you leave the money in the bank, interest will accrue every month.",
+    "distractors": [
+      "abstain",
+      "divest",
+      "bask"
+    ],
+    "synset": "oewn-00155677-v",
+    "rev": 3
+  },
+  {
+    "lemma": "shortlist",
+    "pos": "noun",
+    "rank": 10030,
+    "cefr": "B2",
+    "definition": "a small group of the best candidates, from which the winner is picked",
+    "context": "They talked about the shortlist.",
+    "example": "Eighty people applied for the job, but only four made the shortlist and were interviewed.",
+    "distractors": [
+      "humanist",
+      "understatement",
+      "extremity"
+    ],
+    "synset": "oewn-06507616-n",
+    "rev": 2
+  },
+  {
+    "lemma": "voodoo",
+    "pos": "noun",
+    "rank": 10034,
+    "cefr": "C1",
+    "definition": "a religion involving spirits and magic, practised mainly in Haiti",
+    "context": "I asked about the voodoo.",
+    "example": "In Haiti, voodoo ceremonies often include drumming and dancing to call the spirits.",
+    "distractors": [
+      "physique",
+      "voicemail",
+      "grouse"
+    ],
+    "synset": "oewn-06255946-n",
+    "rev": 3
+  },
+  {
+    "lemma": "plunder",
+    "pos": "verb",
+    "rank": 10042,
+    "cefr": "C1",
+    "definition": "to steal things from a place by force, especially during a war",
+    "context": "They wanted to plunder it.",
+    "example": "The pirates came ashore to plunder the village, and they carried away everything of value.",
+    "distractors": [
+      "emanate",
+      "quash",
+      "hasten"
+    ],
+    "synset": "oewn-02349564-v",
+    "rev": 2
+  },
+  {
+    "lemma": "barrage",
+    "pos": "noun",
+    "rank": 10049,
+    "cefr": "C1",
+    "definition": "a large number of questions or complaints that come very quickly",
+    "context": "I asked about the barrage.",
+    "example": "After the announcement, the manager faced a barrage of questions and hardly had time to answer.",
+    "distractors": [
+      "chesterfield",
+      "heresy",
+      "custard"
+    ],
+    "synset": "oewn-07097633-n",
+    "rev": 2
+  },
+  {
+    "lemma": "miscarriage",
+    "pos": "noun",
+    "rank": 10054,
+    "cefr": "B2",
+    "definition": "the natural loss of a baby early in pregnancy",
+    "context": "They talked about the miscarriage.",
+    "example": "After her miscarriage, the doctor told her that she could still have a healthy baby later.",
+    "distractors": [
+      "assortment",
+      "deluge",
+      "ukulele"
+    ],
+    "synset": "oewn-00231342-n",
+    "rev": 2
+  },
+  {
+    "lemma": "annexation",
+    "pos": "noun",
+    "rank": 10056,
+    "cefr": "C2",
+    "definition": "the act of a country taking over land and making it its own",
+    "context": "He remembered the annexation.",
+    "example": "The annexation of the island meant that its people suddenly had to follow another country's laws.",
+    "distractors": [
+      "abstraction",
+      "ard",
+      "understatement"
+    ],
+    "synset": "oewn-00079356-n",
+    "rev": 3
+  },
+  {
+    "lemma": "watermelon",
+    "pos": "noun",
+    "rank": 10057,
+    "cefr": "A2",
+    "definition": "a large green fruit with juicy red flesh and black seeds",
+    "context": "She told me about the watermelon.",
+    "example": "On hot afternoons we sat outside eating slices of cold watermelon and spitting out the seeds.",
+    "distractors": [
+      "cauldron",
+      "bison",
+      "spasm"
+    ],
+    "synset": "oewn-07772927-n",
+    "rev": 3
+  },
+  {
+    "lemma": "hanger",
+    "pos": "noun",
+    "rank": 10060,
+    "cefr": "B1",
+    "definition": "a shaped piece of wood, wire or plastic that holds clothes",
+    "context": "She told me about the hanger.",
+    "example": "Please put your coat on a hanger instead of throwing it over the chair.",
+    "distractors": [
+      "canister",
+      "stabilizer",
+      "unveiling"
+    ],
+    "synset": "oewn-03495985-n",
+    "rev": 3
+  },
+  {
+    "lemma": "illegitimate",
+    "pos": "adj",
+    "rank": 10106,
+    "cefr": "C1",
+    "definition": "born to parents who are not married to each other",
+    "context": "It seemed illegitimate to me.",
+    "example": "The duke never married her mother, so as an illegitimate daughter she could not inherit his title.",
+    "distractors": [
+      "archival",
+      "beheaded",
+      "brownish"
+    ],
+    "synset": "oewn-01410437-a",
+    "rev": 1
+  },
+  {
+    "lemma": "paranoia",
+    "pos": "noun",
+    "rank": 10171,
+    "cefr": "C1",
+    "definition": "a mental condition that makes someone falsely believe others want to harm them",
+    "context": "They talked about the paranoia.",
+    "example": "His paranoia grew so strong that he believed all his neighbours were secretly plotting against him.",
+    "distractors": [
+      "shortlist",
+      "lac",
+      "centimetre"
+    ],
+    "synset": "oewn-14421794-n",
+    "rev": 2
+  },
+  {
+    "lemma": "flutter",
+    "pos": "verb",
+    "rank": 10196,
+    "cefr": "C1",
+    "definition": "to move with small, quick, light movements, like a small bird's wings",
+    "context": "They saw it flutter.",
+    "example": "We watched the little flags flutter in the breeze above the market.",
+    "distractors": [
+      "annotate",
+      "counteract",
+      "plunder"
+    ],
+    "synset": "oewn-01882712-v",
+    "rev": 3
+  },
+  {
+    "lemma": "reluctance",
+    "pos": "noun",
+    "rank": 10205,
+    "cefr": "C1",
+    "definition": "a feeling of not wanting to do something",
+    "context": "I asked about the reluctance.",
+    "example": "She agreed to sing, but her reluctance was clear from the way she walked slowly to the stage.",
+    "distractors": [
+      "grandeur",
+      "aeronautics",
+      "voodoo"
+    ],
+    "synset": "oewn-04653300-n",
+    "rev": 3
+  },
+  {
+    "lemma": "dwindle",
+    "pos": "verb",
+    "rank": 10256,
+    "cefr": "C1",
+    "definition": "to gradually become smaller or fewer",
+    "context": "They saw it dwindle.",
+    "example": "As winter went on, the family watched their supply of firewood dwindle to a few logs.",
+    "distractors": [
+      "accrue",
+      "whiten",
+      "bask"
+    ],
+    "synset": "oewn-00268567-v",
+    "rev": 3
+  },
+  {
+    "lemma": "monstrous",
+    "pos": "adj",
+    "rank": 10300,
+    "cefr": "C1",
+    "definition": "very ugly and frightening, like something from a bad dream",
+    "context": "She called it monstrous.",
+    "example": "In the story, a monstrous creature with three heads and rotting skin frightens everyone who sees it.",
+    "distractors": [
+      "acidic",
+      "illegitimate",
+      "bureaucratic"
+    ],
+    "synset": "oewn-00223219-s",
+    "rev": 1
+  },
+  {
+    "lemma": "abstraction",
+    "pos": "noun",
+    "rank": 10331,
+    "cefr": "C1",
+    "definition": "a general idea not based on any real object or event",
+    "context": "I asked about the abstraction.",
+    "example": "Freedom can seem like an abstraction until you think of real choices in your own life.",
+    "distractors": [
+      "agitation",
+      "irradiation",
+      "annexation"
+    ],
+    "synset": "oewn-05862715-n",
+    "rev": 3
+  },
+  {
+    "lemma": "heresy",
+    "pos": "noun",
+    "rank": 10347,
+    "cefr": "C1",
+    "definition": "a belief that goes against the official teachings of a religion",
+    "context": "He remembered the heresy.",
+    "example": "The church said his new teaching was heresy because it went against its oldest beliefs.",
+    "distractors": [
+      "barrage",
+      "concerto",
+      "nacho"
+    ],
+    "synset": "oewn-05989297-n",
+    "rev": 2
+  },
+  {
+    "lemma": "supersede",
+    "pos": "verb",
+    "rank": 10350,
+    "cefr": "C2",
+    "definition": "to take the place of something older or less useful",
+    "context": "It will supersede them.",
+    "example": "Digital cameras began to supersede film cameras around the end of the 1990s.",
+    "distractors": [
+      "affix",
+      "pout",
+      "counteract"
+    ],
+    "synset": "oewn-02410532-v",
+    "rev": 3
+  },
+  {
+    "lemma": "bureaucratic",
+    "pos": "adj",
+    "rank": 10423,
+    "cefr": "C1",
+    "definition": "involving many official rules and a lot of paperwork",
+    "context": "They said it was bureaucratic.",
+    "example": "Getting a permit is a bureaucratic process, with six forms to fill in and four offices to visit.",
+    "distractors": [
+      "acidic",
+      "barbaric",
+      "monstrous"
+    ],
+    "synset": "oewn-03063024-a",
+    "rev": 1
+  },
+  {
+    "lemma": "lac",
+    "pos": "noun",
+    "rank": 10449,
+    "cefr": "C2",
+    "definition": "a sticky substance made by certain insects, used to give wood a shiny surface",
+    "context": "He remembered the lac.",
+    "example": "Workers scrape the lac that the insects leave on branches and use it to make varnish.",
+    "distractors": [
+      "chainsaw",
+      "tort",
+      "pedigree"
+    ],
+    "synset": "oewn-14725304-n",
+    "rev": 2
+  },
+  {
+    "lemma": "anthropologist",
+    "pos": "noun",
+    "rank": 10456,
+    "cefr": "C1",
+    "definition": "a person who studies human societies and customs",
+    "context": "I asked about the anthropologist.",
+    "example": "The anthropologist lived in the village for two years to study the people's customs and beliefs.",
+    "distractors": [
+      "vocalist",
+      "bistro",
+      "solace"
+    ],
+    "synset": "oewn-09815764-n",
+    "rev": 1
+  },
+  {
+    "lemma": "voicemail",
+    "pos": "noun",
+    "rank": 10496,
+    "cefr": "B1",
+    "definition": "a system that records spoken messages from callers when nobody answers",
+    "context": "He remembered the voicemail.",
+    "example": "She did not pick up, so I left a message on her voicemail asking her to call back.",
+    "distractors": [
+      "lube",
+      "valet",
+      "workflow"
+    ],
+    "synset": "oewn-06283265-n",
+    "rev": 2
+  },
+  {
+    "lemma": "pedigree",
+    "pos": "noun",
+    "rank": 10514,
+    "cefr": "C1",
+    "definition": "the recorded family history of an animal, showing its parents and earlier relatives",
+    "context": "They talked about the pedigree.",
+    "example": "The breeder showed us the puppy's pedigree, which listed its ancestors for five generations.",
+    "distractors": [
+      "meatball",
+      "paranoia",
+      "citadel"
+    ],
+    "synset": "oewn-04931084-n",
+    "rev": 2
+  },
+  {
+    "lemma": "glacial",
+    "pos": "adj",
+    "rank": 10532,
+    "cefr": "C1",
+    "definition": "connected with or made by huge, slow-moving masses of ice",
+    "context": "They said it was glacial.",
+    "example": "The deep valley was formed by glacial ice that slowly cut through the rock.",
+    "distractors": [
+      "hierarchical",
+      "analogous",
+      "directional"
+    ],
+    "synset": "oewn-02746751-a",
+    "rev": 2
+  },
+  {
+    "lemma": "visibly",
+    "pos": "adv",
+    "rank": 10561,
+    "cefr": "B2",
+    "definition": "in a way that other people can easily notice",
+    "context": "It was visibly like that.",
+    "example": "She was visibly nervous before her speech, and everyone could see her hands shaking.",
+    "distractors": [
+      "prematurely",
+      "professionally",
+      "experimentally"
+    ],
+    "synset": "oewn-00384120-r",
+    "rev": 1
+  },
+  {
+    "lemma": "uphill",
+    "pos": "adv",
+    "rank": 10601,
+    "cefr": "B2",
+    "definition": "towards the top of a slope",
+    "context": "They went uphill.",
+    "example": "We cycled uphill for an hour and then enjoyed an easy ride back to the valley.",
+    "distractors": [
+      "wrongly",
+      "cleanly",
+      "evenly"
+    ],
+    "synset": "oewn-00492608-r",
+    "rev": 3
+  },
+  {
+    "lemma": "directional",
+    "pos": "adj",
+    "rank": 10613,
+    "cefr": "C1",
+    "definition": "showing or relating to which way something points or moves",
+    "context": "They said it was directional.",
+    "example": "Follow the directional signs, and the arrows will lead you from the station to the museum.",
+    "distractors": [
+      "dismal",
+      "glacial",
+      "custodial"
+    ],
+    "synset": "oewn-02724710-a",
+    "rev": 2
+  },
+  {
+    "lemma": "censored",
+    "pos": "adj",
+    "rank": 10633,
+    "cefr": "C1",
+    "definition": "with parts removed because someone in power considered them unacceptable",
+    "context": "It seemed censored to me.",
+    "example": "The censored version of the letter had thick black lines over the soldier's location.",
+    "distractors": [
+      "analogous",
+      "synchronized",
+      "entangled"
+    ],
+    "synset": "oewn-00319840-a",
+    "rev": 3
+  },
+  {
+    "lemma": "subside",
+    "pos": "verb",
+    "rank": 10659,
+    "cefr": "C1",
+    "definition": "to gradually become less strong or severe",
+    "context": "It began to subside.",
+    "example": "Once the pain began to subside, he was able to stand up and walk slowly to the car.",
+    "distractors": [
+      "utilise",
+      "foretell",
+      "tiptoe"
+    ],
+    "synset": "oewn-00233328-v",
+    "rev": 1
+  },
+  {
+    "lemma": "abstain",
+    "pos": "verb",
+    "rank": 10728,
+    "cefr": "C1",
+    "definition": "to choose not to have something enjoyable, such as alcohol",
+    "context": "He wanted to abstain from it.",
+    "example": "His doctor told him to abstain from alcohol until he finished the medicine.",
+    "distractors": [
+      "accrue",
+      "supersede",
+      "pout"
+    ],
+    "synset": "oewn-01198570-v",
+    "rev": 3
+  },
+  {
+    "lemma": "colossal",
+    "pos": "adj",
+    "rank": 10744,
+    "cefr": "C1",
+    "definition": "extremely large",
+    "context": "I thought it was colossal.",
+    "example": "Visitors feel tiny beside the colossal stone statues, which are over 20 metres tall.",
+    "distractors": [
+      "renal",
+      "submerged",
+      "comical"
+    ],
+    "synset": "oewn-01387664-s",
+    "rev": 3
+  },
+  {
+    "lemma": "adept",
+    "pos": "adj",
+    "rank": 10800,
+    "cefr": "C1",
+    "definition": "very skilled at doing something",
+    "context": "It seemed adept to me.",
+    "example": "After years in busy kitchens, she is adept at preparing several dishes at once.",
+    "distractors": [
+      "milky",
+      "colossal",
+      "sedentary"
+    ],
+    "synset": "oewn-02234002-s",
+    "rev": 3
+  },
+  {
+    "lemma": "meatball",
+    "pos": "noun",
+    "rank": 10813,
+    "cefr": "A2",
+    "definition": "a small round piece of chopped beef or pork, often served with pasta",
+    "context": "He remembered the meatball.",
+    "example": "Grandma rolled the minced beef into a meatball and dropped it into the hot tomato sauce.",
+    "distractors": [
+      "metabolite",
+      "codex",
+      "fob"
+    ],
+    "synset": "oewn-07887412-n",
+    "rev": 1
+  },
+  {
+    "lemma": "understatement",
+    "pos": "noun",
+    "rank": 10824,
+    "cefr": "C1",
+    "definition": "a comment that makes something seem less important or serious than it is",
+    "context": "I asked about the understatement.",
+    "example": "Saying the mountain is quite tall is an understatement, because it is the highest in the world.",
+    "distractors": [
+      "footer",
+      "shortlist",
+      "humanist"
+    ],
+    "synset": "oewn-06771774-n",
+    "rev": 2
+  },
+  {
+    "lemma": "citadel",
+    "pos": "noun",
+    "rank": 10859,
+    "cefr": "C1",
+    "definition": "a strong castle in or above a city where people could shelter",
+    "context": "He remembered the citadel.",
+    "example": "When the enemy entered the city, the people ran up the hill to the citadel and shut its heavy gates.",
+    "distractors": [
+      "meatball",
+      "codex",
+      "flax"
+    ],
+    "synset": "oewn-02809273-n",
+    "rev": 1
+  },
+  {
+    "lemma": "analogous",
+    "pos": "adj",
+    "rank": 10863,
+    "cefr": "C1",
+    "definition": "similar in some ways to another thing, so the two can be compared",
+    "context": "They said it was analogous.",
+    "example": "The heart is analogous to a pump, because both push liquid through a system of tubes.",
+    "distractors": [
+      "monstrous",
+      "asymmetric",
+      "forceful"
+    ],
+    "synset": "oewn-02079377-s",
+    "rev": 2
+  },
+  {
+    "lemma": "archaic",
+    "pos": "adj",
+    "rank": 10864,
+    "cefr": "C1",
+    "definition": "extremely old and no longer suited to modern life",
+    "context": "It seemed archaic to me.",
+    "example": "The office still uses an archaic filing system with paper cards from the 1950s.",
+    "distractors": [
+      "manic",
+      "synchronized",
+      "transatlantic"
+    ],
+    "synset": "oewn-01643372-s",
+    "rev": 3
+  },
+  {
+    "lemma": "foreseeable",
+    "pos": "adj",
+    "rank": 10916,
+    "cefr": "C1",
+    "definition": "reasonable to expect, judging from what is already clear",
+    "context": "It seemed foreseeable to me.",
+    "example": "The flood was foreseeable, since the river had been rising for days.",
+    "distractors": [
+      "inseparable",
+      "archaic",
+      "involuntary"
+    ],
+    "synset": "oewn-01847614-s",
+    "rev": 3
+  }
+]

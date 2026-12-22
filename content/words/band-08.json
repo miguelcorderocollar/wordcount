@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "frightened",
+    "pos": "adj",
+    "rank": 7037,
+    "cefr": "A2",
+    "definition": "feeling fear",
+    "context": "She called it frightened.",
+    "example": "The frightened child hid under the bed when she heard the loud thunder.",
+    "distractors": [
+      "unsafe",
+      "hourly",
+      "improper"
+    ],
+    "synset": "oewn-00080219-s",
+    "rev": 2
+  },
+  {
+    "lemma": "duct",
+    "pos": "noun",
+    "rank": 7080,
+    "cefr": "C1",
+    "definition": "a tube that carries air, liquid or cables through a building",
+    "context": "I asked about the duct.",
+    "example": "Cool air flows through a metal duct in the ceiling to every room in the office.",
+    "distractors": [
+      "spruce",
+      "voodoo",
+      "hamburger"
+    ],
+    "synset": "oewn-03258101-n",
+    "rev": 3
+  },
+  {
+    "lemma": "tribune",
+    "pos": "noun",
+    "rank": 7140,
+    "cefr": "C2",
+    "definition": "an official in ancient Rome chosen to protect the rights of ordinary people",
+    "context": "They talked about the tribune.",
+    "example": "The poor citizens of Rome asked their tribune to stop the unfair law.",
+    "distractors": [
+      "hairstyle",
+      "bison",
+      "bristle"
+    ],
+    "synset": "oewn-10748480-n",
+    "rev": 3
+  },
+  {
+    "lemma": "onset",
+    "pos": "noun",
+    "rank": 7154,
+    "cefr": "C1",
+    "definition": "the beginning of something, especially something unpleasant",
+    "context": "I asked about the onset.",
+    "example": "Drink plenty of water and rest at the onset of a cold.",
+    "distractors": [
+      "ding",
+      "downfall",
+      "lieu"
+    ],
+    "synset": "oewn-07340590-n",
+    "rev": 3
+  },
+  {
+    "lemma": "mayo",
+    "pos": "noun",
+    "rank": 7163,
+    "cefr": "B2",
+    "definition": "a thick, cold, pale sauce made from eggs and oil",
+    "context": "He remembered the mayo.",
+    "example": "I spread some mayo on the bread before adding the chicken and lettuce.",
+    "distractors": [
+      "voicemail",
+      "excursion",
+      "barrage"
+    ],
+    "synset": "oewn-07850483-n",
+    "rev": 2
+  },
+  {
+    "lemma": "auburn",
+    "pos": "adj",
+    "rank": 7185,
+    "cefr": "C1",
+    "definition": "brown with some red in it, like some people's hair",
+    "context": "It seemed auburn to me.",
+    "example": "Her long auburn hair looked almost red in the evening sun.",
+    "distractors": [
+      "unconditional",
+      "glacial",
+      "directional"
+    ],
+    "synset": "oewn-00370893-s",
+    "rev": 2
+  },
+  {
+    "lemma": "char",
+    "pos": "verb",
+    "rank": 7191,
+    "cefr": "C1",
+    "definition": "to burn the surface of something so that it turns black",
+    "context": "He wanted to char it.",
+    "example": "Turn the peppers over the flame until you char the skin, then peel it off.",
+    "distractors": [
+      "seduce",
+      "cosplay",
+      "supersede"
+    ],
+    "synset": "oewn-00380111-v",
+    "rev": 3
+  },
+  {
+    "lemma": "vanished",
+    "pos": "adj",
+    "rank": 7215,
+    "cefr": "B2",
+    "definition": "gone completely, no longer existing",
+    "context": "She called it vanished.",
+    "example": "Old photographs are all that remain of the vanished village beneath the lake.",
+    "distractors": [
+      "adept",
+      "renal",
+      "censored"
+    ],
+    "synset": "oewn-00931655-s",
+    "rev": 3
+  },
+  {
+    "lemma": "vogue",
+    "pos": "noun",
+    "rank": 7265,
+    "cefr": "C1",
+    "definition": "the fashion that is popular at a particular time",
+    "context": "He remembered the vogue.",
+    "example": "Large round glasses were the vogue that year, and every shop window was full of them.",
+    "distractors": [
+      "goodwill",
+      "restroom",
+      "kilogram"
+    ],
+    "synset": "oewn-05758160-n",
+    "rev": 2
+  },
+  {
+    "lemma": "piston",
+    "pos": "noun",
+    "rank": 7275,
+    "cefr": "C1",
+    "definition": "a solid engine part that moves up and down inside a tube",
+    "context": "I asked about the piston.",
+    "example": "Burning fuel pushes the piston down inside the cylinder, and this movement turns the wheels of the car.",
+    "distractors": [
+      "broccoli",
+      "outage",
+      "finch"
+    ],
+    "synset": "oewn-03955226-n",
+    "rev": 2
+  },
+  {
+    "lemma": "clipper",
+    "pos": "noun",
+    "rank": 7285,
+    "cefr": "B2",
+    "definition": "a small tool for cutting hair or nails",
+    "context": "They talked about the clipper.",
+    "example": "The barber used an electric clipper to cut the hair at the back of his neck very short.",
+    "distractors": [
+      "vocalist",
+      "superpower",
+      "anthropologist"
+    ],
+    "synset": "oewn-03048919-n",
+    "rev": 1
+  },
+  {
+    "lemma": "emphasized",
+    "pos": "adj",
+    "rank": 7288,
+    "cefr": "B2",
+    "definition": "given extra force so that people notice it",
+    "context": "I thought it was emphasized.",
+    "example": "Read the sentence aloud and say the emphasized word more loudly than the others.",
+    "distractors": [
+      "accustomed",
+      "unconditional",
+      "frightened"
+    ],
+    "synset": "oewn-02327443-s",
+    "rev": 2
+  },
+  {
+    "lemma": "hourly",
+    "pos": "adj",
+    "rank": 7293,
+    "cefr": "B1",
+    "definition": "happening once every sixty minutes",
+    "context": "She called it hourly.",
+    "example": "There is an hourly bus to the airport, so if you miss the two o'clock, take the three o'clock.",
+    "distractors": [
+      "fuzzy",
+      "monumental",
+      "victorious"
+    ],
+    "synset": "oewn-01975876-s",
+    "rev": 1
+  },
+  {
+    "lemma": "overdose",
+    "pos": "verb",
+    "rank": 7344,
+    "cefr": "B2",
+    "definition": "to take so much of a drug that it is dangerous",
+    "context": "They did not overdose.",
+    "example": "People can overdose by accident if they take two different medicines that contain the same painkiller.",
+    "distractors": [
+      "utilise",
+      "unfold",
+      "subside"
+    ],
+    "synset": "oewn-00085106-v",
+    "rev": 1
+  },
+  {
+    "lemma": "heater",
+    "pos": "noun",
+    "rank": 7355,
+    "cefr": "B1",
+    "definition": "a machine used to make a room or water warm",
+    "context": "He remembered the heater.",
+    "example": "The bedroom was so cold that we switched on the electric heater before going to bed.",
+    "distractors": [
+      "binder",
+      "folly",
+      "caste"
+    ],
+    "synset": "oewn-03513245-n",
+    "rev": 2
+  },
+  {
+    "lemma": "ding",
+    "pos": "noun",
+    "rank": 7379,
+    "cefr": "B2",
+    "definition": "a short, high ringing sound",
+    "context": "They talked about the ding.",
+    "example": "We heard the ding of the lift, and then its doors opened.",
+    "distractors": [
+      "reluctance",
+      "onset",
+      "clutter"
+    ],
+    "synset": "oewn-07397857-n",
+    "rev": 3
+  },
+  {
+    "lemma": "sane",
+    "pos": "adj",
+    "rank": 7440,
+    "cefr": "B2",
+    "definition": "having a healthy mind and able to think clearly",
+    "context": "It seemed sane to me.",
+    "example": "The doctors agreed that he was sane and understood exactly what he was doing.",
+    "distractors": [
+      "electromagnetic",
+      "funky",
+      "involuntary"
+    ],
+    "synset": "oewn-02080847-a",
+    "rev": 3
+  },
+  {
+    "lemma": "breakup",
+    "pos": "noun",
+    "rank": 7475,
+    "cefr": "B2",
+    "definition": "the end of a romantic relationship",
+    "context": "He remembered the breakup.",
+    "example": "After the breakup with her boyfriend, she moved out of their flat and stayed with her sister.",
+    "distractors": [
+      "eternity",
+      "solace",
+      "meteorology"
+    ],
+    "synset": "oewn-00216181-n",
+    "rev": 1
+  },
+  {
+    "lemma": "legalize",
+    "pos": "verb",
+    "rank": 7491,
+    "cefr": "B2",
+    "definition": "to change the rules of a country so that something is allowed",
+    "context": "They wanted to legalize it.",
+    "example": "The country voted to legalize the sale of raw milk, which had been banned for years.",
+    "distractors": [
+      "seduce",
+      "char",
+      "cosplay"
+    ],
+    "synset": "oewn-02487025-v",
+    "rev": 3
+  },
+  {
+    "lemma": "paddy",
+    "pos": "noun",
+    "rank": 7573,
+    "cefr": "C1",
+    "definition": "a field covered with shallow water where rice is grown",
+    "context": "She told me about the paddy.",
+    "example": "The farmers stood in the flooded paddy, planting young rice in long, straight rows.",
+    "distractors": [
+      "sultan",
+      "moustache",
+      "miscarriage"
+    ],
+    "synset": "oewn-08631804-n",
+    "rev": 2
+  },
+  {
+    "lemma": "torque",
+    "pos": "noun",
+    "rank": 7574,
+    "cefr": "C2",
+    "definition": "a force that makes something turn around a central point",
+    "context": "I asked about the torque.",
+    "example": "A longer spanner gives you more torque, so it is easier to turn a tight bolt.",
+    "distractors": [
+      "stature",
+      "mythology",
+      "watermelon"
+    ],
+    "synset": "oewn-11540135-n",
+    "rev": 3
+  },
+  {
+    "lemma": "appropriation",
+    "pos": "noun",
+    "rank": 7581,
+    "cefr": "C2",
+    "definition": "the act of taking something for your own use, often without permission",
+    "context": "He remembered the appropriation.",
+    "example": "The artist complained about the company's appropriation of her designs, which it had printed on shirts without asking.",
+    "distractors": [
+      "estimation",
+      "decomposition",
+      "hangover"
+    ],
+    "synset": "oewn-00084795-n",
+    "rev": 2
+  },
+  {
+    "lemma": "goodwill",
+    "pos": "noun",
+    "rank": 7637,
+    "cefr": "C1",
+    "definition": "a kind and friendly feeling towards other people",
+    "context": "They talked about the goodwill.",
+    "example": "As a gesture of goodwill, our new neighbours brought us a cake on the day we moved in.",
+    "distractors": [
+      "vogue",
+      "fleece",
+      "restroom"
+    ],
+    "synset": "oewn-04647713-n",
+    "rev": 2
+  },
+  {
+    "lemma": "unsafe",
+    "pos": "adj",
+    "rank": 7650,
+    "cefr": "B1",
+    "definition": "likely to cause people harm",
+    "context": "It seemed unsafe to me.",
+    "example": "The old bridge is unsafe, so the council has closed it until it can be repaired.",
+    "distractors": [
+      "pediatric",
+      "milky",
+      "underway"
+    ],
+    "synset": "oewn-02066198-a",
+    "rev": 2
+  },
+  {
+    "lemma": "mythology",
+    "pos": "noun",
+    "rank": 7654,
+    "cefr": "B2",
+    "definition": "the ancient stories of a culture about its gods and heroes",
+    "context": "She told me about the mythology.",
+    "example": "In Greek mythology, Zeus was the king of the gods and threw lightning from the sky.",
+    "distractors": [
+      "watershed",
+      "torque",
+      "clump"
+    ],
+    "synset": "oewn-07994846-n",
+    "rev": 3
+  },
+  {
+    "lemma": "sultan",
+    "pos": "noun",
+    "rank": 7659,
+    "cefr": "C1",
+    "definition": "the ruler of a Muslim country, especially in the past",
+    "context": "I asked about the sultan.",
+    "example": "The sultan ruled his lands from a grand palace beside the sea, as his father had done.",
+    "distractors": [
+      "mayo",
+      "ballroom",
+      "paddy"
+    ],
+    "synset": "oewn-10693754-n",
+    "rev": 2
+  },
+  {
+    "lemma": "fuzzy",
+    "pos": "adj",
+    "rank": 7670,
+    "cefr": "B2",
+    "definition": "not clear in shape or detail",
+    "context": "They said it was fuzzy.",
+    "example": "The photo was so fuzzy that we could not tell who was standing by the door.",
+    "distractors": [
+      "satisfactory",
+      "victorious",
+      "fertile"
+    ],
+    "synset": "oewn-00785203-s",
+    "rev": 1
+  },
+  {
+    "lemma": "torpedo",
+    "pos": "noun",
+    "rank": 7676,
+    "cefr": "C1",
+    "definition": "a long bomb that travels underwater to hit ships",
+    "context": "They talked about the torpedo.",
+    "example": "The submarine fired a torpedo, which sped through the water towards the empty target ship.",
+    "distractors": [
+      "midterm",
+      "lotus",
+      "ding"
+    ],
+    "synset": "oewn-04463707-n",
+    "rev": 3
+  },
+  {
+    "lemma": "puck",
+    "pos": "noun",
+    "rank": 7688,
+    "cefr": "B2",
+    "definition": "the hard, flat rubber disc that players hit in ice hockey",
+    "context": "She told me about the puck.",
+    "example": "The player hit the puck across the ice and past the goalkeeper to win the hockey match.",
+    "distractors": [
+      "climax",
+      "auntie",
+      "neutron"
+    ],
+    "synset": "oewn-04025935-n",
+    "rev": 1
+  },
+  {
+    "lemma": "moustache",
+    "pos": "noun",
+    "rank": 7730,
+    "cefr": "B1",
+    "definition": "a line of hair that a man grows above his mouth",
+    "context": "They talked about the moustache.",
+    "example": "He shaved off his beard but kept the thick moustache on his upper lip.",
+    "distractors": [
+      "tyranny",
+      "heresy",
+      "outage"
+    ],
+    "synset": "oewn-05269684-n",
+    "rev": 2
+  },
+  {
+    "lemma": "decor",
+    "pos": "noun",
+    "rank": 7792,
+    "cefr": "B2",
+    "definition": "the style of the furniture, colours and objects in a room",
+    "context": "He remembered the decor.",
+    "example": "The restaurant has simple decor, with white walls, wooden tables and a few green plants.",
+    "distractors": [
+      "superpower",
+      "piston",
+      "tyranny"
+    ],
+    "synset": "oewn-03584524-n",
+    "rev": 2
+  },
+  {
+    "lemma": "climax",
+    "pos": "noun",
+    "rank": 7799,
+    "cefr": "B2",
+    "definition": "the most exciting or important point, usually near the end",
+    "context": "I asked about the climax.",
+    "example": "The film reaches its climax when the two brothers finally meet face to face on the bridge.",
+    "distractors": [
+      "discord",
+      "pretext",
+      "meatball"
+    ],
+    "synset": "oewn-07431643-n",
+    "rev": 1
+  },
+  {
+    "lemma": "equate",
+    "pos": "verb",
+    "rank": 7820,
+    "cefr": "C1",
+    "definition": "to think of two things as being the same",
+    "context": "They wanted to equate them.",
+    "example": "Many people equate money with happiness, but some of the richest people I know are miserable.",
+    "distractors": [
+      "emanate",
+      "toil",
+      "rebind"
+    ],
+    "synset": "oewn-00655291-v",
+    "rev": 2
+  },
+  {
+    "lemma": "evenly",
+    "pos": "adv",
+    "rank": 7825,
+    "cefr": "B2",
+    "definition": "in equal amounts or shares",
+    "context": "They did it evenly.",
+    "example": "Divide the dough evenly between the two tins so that both cakes are the same size.",
+    "distractors": [
+      "wrongly",
+      "wisely",
+      "uphill"
+    ],
+    "synset": "oewn-00333793-r",
+    "rev": 3
+  },
+  {
+    "lemma": "funky",
+    "pos": "adj",
+    "rank": 7899,
+    "cefr": "B2",
+    "definition": "stylish in an unusual and fun way",
+    "context": "I thought it was funky.",
+    "example": "She wore funky purple boots and a jacket covered in bright patches.",
+    "distractors": [
+      "sane",
+      "astronomical",
+      "cinematic"
+    ],
+    "synset": "oewn-00612141-s",
+    "rev": 3
+  },
+  {
+    "lemma": "wavelength",
+    "pos": "noun",
+    "rank": 7911,
+    "cefr": "C1",
+    "definition": "the distance between one peak and the next in light or sound",
+    "context": "He remembered the wavelength.",
+    "example": "Red light has a longer wavelength than blue light, so its peaks are further apart.",
+    "distractors": [
+      "hairstyle",
+      "duct",
+      "grassland"
+    ],
+    "synset": "oewn-05093476-n",
+    "rev": 3
+  },
+  {
+    "lemma": "accustomed",
+    "pos": "adj",
+    "rank": 7912,
+    "cefr": "B2",
+    "definition": "familiar with something because you have experienced it often",
+    "context": "I thought it was accustomed.",
+    "example": "After ten years in Norway, she was accustomed to long, dark winters and hardly noticed them.",
+    "distractors": [
+      "emphasized",
+      "frightened",
+      "pediatric"
+    ],
+    "synset": "oewn-00491482-s",
+    "rev": 2
+  },
+  {
+    "lemma": "lotus",
+    "pos": "noun",
+    "rank": 7937,
+    "cefr": "B2",
+    "definition": "a water plant with large pink or white flowers",
+    "context": "He remembered the lotus.",
+    "example": "A pink lotus opened its petals above the still water of the temple pond.",
+    "distractors": [
+      "facet",
+      "tandem",
+      "torpedo"
+    ],
+    "synset": "oewn-11737868-n",
+    "rev": 3
+  },
+  {
+    "lemma": "electrode",
+    "pos": "noun",
+    "rank": 7941,
+    "cefr": "C1",
+    "definition": "a small metal part that carries current into or out of something",
+    "context": "They talked about the electrode.",
+    "example": "The nurse stuck an electrode to his chest so that the machine could record his heart's electrical signals.",
+    "distractors": [
+      "robotics",
+      "crease",
+      "puck"
+    ],
+    "synset": "oewn-03279707-n",
+    "rev": 1
+  },
+  {
+    "lemma": "seduce",
+    "pos": "verb",
+    "rank": 7950,
+    "cefr": "C1",
+    "definition": "to use charm to draw someone into a romantic or sexual relationship",
+    "context": "He tried to seduce her.",
+    "example": "In the film, a handsome spy tries to seduce a rich widow with compliments and candlelit dinners.",
+    "distractors": [
+      "entrust",
+      "formulate",
+      "redirect"
+    ],
+    "synset": "oewn-01431211-v",
+    "rev": 3
+  }
+]

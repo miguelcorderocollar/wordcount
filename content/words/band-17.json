@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "intoxicating",
+    "pos": "adj",
+    "rank": 16041,
+    "cefr": "C1",
+    "definition": "able to make a person drunk",
+    "context": "She called it intoxicating.",
+    "example": "The fruit juice becomes intoxicating after a few weeks, when its sugar has turned into alcohol.",
+    "distractors": [
+      "disconcerting",
+      "lustrous",
+      "audiovisual"
+    ],
+    "synset": "oewn-01162626-s",
+    "rev": 2
+  },
+  {
+    "lemma": "cynic",
+    "pos": "noun",
+    "rank": 16117,
+    "cefr": "C1",
+    "definition": "a person who believes that others act only for selfish reasons",
+    "context": "They talked about the cynic.",
+    "example": "A cynic would say that the company gave money to charity only to improve its image.",
+    "distractors": [
+      "dispensation",
+      "plaything",
+      "reenactment"
+    ],
+    "synset": "oewn-10006070-n",
+    "rev": 3
+  },
+  {
+    "lemma": "candor",
+    "pos": "noun",
+    "rank": 16126,
+    "cefr": "C1",
+    "definition": "the quality of speaking openly and honestly",
+    "context": "I asked about the candor.",
+    "example": "She spoke with candor about her mistakes, and everyone respected her for telling the truth.",
+    "distractors": [
+      "consternation",
+      "throe",
+      "purveyor"
+    ],
+    "synset": "oewn-04878915-n",
+    "rev": 2
+  },
+  {
+    "lemma": "milieu",
+    "pos": "noun",
+    "rank": 16154,
+    "cefr": "C2",
+    "definition": "the social setting in which a person lives or works",
+    "context": "I asked about the milieu.",
+    "example": "She grew up in an artistic milieu, surrounded by painters, writers and musicians who visited her parents.",
+    "distractors": [
+      "mumps",
+      "promontory",
+      "yeshiva"
+    ],
+    "synset": "oewn-14537546-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bottomless",
+    "pos": "adj",
+    "rank": 16159,
+    "cefr": "B2",
+    "definition": "so deep that it seems to have no end",
+    "context": "It seemed bottomless to me.",
+    "example": "We dropped a stone into the bottomless pit and never heard it land.",
+    "distractors": [
+      "disobedient",
+      "faceless",
+      "nightmarish"
+    ],
+    "synset": "oewn-00694169-s",
+    "rev": 1
+  },
+  {
+    "lemma": "foolishly",
+    "pos": "adv",
+    "rank": 16168,
+    "cefr": "B2",
+    "definition": "in a silly way that shows poor judgement",
+    "context": "They did it foolishly.",
+    "example": "I foolishly left my umbrella at home, even though the sky was already full of dark clouds.",
+    "distractors": [
+      "organically",
+      "cleanly",
+      "posthumously"
+    ],
+    "synset": "oewn-00203162-r",
+    "rev": 3
+  },
+  {
+    "lemma": "melatonin",
+    "pos": "noun",
+    "rank": 16175,
+    "cefr": "C1",
+    "definition": "a natural chemical in the body that helps control when you sleep",
+    "context": "They talked about the melatonin.",
+    "example": "As it gets dark, your brain releases more melatonin, and you begin to feel ready for bed.",
+    "distractors": [
+      "showman",
+      "tussle",
+      "splat"
+    ],
+    "synset": "oewn-05418681-n",
+    "rev": 1
+  },
+  {
+    "lemma": "recombinant",
+    "pos": "adj",
+    "rank": 16236,
+    "cefr": "C2",
+    "definition": "made by joining genetic material from different sources",
+    "context": "I thought it was recombinant.",
+    "example": "The laboratory uses recombinant DNA, made from human and bacterial genes, to produce insulin.",
+    "distractors": [
+      "expectant",
+      "tsarist",
+      "inhospitable"
+    ],
+    "synset": "oewn-02798564-a",
+    "rev": 2
+  },
+  {
+    "lemma": "tiptoe",
+    "pos": "verb",
+    "rank": 16243,
+    "cefr": "B2",
+    "definition": "to walk quietly with your heels off the ground",
+    "context": "They had to tiptoe.",
+    "example": "I had to tiptoe past the bedroom so that I would not wake the baby.",
+    "distractors": [
+      "flay",
+      "foretell",
+      "venerate"
+    ],
+    "synset": "oewn-01927976-v",
+    "rev": 1
+  },
+  {
+    "lemma": "marauder",
+    "pos": "noun",
+    "rank": 16268,
+    "cefr": "C2",
+    "definition": "a person who roams around looking for places to attack and rob",
+    "context": "She told me about the marauder.",
+    "example": "The villagers built a high wall to keep out marauders who came to steal their animals.",
+    "distractors": [
+      "grabber",
+      "trawler",
+      "chowder"
+    ],
+    "synset": "oewn-10312833-n",
+    "rev": 3
+  },
+  {
+    "lemma": "cautionary",
+    "pos": "adj",
+    "rank": 16304,
+    "cefr": "C1",
+    "definition": "giving a warning about what could go wrong",
+    "context": "I thought it was cautionary.",
+    "example": "He told the new climbers a cautionary tale about a man who ignored the weather report.",
+    "distractors": [
+      "pungent",
+      "cursory",
+      "homesick"
+    ],
+    "synset": "oewn-01775648-s",
+    "rev": 3
+  },
+  {
+    "lemma": "disconcerting",
+    "pos": "adj",
+    "rank": 16314,
+    "cefr": "C1",
+    "definition": "making you feel slightly worried, confused and uncomfortable",
+    "context": "I thought it was disconcerting.",
+    "example": "It was disconcerting when the stranger already knew my name and stared at me without smiling.",
+    "distractors": [
+      "nightmarish",
+      "bottomless",
+      "doctrinal"
+    ],
+    "synset": "oewn-01814304-s",
+    "rev": 1
+  },
+  {
+    "lemma": "expectant",
+    "pos": "adj",
+    "rank": 16317,
+    "cefr": "C1",
+    "definition": "hopeful and excited because something is about to happen",
+    "context": "I thought it was expectant.",
+    "example": "An expectant crowd waited outside the theatre, hoping to see the actors arrive.",
+    "distractors": [
+      "recombinant",
+      "voluptuous",
+      "verdant"
+    ],
+    "synset": "oewn-01231670-s",
+    "rev": 2
+  },
+  {
+    "lemma": "monotonous",
+    "pos": "adj",
+    "rank": 16328,
+    "cefr": "C1",
+    "definition": "boring because it is always the same",
+    "context": "They said it was monotonous.",
+    "example": "The work was monotonous, with the same three movements repeated all day long.",
+    "distractors": [
+      "voracious",
+      "nether",
+      "pectoral"
+    ],
+    "synset": "oewn-00811387-s",
+    "rev": 3
+  },
+  {
+    "lemma": "bevel",
+    "pos": "noun",
+    "rank": 16368,
+    "cefr": "C2",
+    "definition": "a sloping edge cut on a piece of wood or glass",
+    "context": "He remembered the bevel.",
+    "example": "The mirror has a bevel all the way round, so its sloping edges catch the light.",
+    "distractors": [
+      "grimace",
+      "gonorrhea",
+      "hyperbole"
+    ],
+    "synset": "oewn-02836781-n",
+    "rev": 2
+  },
+  {
+    "lemma": "agitator",
+    "pos": "noun",
+    "rank": 16406,
+    "cefr": "C1",
+    "definition": "a person who stirs up others to protest or cause trouble",
+    "context": "They talked about the agitator.",
+    "example": "The factory owner blamed a single agitator for persuading the workers to stop work.",
+    "distractors": [
+      "candor",
+      "thrombosis",
+      "fluorine"
+    ],
+    "synset": "oewn-09798224-n",
+    "rev": 2
+  },
+  {
+    "lemma": "hyperbole",
+    "pos": "noun",
+    "rank": 16425,
+    "cefr": "C1",
+    "definition": "the use of extreme statements that are not meant to be taken as exact fact",
+    "context": "She told me about the hyperbole.",
+    "example": "Saying that you have told him a million times is hyperbole, not a real count.",
+    "distractors": [
+      "poncho",
+      "vestry",
+      "homemaker"
+    ],
+    "synset": "oewn-07121187-n",
+    "rev": 2
+  },
+  {
+    "lemma": "audiovisual",
+    "pos": "adj",
+    "rank": 16435,
+    "cefr": "B2",
+    "definition": "using both sound and pictures",
+    "context": "She called it audiovisual.",
+    "example": "The museum's audiovisual show uses film, music and recorded voices to tell the city's story.",
+    "distractors": [
+      "drowsy",
+      "apologetic",
+      "disconcerting"
+    ],
+    "synset": "oewn-02659097-a",
+    "rev": 1
+  },
+  {
+    "lemma": "bosh",
+    "pos": "noun",
+    "rank": 16444,
+    "cefr": "C2",
+    "definition": "any talk or idea that is silly and makes no sense",
+    "context": "They talked about the bosh.",
+    "example": "Grandfather said the story about the ghost was complete bosh and went back to his newspaper.",
+    "distractors": [
+      "miso",
+      "wheelbase",
+      "radon"
+    ],
+    "synset": "oewn-06623500-n",
+    "rev": 3
+  },
+  {
+    "lemma": "gratis",
+    "pos": "adv",
+    "rank": 16455,
+    "cefr": "C1",
+    "definition": "without any payment being asked",
+    "context": "They did it gratis.",
+    "example": "The hotel was sorry about the noise, so it gave us breakfast gratis.",
+    "distractors": [
+      "unbeknownst",
+      "optimally",
+      "experimentally"
+    ],
+    "synset": "oewn-00259685-r",
+    "rev": 2
+  },
+  {
+    "lemma": "excommunicate",
+    "pos": "verb",
+    "rank": 16498,
+    "cefr": "C2",
+    "definition": "to officially ban someone from being a member of a church",
+    "context": "They wanted to excommunicate him.",
+    "example": "The bishop threatened to excommunicate the priest for teaching ideas that went against the church.",
+    "distractors": [
+      "hyperventilate",
+      "tantalize",
+      "pucker"
+    ],
+    "synset": "oewn-01032430-v",
+    "rev": 3
+  },
+  {
+    "lemma": "grimace",
+    "pos": "noun",
+    "rank": 16500,
+    "cefr": "C1",
+    "definition": "a twisted look on the face that shows pain or disgust",
+    "context": "She told me about the grimace.",
+    "example": "He swallowed the bitter medicine with a grimace and quickly reached for some water.",
+    "distractors": [
+      "molybdenum",
+      "wheelbarrow",
+      "meringue"
+    ],
+    "synset": "oewn-06890628-n",
+    "rev": 2
+  },
+  {
+    "lemma": "pectoral",
+    "pos": "adj",
+    "rank": 16506,
+    "cefr": "C2",
+    "definition": "relating to the chest",
+    "context": "They said it was pectoral.",
+    "example": "Push-ups are a simple way to strengthen the pectoral muscles at the front of your body.",
+    "distractors": [
+      "unsubstantiated",
+      "voracious",
+      "encircling"
+    ],
+    "synset": "oewn-02871478-a",
+    "rev": 3
+  },
+  {
+    "lemma": "chinook",
+    "pos": "noun",
+    "rank": 16507,
+    "cefr": "C2",
+    "definition": "a warm, dry wind that blows down the east side of the Rocky Mountains",
+    "context": "She told me about the chinook.",
+    "example": "The chinook blew down from the mountains and melted the snow in a few hours.",
+    "distractors": [
+      "flathead",
+      "lyceum",
+      "dystopia"
+    ],
+    "synset": "oewn-11458726-n",
+    "rev": 1
+  },
+  {
+    "lemma": "grayish",
+    "pos": "adj",
+    "rank": 16515,
+    "cefr": "B1",
+    "definition": "having a dull colour close to that of ash or rain clouds",
+    "context": "It seemed grayish to me.",
+    "example": "The old white curtains had turned a grayish color after years of dust and smoke.",
+    "distractors": [
+      "exploitative",
+      "meandering",
+      "homesick"
+    ],
+    "synset": "oewn-00390371-s",
+    "rev": 3
+  },
+  {
+    "lemma": "zealot",
+    "pos": "noun",
+    "rank": 16531,
+    "cefr": "C1",
+    "definition": "a person whose beliefs are so strong that they become extreme",
+    "context": "They talked about the zealot.",
+    "example": "He was a zealot about exercise and criticized anyone who missed a single day of training.",
+    "distractors": [
+      "fishnet",
+      "shad",
+      "anagram"
+    ],
+    "synset": "oewn-10421831-n",
+    "rev": 2
+  },
+  {
+    "lemma": "denominate",
+    "pos": "verb",
+    "rank": 16534,
+    "cefr": "C2",
+    "definition": "to give a particular name to something",
+    "context": "They wanted to denominate it.",
+    "example": "The scientists chose to denominate the new substance after the town where it was found.",
+    "distractors": [
+      "embattle",
+      "energise",
+      "monopolize"
+    ],
+    "synset": "oewn-01032165-v",
+    "rev": 2
+  },
+  {
+    "lemma": "meandering",
+    "pos": "adj",
+    "rank": 16535,
+    "cefr": "C1",
+    "definition": "following a path with many bends instead of a straight one",
+    "context": "They said it was meandering.",
+    "example": "We followed the meandering river through the valley, turning left and right every few minutes.",
+    "distractors": [
+      "expectant",
+      "egotistical",
+      "spacy"
+    ],
+    "synset": "oewn-00766950-s",
+    "rev": 3
+  },
+  {
+    "lemma": "doctrinal",
+    "pos": "adj",
+    "rank": 16595,
+    "cefr": "C2",
+    "definition": "relating to the official beliefs of a church or similar group",
+    "context": "She called it doctrinal.",
+    "example": "The two churches split after a doctrinal argument about what happens to the soul after death.",
+    "distractors": [
+      "inertial",
+      "ulcerative",
+      "counterintuitive"
+    ],
+    "synset": "oewn-03017733-a",
+    "rev": 1
+  },
+  {
+    "lemma": "homesick",
+    "pos": "adj",
+    "rank": 16607,
+    "cefr": "B1",
+    "definition": "sad because you are away from your family and the place you live",
+    "context": "I thought it was homesick.",
+    "example": "During her first month at university abroad, she felt homesick and called her parents every night.",
+    "distractors": [
+      "grayish",
+      "raspy",
+      "exploitative"
+    ],
+    "synset": "oewn-00892532-s",
+    "rev": 3
+  },
+  {
+    "lemma": "plop",
+    "pos": "noun",
+    "rank": 16681,
+    "cefr": "C1",
+    "definition": "a short, soft sound made by something dropping into water",
+    "context": "She told me about the plop.",
+    "example": "The frog jumped off the leaf and landed in the pond with a plop.",
+    "distractors": [
+      "selenium",
+      "acetone",
+      "wristwatch"
+    ],
+    "synset": "oewn-07404649-n",
+    "rev": 3
+  },
+  {
+    "lemma": "cursory",
+    "pos": "adj",
+    "rank": 16740,
+    "cefr": "C2",
+    "definition": "done quickly and without attention to detail",
+    "context": "She called it cursory.",
+    "example": "He gave the contract only a cursory look and missed an important mistake on page two.",
+    "distractors": [
+      "riparian",
+      "infertile",
+      "tatty"
+    ],
+    "synset": "oewn-00313032-s",
+    "rev": 3
+  },
+  {
+    "lemma": "monomer",
+    "pos": "noun",
+    "rank": 16760,
+    "cefr": "C2",
+    "definition": "a small molecule that can join with others to form long chains",
+    "context": "He remembered the monomer.",
+    "example": "To make this plastic, each monomer is linked to the next until a very long chain is formed.",
+    "distractors": [
+      "looter",
+      "ouster",
+      "adjuster"
+    ],
+    "synset": "oewn-14707124-n",
+    "rev": 2
+  },
+  {
+    "lemma": "selenium",
+    "pos": "noun",
+    "rank": 16772,
+    "cefr": "C2",
+    "definition": "a grey chemical element that conducts electricity better in light",
+    "context": "She told me about the selenium.",
+    "example": "Brazil nuts are rich in selenium, an element that the body needs in very small amounts.",
+    "distractors": [
+      "auger",
+      "bosh",
+      "eyeglasses"
+    ],
+    "synset": "oewn-14678354-n",
+    "rev": 3
+  },
+  {
+    "lemma": "poi",
+    "pos": "noun",
+    "rank": 16827,
+    "cefr": "C2",
+    "definition": "a soft Hawaiian food made from the crushed root of a plant",
+    "context": "She told me about the poi.",
+    "example": "At the feast in Hawaii, we ate roast pork with a bowl of sticky purple poi.",
+    "distractors": [
+      "rapporteur",
+      "bodega",
+      "sweatshop"
+    ],
+    "synset": "oewn-07890507-n",
+    "rev": 2
+  },
+  {
+    "lemma": "trawler",
+    "pos": "noun",
+    "rank": 16832,
+    "cefr": "C1",
+    "definition": "a fishing vessel that pulls a large net through the sea",
+    "context": "She told me about the trawler.",
+    "example": "The trawler returned to the harbour at dawn with its nets full of cod.",
+    "distractors": [
+      "auger",
+      "marauder",
+      "cynic"
+    ],
+    "synset": "oewn-04483351-n",
+    "rev": 3
+  },
+  {
+    "lemma": "centipede",
+    "pos": "noun",
+    "rank": 16860,
+    "cefr": "C1",
+    "definition": "a long, thin crawling creature with one pair of legs per body section",
+    "context": "They talked about the centipede.",
+    "example": "She lifted the stone and a centipede ran away on its many tiny legs.",
+    "distractors": [
+      "megabyte",
+      "hyperbole",
+      "chinook"
+    ],
+    "synset": "oewn-01787316-n",
+    "rev": 3
+  },
+  {
+    "lemma": "inertial",
+    "pos": "adj",
+    "rank": 16909,
+    "cefr": "C2",
+    "definition": "relating to how objects resist any change in their movement",
+    "context": "I thought it was inertial.",
+    "example": "When the bus stopped suddenly, inertial forces kept the passengers moving forward in their seats.",
+    "distractors": [
+      "compositional",
+      "audiovisual",
+      "doctrinal"
+    ],
+    "synset": "oewn-02759529-a",
+    "rev": 1
+  },
+  {
+    "lemma": "pungent",
+    "pos": "adj",
+    "rank": 16928,
+    "cefr": "C1",
+    "definition": "having a very strong, sharp smell or taste",
+    "context": "She called it pungent.",
+    "example": "The pungent smell of raw garlic stayed on his fingers for hours.",
+    "distractors": [
+      "apical",
+      "femoral",
+      "monotonous"
+    ],
+    "synset": "oewn-02407331-s",
+    "rev": 3
+  },
+  {
+    "lemma": "prospector",
+    "pos": "noun",
+    "rank": 16983,
+    "cefr": "C2",
+    "definition": "a person who searches the land for gold or other minerals",
+    "context": "They talked about the prospector.",
+    "example": "The old prospector spent years digging in the hills before he found any gold.",
+    "distractors": [
+      "agitator",
+      "exterminator",
+      "nihilism"
+    ],
+    "synset": "oewn-10504883-n",
+    "rev": 3
+  }
+]

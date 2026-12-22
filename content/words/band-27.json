@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "preservationist",
+    "pos": "noun",
+    "rank": 26032,
+    "cefr": "C1",
+    "definition": "a person who works to protect historic buildings or natural areas",
+    "context": "I asked about the preservationist.",
+    "example": "A local preservationist persuaded the city to repair the old theatre instead of knocking it down.",
+    "distractors": [
+      "mixologist",
+      "agriculturist",
+      "eisteddfod"
+    ],
+    "synset": "oewn-10486325-n",
+    "rev": 2
+  },
+  {
+    "lemma": "chambermaid",
+    "pos": "noun",
+    "rank": 26047,
+    "cefr": "C1",
+    "definition": "a woman whose job is to clean hotel bedrooms",
+    "context": "He remembered the chambermaid.",
+    "example": "The chambermaid knocked on the door and asked if she could change the sheets.",
+    "distractors": [
+      "goldenrod",
+      "smugness",
+      "sonority"
+    ],
+    "synset": "oewn-09925746-n",
+    "rev": 3
+  },
+  {
+    "lemma": "pinner",
+    "pos": "noun",
+    "rank": 26061,
+    "cefr": "C2",
+    "definition": "a woman's cap from earlier times with two long hanging flaps",
+    "context": "She told me about the pinner.",
+    "example": "The woman in the old painting wears a white pinner with long flaps falling to her shoulders.",
+    "distractors": [
+      "bookbinder",
+      "rejoinder",
+      "diluent"
+    ],
+    "synset": "oewn-03949724-n",
+    "rev": 3
+  },
+  {
+    "lemma": "enfranchise",
+    "pos": "verb",
+    "rank": 26064,
+    "cefr": "C2",
+    "definition": "to give someone the right to vote",
+    "context": "They wanted to enfranchise them.",
+    "example": "The new law will enfranchise citizens living abroad, who could not take part in elections before.",
+    "distractors": [
+      "conk",
+      "palpitate",
+      "fluoridate"
+    ],
+    "synset": "oewn-02482434-v",
+    "rev": 3
+  },
+  {
+    "lemma": "supernatant",
+    "pos": "noun",
+    "rank": 26075,
+    "cefr": "C2",
+    "definition": "the clear liquid left above solid material that has settled",
+    "context": "She told me about the supernatant.",
+    "example": "After the solid matter sank to the bottom of the tube, she poured the supernatant into a clean one.",
+    "distractors": [
+      "myocarditis",
+      "colostrum",
+      "outfall"
+    ],
+    "synset": "oewn-09474233-n",
+    "rev": 1
+  },
+  {
+    "lemma": "conk",
+    "pos": "verb",
+    "rank": 26101,
+    "cefr": "C2",
+    "definition": "to hit someone hard on the head",
+    "context": "I saw him conk her.",
+    "example": "A coconut fell from the tree and nearly conked him on the head as he slept.",
+    "distractors": [
+      "disincline",
+      "overstretch",
+      "propound"
+    ],
+    "synset": "oewn-01404025-v",
+    "rev": 2
+  },
+  {
+    "lemma": "sunless",
+    "pos": "adj",
+    "rank": 26180,
+    "cefr": "C1",
+    "definition": "dark or grey because no bright daylight comes through",
+    "context": "I thought it was sunless.",
+    "example": "After three sunless weeks of cloud and rain, everybody was longing for a bright blue sky.",
+    "distractors": [
+      "inimical",
+      "rudderless",
+      "adoptable"
+    ],
+    "synset": "oewn-00464004-s",
+    "rev": 3
+  },
+  {
+    "lemma": "dolman",
+    "pos": "noun",
+    "rank": 26246,
+    "cefr": "C2",
+    "definition": "a short, highly decorated jacket once worn by certain cavalry soldiers",
+    "context": "I asked about the dolman.",
+    "example": "The museum displays a hussar's dolman, a short blue jacket covered in rows of gold braid.",
+    "distractors": [
+      "ramekin",
+      "ghrelin",
+      "beignet"
+    ],
+    "synset": "oewn-03224669-n",
+    "rev": 2
+  },
+  {
+    "lemma": "disincline",
+    "pos": "verb",
+    "rank": 26270,
+    "cefr": "C2",
+    "definition": "to make someone less willing to do something",
+    "context": "It may disincline them.",
+    "example": "The long wait and rude service would disincline anyone to visit that restaurant again.",
+    "distractors": [
+      "browbeat",
+      "mollycoddle",
+      "finagle"
+    ],
+    "synset": "oewn-00683044-v",
+    "rev": 1
+  },
+  {
+    "lemma": "lockstep",
+    "pos": "noun",
+    "rank": 26299,
+    "cefr": "C2",
+    "definition": "a way of marching very close together, everyone moving the same leg in time",
+    "context": "He remembered the lockstep.",
+    "example": "The soldiers crossed the square in lockstep, each leg moving at exactly the same moment.",
+    "distractors": [
+      "poinsettia",
+      "bryozoan",
+      "soffit"
+    ],
+    "synset": "oewn-00292244-n",
+    "rev": 3
+  },
+  {
+    "lemma": "multiethnic",
+    "pos": "adj",
+    "rank": 26303,
+    "cefr": "C1",
+    "definition": "made up of people from several different races and cultures",
+    "context": "They said it was multiethnic.",
+    "example": "She grew up in a multiethnic neighborhood where families from a dozen backgrounds shared their food and festivals.",
+    "distractors": [
+      "metaphoric",
+      "misanthropic",
+      "neoplastic"
+    ],
+    "synset": "oewn-02257081-s",
+    "rev": 1
+  },
+  {
+    "lemma": "soaker",
+    "pos": "noun",
+    "rank": 26331,
+    "cefr": "C1",
+    "definition": "a very heavy fall of rain",
+    "context": "They talked about the soaker.",
+    "example": "After weeks of dry weather, last night's soaker filled the ponds and turned the paths to mud.",
+    "distractors": [
+      "statesmanship",
+      "presbyter",
+      "apiary"
+    ],
+    "synset": "oewn-11522520-n",
+    "rev": 3
+  },
+  {
+    "lemma": "poinsettia",
+    "pos": "noun",
+    "rank": 26346,
+    "cefr": "C2",
+    "definition": "a plant with large red leaves that look like petals, popular at Christmas",
+    "context": "I asked about the poinsettia.",
+    "example": "Every December she puts a poinsettia with bright red leaves on the table by the window.",
+    "distractors": [
+      "falchion",
+      "acetaldehyde",
+      "lockstep"
+    ],
+    "synset": "oewn-12940964-n",
+    "rev": 3
+  },
+  {
+    "lemma": "capon",
+    "pos": "noun",
+    "rank": 26484,
+    "cefr": "C2",
+    "definition": "a male chicken that has been made unable to breed and is raised for eating",
+    "context": "She told me about the capon.",
+    "example": "For the holiday dinner they roasted a capon, which was bigger and more tender than an ordinary chicken.",
+    "distractors": [
+      "jati",
+      "sailfish",
+      "hydroid"
+    ],
+    "synset": "oewn-01795171-n",
+    "rev": 3
+  },
+  {
+    "lemma": "peephole",
+    "pos": "noun",
+    "rank": 26485,
+    "cefr": "C1",
+    "definition": "a small opening in a door for looking through",
+    "context": "He remembered the peephole.",
+    "example": "When the bell rang, she looked through the peephole to see who was standing outside.",
+    "distractors": [
+      "topcoat",
+      "junco",
+      "activewear"
+    ],
+    "synset": "oewn-03911327-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bookbinding",
+    "pos": "noun",
+    "rank": 26492,
+    "cefr": "C1",
+    "definition": "the craft of joining pages together inside a cover",
+    "context": "I asked about the bookbinding.",
+    "example": "In the bookbinding class, we learned to sew the pages together and glue them into a leather cover.",
+    "distractors": [
+      "supernatant",
+      "stockroom",
+      "phial"
+    ],
+    "synset": "oewn-00608489-n",
+    "rev": 1
+  },
+  {
+    "lemma": "presbyter",
+    "pos": "noun",
+    "rank": 26495,
+    "cefr": "C2",
+    "definition": "an elder or minister in some Christian churches",
+    "context": "He remembered the presbyter.",
+    "example": "Each presbyter helped to guide the congregation and met with the other elders to make church decisions.",
+    "distractors": [
+      "ruiner",
+      "ganger",
+      "cottager"
+    ],
+    "synset": "oewn-10485397-n",
+    "rev": 2
+  },
+  {
+    "lemma": "abridgment",
+    "pos": "noun",
+    "rank": 26499,
+    "cefr": "C2",
+    "definition": "a shorter version of a book or other piece of writing",
+    "context": "I asked about the abridgment.",
+    "example": "The novel has nine hundred pages, so the class read an abridgment of only two hundred.",
+    "distractors": [
+      "preservationist",
+      "intercessor",
+      "splicer"
+    ],
+    "synset": "oewn-06479794-n",
+    "rev": 3
+  },
+  {
+    "lemma": "misanthrope",
+    "pos": "noun",
+    "rank": 26501,
+    "cefr": "C2",
+    "definition": "a person who dislikes people in general",
+    "context": "She told me about the misanthrope.",
+    "example": "The old misanthrope lived alone on the hill and avoided everyone because he thought all people were selfish.",
+    "distractors": [
+      "preemie",
+      "ringlet",
+      "cytology"
+    ],
+    "synset": "oewn-10341540-n",
+    "rev": 2
+  },
+  {
+    "lemma": "rejoinder",
+    "pos": "noun",
+    "rank": 26514,
+    "cefr": "C2",
+    "definition": "a quick, sharp reply, often a clever or critical one",
+    "context": "They talked about the rejoinder.",
+    "example": "When he complained about her cooking, her rejoinder was that he was welcome to make dinner himself.",
+    "distractors": [
+      "borderer",
+      "interrupter",
+      "supernatant"
+    ],
+    "synset": "oewn-07214582-n",
+    "rev": 3
+  },
+  {
+    "lemma": "axially",
+    "pos": "adv",
+    "rank": 26529,
+    "cefr": "C2",
+    "definition": "along or around the central line of an object",
+    "context": "It was done axially.",
+    "example": "The rod can move axially, sliding back and forth along its length, but it cannot move sideways.",
+    "distractors": [
+      "indifferently",
+      "frontally",
+      "operatively"
+    ],
+    "synset": "oewn-00077086-r",
+    "rev": 2
+  },
+  {
+    "lemma": "godforsaken",
+    "pos": "adj",
+    "rank": 26551,
+    "cefr": "C2",
+    "definition": "far from other places, empty and depressing",
+    "context": "She called it godforsaken.",
+    "example": "Our car broke down in some godforsaken place with no houses, no trees and no phone signal.",
+    "distractors": [
+      "kindhearted",
+      "capacious",
+      "crotchety"
+    ],
+    "synset": "oewn-01245976-s",
+    "rev": 3
+  },
+  {
+    "lemma": "neoplastic",
+    "pos": "adj",
+    "rank": 26570,
+    "cefr": "C2",
+    "definition": "relating to a tumour or other abnormal new growth in the body",
+    "context": "She called it neoplastic.",
+    "example": "Tests showed that the lump was neoplastic, so doctors checked whether the tumour was harmless or cancerous.",
+    "distractors": [
+      "metaphoric",
+      "multiethnic",
+      "accommodative"
+    ],
+    "synset": "oewn-02779043-a",
+    "rev": 1
+  },
+  {
+    "lemma": "goldenrod",
+    "pos": "noun",
+    "rank": 26632,
+    "cefr": "C2",
+    "definition": "a tall wild plant with clusters of small yellow flowers",
+    "context": "They talked about the goldenrod.",
+    "example": "By late summer, the field was bright yellow with goldenrod, and bees moved from flower to flower.",
+    "distractors": [
+      "switcheroo",
+      "peephole",
+      "alcalde"
+    ],
+    "synset": "oewn-12036428-n",
+    "rev": 2
+  },
+  {
+    "lemma": "undine",
+    "pos": "noun",
+    "rank": 26656,
+    "cefr": "C2",
+    "definition": "a female spirit that lives in water",
+    "context": "I asked about the undine.",
+    "example": "In the old tale, an undine rises from the lake and falls in love with a fisherman.",
+    "distractors": [
+      "misanthrope",
+      "preemie",
+      "dromedary"
+    ],
+    "synset": "oewn-09564457-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cottontail",
+    "pos": "noun",
+    "rank": 26669,
+    "cefr": "C2",
+    "definition": "a small wild North American rabbit, brown with some white fur behind",
+    "context": "He remembered the cottontail.",
+    "example": "A cottontail ran across the garden, showing a flash of white as it disappeared under the fence.",
+    "distractors": [
+      "abridgment",
+      "poinsettia",
+      "effendi"
+    ],
+    "synset": "oewn-02328018-n",
+    "rev": 3
+  },
+  {
+    "lemma": "browbeat",
+    "pos": "verb",
+    "rank": 26764,
+    "cefr": "C2",
+    "definition": "to frighten someone with threats or stern words, often to make them obey",
+    "context": "They tried to browbeat her.",
+    "example": "The manager tried to browbeat the staff into working on Sunday by shouting at them and threatening their jobs.",
+    "distractors": [
+      "finagle",
+      "outmanoeuvre",
+      "waylay"
+    ],
+    "synset": "oewn-01037071-v",
+    "rev": 1
+  },
+  {
+    "lemma": "ischium",
+    "pos": "noun",
+    "rank": 26776,
+    "cefr": "C2",
+    "definition": "the lowest of the three bones that form each side of the hips",
+    "context": "I asked about the ischium.",
+    "example": "When you sit on a hard chair, much of your weight rests on the ischium on each side.",
+    "distractors": [
+      "ology",
+      "lory",
+      "naturopathy"
+    ],
+    "synset": "oewn-05282965-n",
+    "rev": 2
+  },
+  {
+    "lemma": "beeper",
+    "pos": "noun",
+    "rank": 26780,
+    "cefr": "B2",
+    "definition": "a small device that makes sounds when someone is trying to contact you",
+    "context": "He remembered the beeper.",
+    "example": "Before mobile phones, the doctor carried a beeper so the hospital could reach her at any time.",
+    "distractors": [
+      "pinscher",
+      "armorer",
+      "minicomputer"
+    ],
+    "synset": "oewn-02826266-n",
+    "rev": 2
+  },
+  {
+    "lemma": "armorer",
+    "pos": "noun",
+    "rank": 26786,
+    "cefr": "C2",
+    "definition": "a person who makes or repairs weapons and protective metal suits",
+    "context": "He remembered the armorer.",
+    "example": "The knight took his damaged helmet to the armorer, who hammered the metal back into shape.",
+    "distractors": [
+      "spitter",
+      "beeper",
+      "animist"
+    ],
+    "synset": "oewn-09828372-n",
+    "rev": 2
+  },
+  {
+    "lemma": "blacktop",
+    "pos": "noun",
+    "rank": 26809,
+    "cefr": "C1",
+    "definition": "a dark, sticky material that hardens and is used to cover roads",
+    "context": "She told me about the blacktop.",
+    "example": "The workers spread fresh blacktop over the old road, and by evening cars could use it.",
+    "distractors": [
+      "cottontail",
+      "amyl",
+      "paca"
+    ],
+    "synset": "oewn-15001430-n",
+    "rev": 3
+  },
+  {
+    "lemma": "sailfish",
+    "pos": "noun",
+    "rank": 26856,
+    "cefr": "B2",
+    "definition": "a large, fast sea animal with a long pointed jaw and a tall back fin",
+    "context": "They talked about the sailfish.",
+    "example": "The sailfish leapt from the waves, its tall blue fin spread wide along its back.",
+    "distractors": [
+      "capon",
+      "chlorella",
+      "antiproton"
+    ],
+    "synset": "oewn-02632911-n",
+    "rev": 3
+  },
+  {
+    "lemma": "efferent",
+    "pos": "adj",
+    "rank": 26899,
+    "cefr": "C2",
+    "definition": "carrying nerve signals away from the brain and spinal cord",
+    "context": "She called it efferent.",
+    "example": "Efferent nerves carry orders from the brain to the muscles, telling them when to move.",
+    "distractors": [
+      "alliterative",
+      "locomotor",
+      "unbleached"
+    ],
+    "synset": "oewn-00334885-a",
+    "rev": 2
+  },
+  {
+    "lemma": "glute",
+    "pos": "noun",
+    "rank": 26937,
+    "cefr": "C1",
+    "definition": "any of the large muscles in your bottom",
+    "context": "I asked about the glute.",
+    "example": "He hurt a glute while running up the hill, and sitting down was painful for a week.",
+    "distractors": [
+      "terahertz",
+      "sabot",
+      "osteomyelitis"
+    ],
+    "synset": "oewn-05577760-n",
+    "rev": 3
+  },
+  {
+    "lemma": "effendi",
+    "pos": "noun",
+    "rank": 26970,
+    "cefr": "C2",
+    "definition": "a title of respect once used in Turkey for officials and educated men",
+    "context": "She told me about the effendi.",
+    "example": "In the Ottoman story, the servant bows to the official and says, \"Your coffee is ready, effendi.\"",
+    "distractors": [
+      "redfish",
+      "phagocyte",
+      "ischium"
+    ],
+    "synset": "oewn-09755222-n",
+    "rev": 2
+  },
+  {
+    "lemma": "eisteddfod",
+    "pos": "noun",
+    "rank": 26971,
+    "cefr": "C2",
+    "definition": "a Welsh festival with competitions in music, poetry and other arts",
+    "context": "He remembered the eisteddfod.",
+    "example": "Her choir travelled to Wales to sing at the eisteddfod and won second prize in the competition.",
+    "distractors": [
+      "catenary",
+      "goldenrod",
+      "ramekin"
+    ],
+    "synset": "oewn-00518287-n",
+    "rev": 2
+  },
+  {
+    "lemma": "homonymous",
+    "pos": "adj",
+    "rank": 26981,
+    "cefr": "C2",
+    "definition": "having the same spelling or sound but a different meaning",
+    "context": "It seemed homonymous to me.",
+    "example": "The \"bank\" of a river and the \"bank\" that keeps your money are homonymous words.",
+    "distractors": [
+      "unbleached",
+      "maintainable",
+      "efferent"
+    ],
+    "synset": "oewn-02751904-a",
+    "rev": 2
+  },
+  {
+    "lemma": "incomparably",
+    "pos": "adv",
+    "rank": 26983,
+    "cefr": "C1",
+    "definition": "by so much that nothing else comes close",
+    "context": "It was incomparably more so.",
+    "example": "The view from the top was incomparably beautiful, far beyond anything we had seen before.",
+    "distractors": [
+      "entertainingly",
+      "contemptuously",
+      "chaotically"
+    ],
+    "synset": "oewn-00372217-r",
+    "rev": 1
+  },
+  {
+    "lemma": "inefficiently",
+    "pos": "adv",
+    "rank": 26984,
+    "cefr": "B2",
+    "definition": "in a way that wastes time, energy or money",
+    "context": "They did it inefficiently.",
+    "example": "The old heater works so inefficiently that most of the warmth goes straight up the chimney.",
+    "distractors": [
+      "dispassionately",
+      "axially",
+      "soberly"
+    ],
+    "synset": "oewn-00237747-r",
+    "rev": 3
+  },
+  {
+    "lemma": "metaphoric",
+    "pos": "adj",
+    "rank": 26993,
+    "cefr": "C1",
+    "definition": "describing one thing as if it were another, not meant as literally true",
+    "context": "They said it was metaphoric.",
+    "example": "When he said he was drowning in work, his words were metaphoric, as there was no water involved.",
+    "distractors": [
+      "neoplastic",
+      "misanthropic",
+      "multiethnic"
+    ],
+    "synset": "oewn-01422657-s",
+    "rev": 1
+  }
+]

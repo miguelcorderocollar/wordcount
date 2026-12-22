@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "subgenus",
+    "pos": "noun",
+    "rank": 24043,
+    "cefr": "C2",
+    "definition": "a small group of closely related species within a larger one in biology",
+    "context": "She told me about the subgenus.",
+    "example": "The scientists placed the new bee in a subgenus with four other closely related species.",
+    "distractors": [
+      "chambermaid",
+      "sabot",
+      "pharmacopoeia"
+    ],
+    "synset": "oewn-08126590-n",
+    "rev": 3
+  },
+  {
+    "lemma": "reword",
+    "pos": "verb",
+    "rank": 24068,
+    "cefr": "B2",
+    "definition": "to change how something is said or written while keeping its meaning",
+    "context": "They wanted to reword it.",
+    "example": "The question confused the students, so the teacher had to reword it in simpler language.",
+    "distractors": [
+      "disabuse",
+      "conk",
+      "overstretch"
+    ],
+    "synset": "oewn-00963768-v",
+    "rev": 2
+  },
+  {
+    "lemma": "tableland",
+    "pos": "noun",
+    "rank": 24160,
+    "cefr": "C2",
+    "definition": "a large area of high, flat ground",
+    "context": "She told me about the tableland.",
+    "example": "After a steep climb, we reached the tableland, which stretched flat for miles high above the valleys.",
+    "distractors": [
+      "manse",
+      "yeller",
+      "rubidium"
+    ],
+    "synset": "oewn-09476138-n",
+    "rev": 1
+  },
+  {
+    "lemma": "conversationalist",
+    "pos": "noun",
+    "rank": 24171,
+    "cefr": "C1",
+    "definition": "a person who is good at talking with others in an interesting way",
+    "context": "I asked about the conversationalist.",
+    "example": "A brilliant conversationalist, he could keep a whole dinner table interested for hours.",
+    "distractors": [
+      "preservationist",
+      "bacteriophage",
+      "echolocation"
+    ],
+    "synset": "oewn-09981478-n",
+    "rev": 2
+  },
+  {
+    "lemma": "redefinition",
+    "pos": "noun",
+    "rank": 24179,
+    "cefr": "C1",
+    "definition": "the act of giving a new meaning to a word or idea",
+    "context": "He remembered the redefinition.",
+    "example": "The scientists' redefinition of the word planet meant that Pluto no longer counted as one.",
+    "distractors": [
+      "diminution",
+      "triplicate",
+      "ardor"
+    ],
+    "synset": "oewn-06758323-n",
+    "rev": 2
+  },
+  {
+    "lemma": "vagus",
+    "pos": "noun",
+    "rank": 24196,
+    "cefr": "C2",
+    "definition": "a long nerve linking the brain to the heart, lungs and stomach",
+    "context": "She told me about the vagus.",
+    "example": "Slow, deep breathing is thought to act on the vagus and help the heart slow down.",
+    "distractors": [
+      "woodsman",
+      "gneiss",
+      "effendi"
+    ],
+    "synset": "oewn-05487728-n",
+    "rev": 2
+  },
+  {
+    "lemma": "exploiter",
+    "pos": "noun",
+    "rank": 24208,
+    "cefr": "C1",
+    "definition": "a selfish person who takes advantage of others for their own gain",
+    "context": "She told me about the exploiter.",
+    "example": "The factory owner was an exploiter who grew rich by paying his workers almost nothing.",
+    "distractors": [
+      "minicomputer",
+      "digitizer",
+      "albinism"
+    ],
+    "synset": "oewn-10092334-n",
+    "rev": 1
+  },
+  {
+    "lemma": "returnable",
+    "pos": "adj",
+    "rank": 24257,
+    "cefr": "B2",
+    "definition": "that you can take or give back",
+    "context": "It seemed returnable to me.",
+    "example": "The bottles are returnable, so take them to the shop and you will get some money.",
+    "distractors": [
+      "godforsaken",
+      "capacious",
+      "inimical"
+    ],
+    "synset": "oewn-00780481-a",
+    "rev": 3
+  },
+  {
+    "lemma": "unadorned",
+    "pos": "adj",
+    "rank": 24269,
+    "cefr": "C1",
+    "definition": "plain, with nothing added to make it more attractive",
+    "context": "I thought it was unadorned.",
+    "example": "The room was completely unadorned, with bare white walls and no pictures, curtains or rugs.",
+    "distractors": [
+      "neoplastic",
+      "misanthropic",
+      "undignified"
+    ],
+    "synset": "oewn-00060656-a",
+    "rev": 1
+  },
+  {
+    "lemma": "gneiss",
+    "pos": "noun",
+    "rank": 24280,
+    "cefr": "C2",
+    "definition": "a hard rock with light and dark bands, formed by heat and pressure",
+    "context": "They talked about the gneiss.",
+    "example": "The cliff was made of gneiss, with pale and dark stripes running through the stone.",
+    "distractors": [
+      "vetch",
+      "trilby",
+      "ischium"
+    ],
+    "synset": "oewn-14913422-n",
+    "rev": 2
+  },
+  {
+    "lemma": "elegiac",
+    "pos": "adj",
+    "rank": 24357,
+    "cefr": "C2",
+    "definition": "expressing sadness, especially about the past or someone who has died",
+    "context": "They said it was elegiac.",
+    "example": "The film ends on an elegiac note, with the old man walking through the empty rooms of his childhood home.",
+    "distractors": [
+      "umpteenth",
+      "monosyllabic",
+      "intramuscular"
+    ],
+    "synset": "oewn-01368323-s",
+    "rev": 3
+  },
+  {
+    "lemma": "intramuscular",
+    "pos": "adj",
+    "rank": 24371,
+    "cefr": "C2",
+    "definition": "inside the body tissue that tightens to produce movement",
+    "context": "She called it intramuscular.",
+    "example": "The nurse gave him an intramuscular injection in the upper arm, pushing the needle deep below the skin.",
+    "distractors": [
+      "patellar",
+      "abstruse",
+      "pitiable"
+    ],
+    "synset": "oewn-02894142-a",
+    "rev": 2
+  },
+  {
+    "lemma": "rambunctious",
+    "pos": "adj",
+    "rank": 24384,
+    "cefr": "C2",
+    "definition": "noisy, full of energy and hard to control",
+    "context": "I thought it was rambunctious.",
+    "example": "The rambunctious children ran around the house shouting until their grandfather took them outside to play.",
+    "distractors": [
+      "sebaceous",
+      "homonymous",
+      "locomotor"
+    ],
+    "synset": "oewn-01670742-s",
+    "rev": 2
+  },
+  {
+    "lemma": "reuptake",
+    "pos": "noun",
+    "rank": 24387,
+    "cefr": "C2",
+    "definition": "the process by which a nerve cell absorbs a chemical it has just released",
+    "context": "They talked about the reuptake.",
+    "example": "The drug slows the reuptake of a brain chemical, so more of it stays between the nerve cells.",
+    "distractors": [
+      "bacteriophage",
+      "gneiss",
+      "sandbank"
+    ],
+    "synset": "oewn-13572599-n",
+    "rev": 3
+  },
+  {
+    "lemma": "scamp",
+    "pos": "noun",
+    "rank": 24401,
+    "cefr": "C2",
+    "definition": "a child who behaves badly in a funny, harmless way",
+    "context": "I asked about the scamp.",
+    "example": "That little scamp has hidden my glasses again and is laughing behind the door.",
+    "distractors": [
+      "sayonara",
+      "osteomyelitis",
+      "blain"
+    ],
+    "synset": "oewn-10219666-n",
+    "rev": 3
+  },
+  {
+    "lemma": "bullfighter",
+    "pos": "noun",
+    "rank": 24421,
+    "cefr": "B2",
+    "definition": "a performer who faces a dangerous horned animal in front of a crowd",
+    "context": "They talked about the bullfighter.",
+    "example": "The bullfighter waved his red cape and stepped aside as the animal ran past him.",
+    "distractors": [
+      "improver",
+      "pinner",
+      "interrupter"
+    ],
+    "synset": "oewn-09855548-n",
+    "rev": 3
+  },
+  {
+    "lemma": "sandbank",
+    "pos": "noun",
+    "rank": 24434,
+    "cefr": "C1",
+    "definition": "a raised, shallow part of a river bed or sea bed where boats get stuck",
+    "context": "She told me about the sandbank.",
+    "example": "The boat got stuck on a sandbank and had to wait for the tide to rise.",
+    "distractors": [
+      "colostrum",
+      "organza",
+      "internee"
+    ],
+    "synset": "oewn-09444677-n",
+    "rev": 1
+  },
+  {
+    "lemma": "diminution",
+    "pos": "noun",
+    "rank": 24489,
+    "cefr": "C2",
+    "definition": "a reduction in the size or importance of something",
+    "context": "I asked about the diminution.",
+    "example": "Moving to a smaller office felt like a diminution of his importance in the company.",
+    "distractors": [
+      "redefinition",
+      "extensor",
+      "triplicate"
+    ],
+    "synset": "oewn-13478551-n",
+    "rev": 2
+  },
+  {
+    "lemma": "otherness",
+    "pos": "noun",
+    "rank": 24520,
+    "cefr": "C2",
+    "definition": "the quality of being different from what is known or familiar",
+    "context": "She told me about the otherness.",
+    "example": "Living abroad, she felt a constant sense of otherness, as her clothes, accent and habits set her apart.",
+    "distractors": [
+      "tableland",
+      "commercialism",
+      "toucan"
+    ],
+    "synset": "oewn-04750006-n",
+    "rev": 1
+  },
+  {
+    "lemma": "untainted",
+    "pos": "adj",
+    "rank": 24541,
+    "cefr": "C1",
+    "definition": "not spoiled or damaged by anything bad",
+    "context": "It seemed untainted to me.",
+    "example": "Her reputation remained untainted by the scandal, since everyone knew she had taken no part in it.",
+    "distractors": [
+      "unadorned",
+      "metaphoric",
+      "undignified"
+    ],
+    "synset": "oewn-00248114-s",
+    "rev": 1
+  },
+  {
+    "lemma": "waw",
+    "pos": "noun",
+    "rank": 24542,
+    "cefr": "C2",
+    "definition": "the sixth letter of the Hebrew alphabet",
+    "context": "He remembered the waw.",
+    "example": "In her first Hebrew lesson, she learned to write waw, which comes just after the letter he.",
+    "distractors": [
+      "whippet",
+      "dromedary",
+      "cytology"
+    ],
+    "synset": "oewn-06850301-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bacteriophage",
+    "pos": "noun",
+    "rank": 24547,
+    "cefr": "C2",
+    "definition": "a virus that attacks simple one-celled living things and multiplies inside them",
+    "context": "She told me about the bacteriophage.",
+    "example": "Researchers used a bacteriophage to kill the harmful bacteria without damaging the patient's own cells.",
+    "distractors": [
+      "cytoskeleton",
+      "vagus",
+      "coppice"
+    ],
+    "synset": "oewn-01337503-n",
+    "rev": 2
+  },
+  {
+    "lemma": "hypochondriac",
+    "pos": "noun",
+    "rank": 24604,
+    "cefr": "C1",
+    "definition": "a person who always worries about being ill when they are healthy",
+    "context": "They talked about the hypochondriac.",
+    "example": "My uncle is a hypochondriac who thinks every small headache is a sign of serious disease.",
+    "distractors": [
+      "kismet",
+      "kiloton",
+      "curlew"
+    ],
+    "synset": "oewn-10215106-n",
+    "rev": 3
+  },
+  {
+    "lemma": "whippet",
+    "pos": "noun",
+    "rank": 24620,
+    "cefr": "C2",
+    "definition": "a small, thin dog bred for racing",
+    "context": "He remembered the whippet.",
+    "example": "Her whippet looks like a small greyhound and can outrun every other dog in the park.",
+    "distractors": [
+      "waw",
+      "undine",
+      "misanthrope"
+    ],
+    "synset": "oewn-02093786-n",
+    "rev": 2
+  },
+  {
+    "lemma": "deportee",
+    "pos": "noun",
+    "rank": 24625,
+    "cefr": "C2",
+    "definition": "a person who is officially forced to leave a country",
+    "context": "They talked about the deportee.",
+    "example": "Each deportee was given a few hours to pack before being put on a plane out of the country.",
+    "distractors": [
+      "scamp",
+      "sayonara",
+      "woodsman"
+    ],
+    "synset": "oewn-10090946-n",
+    "rev": 3
+  },
+  {
+    "lemma": "greedily",
+    "pos": "adv",
+    "rank": 24663,
+    "cefr": "B2",
+    "definition": "in a way that shows you want more than you need",
+    "context": "He did it greedily.",
+    "example": "The boy greedily grabbed the last four cakes before anyone else had eaten even one.",
+    "distractors": [
+      "unconstitutionally",
+      "tactfully",
+      "incomparably"
+    ],
+    "synset": "oewn-00277821-r",
+    "rev": 1
+  },
+  {
+    "lemma": "unconstitutionally",
+    "pos": "adv",
+    "rank": 24706,
+    "cefr": "C2",
+    "definition": "in a way that breaks a country's most basic laws",
+    "context": "They did it unconstitutionally.",
+    "example": "The judges ruled that the state had acted unconstitutionally by denying citizens a right protected by the nation's founding document.",
+    "distractors": [
+      "greedily",
+      "rashly",
+      "tactfully"
+    ],
+    "synset": "oewn-00123157-r",
+    "rev": 1
+  },
+  {
+    "lemma": "triplicate",
+    "pos": "noun",
+    "rank": 24718,
+    "cefr": "C2",
+    "definition": "one of three copies that are exactly the same",
+    "context": "He remembered the triplicate.",
+    "example": "The office kept the original form, sent out the duplicate, and gave the triplicate to the customer.",
+    "distractors": [
+      "niceness",
+      "spitter",
+      "peephole"
+    ],
+    "synset": "oewn-04492036-n",
+    "rev": 2
+  },
+  {
+    "lemma": "curlew",
+    "pos": "noun",
+    "rank": 24720,
+    "cefr": "C2",
+    "definition": "a large brown shore bird with a long mouth that curves down",
+    "context": "I asked about the curlew.",
+    "example": "A curlew walked across the wet sand, pushing its long curved beak in to find worms.",
+    "distractors": [
+      "flotsam",
+      "hypochondriac",
+      "clamshell"
+    ],
+    "synset": "oewn-02036215-n",
+    "rev": 3
+  },
+  {
+    "lemma": "ambidextrous",
+    "pos": "adj",
+    "rank": 24783,
+    "cefr": "C1",
+    "definition": "able to use the left and right hands equally well",
+    "context": "They said it was ambidextrous.",
+    "example": "She is ambidextrous, so when her right arm was broken she simply wrote with her left.",
+    "distractors": [
+      "facultative",
+      "sebaceous",
+      "backbreaking"
+    ],
+    "synset": "oewn-02037130-a",
+    "rev": 3
+  },
+  {
+    "lemma": "flotsam",
+    "pos": "noun",
+    "rank": 24806,
+    "cefr": "C2",
+    "definition": "the broken pieces of a wrecked ship found floating on the sea",
+    "context": "She told me about the flotsam.",
+    "example": "After the ship sank, flotsam such as planks and barrels drifted towards the beach for days.",
+    "distractors": [
+      "blacktop",
+      "cottontail",
+      "paca"
+    ],
+    "synset": "oewn-03372721-n",
+    "rev": 3
+  },
+  {
+    "lemma": "pachinko",
+    "pos": "noun",
+    "rank": 24824,
+    "cefr": "C2",
+    "definition": "a Japanese game in which small metal balls fall down an upright board",
+    "context": "He remembered the pachinko.",
+    "example": "He spent the afternoon playing pachinko, watching the little steel balls bounce down the machine.",
+    "distractors": [
+      "sundress",
+      "capon",
+      "sailfish"
+    ],
+    "synset": "oewn-00460489-n",
+    "rev": 3
+  },
+  {
+    "lemma": "umpteenth",
+    "pos": "adj",
+    "rank": 24837,
+    "cefr": "C1",
+    "definition": "coming after so many others that you have lost count",
+    "context": "She called it umpteenth.",
+    "example": "For the umpteenth time that day, she asked the children to stop running in the house.",
+    "distractors": [
+      "elegiac",
+      "agog",
+      "burry"
+    ],
+    "synset": "oewn-02212249-s",
+    "rev": 3
+  },
+  {
+    "lemma": "clamshell",
+    "pos": "noun",
+    "rank": 24857,
+    "cefr": "C1",
+    "definition": "the hard outer case of a sea animal, with two joined parts",
+    "context": "I asked about the clamshell.",
+    "example": "She found an empty clamshell on the beach and used it to hold her rings.",
+    "distractors": [
+      "terahertz",
+      "pachinko",
+      "lockstep"
+    ],
+    "synset": "oewn-01959490-n",
+    "rev": 3
+  },
+  {
+    "lemma": "whetstone",
+    "pos": "noun",
+    "rank": 24868,
+    "cefr": "C2",
+    "definition": "a hard block used for making knives and tools sharp",
+    "context": "She told me about the whetstone.",
+    "example": "The cook drew the knife slowly across a whetstone until it could cut paper.",
+    "distractors": [
+      "dalliance",
+      "glute",
+      "sonority"
+    ],
+    "synset": "oewn-04584712-n",
+    "rev": 3
+  },
+  {
+    "lemma": "dalliance",
+    "pos": "noun",
+    "rank": 24871,
+    "cefr": "C2",
+    "definition": "a short romantic relationship that is not serious",
+    "context": "I asked about the dalliance.",
+    "example": "It was only a summer dalliance, and by September they had stopped writing to each other.",
+    "distractors": [
+      "glute",
+      "baobab",
+      "whetstone"
+    ],
+    "synset": "oewn-00513533-n",
+    "rev": 3
+  },
+  {
+    "lemma": "undersell",
+    "pos": "verb",
+    "rank": 24886,
+    "cefr": "C1",
+    "definition": "to offer goods at a lower price than a competitor",
+    "context": "They tried to undersell him.",
+    "example": "The big supermarket can undersell local shops because it buys its goods in huge amounts.",
+    "distractors": [
+      "reword",
+      "propound",
+      "disabuse"
+    ],
+    "synset": "oewn-02356463-v",
+    "rev": 2
+  },
+  {
+    "lemma": "woodsman",
+    "pos": "noun",
+    "rank": 24893,
+    "cefr": "C1",
+    "definition": "a person who lives in the forest and knows it well",
+    "context": "She told me about the woodsman.",
+    "example": "The old woodsman knew every path in the forest and could find food there in winter.",
+    "distractors": [
+      "otherness",
+      "angiogenesis",
+      "conversationalist"
+    ],
+    "synset": "oewn-10810024-n",
+    "rev": 2
+  },
+  {
+    "lemma": "infliction",
+    "pos": "noun",
+    "rank": 24937,
+    "cefr": "C2",
+    "definition": "the act of making someone suffer pain or harm",
+    "context": "She told me about the infliction.",
+    "example": "The school's rules forbid the infliction of any physical punishment on pupils.",
+    "distractors": [
+      "smugness",
+      "stigmatization",
+      "echolocation"
+    ],
+    "synset": "oewn-00746056-n",
+    "rev": 3
+  },
+  {
+    "lemma": "sayonara",
+    "pos": "noun",
+    "rank": 24971,
+    "cefr": "C1",
+    "definition": "a word you say to someone when you are leaving",
+    "context": "She told me about the sayonara.",
+    "example": "He gave a cheerful sayonara to his classmates and ran off to catch the bus.",
+    "distractors": [
+      "pharmacopoeia",
+      "electioneering",
+      "carillon"
+    ],
+    "synset": "oewn-06642117-n",
+    "rev": 3
+  }
+]

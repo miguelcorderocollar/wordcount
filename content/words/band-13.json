@@ -1,0 +1,626 @@
+[
+  {
+    "lemma": "metabolite",
+    "pos": "noun",
+    "rank": 12023,
+    "cefr": "C2",
+    "definition": "a substance made or used in the chemical processes of living things",
+    "context": "I asked about the metabolite.",
+    "example": "When the liver breaks down the drug, it produces a metabolite that can be found in the blood.",
+    "distractors": [
+      "dandelion",
+      "undertone",
+      "seaport"
+    ],
+    "synset": "oewn-15135363-n",
+    "rev": 1
+  },
+  {
+    "lemma": "dismal",
+    "pos": "adj",
+    "rank": 12085,
+    "cefr": "C1",
+    "definition": "dark and sad, giving no feeling of hope or happiness",
+    "context": "She called it dismal.",
+    "example": "It was a dismal afternoon, with grey skies and cold rain that made everyone feel sad.",
+    "distractors": [
+      "debatable",
+      "hierarchical",
+      "sacrificial"
+    ],
+    "synset": "oewn-00365961-s",
+    "rev": 2
+  },
+  {
+    "lemma": "hierarchical",
+    "pos": "adj",
+    "rank": 12098,
+    "cefr": "C1",
+    "definition": "arranged in levels, from the most important to the least important",
+    "context": "I thought it was hierarchical.",
+    "example": "The company is very hierarchical, with many levels of managers between the workers and the director.",
+    "distractors": [
+      "transcribed",
+      "sacrificial",
+      "custodial"
+    ],
+    "synset": "oewn-01205960-a",
+    "rev": 2
+  },
+  {
+    "lemma": "inventive",
+    "pos": "adj",
+    "rank": 12100,
+    "cefr": "B2",
+    "definition": "good at thinking of new and clever ideas",
+    "context": "She called it inventive.",
+    "example": "The inventive cook made a wonderful meal from three simple things she found in the kitchen.",
+    "distractors": [
+      "unifying",
+      "debatable",
+      "obedient"
+    ],
+    "synset": "oewn-00646885-s",
+    "rev": 2
+  },
+  {
+    "lemma": "bask",
+    "pos": "verb",
+    "rank": 12161,
+    "cefr": "C1",
+    "definition": "to lie or sit enjoying the warmth of the sun",
+    "context": "I saw them bask.",
+    "example": "On sunny mornings, lizards bask on the warm rocks beside the path.",
+    "distractors": [
+      "disassemble",
+      "pout",
+      "peruse"
+    ],
+    "synset": "oewn-01550963-v",
+    "rev": 3
+  },
+  {
+    "lemma": "cannibal",
+    "pos": "noun",
+    "rank": 12184,
+    "cefr": "C1",
+    "definition": "a person who eats the flesh of other people",
+    "context": "They talked about the cannibal.",
+    "example": "In the old adventure story, the sailors fear that a cannibal on the island wants to eat them.",
+    "distractors": [
+      "zig",
+      "veneer",
+      "deluge"
+    ],
+    "synset": "oewn-09910531-n",
+    "rev": 2
+  },
+  {
+    "lemma": "veneer",
+    "pos": "noun",
+    "rank": 12205,
+    "cefr": "C1",
+    "definition": "a thin layer of good wood covering a cheaper material",
+    "context": "I asked about the veneer.",
+    "example": "The table looks like solid oak, but it is cheap board covered with a thin veneer.",
+    "distractors": [
+      "dispersion",
+      "reagent",
+      "immunization"
+    ],
+    "synset": "oewn-04532712-n",
+    "rev": 1
+  },
+  {
+    "lemma": "instinctively",
+    "pos": "adv",
+    "rank": 12232,
+    "cefr": "C1",
+    "definition": "in a natural way, without thinking or being taught",
+    "context": "She did it instinctively.",
+    "example": "When the ball flew towards his face, he instinctively raised his hands to protect himself.",
+    "distractors": [
+      "meticulously",
+      "blatantly",
+      "figuratively"
+    ],
+    "synset": "oewn-00250522-r",
+    "rev": 2
+  },
+  {
+    "lemma": "rut",
+    "pos": "noun",
+    "rank": 12260,
+    "cefr": "C1",
+    "definition": "a boring way of living or working that is hard to change",
+    "context": "She told me about the rut.",
+    "example": "He felt stuck in a rut, doing the same tasks every day, so he looked for a new job.",
+    "distractors": [
+      "waveform",
+      "hypothermia",
+      "sardine"
+    ],
+    "synset": "oewn-01028686-n",
+    "rev": 2
+  },
+  {
+    "lemma": "forceful",
+    "pos": "adj",
+    "rank": 12346,
+    "cefr": "C1",
+    "definition": "expressing opinions strongly and clearly so that people listen",
+    "context": "It seemed forceful to me.",
+    "example": "She is a forceful speaker, and her strong arguments soon persuaded everyone in the room.",
+    "distractors": [
+      "holographic",
+      "unifying",
+      "transcribed"
+    ],
+    "synset": "oewn-00157841-s",
+    "rev": 2
+  },
+  {
+    "lemma": "workflow",
+    "pos": "noun",
+    "rank": 12393,
+    "cefr": "B2",
+    "definition": "the series of steps a task goes through from start to finish",
+    "context": "She told me about the workflow.",
+    "example": "The new software improved our workflow, so each order now moves from sales to delivery much faster.",
+    "distractors": [
+      "valet",
+      "metaphysics",
+      "centimetre"
+    ],
+    "synset": "oewn-00251010-n",
+    "rev": 2
+  },
+  {
+    "lemma": "garnish",
+    "pos": "noun",
+    "rank": 12407,
+    "cefr": "C1",
+    "definition": "a small amount of food added to a dish to make it look nice",
+    "context": "They talked about the garnish.",
+    "example": "The chef placed a few mint leaves on the dessert as a garnish.",
+    "distractors": [
+      "ferret",
+      "unveiling",
+      "roux"
+    ],
+    "synset": "oewn-07637227-n",
+    "rev": 3
+  },
+  {
+    "lemma": "tort",
+    "pos": "noun",
+    "rank": 12438,
+    "cefr": "C2",
+    "definition": "a wrong, not a crime, for which someone can be taken to court for money",
+    "context": "He remembered the tort.",
+    "example": "Carelessly damaging a neighbour's property can be a tort, so the neighbour may claim money in court.",
+    "distractors": [
+      "dragonfly",
+      "poncho",
+      "acacia"
+    ],
+    "synset": "oewn-00735181-n",
+    "rev": 2
+  },
+  {
+    "lemma": "prefecture",
+    "pos": "noun",
+    "rank": 12446,
+    "cefr": "C2",
+    "definition": "an area with its own local government in countries such as Japan",
+    "context": "They talked about the prefecture.",
+    "example": "Each prefecture in Japan has its own local government and is known for its own special foods.",
+    "distractors": [
+      "blob",
+      "mahatma",
+      "polygamy"
+    ],
+    "synset": "oewn-08644522-n",
+    "rev": 3
+  },
+  {
+    "lemma": "kidnapper",
+    "pos": "noun",
+    "rank": 12457,
+    "cefr": "B2",
+    "definition": "a criminal who takes a person away and keeps them prisoner, often for money",
+    "context": "She told me about the kidnapper.",
+    "example": "In the film, the kidnapper asks the family for money before he will let their son go.",
+    "distractors": [
+      "underwriter",
+      "footer",
+      "arbiter"
+    ],
+    "synset": "oewn-10250498-n",
+    "rev": 2
+  },
+  {
+    "lemma": "valet",
+    "pos": "noun",
+    "rank": 12463,
+    "cefr": "C1",
+    "definition": "a man's personal male servant, who looks after his clothes",
+    "context": "They talked about the valet.",
+    "example": "Every morning the valet laid out a clean shirt and suit for the old lord.",
+    "distractors": [
+      "rune",
+      "lube",
+      "tiara"
+    ],
+    "synset": "oewn-10765000-n",
+    "rev": 2
+  },
+  {
+    "lemma": "spasm",
+    "pos": "noun",
+    "rank": 12471,
+    "cefr": "C1",
+    "definition": "a sudden tightening of a muscle that is impossible to control",
+    "context": "She told me about the spasm.",
+    "example": "A painful spasm in his back made him drop the box and sit down.",
+    "distractors": [
+      "prefecture",
+      "crustacean",
+      "streetcar"
+    ],
+    "synset": "oewn-14383864-n",
+    "rev": 3
+  },
+  {
+    "lemma": "comical",
+    "pos": "adj",
+    "rank": 12476,
+    "cefr": "B2",
+    "definition": "funny in a strange or silly way",
+    "context": "They said it was comical.",
+    "example": "The dog looked comical in a tiny hat, and everyone burst out laughing.",
+    "distractors": [
+      "gubernatorial",
+      "invariant",
+      "entangled"
+    ],
+    "synset": "oewn-01268418-s",
+    "rev": 3
+  },
+  {
+    "lemma": "drenched",
+    "pos": "adj",
+    "rank": 12478,
+    "cefr": "B2",
+    "definition": "completely wet",
+    "context": "She called it drenched.",
+    "example": "We had no umbrella in the storm and came home drenched, with water running out of our shoes.",
+    "distractors": [
+      "beheaded",
+      "audiovisual",
+      "touchy"
+    ],
+    "synset": "oewn-01700618-s",
+    "rev": 1
+  },
+  {
+    "lemma": "gubernatorial",
+    "pos": "adj",
+    "rank": 12482,
+    "cefr": "C2",
+    "definition": "connected with the elected leader of a US state",
+    "context": "It seemed gubernatorial to me.",
+    "example": "The two gubernatorial candidates both promised to improve roads across the state.",
+    "distractors": [
+      "xenophobic",
+      "comical",
+      "invariant"
+    ],
+    "synset": "oewn-02995410-a",
+    "rev": 3
+  },
+  {
+    "lemma": "ingenuity",
+    "pos": "noun",
+    "rank": 12484,
+    "cefr": "C1",
+    "definition": "the ability to solve problems in clever new ways",
+    "context": "He remembered the ingenuity.",
+    "example": "With great ingenuity, the children built a working boat out of old bottles.",
+    "distractors": [
+      "acidity",
+      "actuality",
+      "cannibal"
+    ],
+    "synset": "oewn-05641517-n",
+    "rev": 3
+  },
+  {
+    "lemma": "hasten",
+    "pos": "verb",
+    "rank": 12502,
+    "cefr": "C1",
+    "definition": "to make something happen sooner",
+    "context": "They wanted to hasten it.",
+    "example": "Plenty of rest and good food will hasten your recovery, and you may be home by Friday.",
+    "distractors": [
+      "denominate",
+      "toil",
+      "subside"
+    ],
+    "synset": "oewn-02554590-v",
+    "rev": 2
+  },
+  {
+    "lemma": "codex",
+    "pos": "noun",
+    "rank": 12522,
+    "cefr": "C2",
+    "definition": "a very old book written by hand, with pages instead of a scroll",
+    "context": "She told me about the codex.",
+    "example": "Unlike a long scroll, the ancient codex had separate pages that monks could turn as they read.",
+    "distractors": [
+      "lathe",
+      "metabolite",
+      "flax"
+    ],
+    "synset": "oewn-06419015-n",
+    "rev": 1
+  },
+  {
+    "lemma": "unveiling",
+    "pos": "noun",
+    "rank": 12556,
+    "cefr": "C1",
+    "definition": "an event at which something new is publicly shown for the first time",
+    "context": "She told me about the unveiling.",
+    "example": "A large crowd came to the unveiling of the statue and clapped when the cloth was pulled away.",
+    "distractors": [
+      "humanist",
+      "tensor",
+      "catchment"
+    ],
+    "synset": "oewn-06904389-n",
+    "rev": 3
+  },
+  {
+    "lemma": "agitation",
+    "pos": "noun",
+    "rank": 12570,
+    "cefr": "C1",
+    "definition": "a state of worry that makes it hard to stay still",
+    "context": "I asked about the agitation.",
+    "example": "He walked up and down the corridor in agitation while he waited for the exam results.",
+    "distractors": [
+      "irradiation",
+      "spasm",
+      "mourner"
+    ],
+    "synset": "oewn-07528747-n",
+    "rev": 3
+  },
+  {
+    "lemma": "beheaded",
+    "pos": "adj",
+    "rank": 12593,
+    "cefr": "C1",
+    "definition": "killed by having the neck cut right through",
+    "context": "She called it beheaded.",
+    "example": "According to the legend, the ghost of the beheaded queen walks the castle carrying her own head.",
+    "distractors": [
+      "transcendental",
+      "faceless",
+      "khaki"
+    ],
+    "synset": "oewn-01188127-s",
+    "rev": 1
+  },
+  {
+    "lemma": "grandeur",
+    "pos": "noun",
+    "rank": 12606,
+    "cefr": "C1",
+    "definition": "the quality of being large, beautiful and impressive",
+    "context": "I asked about the grandeur.",
+    "example": "Visitors stood in silence, amazed by the grandeur of the palace and its golden halls.",
+    "distractors": [
+      "dram",
+      "brunt",
+      "spangle"
+    ],
+    "synset": "oewn-04821469-n",
+    "rev": 3
+  },
+  {
+    "lemma": "meteorology",
+    "pos": "noun",
+    "rank": 12611,
+    "cefr": "B2",
+    "definition": "the scientific study of the weather",
+    "context": "I asked about the meteorology.",
+    "example": "She studied meteorology because she wanted to understand storms and make better weather forecasts.",
+    "distractors": [
+      "flak",
+      "bistro",
+      "slowdown"
+    ],
+    "synset": "oewn-06128170-n",
+    "rev": 1
+  },
+  {
+    "lemma": "affix",
+    "pos": "verb",
+    "rank": 12626,
+    "cefr": "C2",
+    "definition": "to stick or join one thing onto another",
+    "context": "They had to affix it.",
+    "example": "Please affix a stamp to the envelope before you post it.",
+    "distractors": [
+      "stiffen",
+      "peruse",
+      "eavesdrop"
+    ],
+    "synset": "oewn-01359073-v",
+    "rev": 3
+  },
+  {
+    "lemma": "ferret",
+    "pos": "noun",
+    "rank": 12653,
+    "cefr": "C1",
+    "definition": "a small, thin, furry animal kept as a pet or for hunting rabbits",
+    "context": "She told me about the ferret.",
+    "example": "Her pet ferret squeezed its long body under the door and ran down the hall.",
+    "distractors": [
+      "tensor",
+      "garnish",
+      "catchment"
+    ],
+    "synset": "oewn-02445977-n",
+    "rev": 3
+  },
+  {
+    "lemma": "dispersion",
+    "pos": "noun",
+    "rank": 12782,
+    "cefr": "C1",
+    "definition": "the process of spreading out over a wide area",
+    "context": "She told me about the dispersion.",
+    "example": "Wind helps the dispersion of seeds, carrying them far away from the parent plant.",
+    "distractors": [
+      "veneer",
+      "thoroughbred",
+      "tenacity"
+    ],
+    "synset": "oewn-07346359-n",
+    "rev": 1
+  },
+  {
+    "lemma": "lube",
+    "pos": "noun",
+    "rank": 12817,
+    "cefr": "C1",
+    "definition": "a slippery substance, such as oil, that helps parts move smoothly",
+    "context": "He remembered the lube.",
+    "example": "Put a little lube on the bicycle chain so that it runs smoothly and quietly.",
+    "distractors": [
+      "slurry",
+      "wormhole",
+      "rut"
+    ],
+    "synset": "oewn-14914810-n",
+    "rev": 2
+  },
+  {
+    "lemma": "acidity",
+    "pos": "noun",
+    "rank": 12846,
+    "cefr": "C1",
+    "definition": "the sour quality that lemons and vinegar have",
+    "context": "I asked about the acidity.",
+    "example": "A spoonful of sugar will balance the acidity of the lemon juice.",
+    "distractors": [
+      "ingenuity",
+      "actuality",
+      "preservative"
+    ],
+    "synset": "oewn-05001060-n",
+    "rev": 3
+  },
+  {
+    "lemma": "blatantly",
+    "pos": "adv",
+    "rank": 12849,
+    "cefr": "C1",
+    "definition": "in a very obvious way, without trying to hide bad behaviour",
+    "context": "They did it blatantly.",
+    "example": "He blatantly copied her answers while the teacher was standing right in front of him.",
+    "distractors": [
+      "instinctively",
+      "meticulously",
+      "figuratively"
+    ],
+    "synset": "oewn-00254978-r",
+    "rev": 2
+  },
+  {
+    "lemma": "synchronized",
+    "pos": "adj",
+    "rank": 12873,
+    "cefr": "C1",
+    "definition": "happening together at exactly the same time and speed",
+    "context": "They said it was synchronized.",
+    "example": "The dancers' movements were perfectly synchronized, as if they were one body.",
+    "distractors": [
+      "forceful",
+      "sedentary",
+      "nosy"
+    ],
+    "synset": "oewn-02388023-s",
+    "rev": 3
+  },
+  {
+    "lemma": "transatlantic",
+    "pos": "adj",
+    "rank": 12874,
+    "cefr": "C1",
+    "definition": "going between Europe and America",
+    "context": "She called it transatlantic.",
+    "example": "After the long transatlantic flight from London to New York, she slept for ten hours.",
+    "distractors": [
+      "inseparable",
+      "enigmatic",
+      "unholy"
+    ],
+    "synset": "oewn-02958114-a",
+    "rev": 3
+  },
+  {
+    "lemma": "humanist",
+    "pos": "noun",
+    "rank": 12890,
+    "cefr": "C1",
+    "definition": "a person who trusts in reason and people's abilities rather than religion",
+    "context": "She told me about the humanist.",
+    "example": "As a humanist, she believes that people can live good lives through reason and kindness, without religion.",
+    "distractors": [
+      "misogynist",
+      "methamphetamine",
+      "kidnapper"
+    ],
+    "synset": "oewn-10211007-n",
+    "rev": 2
+  },
+  {
+    "lemma": "blob",
+    "pos": "noun",
+    "rank": 12905,
+    "cefr": "B2",
+    "definition": "a small lump of something thick and wet, with no clear shape",
+    "context": "He remembered the blob.",
+    "example": "A blob of paint fell from the brush and landed on his shoe.",
+    "distractors": [
+      "metabolite",
+      "workflow",
+      "grouse"
+    ],
+    "synset": "oewn-13933034-n",
+    "rev": 3
+  },
+  {
+    "lemma": "obedient",
+    "pos": "adj",
+    "rank": 12987,
+    "cefr": "B2",
+    "definition": "always doing what you are told to do",
+    "context": "It seemed obedient to me.",
+    "example": "The obedient dog sat down as soon as its owner told it to.",
+    "distractors": [
+      "forceful",
+      "inventive",
+      "prenatal"
+    ],
+    "synset": "oewn-01616581-a",
+    "rev": 2
+  }
+]

@@ -1,0 +1,626 @@
+[
+  {
+    "lemma": "handicap",
+    "pos": "noun",
+    "rank": 6008,
+    "cefr": "B2",
+    "definition": "a difficulty that makes it harder for someone to succeed",
+    "context": "I asked about the handicap.",
+    "example": "Not speaking the local language was a real handicap when she was looking for a job.",
+    "distractors": [
+      "mayo",
+      "cigar",
+      "kilogram"
+    ],
+    "synset": "oewn-05697054-n",
+    "rev": 2
+  },
+  {
+    "lemma": "underway",
+    "pos": "adj",
+    "rank": 6032,
+    "cefr": "B2",
+    "definition": "already started and now happening",
+    "context": "I thought it was underway.",
+    "example": "Work on the new bridge is already underway and should be finished by next summer.",
+    "distractors": [
+      "unsafe",
+      "milky",
+      "frightened"
+    ],
+    "synset": "oewn-00670007-s",
+    "rev": 2
+  },
+  {
+    "lemma": "differential",
+    "pos": "noun",
+    "rank": 6100,
+    "cefr": "C1",
+    "definition": "the gap between two amounts of the same kind, such as two rates of pay",
+    "context": "He remembered the differential.",
+    "example": "The pay differential between new and experienced staff has grown to nearly ten dollars an hour.",
+    "distractors": [
+      "excursion",
+      "appropriation",
+      "archaeologist"
+    ],
+    "synset": "oewn-04756532-n",
+    "rev": 2
+  },
+  {
+    "lemma": "prestigious",
+    "pos": "adj",
+    "rank": 6111,
+    "cefr": "C1",
+    "definition": "highly respected and admired for quality or importance",
+    "context": "I thought it was prestigious.",
+    "example": "She won a place at one of the most prestigious music schools in the world.",
+    "distractors": [
+      "timely",
+      "sane",
+      "unveiled"
+    ],
+    "synset": "oewn-01990022-s",
+    "rev": 3
+  },
+  {
+    "lemma": "timely",
+    "pos": "adj",
+    "rank": 6167,
+    "cefr": "C1",
+    "definition": "happening at just the right moment",
+    "context": "They said it was timely.",
+    "example": "Your timely phone call reminded me to turn off the oven before dinner burned.",
+    "distractors": [
+      "prestigious",
+      "vanished",
+      "cinematic"
+    ],
+    "synset": "oewn-01665994-s",
+    "rev": 3
+  },
+  {
+    "lemma": "serum",
+    "pos": "noun",
+    "rank": 6171,
+    "cefr": "C1",
+    "definition": "the thin, clear liquid left when the thick part of blood is removed",
+    "context": "He remembered the serum.",
+    "example": "After the blood had clotted, the nurse sent the clear serum above it to the lab for testing.",
+    "distractors": [
+      "hem",
+      "moustache",
+      "spade"
+    ],
+    "synset": "oewn-05410492-n",
+    "rev": 2
+  },
+  {
+    "lemma": "catalyst",
+    "pos": "noun",
+    "rank": 6208,
+    "cefr": "C1",
+    "definition": "an event or fact that causes an important change to happen",
+    "context": "They talked about the catalyst.",
+    "example": "Losing her job was the catalyst that made her start her own business.",
+    "distractors": [
+      "constituency",
+      "relevance",
+      "trumpet"
+    ],
+    "synset": "oewn-09920164-n",
+    "rev": 3
+  },
+  {
+    "lemma": "constituency",
+    "pos": "noun",
+    "rank": 6239,
+    "cefr": "C1",
+    "definition": "the voters in one area who choose someone to represent them",
+    "context": "They talked about the constituency.",
+    "example": "The new member promised to listen to everyone in her constituency, including those who had voted against her.",
+    "distractors": [
+      "nipple",
+      "watershed",
+      "screenplay"
+    ],
+    "synset": "oewn-08255077-n",
+    "rev": 3
+  },
+  {
+    "lemma": "rewrite",
+    "pos": "verb",
+    "rank": 6274,
+    "cefr": "B1",
+    "definition": "to change the words of a text, usually to improve it",
+    "context": "They wanted to rewrite it.",
+    "example": "My teacher asked me to rewrite the last paragraph because the ending was not clear.",
+    "distractors": [
+      "purge",
+      "shrug",
+      "deport"
+    ],
+    "synset": "oewn-00997883-v",
+    "rev": 2
+  },
+  {
+    "lemma": "awe",
+    "pos": "noun",
+    "rank": 6303,
+    "cefr": "C1",
+    "definition": "a feeling of great wonder and respect",
+    "context": "He remembered the awe.",
+    "example": "The children stared in awe as the huge rocket rose into the sky.",
+    "distractors": [
+      "ding",
+      "onset",
+      "torpedo"
+    ],
+    "synset": "oewn-07525423-n",
+    "rev": 3
+  },
+  {
+    "lemma": "inherent",
+    "pos": "adj",
+    "rank": 6328,
+    "cefr": "C1",
+    "definition": "existing as a natural part of something that cannot be removed",
+    "context": "They said it was inherent.",
+    "example": "Some danger is inherent in mountain climbing, however carefully you plan your trip.",
+    "distractors": [
+      "aboriginal",
+      "adjustable",
+      "fertile"
+    ],
+    "synset": "oewn-01351376-s",
+    "rev": 1
+  },
+  {
+    "lemma": "nipple",
+    "pos": "noun",
+    "rank": 6361,
+    "cefr": "B2",
+    "definition": "the small raised point at the centre of a breast",
+    "context": "They talked about the nipple.",
+    "example": "The midwife showed the new mother how to help the baby find the nipple.",
+    "distractors": [
+      "cactus",
+      "lotus",
+      "stature"
+    ],
+    "synset": "oewn-05562286-n",
+    "rev": 3
+  },
+  {
+    "lemma": "deport",
+    "pos": "verb",
+    "rank": 6396,
+    "cefr": "C1",
+    "definition": "to officially make a foreign person leave a country",
+    "context": "They wanted to deport him.",
+    "example": "The court decided to deport him to his home country because he had entered with a false passport.",
+    "distractors": [
+      "rebind",
+      "equate",
+      "aspire"
+    ],
+    "synset": "oewn-02504961-v",
+    "rev": 2
+  },
+  {
+    "lemma": "calcium",
+    "pos": "noun",
+    "rank": 6401,
+    "cefr": "B2",
+    "definition": "a chemical element found in milk that makes bones and teeth strong",
+    "context": "They talked about the calcium.",
+    "example": "Milk and cheese contain a lot of calcium, which children need for healthy bones and teeth.",
+    "distractors": [
+      "robotics",
+      "apparatus",
+      "auntie"
+    ],
+    "synset": "oewn-14656826-n",
+    "rev": 1
+  },
+  {
+    "lemma": "scarf",
+    "pos": "noun",
+    "rank": 6438,
+    "cefr": "A2",
+    "definition": "a long piece of cloth worn around the neck to keep warm",
+    "context": "He remembered the scarf.",
+    "example": "It was freezing outside, so he wrapped a thick wool scarf around his neck.",
+    "distractors": [
+      "piston",
+      "cigar",
+      "hillside"
+    ],
+    "synset": "oewn-04150962-n",
+    "rev": 2
+  },
+  {
+    "lemma": "enjoyment",
+    "pos": "noun",
+    "rank": 6447,
+    "cefr": "B1",
+    "definition": "the pleasure you get from doing something you like",
+    "context": "She told me about the enjoyment.",
+    "example": "He plays the guitar purely for his own enjoyment and never performs for other people.",
+    "distractors": [
+      "vogue",
+      "heater",
+      "phosphate"
+    ],
+    "synset": "oewn-07506848-n",
+    "rev": 2
+  },
+  {
+    "lemma": "hen",
+    "pos": "noun",
+    "rank": 6504,
+    "cefr": "A2",
+    "definition": "an adult female chicken",
+    "context": "He remembered the hen.",
+    "example": "Our brown hen laid an egg this morning, so I had it for breakfast.",
+    "distractors": [
+      "photon",
+      "assertion",
+      "caste"
+    ],
+    "synset": "oewn-01795281-n",
+    "rev": 2
+  },
+  {
+    "lemma": "purge",
+    "pos": "verb",
+    "rank": 6510,
+    "cefr": "C1",
+    "definition": "to force people you do not want out of an organization",
+    "context": "They wanted to purge them.",
+    "example": "The new chairman purged members who disagreed with him, and half of the committee was gone within weeks.",
+    "distractors": [
+      "misplace",
+      "underline",
+      "rewrite"
+    ],
+    "synset": "oewn-02571005-v",
+    "rev": 2
+  },
+  {
+    "lemma": "aboriginal",
+    "pos": "adj",
+    "rank": 6512,
+    "cefr": "C1",
+    "definition": "belonging to the people who lived in a land before settlers arrived",
+    "context": "She called it aboriginal.",
+    "example": "The aboriginal people of the island had lived there for thousands of years before the first settlers came.",
+    "distractors": [
+      "inherent",
+      "adjustable",
+      "archival"
+    ],
+    "synset": "oewn-01040830-a",
+    "rev": 1
+  },
+  {
+    "lemma": "eternity",
+    "pos": "noun",
+    "rank": 6515,
+    "cefr": "B2",
+    "definition": "a time that never ends",
+    "context": "They talked about the eternity.",
+    "example": "The couple promised to love each other for all eternity, not just for this life.",
+    "distractors": [
+      "breakup",
+      "ascent",
+      "clipper"
+    ],
+    "synset": "oewn-15268787-n",
+    "rev": 1
+  },
+  {
+    "lemma": "apparatus",
+    "pos": "noun",
+    "rank": 6582,
+    "cefr": "C1",
+    "definition": "the equipment needed for a particular scientific or technical task",
+    "context": "She told me about the apparatus.",
+    "example": "The students set up the apparatus for the experiment, including glass tubes, a burner and a thermometer.",
+    "distractors": [
+      "climax",
+      "discord",
+      "neutron"
+    ],
+    "synset": "oewn-02730750-n",
+    "rev": 1
+  },
+  {
+    "lemma": "probation",
+    "pos": "noun",
+    "rank": 6610,
+    "cefr": "C1",
+    "definition": "a period when an offender stays out of prison but is supervised",
+    "context": "I asked about the probation.",
+    "example": "Instead of going to prison, he was given a year of probation and met an officer weekly.",
+    "distractors": [
+      "persecution",
+      "detention",
+      "abstraction"
+    ],
+    "synset": "oewn-15322546-n",
+    "rev": 3
+  },
+  {
+    "lemma": "assertion",
+    "pos": "noun",
+    "rank": 6644,
+    "cefr": "C1",
+    "definition": "a strong statement that something is true",
+    "context": "He remembered the assertion.",
+    "example": "He repeated his assertion that the test was unfair, but he offered no proof.",
+    "distractors": [
+      "fascination",
+      "enjoyment",
+      "fleece"
+    ],
+    "synset": "oewn-06742248-n",
+    "rev": 2
+  },
+  {
+    "lemma": "formulate",
+    "pos": "verb",
+    "rank": 6656,
+    "cefr": "C1",
+    "definition": "to think out a plan or idea carefully and in detail",
+    "context": "They tried to formulate it.",
+    "example": "The team spent a month studying the problem before trying to formulate a plan.",
+    "distractors": [
+      "char",
+      "legalize",
+      "boycott"
+    ],
+    "synset": "oewn-01635953-v",
+    "rev": 3
+  },
+  {
+    "lemma": "syrup",
+    "pos": "noun",
+    "rank": 6659,
+    "cefr": "B1",
+    "definition": "a thick, sweet, sticky liquid made with sugar",
+    "context": "They talked about the syrup.",
+    "example": "She poured warm syrup over her pancakes until the plate was sticky.",
+    "distractors": [
+      "awe",
+      "lieu",
+      "downfall"
+    ],
+    "synset": "oewn-07875559-n",
+    "rev": 3
+  },
+  {
+    "lemma": "cigar",
+    "pos": "noun",
+    "rank": 6677,
+    "cefr": "B2",
+    "definition": "a thick roll of dried tobacco leaves that people smoke",
+    "context": "She told me about the cigar.",
+    "example": "My grandfather used to sit on the porch after dinner and smoke a fat brown cigar.",
+    "distractors": [
+      "sultan",
+      "paddy",
+      "handicap"
+    ],
+    "synset": "oewn-03034020-n",
+    "rev": 2
+  },
+  {
+    "lemma": "wrestler",
+    "pos": "noun",
+    "rank": 6753,
+    "cefr": "B1",
+    "definition": "an athlete who fights by holding opponents and throwing them to the ground",
+    "context": "They talked about the wrestler.",
+    "example": "The wrestler grabbed his opponent around the waist and threw him onto the mat.",
+    "distractors": [
+      "tanker",
+      "sustainability",
+      "serum"
+    ],
+    "synset": "oewn-10812808-n",
+    "rev": 3
+  },
+  {
+    "lemma": "sustainability",
+    "pos": "noun",
+    "rank": 6792,
+    "cefr": "B2",
+    "definition": "the ability to continue long into the future without using up natural resources",
+    "context": "She told me about the sustainability.",
+    "example": "To improve its sustainability, the company now uses wind power and plants a new tree for each one it cuts.",
+    "distractors": [
+      "calcium",
+      "lantern",
+      "eternity"
+    ],
+    "synset": "oewn-05036760-n",
+    "rev": 1
+  },
+  {
+    "lemma": "professionally",
+    "pos": "adv",
+    "rank": 6874,
+    "cefr": "B2",
+    "definition": "as a paid job rather than as a hobby",
+    "context": "They did it professionally.",
+    "example": "She sang for fun at school, but now she sings professionally and earns a good living from it.",
+    "distractors": [
+      "visibly",
+      "prematurely",
+      "seldom"
+    ],
+    "synset": "oewn-00131209-r",
+    "rev": 1
+  },
+  {
+    "lemma": "unveiled",
+    "pos": "adj",
+    "rank": 6882,
+    "cefr": "C1",
+    "definition": "shown to the public for the first time",
+    "context": "I thought it was unveiled.",
+    "example": "Crowds gathered around the newly unveiled statue to take their first photos of it.",
+    "distractors": [
+      "playful",
+      "baked",
+      "prestigious"
+    ],
+    "synset": "oewn-02518335-a",
+    "rev": 3
+  },
+  {
+    "lemma": "trumpet",
+    "pos": "noun",
+    "rank": 6920,
+    "cefr": "B1",
+    "definition": "a brass musical instrument that you blow, with three buttons to press",
+    "context": "They talked about the trumpet.",
+    "example": "He plays the trumpet in a jazz band, and the whole street hears him practise.",
+    "distractors": [
+      "berth",
+      "wavelength",
+      "umpire"
+    ],
+    "synset": "oewn-03115320-n",
+    "rev": 3
+  },
+  {
+    "lemma": "persecution",
+    "pos": "noun",
+    "rank": 6921,
+    "cefr": "C1",
+    "definition": "the cruel treatment of a group because of its religion or race",
+    "context": "They talked about the persecution.",
+    "example": "The families fled their country to escape persecution for their religious beliefs.",
+    "distractors": [
+      "probation",
+      "appropriation",
+      "hamburger"
+    ],
+    "synset": "oewn-00421490-n",
+    "rev": 3
+  },
+  {
+    "lemma": "lantern",
+    "pos": "noun",
+    "rank": 6930,
+    "cefr": "B2",
+    "definition": "a light inside a clear case, often with a handle for carrying",
+    "context": "He remembered the lantern.",
+    "example": "She lit the candle inside the lantern and carried it along the dark path to the barn.",
+    "distractors": [
+      "electrode",
+      "citadel",
+      "batsman"
+    ],
+    "synset": "oewn-03646302-n",
+    "rev": 1
+  },
+  {
+    "lemma": "despise",
+    "pos": "verb",
+    "rank": 6948,
+    "cefr": "C1",
+    "definition": "to dislike someone strongly and feel they deserve no respect",
+    "context": "They seemed to despise him.",
+    "example": "She despised her cousin for lying to their grandmother and refused to speak to him again.",
+    "distractors": [
+      "practise",
+      "equate",
+      "misplace"
+    ],
+    "synset": "oewn-01778720-v",
+    "rev": 2
+  },
+  {
+    "lemma": "lifelong",
+    "pos": "adj",
+    "rank": 6960,
+    "cefr": "B2",
+    "definition": "lasting through all of a person's years, until death",
+    "context": "It seemed lifelong to me.",
+    "example": "The two women met at nursery school and became lifelong friends, still talking every day at ninety.",
+    "distractors": [
+      "underway",
+      "emphasized",
+      "accustomed"
+    ],
+    "synset": "oewn-01443033-s",
+    "rev": 2
+  },
+  {
+    "lemma": "relevance",
+    "pos": "noun",
+    "rank": 6963,
+    "cefr": "B2",
+    "definition": "the state of being closely connected with the subject being discussed",
+    "context": "They talked about the relevance.",
+    "example": "His story about fishing was funny, but it had no relevance to the meeting.",
+    "distractors": [
+      "catalyst",
+      "spruce",
+      "tribune"
+    ],
+    "synset": "oewn-13816629-n",
+    "rev": 3
+  },
+  {
+    "lemma": "remotely",
+    "pos": "adv",
+    "rank": 6964,
+    "cefr": "B2",
+    "definition": "from far away, without being in the same place",
+    "context": "They did it remotely.",
+    "example": "She works remotely from her home in the mountains and visits the city office twice a year.",
+    "distractors": [
+      "strictly",
+      "wisely",
+      "professionally"
+    ],
+    "synset": "oewn-00442738-r",
+    "rev": 2
+  },
+  {
+    "lemma": "affiliation",
+    "pos": "noun",
+    "rank": 6974,
+    "cefr": "C1",
+    "definition": "an official link with a larger group or organization",
+    "context": "I asked about the affiliation.",
+    "example": "The school has an affiliation with a nearby university, so its pupils can use the labs there.",
+    "distractors": [
+      "inclination",
+      "deprivation",
+      "computation"
+    ],
+    "synset": "oewn-13953418-n",
+    "rev": 3
+  },
+  {
+    "lemma": "shrug",
+    "pos": "verb",
+    "rank": 6977,
+    "cefr": "B2",
+    "definition": "to raise your shoulders to show you do not know or care",
+    "context": "I saw her shrug.",
+    "example": "When I asked him where the keys were, he just shrugged and went back to his book.",
+    "distractors": [
+      "purge",
+      "rewrite",
+      "underline"
+    ],
+    "synset": "oewn-00033948-v",
+    "rev": 2
+  }
+]

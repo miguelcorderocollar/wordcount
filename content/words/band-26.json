@@ -1,0 +1,610 @@
+[
+  {
+    "lemma": "stigmatization",
+    "pos": "noun",
+    "rank": 25028,
+    "cefr": "C2",
+    "definition": "the act of treating a group as shameful and worth less than others",
+    "context": "They talked about the stigmatization.",
+    "example": "The campaign hopes to end the stigmatization of mental illness so that people feel free to ask for help.",
+    "distractors": [
+      "proprioception",
+      "canoeist",
+      "hyperpigmentation"
+    ],
+    "synset": "oewn-01225977-n",
+    "rev": 3
+  },
+  {
+    "lemma": "beatnik",
+    "pos": "noun",
+    "rank": 25031,
+    "cefr": "C2",
+    "definition": "a young person in the 1950s who rejected ordinary society's dress and behaviour",
+    "context": "He remembered the beatnik.",
+    "example": "In the old film, a beatnik in a black sweater reads strange poetry in a smoky jazz cafe.",
+    "distractors": [
+      "vetch",
+      "biofeedback",
+      "freesia"
+    ],
+    "synset": "oewn-09865257-n",
+    "rev": 2
+  },
+  {
+    "lemma": "propound",
+    "pos": "verb",
+    "rank": 25033,
+    "cefr": "C2",
+    "definition": "to put forward an idea for others to consider",
+    "context": "She wanted to propound it.",
+    "example": "In his first book, the scientist propounded a new theory about how the moon was formed.",
+    "distractors": [
+      "overstretch",
+      "conk",
+      "disabuse"
+    ],
+    "synset": "oewn-00877863-v",
+    "rev": 2
+  },
+  {
+    "lemma": "tactfully",
+    "pos": "adv",
+    "rank": 25112,
+    "cefr": "C1",
+    "definition": "in a careful way that avoids upsetting or embarrassing people",
+    "context": "She did it tactfully.",
+    "example": "He tactfully suggested another colour instead of telling her that the dress looked awful.",
+    "distractors": [
+      "contemptuously",
+      "incomparably",
+      "rashly"
+    ],
+    "synset": "oewn-00475301-r",
+    "rev": 1
+  },
+  {
+    "lemma": "digitizer",
+    "pos": "noun",
+    "rank": 25149,
+    "cefr": "C2",
+    "definition": "a device that turns sounds, images or signals into computer data",
+    "context": "He remembered the digitizer.",
+    "example": "They used a digitizer to turn the old paper maps into files that a computer could read.",
+    "distractors": [
+      "exploiter",
+      "handbill",
+      "polder"
+    ],
+    "synset": "oewn-03202130-n",
+    "rev": 1
+  },
+  {
+    "lemma": "reunify",
+    "pos": "verb",
+    "rank": 25151,
+    "cefr": "C1",
+    "definition": "to join the separated parts of something, especially a country, together again",
+    "context": "They wanted to reunify it.",
+    "example": "After decades of separation, the leaders of both halves worked together to reunify the country under one government.",
+    "distractors": [
+      "waylay",
+      "innervate",
+      "rededicate"
+    ],
+    "synset": "oewn-02476316-v",
+    "rev": 2
+  },
+  {
+    "lemma": "coppice",
+    "pos": "noun",
+    "rank": 25181,
+    "cefr": "C2",
+    "definition": "a small wood where trees are regularly cut back to grow again",
+    "context": "He remembered the coppice.",
+    "example": "Every few years, the farmer cut the trees in the coppice, and new shoots soon grew from the stumps.",
+    "distractors": [
+      "solarium",
+      "doorframe",
+      "cytoskeleton"
+    ],
+    "synset": "oewn-08454507-n",
+    "rev": 2
+  },
+  {
+    "lemma": "kiloton",
+    "pos": "noun",
+    "rank": 25188,
+    "cefr": "C2",
+    "definition": "a unit for measuring the power of a very large explosion",
+    "context": "She told me about the kiloton.",
+    "example": "Scientists said the space rock exploded high in the air with a force of about one kiloton.",
+    "distractors": [
+      "kismet",
+      "carillon",
+      "abridgment"
+    ],
+    "synset": "oewn-13668833-n",
+    "rev": 3
+  },
+  {
+    "lemma": "biofeedback",
+    "pos": "noun",
+    "rank": 25198,
+    "cefr": "C2",
+    "definition": "a method of learning to control body functions by watching measurements of them",
+    "context": "They talked about the biofeedback.",
+    "example": "Using biofeedback, she watched her heart rate on a screen and slowly learned to bring it down.",
+    "distractors": [
+      "effendi",
+      "trilby",
+      "dolman"
+    ],
+    "synset": "oewn-05918664-n",
+    "rev": 2
+  },
+  {
+    "lemma": "electioneering",
+    "pos": "noun",
+    "rank": 25218,
+    "cefr": "C2",
+    "definition": "the activity of trying to persuade people to vote for someone",
+    "context": "He remembered the electioneering.",
+    "example": "After weeks of electioneering, the candidates for class president were tired of speeches and posters.",
+    "distractors": [
+      "abridgment",
+      "intercessor",
+      "messiness"
+    ],
+    "synset": "oewn-07260545-n",
+    "rev": 3
+  },
+  {
+    "lemma": "niceness",
+    "pos": "noun",
+    "rank": 25242,
+    "cefr": "B2",
+    "definition": "the quality of being pleasant and kind to people",
+    "context": "He remembered the niceness.",
+    "example": "His niceness made new students feel welcome, as he always smiled and offered to help them.",
+    "distractors": [
+      "bookbinding",
+      "phial",
+      "outfall"
+    ],
+    "synset": "oewn-04786760-n",
+    "rev": 1
+  },
+  {
+    "lemma": "trilby",
+    "pos": "noun",
+    "rank": 25271,
+    "cefr": "C2",
+    "definition": "a soft hat with a narrow edge and a fold along the top",
+    "context": "She told me about the trilby.",
+    "example": "He tipped his grey trilby to the neighbours, then pulled its narrow brim down against the rain.",
+    "distractors": [
+      "ischium",
+      "beeper",
+      "rollerblading"
+    ],
+    "synset": "oewn-03330886-n",
+    "rev": 2
+  },
+  {
+    "lemma": "kismet",
+    "pos": "noun",
+    "rank": 25296,
+    "cefr": "C2",
+    "definition": "the power believed to decide everything that happens in your life",
+    "context": "She told me about the kismet.",
+    "example": "They met by chance in three different cities, and she decided it must be kismet.",
+    "distractors": [
+      "diskette",
+      "messiness",
+      "argosy"
+    ],
+    "synset": "oewn-07345160-n",
+    "rev": 3
+  },
+  {
+    "lemma": "sundress",
+    "pos": "noun",
+    "rank": 25305,
+    "cefr": "B2",
+    "definition": "a light piece of women's clothing for hot weather, leaving the shoulders bare",
+    "context": "He remembered the sundress.",
+    "example": "It was so hot that she wore a thin cotton sundress and sandals all week.",
+    "distractors": [
+      "acetaldehyde",
+      "poinsettia",
+      "sailfish"
+    ],
+    "synset": "oewn-04362589-n",
+    "rev": 3
+  },
+  {
+    "lemma": "snivel",
+    "pos": "verb",
+    "rank": 25325,
+    "cefr": "C2",
+    "definition": "to cry and complain in a weak, annoying way, with a wet nose",
+    "context": "They began to snivel.",
+    "example": "The boy began to snivel when he was told to clean his room, wiping his nose on his sleeve.",
+    "distractors": [
+      "housebreak",
+      "reunify",
+      "overstretch"
+    ],
+    "synset": "oewn-00067045-v",
+    "rev": 3
+  },
+  {
+    "lemma": "ardor",
+    "pos": "noun",
+    "rank": 25356,
+    "cefr": "C2",
+    "definition": "a very strong and warm feeling of passion",
+    "context": "He remembered the ardor.",
+    "example": "He spoke about music with such ardor that even the bored students began to listen.",
+    "distractors": [
+      "extensor",
+      "cottager",
+      "niceness"
+    ],
+    "synset": "oewn-07496515-n",
+    "rev": 2
+  },
+  {
+    "lemma": "enteric",
+    "pos": "adj",
+    "rank": 25373,
+    "cefr": "C2",
+    "definition": "relating to the long tube that carries food down from the stomach",
+    "context": "She called it enteric.",
+    "example": "Dirty drinking water can spread enteric diseases, which cause stomach pain and diarrhoea.",
+    "distractors": [
+      "mangy",
+      "loamy",
+      "euphemistic"
+    ],
+    "synset": "oewn-02946867-a",
+    "rev": 2
+  },
+  {
+    "lemma": "operatively",
+    "pos": "adv",
+    "rank": 25400,
+    "cefr": "C2",
+    "definition": "in a way that works and has an effect",
+    "context": "It was done operatively.",
+    "example": "The two safety systems are operatively connected, so when one is switched on, the other starts working too.",
+    "distractors": [
+      "axially",
+      "indifferently",
+      "rashly"
+    ],
+    "synset": "oewn-00138072-r",
+    "rev": 2
+  },
+  {
+    "lemma": "rashly",
+    "pos": "adv",
+    "rank": 25411,
+    "cefr": "C1",
+    "definition": "too quickly, without thinking about what might go wrong",
+    "context": "They did it rashly.",
+    "example": "She rashly quit her job after one bad day, and regretted it when the bills arrived.",
+    "distractors": [
+      "incomparably",
+      "tactfully",
+      "unconstitutionally"
+    ],
+    "synset": "oewn-00356438-r",
+    "rev": 1
+  },
+  {
+    "lemma": "sebaceous",
+    "pos": "adj",
+    "rank": 25413,
+    "cefr": "C2",
+    "definition": "producing or containing the natural oil of the skin",
+    "context": "They said it was sebaceous.",
+    "example": "Sebaceous glands release an oily substance that keeps the skin and hair from becoming too dry.",
+    "distractors": [
+      "efferent",
+      "homonymous",
+      "unalienable"
+    ],
+    "synset": "oewn-00995782-s",
+    "rev": 2
+  },
+  {
+    "lemma": "improver",
+    "pos": "noun",
+    "rank": 25487,
+    "cefr": "C2",
+    "definition": "a substance added to something, such as flour, to make it better",
+    "context": "She told me about the improver.",
+    "example": "The baker adds a flour improver so that the dough rises more and the bread stays soft.",
+    "distractors": [
+      "rejoinder",
+      "interrupter",
+      "pinner"
+    ],
+    "synset": "oewn-02682269-n",
+    "rev": 3
+  },
+  {
+    "lemma": "albinism",
+    "pos": "noun",
+    "rank": 25502,
+    "cefr": "C2",
+    "definition": "a condition from birth causing very pale skin, white hair and pale eyes",
+    "context": "She told me about the albinism.",
+    "example": "Because people with albinism have little natural colour in their skin, they burn easily in the sun.",
+    "distractors": [
+      "blunderbuss",
+      "terrine",
+      "glucosamine"
+    ],
+    "synset": "oewn-14175761-n",
+    "rev": 1
+  },
+  {
+    "lemma": "domine",
+    "pos": "noun",
+    "rank": 25514,
+    "cefr": "C2",
+    "definition": "a Christian minister, especially one settled in a local church",
+    "context": "They talked about the domine.",
+    "example": "The old domine had led services in the village church for thirty years and knew every family.",
+    "distractors": [
+      "switcheroo",
+      "alcalde",
+      "aioli"
+    ],
+    "synset": "oewn-10044785-n",
+    "rev": 2
+  },
+  {
+    "lemma": "echolocation",
+    "pos": "noun",
+    "rank": 25515,
+    "cefr": "C1",
+    "definition": "the finding of objects by sending out sounds that bounce back",
+    "context": "She told me about the echolocation.",
+    "example": "Bats use echolocation to catch insects in total darkness, listening for their own calls to return.",
+    "distractors": [
+      "preservationist",
+      "receptivity",
+      "digitizer"
+    ],
+    "synset": "oewn-00156617-n",
+    "rev": 2
+  },
+  {
+    "lemma": "glucosamine",
+    "pos": "noun",
+    "rank": 25522,
+    "cefr": "C2",
+    "definition": "a natural sugar compound in the body, often sold for joint pain",
+    "context": "I asked about the glucosamine.",
+    "example": "My father takes glucosamine tablets every morning, hoping they will ease the pain in his knees.",
+    "distractors": [
+      "hyponatremia",
+      "yawl",
+      "naris"
+    ],
+    "synset": "oewn-14776502-n",
+    "rev": 1
+  },
+  {
+    "lemma": "solarium",
+    "pos": "noun",
+    "rank": 25624,
+    "cefr": "C2",
+    "definition": "a room with large glass walls that let in plenty of sunlight",
+    "context": "She told me about the solarium.",
+    "example": "Even in winter, the patients liked to sit in the solarium and feel the sun through the glass.",
+    "distractors": [
+      "coppice",
+      "raffia",
+      "beatnik"
+    ],
+    "synset": "oewn-04364012-n",
+    "rev": 2
+  },
+  {
+    "lemma": "alkalinity",
+    "pos": "noun",
+    "rank": 25649,
+    "cefr": "C2",
+    "definition": "the state of having a pH above 7",
+    "context": "She told me about the alkalinity.",
+    "example": "The gardener tested the alkalinity of the soil because some plants only grow well in acid ground.",
+    "distractors": [
+      "soaker",
+      "sonority",
+      "apiary"
+    ],
+    "synset": "oewn-05046863-n",
+    "rev": 3
+  },
+  {
+    "lemma": "pharmacopoeia",
+    "pos": "noun",
+    "rank": 25730,
+    "cefr": "C2",
+    "definition": "an official book that lists medicines and explains their use",
+    "context": "I asked about the pharmacopoeia.",
+    "example": "The chemist checked the pharmacopoeia to see how the medicine should be prepared and stored.",
+    "distractors": [
+      "aioli",
+      "baobab",
+      "kiloton"
+    ],
+    "synset": "oewn-03927331-n",
+    "rev": 3
+  },
+  {
+    "lemma": "baobab",
+    "pos": "noun",
+    "rank": 25753,
+    "cefr": "C2",
+    "definition": "an African tree with a very thick trunk",
+    "context": "I asked about the baobab.",
+    "example": "The villagers meet in the shade of an ancient baobab whose trunk is wider than a car.",
+    "distractors": [
+      "blain",
+      "chambermaid",
+      "riband"
+    ],
+    "synset": "oewn-12210504-n",
+    "rev": 3
+  },
+  {
+    "lemma": "overstretch",
+    "pos": "verb",
+    "rank": 25795,
+    "cefr": "C1",
+    "definition": "to damage a muscle by pulling it further than it can safely go",
+    "context": "She didn't want to overstretch it.",
+    "example": "Warm up slowly before you exercise, or you may overstretch a muscle and hurt yourself.",
+    "distractors": [
+      "conk",
+      "disincline",
+      "reunify"
+    ],
+    "synset": "oewn-00071556-v",
+    "rev": 2
+  },
+  {
+    "lemma": "carillon",
+    "pos": "noun",
+    "rank": 25798,
+    "cefr": "C2",
+    "definition": "a set of bells in a tower, used for playing tunes",
+    "context": "They talked about the carillon.",
+    "example": "Every Sunday the carillon in the church tower plays a tune that can be heard across town.",
+    "distractors": [
+      "electioneering",
+      "bookbinder",
+      "urinalysis"
+    ],
+    "synset": "oewn-02968981-n",
+    "rev": 3
+  },
+  {
+    "lemma": "aioli",
+    "pos": "noun",
+    "rank": 25812,
+    "cefr": "C1",
+    "definition": "a thick, cold sauce made with garlic and oil",
+    "context": "She told me about the aioli.",
+    "example": "We dipped our fries in a bowl of aioli and could taste the garlic for hours.",
+    "distractors": [
+      "alcalde",
+      "goldenrod",
+      "domine"
+    ],
+    "synset": "oewn-07850750-n",
+    "rev": 2
+  },
+  {
+    "lemma": "blain",
+    "pos": "noun",
+    "rank": 25823,
+    "cefr": "C2",
+    "definition": "a sore, swollen place on the skin",
+    "context": "She told me about the blain.",
+    "example": "The old medical book advised putting a warm cloth on a blain until the swelling went down.",
+    "distractors": [
+      "alkalinity",
+      "statesmanship",
+      "glute"
+    ],
+    "synset": "oewn-14206902-n",
+    "rev": 3
+  },
+  {
+    "lemma": "smugness",
+    "pos": "noun",
+    "rank": 25873,
+    "cefr": "C1",
+    "definition": "the annoying quality of being too pleased with yourself",
+    "context": "They talked about the smugness.",
+    "example": "His smugness after winning the quiz was so annoying that nobody wanted to play with him again.",
+    "distractors": [
+      "soaker",
+      "infliction",
+      "alkalinity"
+    ],
+    "synset": "oewn-07547386-n",
+    "rev": 3
+  },
+  {
+    "lemma": "waylay",
+    "pos": "verb",
+    "rank": 25912,
+    "cefr": "C2",
+    "definition": "to wait for someone to pass, then stop or attack them",
+    "context": "They wanted to waylay him.",
+    "example": "Robbers used to hide in these woods to waylay travellers and steal their money.",
+    "distractors": [
+      "browbeat",
+      "outmanoeuvre",
+      "disincline"
+    ],
+    "synset": "oewn-01140630-v",
+    "rev": 1
+  },
+  {
+    "lemma": "extensor",
+    "pos": "noun",
+    "rank": 25915,
+    "cefr": "C2",
+    "definition": "a muscle that straightens a part of the body",
+    "context": "They talked about the extensor.",
+    "example": "When you straighten your bent finger, an extensor in your forearm tightens and pulls it back.",
+    "distractors": [
+      "ardor",
+      "presbyter",
+      "beignet"
+    ],
+    "synset": "oewn-05302105-n",
+    "rev": 2
+  },
+  {
+    "lemma": "burry",
+    "pos": "adj",
+    "rank": 25957,
+    "cefr": "C2",
+    "definition": "covered with small sharp parts that stick to things",
+    "context": "It seemed burry to me.",
+    "example": "The dog came home with burry seed heads stuck all over its coat.",
+    "distractors": [
+      "sunless",
+      "crotchety",
+      "agog"
+    ],
+    "synset": "oewn-00146351-s",
+    "rev": 3
+  },
+  {
+    "lemma": "cytoskeleton",
+    "pos": "noun",
+    "rank": 25966,
+    "cefr": "C2",
+    "definition": "a network of tiny protein threads that gives a cell its shape",
+    "context": "She told me about the cytoskeleton.",
+    "example": "Without its cytoskeleton, the cell would lose its shape, much like a tent without poles.",
+    "distractors": [
+      "raffia",
+      "doorframe",
+      "redfish"
+    ],
+    "synset": "oewn-05441072-n",
+    "rev": 2
+  }
+]

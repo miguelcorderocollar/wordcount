@@ -1,0 +1,626 @@
+[
+  {
+    "lemma": "playful",
+    "pos": "adj",
+    "rank": 9006,
+    "cefr": "B2",
+    "definition": "lively and wanting to have fun, like a young puppy",
+    "context": "I thought it was playful.",
+    "example": "The playful kitten chased a ball of wool around the room all morning.",
+    "distractors": [
+      "hurtful",
+      "foreseeable",
+      "submerged"
+    ],
+    "synset": "oewn-02129139-a",
+    "rev": 3
+  },
+  {
+    "lemma": "robotics",
+    "pos": "noun",
+    "rank": 9008,
+    "cefr": "B2",
+    "definition": "the science of designing and building machines that can do tasks automatically",
+    "context": "He remembered the robotics.",
+    "example": "In his robotics class, he built a small machine that can pick up toys and put them away.",
+    "distractors": [
+      "citadel",
+      "codex",
+      "catheter"
+    ],
+    "synset": "oewn-06143105-n",
+    "rev": 1
+  },
+  {
+    "lemma": "hairstyle",
+    "pos": "noun",
+    "rank": 9064,
+    "cefr": "A2",
+    "definition": "a look created by a barber, such as long curls or a short cut",
+    "context": "I asked about the hairstyle.",
+    "example": "Her new hairstyle is so short that I did not recognize her at first.",
+    "distractors": [
+      "garnish",
+      "prefecture",
+      "ferret"
+    ],
+    "synset": "oewn-05264345-n",
+    "rev": 3
+  },
+  {
+    "lemma": "underline",
+    "pos": "verb",
+    "rank": 9147,
+    "cefr": "A2",
+    "definition": "to draw a mark below words to make them stand out",
+    "context": "They wanted to underline it.",
+    "example": "Please underline the most important words in each paragraph with a red pen.",
+    "distractors": [
+      "misplace",
+      "toil",
+      "plunder"
+    ],
+    "synset": "oewn-01006280-v",
+    "rev": 2
+  },
+  {
+    "lemma": "estimation",
+    "pos": "noun",
+    "rank": 9149,
+    "cefr": "B2",
+    "definition": "a rough judgement of the size, amount or value of something",
+    "context": "She told me about the estimation.",
+    "example": "By her estimation, the repairs would take about three weeks, but she had not measured everything yet.",
+    "distractors": [
+      "connotation",
+      "decomposition",
+      "extremity"
+    ],
+    "synset": "oewn-05811387-n",
+    "rev": 2
+  },
+  {
+    "lemma": "utilise",
+    "pos": "verb",
+    "rank": 9159,
+    "cefr": "B2",
+    "definition": "to make practical use of something",
+    "context": "They wanted to utilise it.",
+    "example": "The school decided to utilise the empty room by turning it into a small library.",
+    "distractors": [
+      "subside",
+      "foretell",
+      "overdose"
+    ],
+    "synset": "oewn-01161188-v",
+    "rev": 1
+  },
+  {
+    "lemma": "submerged",
+    "pos": "adj",
+    "rank": 9215,
+    "cefr": "C1",
+    "definition": "completely covered by water",
+    "context": "She called it submerged.",
+    "example": "At high tide the rocks are submerged, so boats must be careful not to hit them.",
+    "distractors": [
+      "colossal",
+      "renal",
+      "ascending"
+    ],
+    "synset": "oewn-02481727-s",
+    "rev": 3
+  },
+  {
+    "lemma": "broccoli",
+    "pos": "noun",
+    "rank": 9311,
+    "cefr": "A2",
+    "definition": "a green vegetable with thick stems and heads shaped like tiny trees",
+    "context": "They talked about the broccoli.",
+    "example": "He steamed some broccoli and served the green pieces with fish and rice.",
+    "distractors": [
+      "hillside",
+      "hem",
+      "pedigree"
+    ],
+    "synset": "oewn-07730735-n",
+    "rev": 2
+  },
+  {
+    "lemma": "milky",
+    "pos": "adj",
+    "rank": 9325,
+    "cefr": "B2",
+    "definition": "white and cloudy, not clear",
+    "context": "It seemed milky to me.",
+    "example": "When you add water to the drink, the clear liquid turns milky and you cannot see through it.",
+    "distractors": [
+      "monumental",
+      "gastrointestinal",
+      "unconditional"
+    ],
+    "synset": "oewn-00436098-s",
+    "rev": 2
+  },
+  {
+    "lemma": "monumental",
+    "pos": "adj",
+    "rank": 9326,
+    "cefr": "C1",
+    "definition": "extremely important and impressive",
+    "context": "I thought it was monumental.",
+    "example": "Landing on the moon was a monumental achievement that changed how people thought about space.",
+    "distractors": [
+      "drenched",
+      "touchy",
+      "chunky"
+    ],
+    "synset": "oewn-02170883-s",
+    "rev": 1
+  },
+  {
+    "lemma": "trespass",
+    "pos": "verb",
+    "rank": 9338,
+    "cefr": "C1",
+    "definition": "to go onto private land without permission",
+    "context": "They were trespassing there.",
+    "example": "The farmer put up a sign warning walkers not to trespass on his fields.",
+    "distractors": [
+      "dwindle",
+      "affix",
+      "abstain"
+    ],
+    "synset": "oewn-02577166-v",
+    "rev": 3
+  },
+  {
+    "lemma": "vocalist",
+    "pos": "noun",
+    "rank": 9345,
+    "cefr": "B2",
+    "definition": "a person who sings, especially with a band",
+    "context": "I asked about the vocalist.",
+    "example": "The band has a guitarist and a drummer, but it still needs a vocalist to sing the songs.",
+    "distractors": [
+      "ascent",
+      "anthropologist",
+      "dispersion"
+    ],
+    "synset": "oewn-10619214-n",
+    "rev": 1
+  },
+  {
+    "lemma": "cactus",
+    "pos": "noun",
+    "rank": 9362,
+    "cefr": "B1",
+    "definition": "a desert plant with a thick stem and sharp spines",
+    "context": "He remembered the cactus.",
+    "example": "I hardly ever water my cactus, because it stores water in its thick stem.",
+    "distractors": [
+      "spasm",
+      "daze",
+      "streetcar"
+    ],
+    "synset": "oewn-11862673-n",
+    "rev": 3
+  },
+  {
+    "lemma": "crease",
+    "pos": "noun",
+    "rank": 9423,
+    "cefr": "B2",
+    "definition": "a line left in cloth or paper after it has been folded",
+    "context": "She told me about the crease.",
+    "example": "She ironed the shirt twice, but there was still a crease where it had been folded.",
+    "distractors": [
+      "robotics",
+      "discord",
+      "fob"
+    ],
+    "synset": "oewn-13930429-n",
+    "rev": 1
+  },
+  {
+    "lemma": "astronomical",
+    "pos": "adj",
+    "rank": 9425,
+    "cefr": "C1",
+    "definition": "extremely high, like a price that hardly anyone can afford",
+    "context": "They said it was astronomical.",
+    "example": "The cost of repairing the old castle was astronomical, so the owners decided to sell it.",
+    "distractors": [
+      "gubernatorial",
+      "playful",
+      "censored"
+    ],
+    "synset": "oewn-01386516-s",
+    "rev": 3
+  },
+  {
+    "lemma": "unconditional",
+    "pos": "adj",
+    "rank": 9455,
+    "cefr": "B2",
+    "definition": "given fully, without any limits or demands in return",
+    "context": "She called it unconditional.",
+    "example": "Parents often feel unconditional love for their children, whatever mistakes they make.",
+    "distractors": [
+      "glacial",
+      "directional",
+      "dismal"
+    ],
+    "synset": "oewn-00558935-a",
+    "rev": 2
+  },
+  {
+    "lemma": "fascination",
+    "pos": "noun",
+    "rank": 9462,
+    "cefr": "B2",
+    "definition": "the state of being extremely interested in something",
+    "context": "I asked about the fascination.",
+    "example": "Her fascination with the stars began when her father gave her a telescope.",
+    "distractors": [
+      "gratification",
+      "estimation",
+      "phosphate"
+    ],
+    "synset": "oewn-14431303-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cosplay",
+    "pos": "verb",
+    "rank": 9475,
+    "cefr": "B2",
+    "definition": "to dress up as a character from a film, book or game",
+    "context": "They wanted to cosplay.",
+    "example": "Every year they cosplay as their favourite anime heroes at the comics festival.",
+    "distractors": [
+      "counteract",
+      "flutter",
+      "annotate"
+    ],
+    "synset": "oewn-91001311-v",
+    "rev": 3
+  },
+  {
+    "lemma": "outage",
+    "pos": "noun",
+    "rank": 9501,
+    "cefr": "C1",
+    "definition": "a period when a service such as electricity is not working",
+    "context": "I asked about the outage.",
+    "example": "The storm caused a power outage, and we had to cook dinner by candlelight.",
+    "distractors": [
+      "monoxide",
+      "accolade",
+      "valet"
+    ],
+    "synset": "oewn-07436459-n",
+    "rev": 2
+  },
+  {
+    "lemma": "superpower",
+    "pos": "noun",
+    "rank": 9510,
+    "cefr": "B2",
+    "definition": "a country strong enough to influence events all over the world",
+    "context": "I asked about the superpower.",
+    "example": "With its huge army and economy, the country became a superpower that could influence events on every continent.",
+    "distractors": [
+      "veneer",
+      "vocalist",
+      "catheter"
+    ],
+    "synset": "oewn-08194510-n",
+    "rev": 1
+  },
+  {
+    "lemma": "folly",
+    "pos": "noun",
+    "rank": 9603,
+    "cefr": "C1",
+    "definition": "a lack of good sense that leads to stupid actions",
+    "context": "She told me about the folly.",
+    "example": "It would be folly to climb the mountain in this storm without a guide or warm clothes.",
+    "distractors": [
+      "gratification",
+      "voicemail",
+      "assortment"
+    ],
+    "synset": "oewn-04898528-n",
+    "rev": 2
+  },
+  {
+    "lemma": "hillside",
+    "pos": "noun",
+    "rank": 9625,
+    "cefr": "B1",
+    "definition": "the sloping ground between the top and bottom of a small mountain",
+    "context": "They talked about the hillside.",
+    "example": "Sheep were eating grass on the steep hillside above the village.",
+    "distractors": [
+      "workflow",
+      "broccoli",
+      "rut"
+    ],
+    "synset": "oewn-09326434-n",
+    "rev": 2
+  },
+  {
+    "lemma": "phosphate",
+    "pos": "noun",
+    "rank": 9628,
+    "cefr": "C1",
+    "definition": "a chemical salt often used to help plants grow",
+    "context": "She told me about the phosphate.",
+    "example": "The farmer added phosphate to the poor soil so that his crops would grow better.",
+    "distractors": [
+      "kilogram",
+      "cannibal",
+      "connotation"
+    ],
+    "synset": "oewn-15006824-n",
+    "rev": 2
+  },
+  {
+    "lemma": "detonate",
+    "pos": "verb",
+    "rank": 9667,
+    "cefr": "C1",
+    "definition": "to make a bomb explode",
+    "context": "They wanted to detonate it.",
+    "example": "Experts moved everyone away before they used a robot to detonate the old bomb safely.",
+    "distractors": [
+      "utilise",
+      "trespass",
+      "fortify"
+    ],
+    "synset": "oewn-00307505-v",
+    "rev": 3
+  },
+  {
+    "lemma": "discord",
+    "pos": "noun",
+    "rank": 9671,
+    "cefr": "C1",
+    "definition": "a lack of agreement between people, often leading to arguments",
+    "context": "They talked about the discord.",
+    "example": "The question of who should inherit the house caused discord in the family, and two brothers stopped speaking.",
+    "distractors": [
+      "pretext",
+      "slowdown",
+      "ascent"
+    ],
+    "synset": "oewn-14002549-n",
+    "rev": 1
+  },
+  {
+    "lemma": "ascent",
+    "pos": "noun",
+    "rank": 9709,
+    "cefr": "C1",
+    "definition": "the act of climbing or moving upwards",
+    "context": "I asked about the ascent.",
+    "example": "The ascent to the top of the mountain took six hours, but coming down took only three.",
+    "distractors": [
+      "anthropologist",
+      "vocalist",
+      "solace"
+    ],
+    "synset": "oewn-00325210-n",
+    "rev": 1
+  },
+  {
+    "lemma": "inclination",
+    "pos": "noun",
+    "rank": 9742,
+    "cefr": "C1",
+    "definition": "a feeling that makes you want to do something",
+    "context": "She told me about the inclination.",
+    "example": "After a long day at work, I had no inclination to cook, so we ordered pizza.",
+    "distractors": [
+      "ingenuity",
+      "annexation",
+      "fascination"
+    ],
+    "synset": "oewn-06206319-n",
+    "rev": 3
+  },
+  {
+    "lemma": "wrongly",
+    "pos": "adv",
+    "rank": 9785,
+    "cefr": "B2",
+    "definition": "in a mistaken way",
+    "context": "They did it wrongly.",
+    "example": "The letter was wrongly addressed, so it went to a house in another town.",
+    "distractors": [
+      "evenly",
+      "uphill",
+      "seldom"
+    ],
+    "synset": "oewn-00205553-r",
+    "rev": 3
+  },
+  {
+    "lemma": "computation",
+    "pos": "noun",
+    "rank": 9793,
+    "cefr": "C1",
+    "definition": "the process of working something out with numbers",
+    "context": "She told me about the computation.",
+    "example": "The computation was so long that it took the machine three hours to find the answer.",
+    "distractors": [
+      "inclination",
+      "abstraction",
+      "deprivation"
+    ],
+    "synset": "oewn-00870588-n",
+    "rev": 3
+  },
+  {
+    "lemma": "hem",
+    "pos": "noun",
+    "rank": 9799,
+    "cefr": "C1",
+    "definition": "the bottom edge of a piece of clothing, folded over and sewn",
+    "context": "He remembered the hem.",
+    "example": "Her dress was too long, and she kept stepping on the hem as she walked.",
+    "distractors": [
+      "lube",
+      "chevron",
+      "outage"
+    ],
+    "synset": "oewn-03518771-n",
+    "rev": 2
+  },
+  {
+    "lemma": "stature",
+    "pos": "noun",
+    "rank": 9828,
+    "cefr": "C1",
+    "definition": "the level of respect and importance that someone has earned",
+    "context": "I asked about the stature.",
+    "example": "Her discoveries gave her the stature of a leading scientist, respected all over the world.",
+    "distractors": [
+      "lieu",
+      "spruce",
+      "clutter"
+    ],
+    "synset": "oewn-14461442-n",
+    "rev": 3
+  },
+  {
+    "lemma": "deprivation",
+    "pos": "noun",
+    "rank": 9830,
+    "cefr": "C1",
+    "definition": "the state of lacking basic things that people need",
+    "context": "She told me about the deprivation.",
+    "example": "The charity helps children who grow up in deprivation, without enough food or warm clothes.",
+    "distractors": [
+      "computation",
+      "agitation",
+      "aversion"
+    ],
+    "synset": "oewn-14517010-n",
+    "rev": 3
+  },
+  {
+    "lemma": "fleece",
+    "pos": "noun",
+    "rank": 9855,
+    "cefr": "C1",
+    "definition": "the thick coat of wool on a sheep",
+    "context": "She told me about the fleece.",
+    "example": "The farmer cut off the sheep's thick fleece in one piece and sold the wool.",
+    "distractors": [
+      "cadence",
+      "fascination",
+      "miscarriage"
+    ],
+    "synset": "oewn-15129319-n",
+    "rev": 2
+  },
+  {
+    "lemma": "lieu",
+    "pos": "noun",
+    "rank": 9881,
+    "cefr": "C2",
+    "definition": "the place of something else that is being replaced",
+    "context": "I asked about the lieu.",
+    "example": "She worked on Sunday and took Monday off in lieu of extra pay.",
+    "distractors": [
+      "computation",
+      "cheddar",
+      "playback"
+    ],
+    "synset": "oewn-00722683-n",
+    "rev": 3
+  },
+  {
+    "lemma": "kilogram",
+    "pos": "noun",
+    "rank": 9914,
+    "cefr": "A2",
+    "definition": "a metric unit of weight, equal to about 2.2 pounds",
+    "context": "They talked about the kilogram.",
+    "example": "The recipe needs one kilogram of potatoes, which is about six large ones.",
+    "distractors": [
+      "sardine",
+      "discord",
+      "folly"
+    ],
+    "synset": "oewn-13746692-n",
+    "rev": 2
+  },
+  {
+    "lemma": "clutter",
+    "pos": "noun",
+    "rank": 9924,
+    "cefr": "C1",
+    "definition": "a mess of too many things lying around",
+    "context": "She told me about the clutter.",
+    "example": "There was so much clutter on his desk that he could not find his keys.",
+    "distractors": [
+      "binder",
+      "acidity",
+      "housekeeper"
+    ],
+    "synset": "oewn-14524151-n",
+    "rev": 3
+  },
+  {
+    "lemma": "binder",
+    "pos": "noun",
+    "rank": 9939,
+    "cefr": "B1",
+    "definition": "a hard cover that holds loose sheets of paper together",
+    "context": "They talked about the binder.",
+    "example": "She keeps all her class notes in a blue binder, with a separate section for each subject.",
+    "distractors": [
+      "superpower",
+      "understatement",
+      "heresy"
+    ],
+    "synset": "oewn-02843474-n",
+    "rev": 2
+  },
+  {
+    "lemma": "misplace",
+    "pos": "verb",
+    "rank": 9948,
+    "cefr": "B2",
+    "definition": "to put something somewhere and then be unable to find it",
+    "context": "They might misplace it.",
+    "example": "I often misplace my glasses and then spend half the morning looking for them.",
+    "distractors": [
+      "underline",
+      "plunder",
+      "quash"
+    ],
+    "synset": "oewn-01505740-v",
+    "rev": 2
+  },
+  {
+    "lemma": "spruce",
+    "pos": "noun",
+    "rank": 9974,
+    "cefr": "C1",
+    "definition": "a tall northern tree with short, sharp needles and hanging cones",
+    "context": "He remembered the spruce.",
+    "example": "Snow covered the branches of the tall spruce, and its cones lay on the forest floor.",
+    "distractors": [
+      "clump",
+      "watermelon",
+      "bristle"
+    ],
+    "synset": "oewn-11644982-n",
+    "rev": 3
+  }
+]

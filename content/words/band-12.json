@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "concerto",
+    "pos": "noun",
+    "rank": 11004,
+    "cefr": "C1",
+    "definition": "a long piece of music for an orchestra and usually one main player",
+    "context": "They talked about the concerto.",
+    "example": "She played the piano concerto beautifully, with the whole orchestra behind her.",
+    "distractors": [
+      "custard",
+      "hajji",
+      "workflow"
+    ],
+    "synset": "oewn-07057021-n",
+    "rev": 2
+  },
+  {
+    "lemma": "annotate",
+    "pos": "verb",
+    "rank": 11009,
+    "cefr": "C1",
+    "definition": "to add short comments to a text or picture to explain it",
+    "context": "He wanted to annotate it.",
+    "example": "Students often annotate their books, writing the meaning of difficult words in the margins.",
+    "distractors": [
+      "redact",
+      "emanate",
+      "flutter"
+    ],
+    "synset": "oewn-01708812-v",
+    "rev": 3
+  },
+  {
+    "lemma": "housekeeper",
+    "pos": "noun",
+    "rank": 11022,
+    "cefr": "B2",
+    "definition": "a worker paid to do the cleaning, cooking and washing for a family",
+    "context": "They talked about the housekeeper.",
+    "example": "The housekeeper cooked the meals, washed the clothes and kept every room tidy for the family.",
+    "distractors": [
+      "canister",
+      "stabilizer",
+      "actuality"
+    ],
+    "synset": "oewn-10208334-n",
+    "rev": 3
+  },
+  {
+    "lemma": "acidic",
+    "pos": "adj",
+    "rank": 11085,
+    "cefr": "B2",
+    "definition": "tasting sharp and sour, like lemon juice or vinegar",
+    "context": "She called it acidic.",
+    "example": "The lemon dressing was so acidic that she added a spoonful of honey to balance the sour taste.",
+    "distractors": [
+      "barbaric",
+      "bureaucratic",
+      "expendable"
+    ],
+    "synset": "oewn-02377903-s",
+    "rev": 1
+  },
+  {
+    "lemma": "involuntary",
+    "pos": "adj",
+    "rank": 11109,
+    "cefr": "C1",
+    "definition": "done by the body without someone choosing or meaning to",
+    "context": "They said it was involuntary.",
+    "example": "He gave an involuntary shiver when the cold water touched his back.",
+    "distractors": [
+      "rheumatoid",
+      "hurtful",
+      "manic"
+    ],
+    "synset": "oewn-02531409-a",
+    "rev": 3
+  },
+  {
+    "lemma": "playback",
+    "pos": "noun",
+    "rank": 11167,
+    "cefr": "B2",
+    "definition": "the act of listening to or watching something recorded earlier",
+    "context": "He remembered the playback.",
+    "example": "During playback, the singer noticed that her voice was too quiet on the recording.",
+    "distractors": [
+      "cauldron",
+      "mica",
+      "grouse"
+    ],
+    "synset": "oewn-01022712-n",
+    "rev": 3
+  },
+  {
+    "lemma": "manic",
+    "pos": "adj",
+    "rank": 11190,
+    "cefr": "C1",
+    "definition": "wildly excited, busy and full of energy",
+    "context": "She called it manic.",
+    "example": "There was a manic rush to finish the decorations before the guests arrived.",
+    "distractors": [
+      "ascending",
+      "transatlantic",
+      "enigmatic"
+    ],
+    "synset": "oewn-02399571-s",
+    "rev": 3
+  },
+  {
+    "lemma": "daze",
+    "pos": "noun",
+    "rank": 11214,
+    "cefr": "C1",
+    "definition": "a confused state in which it is hard to think clearly",
+    "context": "He remembered the daze.",
+    "example": "After hearing the surprising news, he walked around in a daze and forgot where he was going.",
+    "distractors": [
+      "playback",
+      "gynecology",
+      "facelift"
+    ],
+    "synset": "oewn-05692366-n",
+    "rev": 3
+  },
+  {
+    "lemma": "accolade",
+    "pos": "noun",
+    "rank": 11219,
+    "cefr": "C1",
+    "definition": "an award or praise given to someone who is greatly admired",
+    "context": "They talked about the accolade.",
+    "example": "Winning the science prize was the highest accolade of her long career.",
+    "distractors": [
+      "tiara",
+      "monoxide",
+      "wormhole"
+    ],
+    "synset": "oewn-06709228-n",
+    "rev": 2
+  },
+  {
+    "lemma": "fright",
+    "pos": "noun",
+    "rank": 11295,
+    "cefr": "B1",
+    "definition": "a sudden feeling of fear",
+    "context": "They talked about the fright.",
+    "example": "The loud bang gave me such a fright that I dropped my cup.",
+    "distractors": [
+      "stalwart",
+      "genitalia",
+      "cadence"
+    ],
+    "synset": "oewn-07534492-n",
+    "rev": 2
+  },
+  {
+    "lemma": "canister",
+    "pos": "noun",
+    "rank": 11297,
+    "cefr": "C1",
+    "definition": "a round metal container for storing things such as tea or gas",
+    "context": "They talked about the canister.",
+    "example": "Grandma keeps her tea leaves dry in a metal canister with a tight lid.",
+    "distractors": [
+      "housekeeper",
+      "blob",
+      "caterer"
+    ],
+    "synset": "oewn-02952978-n",
+    "rev": 3
+  },
+  {
+    "lemma": "catheter",
+    "pos": "noun",
+    "rank": 11302,
+    "cefr": "C1",
+    "definition": "a thin tube put into the body to move fluids in or out",
+    "context": "They talked about the catheter.",
+    "example": "After the operation, a nurse inserted a catheter to drain urine from his bladder.",
+    "distractors": [
+      "reagent",
+      "immunization",
+      "conductivity"
+    ],
+    "synset": "oewn-02987924-n",
+    "rev": 1
+  },
+  {
+    "lemma": "clump",
+    "pos": "noun",
+    "rank": 11306,
+    "cefr": "C1",
+    "definition": "a small, thick group of things close together, such as plants",
+    "context": "She told me about the clump.",
+    "example": "A clump of tall grass grew beside the gate, though the rest of the yard was bare.",
+    "distractors": [
+      "daze",
+      "grassland",
+      "streetcar"
+    ],
+    "synset": "oewn-07976557-n",
+    "rev": 3
+  },
+  {
+    "lemma": "chunky",
+    "pos": "adj",
+    "rank": 11330,
+    "cefr": "B2",
+    "definition": "full of thick, solid pieces",
+    "context": "She called it chunky.",
+    "example": "I like chunky soup with big pieces of potato and carrot, not the smooth kind.",
+    "distractors": [
+      "touchy",
+      "drenched",
+      "apologetic"
+    ],
+    "synset": "oewn-02148436-s",
+    "rev": 1
+  },
+  {
+    "lemma": "connotation",
+    "pos": "noun",
+    "rank": 11335,
+    "cefr": "C1",
+    "definition": "an idea or feeling that a word suggests beyond its basic meaning",
+    "context": "I asked about the connotation.",
+    "example": "The word \"cheap\" often has a negative connotation, because it can suggest poor quality.",
+    "distractors": [
+      "decomposition",
+      "gratification",
+      "arbiter"
+    ],
+    "synset": "oewn-05932198-n",
+    "rev": 2
+  },
+  {
+    "lemma": "physique",
+    "pos": "noun",
+    "rank": 11342,
+    "cefr": "C1",
+    "definition": "the shape, size and strength of someone's body",
+    "context": "He remembered the physique.",
+    "example": "Years of swimming gave him a strong physique with broad shoulders.",
+    "distractors": [
+      "clump",
+      "eatery",
+      "aversion"
+    ],
+    "synset": "oewn-05005695-n",
+    "rev": 3
+  },
+  {
+    "lemma": "counteract",
+    "pos": "verb",
+    "rank": 11406,
+    "cefr": "C1",
+    "definition": "to reduce the bad effect of something by working against it",
+    "context": "They tried to counteract it.",
+    "example": "She drank plenty of water to counteract the drying effect of the desert air.",
+    "distractors": [
+      "divest",
+      "bask",
+      "eavesdrop"
+    ],
+    "synset": "oewn-02549571-v",
+    "rev": 3
+  },
+  {
+    "lemma": "toil",
+    "pos": "verb",
+    "rank": 11424,
+    "cefr": "C1",
+    "definition": "to work very hard for a long time",
+    "context": "They had to toil.",
+    "example": "The farmers toil in the fields from sunrise to sunset during the harvest.",
+    "distractors": [
+      "hasten",
+      "sightsee",
+      "writhe"
+    ],
+    "synset": "oewn-02424873-v",
+    "rev": 2
+  },
+  {
+    "lemma": "ascending",
+    "pos": "adj",
+    "rank": 11471,
+    "cefr": "B2",
+    "definition": "going from the lowest to the highest",
+    "context": "They said it was ascending.",
+    "example": "The prices are listed in ascending order, so the cheapest ticket comes first.",
+    "distractors": [
+      "transatlantic",
+      "manic",
+      "unholy"
+    ],
+    "synset": "oewn-02493886-a",
+    "rev": 3
+  },
+  {
+    "lemma": "prematurely",
+    "pos": "adv",
+    "rank": 11493,
+    "cefr": "C1",
+    "definition": "too early, before the right or expected time",
+    "context": "They did it prematurely.",
+    "example": "They celebrated prematurely, because the other team scored twice in the last five minutes and won.",
+    "distractors": [
+      "visibly",
+      "experimentally",
+      "seldom"
+    ],
+    "synset": "oewn-00431857-r",
+    "rev": 1
+  },
+  {
+    "lemma": "chevron",
+    "pos": "noun",
+    "rank": 11546,
+    "cefr": "C2",
+    "definition": "a V-shaped mark, often worn on a uniform to show rank",
+    "context": "They talked about the chevron.",
+    "example": "The soldier got another chevron on his sleeve when he moved up to a higher rank.",
+    "distractors": [
+      "metaphysics",
+      "chainsaw",
+      "centimetre"
+    ],
+    "synset": "oewn-07284257-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cheddar",
+    "pos": "noun",
+    "rank": 11560,
+    "cefr": "B1",
+    "definition": "a hard yellow cheese, first made in England",
+    "context": "I asked about the cheddar.",
+    "example": "He grated some cheddar over the potatoes and let it melt.",
+    "distractors": [
+      "physique",
+      "grandeur",
+      "reluctance"
+    ],
+    "synset": "oewn-07868895-n",
+    "rev": 3
+  },
+  {
+    "lemma": "emanate",
+    "pos": "verb",
+    "rank": 11583,
+    "cefr": "C1",
+    "definition": "to come out from a particular place or source",
+    "context": "We felt it emanate.",
+    "example": "Delicious smells emanate from the bakery every morning and drift down the street.",
+    "distractors": [
+      "toil",
+      "sightsee",
+      "quash"
+    ],
+    "synset": "oewn-00547272-v",
+    "rev": 2
+  },
+  {
+    "lemma": "hurtful",
+    "pos": "adj",
+    "rank": 11595,
+    "cefr": "B2",
+    "definition": "making someone feel upset or sad, usually because of cruel words",
+    "context": "It seemed hurtful to me.",
+    "example": "She apologized for her hurtful remark when she saw that he was close to tears.",
+    "distractors": [
+      "wishful",
+      "stylistic",
+      "involuntary"
+    ],
+    "synset": "oewn-01377287-s",
+    "rev": 3
+  },
+  {
+    "lemma": "grassland",
+    "pos": "noun",
+    "rank": 11634,
+    "cefr": "B2",
+    "definition": "a large open area covered in low green plants, with few trees",
+    "context": "They talked about the grassland.",
+    "example": "Zebras and antelope feed together on the wide grassland of East Africa.",
+    "distractors": [
+      "ferret",
+      "bristle",
+      "prefecture"
+    ],
+    "synset": "oewn-08615857-n",
+    "rev": 3
+  },
+  {
+    "lemma": "pretext",
+    "pos": "noun",
+    "rank": 11656,
+    "cefr": "C1",
+    "definition": "a false reason given to hide the real one",
+    "context": "He remembered the pretext.",
+    "example": "She called on the pretext of asking about homework, but she really wanted to hear the gossip.",
+    "distractors": [
+      "takedown",
+      "dispersion",
+      "meteorology"
+    ],
+    "synset": "oewn-06772487-n",
+    "rev": 1
+  },
+  {
+    "lemma": "bristle",
+    "pos": "noun",
+    "rank": 11694,
+    "cefr": "C1",
+    "definition": "a short, stiff hair, such as one on a brush or pig",
+    "context": "I asked about the bristle.",
+    "example": "My old toothbrush has lost nearly every bristle, so I need a new one.",
+    "distractors": [
+      "bison",
+      "garnish",
+      "ard"
+    ],
+    "synset": "oewn-02905839-n",
+    "rev": 3
+  },
+  {
+    "lemma": "extremity",
+    "pos": "noun",
+    "rank": 11765,
+    "cefr": "C1",
+    "definition": "a hand or foot, at the far end of an arm or leg",
+    "context": "They talked about the extremity.",
+    "example": "In very cold weather, each extremity loses heat fast, so wear thick gloves and warm socks.",
+    "distractors": [
+      "dragonfly",
+      "kidnapper",
+      "nacho"
+    ],
+    "synset": "oewn-05574552-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bison",
+    "pos": "noun",
+    "rank": 11786,
+    "cefr": "B2",
+    "definition": "a large, hairy wild animal like a cow with a humped back",
+    "context": "They talked about the bison.",
+    "example": "A huge bison with a shaggy mane stood in the snow, looking for grass.",
+    "distractors": [
+      "grassland",
+      "mahatma",
+      "polygamy"
+    ],
+    "synset": "oewn-02413155-n",
+    "rev": 3
+  },
+  {
+    "lemma": "archival",
+    "pos": "adj",
+    "rank": 11802,
+    "cefr": "C1",
+    "definition": "kept in or connected with a collection of historical records",
+    "context": "I thought it was archival.",
+    "example": "The film uses archival photographs from the city library to show how the streets looked in 1900.",
+    "distractors": [
+      "khaki",
+      "acidic",
+      "beheaded"
+    ],
+    "synset": "oewn-02650874-a",
+    "rev": 1
+  },
+  {
+    "lemma": "solace",
+    "pos": "noun",
+    "rank": 11831,
+    "cefr": "C1",
+    "definition": "the comfort you get when you are sad or disappointed",
+    "context": "They talked about the solace.",
+    "example": "After her husband died, she found solace in music and in long talks with old friends.",
+    "distractors": [
+      "pretext",
+      "meteorology",
+      "slowdown"
+    ],
+    "synset": "oewn-14469627-n",
+    "rev": 1
+  },
+  {
+    "lemma": "assortment",
+    "pos": "noun",
+    "rank": 11840,
+    "cefr": "B2",
+    "definition": "a group of different kinds of the same thing",
+    "context": "She told me about the assortment.",
+    "example": "The shop sells an assortment of chocolates, some dark, some white and some filled with nuts.",
+    "distractors": [
+      "cantor",
+      "cannibal",
+      "fright"
+    ],
+    "synset": "oewn-08415730-n",
+    "rev": 2
+  },
+  {
+    "lemma": "nacho",
+    "pos": "noun",
+    "rank": 11853,
+    "cefr": "B1",
+    "definition": "a small, crisp corn chip, usually eaten with melted cheese or spicy sauce",
+    "context": "They talked about the nacho.",
+    "example": "He picked up the last nacho and used it to scoop up the melted cheese.",
+    "distractors": [
+      "tort",
+      "chevron",
+      "extremity"
+    ],
+    "synset": "oewn-07728704-n",
+    "rev": 2
+  },
+  {
+    "lemma": "chainsaw",
+    "pos": "noun",
+    "rank": 11863,
+    "cefr": "B2",
+    "definition": "a tool with a motor and fast-moving metal teeth, used to cut trees",
+    "context": "I asked about the chainsaw.",
+    "example": "The worker used a chainsaw to cut the fallen tree into short logs.",
+    "distractors": [
+      "concerto",
+      "chesterfield",
+      "tort"
+    ],
+    "synset": "oewn-03004288-n",
+    "rev": 2
+  },
+  {
+    "lemma": "gratification",
+    "pos": "noun",
+    "rank": 11868,
+    "cefr": "C1",
+    "definition": "the pleasure you feel when you get what you want",
+    "context": "I asked about the gratification.",
+    "example": "She felt deep gratification when her students finally passed the exam they had worked so hard for.",
+    "distractors": [
+      "connotation",
+      "decomposition",
+      "cantor"
+    ],
+    "synset": "oewn-14010164-n",
+    "rev": 2
+  },
+  {
+    "lemma": "decomposition",
+    "pos": "noun",
+    "rank": 11871,
+    "cefr": "C1",
+    "definition": "the natural process by which dead plants and animals slowly break down",
+    "context": "They talked about the decomposition.",
+    "example": "Warm, wet weather speeds up the decomposition of dead leaves, which soon become part of the soil.",
+    "distractors": [
+      "connotation",
+      "visor",
+      "catheter"
+    ],
+    "synset": "oewn-13479192-n",
+    "rev": 2
+  },
+  {
+    "lemma": "aversion",
+    "pos": "noun",
+    "rank": 11940,
+    "cefr": "C1",
+    "definition": "a strong feeling of dislike for something",
+    "context": "She told me about the aversion.",
+    "example": "He has an aversion to loud music, so he never goes to concerts.",
+    "distractors": [
+      "brunt",
+      "acidity",
+      "cheddar"
+    ],
+    "synset": "oewn-07517908-n",
+    "rev": 3
+  },
+  {
+    "lemma": "barbaric",
+    "pos": "adj",
+    "rank": 11948,
+    "cefr": "C1",
+    "definition": "extremely cruel, in a way no civilized society should accept",
+    "context": "It seemed barbaric to me.",
+    "example": "Keeping the animals in tiny cages without water was called barbaric by everyone who saw it.",
+    "distractors": [
+      "archival",
+      "illegitimate",
+      "brownish"
+    ],
+    "synset": "oewn-00413865-s",
+    "rev": 1
+  },
+  {
+    "lemma": "gastrointestinal",
+    "pos": "adj",
+    "rank": 11960,
+    "cefr": "C1",
+    "definition": "relating to the stomach and bowels",
+    "context": "She called it gastrointestinal.",
+    "example": "He saw a doctor about a gastrointestinal problem that gave him stomach pain after every meal.",
+    "distractors": [
+      "prenatal",
+      "fanatical",
+      "hierarchical"
+    ],
+    "synset": "oewn-02987242-a",
+    "rev": 2
+  },
+  {
+    "lemma": "monoxide",
+    "pos": "noun",
+    "rank": 11971,
+    "cefr": "C1",
+    "definition": "a compound, such as the deadly gas made by engines and faulty heaters",
+    "context": "They talked about the monoxide.",
+    "example": "Carbon monoxide has one oxygen atom in each molecule, while carbon dioxide has two.",
+    "distractors": [
+      "accolade",
+      "rut",
+      "acacia"
+    ],
+    "synset": "oewn-14978740-n",
+    "rev": 2
+  }
+]

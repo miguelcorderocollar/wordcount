@@ -1,0 +1,626 @@
+[
+  {
+    "lemma": "statistic",
+    "pos": "noun",
+    "rank": 2001,
+    "cefr": "B2",
+    "definition": "a number that gives a fact about a group or situation",
+    "context": "She told me about the statistic.",
+    "example": "One surprising statistic shows that forty percent of the students walk to school.",
+    "distractors": [
+      "plastic",
+      "armor",
+      "illustration"
+    ],
+    "synset": "oewn-06030848-n",
+    "rev": 2
+  },
+  {
+    "lemma": "typically",
+    "pos": "adv",
+    "rank": 2023,
+    "cefr": "B2",
+    "definition": "in most cases, in the usual way",
+    "context": "They typically did it.",
+    "example": "The journey typically takes an hour, but today the traffic was very heavy.",
+    "distractors": [
+      "actively",
+      "closely",
+      "actually"
+    ],
+    "synset": "oewn-00129052-r",
+    "rev": 3
+  },
+  {
+    "lemma": "pleasure",
+    "pos": "noun",
+    "rank": 2042,
+    "cefr": "B1",
+    "definition": "the happy feeling you get from something you enjoy",
+    "context": "She told me about the pleasure.",
+    "example": "He smiled with pleasure as he tasted the soup his grandmother used to make.",
+    "distractors": [
+      "blossom",
+      "mall",
+      "phenomenon"
+    ],
+    "synset": "oewn-07505853-n",
+    "rev": 1
+  },
+  {
+    "lemma": "shadow",
+    "pos": "noun",
+    "rank": 2066,
+    "cefr": "B1",
+    "definition": "a dark shape made when something blocks the light",
+    "context": "She told me about the shadow.",
+    "example": "In the evening sun, the tall tree threw a long shadow across the grass.",
+    "distractors": [
+      "outlook",
+      "brace",
+      "fort"
+    ],
+    "synset": "oewn-14008429-n",
+    "rev": 2
+  },
+  {
+    "lemma": "singer",
+    "pos": "noun",
+    "rank": 2093,
+    "cefr": "A1",
+    "definition": "a person who makes music with their voice",
+    "context": "She told me about the singer.",
+    "example": "The singer has a beautiful voice, and her songs are played on the radio.",
+    "distractors": [
+      "theater",
+      "limitation",
+      "grandmother"
+    ],
+    "synset": "oewn-10619214-n",
+    "rev": 2
+  },
+  {
+    "lemma": "assistance",
+    "pos": "noun",
+    "rank": 2122,
+    "cefr": "B1",
+    "definition": "the help that is given to someone",
+    "context": "They talked about the assistance.",
+    "example": "The old man could not lift his suitcase without assistance, so a guard carried it for him.",
+    "distractors": [
+      "buck",
+      "instructor",
+      "breakup"
+    ],
+    "synset": "oewn-01210099-n",
+    "rev": 1
+  },
+  {
+    "lemma": "rend",
+    "pos": "verb",
+    "rank": 2138,
+    "cefr": "C2",
+    "definition": "to tear something apart with great force",
+    "context": "They wanted to rend it.",
+    "example": "The wind was strong enough to rend the sails and leave them in pieces.",
+    "distractors": [
+      "relax",
+      "woo",
+      "elevate"
+    ],
+    "synset": "oewn-01576107-v",
+    "rev": 3
+  },
+  {
+    "lemma": "relax",
+    "pos": "verb",
+    "rank": 2146,
+    "cefr": "A2",
+    "definition": "to rest and become calm",
+    "context": "They wanted to relax.",
+    "example": "After a long week at work, I like to relax with a good book.",
+    "distractors": [
+      "cease",
+      "retain",
+      "rend"
+    ],
+    "synset": "oewn-00026378-v",
+    "rev": 3
+  },
+  {
+    "lemma": "punch",
+    "pos": "verb",
+    "rank": 2217,
+    "cefr": "B1",
+    "definition": "to hit hard with a closed hand",
+    "context": "I saw him punch it.",
+    "example": "The boxer learned to punch the heavy bag with both hands without hurting his fingers.",
+    "distractors": [
+      "engage",
+      "utilize",
+      "comprise"
+    ],
+    "synset": "oewn-01417939-v",
+    "rev": 1
+  },
+  {
+    "lemma": "retain",
+    "pos": "verb",
+    "rank": 2226,
+    "cefr": "B2",
+    "definition": "to continue to have something",
+    "context": "They wanted to retain it.",
+    "example": "The old house was repaired, but it managed to retain its original charm.",
+    "distractors": [
+      "behave",
+      "leap",
+      "exclude"
+    ],
+    "synset": "oewn-02415305-v",
+    "rev": 2
+  },
+  {
+    "lemma": "plastic",
+    "pos": "noun",
+    "rank": 2250,
+    "cefr": "A2",
+    "definition": "a light material made from chemicals, used for bottles, bags and toys",
+    "context": "They talked about the plastic.",
+    "example": "The cups are made of plastic, so they will not break if you drop them.",
+    "distractors": [
+      "statistic",
+      "statue",
+      "mineral"
+    ],
+    "synset": "oewn-14616790-n",
+    "rev": 2
+  },
+  {
+    "lemma": "resistance",
+    "pos": "noun",
+    "rank": 2260,
+    "cefr": "B2",
+    "definition": "the act of opposing something and refusing to accept it",
+    "context": "She told me about the resistance.",
+    "example": "The plan to close the library met strong resistance from people in the town.",
+    "distractors": [
+      "landscape",
+      "breakdown",
+      "gram"
+    ],
+    "synset": "oewn-00203133-n",
+    "rev": 3
+  },
+  {
+    "lemma": "outcome",
+    "pos": "noun",
+    "rank": 2309,
+    "cefr": "B2",
+    "definition": "the way that something turns out in the end",
+    "context": "I asked about the outcome.",
+    "example": "Both teams played so well that nobody could guess the outcome of the match.",
+    "distractors": [
+      "ounce",
+      "tier",
+      "shadow"
+    ],
+    "synset": "oewn-07307418-n",
+    "rev": 2
+  },
+  {
+    "lemma": "suffering",
+    "pos": "noun",
+    "rank": 2328,
+    "cefr": "B2",
+    "definition": "the experience of great pain in the body or mind",
+    "context": "They talked about the suffering.",
+    "example": "The new medicine cannot cure the disease, but it can reduce the suffering of patients.",
+    "distractors": [
+      "cathedral",
+      "reporter",
+      "segment"
+    ],
+    "synset": "oewn-07510467-n",
+    "rev": 3
+  },
+  {
+    "lemma": "vessel",
+    "pos": "noun",
+    "rank": 2351,
+    "cefr": "B2",
+    "definition": "a ship or large boat",
+    "context": "They talked about the vessel.",
+    "example": "The fishing vessel returned to the harbour before the storm reached the coast.",
+    "distractors": [
+      "fortune",
+      "biology",
+      "assistance"
+    ],
+    "synset": "oewn-04537861-n",
+    "rev": 2
+  },
+  {
+    "lemma": "ultimate",
+    "pos": "adj",
+    "rank": 2370,
+    "cefr": "B2",
+    "definition": "greatest or most extreme, above all others",
+    "context": "They said it was ultimate.",
+    "example": "For many climbers, reaching the top of Everest is the ultimate challenge.",
+    "distractors": [
+      "remarkable",
+      "dependent",
+      "active"
+    ],
+    "synset": "oewn-01582720-a",
+    "rev": 3
+  },
+  {
+    "lemma": "closely",
+    "pos": "adv",
+    "rank": 2374,
+    "cefr": "B1",
+    "definition": "with great care and attention",
+    "context": "They did it closely.",
+    "example": "Watch closely while I fold the paper, because the next step is difficult.",
+    "distractors": [
+      "typically",
+      "recently",
+      "evenly"
+    ],
+    "synset": "oewn-00507682-r",
+    "rev": 3
+  },
+  {
+    "lemma": "stable",
+    "pos": "adj",
+    "rank": 2421,
+    "cefr": "B1",
+    "definition": "not likely to change suddenly",
+    "context": "It seemed stable to me.",
+    "example": "After weeks of going up and down, prices have finally become stable.",
+    "distractors": [
+      "underway",
+      "superior",
+      "close"
+    ],
+    "synset": "oewn-02281838-s",
+    "rev": 2
+  },
+  {
+    "lemma": "pant",
+    "pos": "verb",
+    "rank": 2451,
+    "cefr": "B2",
+    "definition": "to take quick, short breaths with your mouth open",
+    "context": "I heard him pant.",
+    "example": "The dog began to pant after chasing the ball in the hot sun.",
+    "distractors": [
+      "aspire",
+      "move",
+      "exclude"
+    ],
+    "synset": "oewn-00005526-v",
+    "rev": 2
+  },
+  {
+    "lemma": "reporter",
+    "pos": "noun",
+    "rank": 2461,
+    "cefr": "B1",
+    "definition": "a person whose job is to find and write news stories",
+    "context": "I asked about the reporter.",
+    "example": "A reporter from the local newspaper asked the players about their victory.",
+    "distractors": [
+      "conservation",
+      "reader",
+      "civilization"
+    ],
+    "synset": "oewn-10541255-n",
+    "rev": 3
+  },
+  {
+    "lemma": "superior",
+    "pos": "adj",
+    "rank": 2527,
+    "cefr": "B2",
+    "definition": "better in quality than others",
+    "context": "I thought it was superior.",
+    "example": "The new camera is far superior to my old one and takes clear pictures even at night.",
+    "distractors": [
+      "emerging",
+      "unlikely",
+      "invisible"
+    ],
+    "synset": "oewn-02349336-a",
+    "rev": 1
+  },
+  {
+    "lemma": "landscape",
+    "pos": "noun",
+    "rank": 2561,
+    "cefr": "B1",
+    "definition": "a wide view of fields, hills or other natural areas",
+    "context": "They talked about the landscape.",
+    "example": "From the top of the hill, we admired the landscape of green fields and rivers.",
+    "distractors": [
+      "resistance",
+      "inquiry",
+      "convenience"
+    ],
+    "synset": "oewn-08664477-n",
+    "rev": 3
+  },
+  {
+    "lemma": "naturally",
+    "pos": "adv",
+    "rank": 2587,
+    "cefr": "B1",
+    "definition": "without being caused, made or changed by people",
+    "context": "It was naturally like that.",
+    "example": "Her hair is naturally curly, so she never has to do anything to it.",
+    "distractors": [
+      "immediately",
+      "slightly",
+      "professionally"
+    ],
+    "synset": "oewn-00141437-r",
+    "rev": 1
+  },
+  {
+    "lemma": "fort",
+    "pos": "noun",
+    "rank": 2597,
+    "cefr": "B2",
+    "definition": "a strong building where soldiers live and defend a place",
+    "context": "I asked about the fort.",
+    "example": "The soldiers stayed inside the fort, protected from attack by its thick stone walls.",
+    "distractors": [
+      "suburb",
+      "cemetery",
+      "evaluation"
+    ],
+    "synset": "oewn-03425469-n",
+    "rev": 2
+  },
+  {
+    "lemma": "theater",
+    "pos": "noun",
+    "rank": 2606,
+    "cefr": "A2",
+    "definition": "a building where people go to watch plays",
+    "context": "She told me about the theater.",
+    "example": "We sat in the front row of the theater and watched the actors on stage.",
+    "distractors": [
+      "singer",
+      "shadow",
+      "destination"
+    ],
+    "synset": "oewn-04424944-n",
+    "rev": 2
+  },
+  {
+    "lemma": "pizza",
+    "pos": "noun",
+    "rank": 2654,
+    "cefr": "A1",
+    "definition": "a flat round bread baked with cheese and other food on top",
+    "context": "I asked about the pizza.",
+    "example": "We ordered a large pizza with extra cheese and mushrooms and cut it into eight slices.",
+    "distractors": [
+      "equality",
+      "tin",
+      "buffalo"
+    ],
+    "synset": "oewn-07889783-n",
+    "rev": 1
+  },
+  {
+    "lemma": "segment",
+    "pos": "noun",
+    "rank": 2660,
+    "cefr": "B2",
+    "definition": "one of the parts into which something is divided",
+    "context": "She told me about the segment.",
+    "example": "She peeled the orange and gave each child one segment.",
+    "distractors": [
+      "defender",
+      "regiment",
+      "champ"
+    ],
+    "synset": "oewn-09452291-n",
+    "rev": 3
+  },
+  {
+    "lemma": "alert",
+    "pos": "adj",
+    "rank": 2719,
+    "cefr": "B2",
+    "definition": "watching carefully and ready to notice things",
+    "context": "They said it was alert.",
+    "example": "Drivers must stay alert at night, because animals may suddenly run across the road.",
+    "distractors": [
+      "mere",
+      "stable",
+      "nervous"
+    ],
+    "synset": "oewn-00092165-a",
+    "rev": 2
+  },
+  {
+    "lemma": "distinguish",
+    "pos": "verb",
+    "rank": 2775,
+    "cefr": "B2",
+    "definition": "to see or understand how two things are different",
+    "context": "They tried to distinguish them.",
+    "example": "The twins look so similar that even their teacher cannot distinguish one from the other.",
+    "distractors": [
+      "pant",
+      "cease",
+      "deserve"
+    ],
+    "synset": "oewn-00652006-v",
+    "rev": 3
+  },
+  {
+    "lemma": "confident",
+    "pos": "adj",
+    "rank": 2776,
+    "cefr": "B1",
+    "definition": "sure of your own abilities",
+    "context": "They said it was confident.",
+    "example": "After months of practice, she felt confident when she walked onto the stage.",
+    "distractors": [
+      "ultimate",
+      "selected",
+      "dependent"
+    ],
+    "synset": "oewn-00339715-a",
+    "rev": 3
+  },
+  {
+    "lemma": "inquiry",
+    "pos": "noun",
+    "rank": 2787,
+    "cefr": "B2",
+    "definition": "an official process to find out the facts about something",
+    "context": "They talked about the inquiry.",
+    "example": "After the train accident, the government opened an inquiry to find out what went wrong.",
+    "distractors": [
+      "scenario",
+      "biography",
+      "mommy"
+    ],
+    "synset": "oewn-00637971-n",
+    "rev": 3
+  },
+  {
+    "lemma": "buck",
+    "pos": "noun",
+    "rank": 2790,
+    "cefr": "B1",
+    "definition": "a dollar, in everyday speech",
+    "context": "They talked about the buck.",
+    "example": "The sandwich cost only five bucks, so I paid with a ten and got change.",
+    "distractors": [
+      "assistance",
+      "debris",
+      "diva"
+    ],
+    "synset": "oewn-13417070-n",
+    "rev": 1
+  },
+  {
+    "lemma": "economics",
+    "pos": "noun",
+    "rank": 2831,
+    "cefr": "B1",
+    "definition": "the study of how goods and services are made, sold and used",
+    "context": "I asked about the economics.",
+    "example": "She studied economics because she wanted to understand why prices rise and fall.",
+    "distractors": [
+      "dividend",
+      "entrepreneur",
+      "ditch"
+    ],
+    "synset": "oewn-06158935-n",
+    "rev": 3
+  },
+  {
+    "lemma": "nervous",
+    "pos": "adj",
+    "rank": 2836,
+    "cefr": "A2",
+    "definition": "worried and a little afraid about something",
+    "context": "It seemed nervous to me.",
+    "example": "He felt nervous before the exam, and his hands were shaking.",
+    "distractors": [
+      "misleading",
+      "intensive",
+      "alert"
+    ],
+    "synset": "oewn-02465209-s",
+    "rev": 2
+  },
+  {
+    "lemma": "lifetime",
+    "pos": "noun",
+    "rank": 2877,
+    "cefr": "B1",
+    "definition": "the whole period between a person's birth and death",
+    "context": "I asked about the lifetime.",
+    "example": "My grandfather saw many changes during his lifetime, from the first televisions to smartphones.",
+    "distractors": [
+      "chili",
+      "lifestyle",
+      "outcome"
+    ],
+    "synset": "oewn-15165365-n",
+    "rev": 2
+  },
+  {
+    "lemma": "efficiency",
+    "pos": "noun",
+    "rank": 2894,
+    "cefr": "B2",
+    "definition": "the ability to work well without wasting time or energy",
+    "context": "He remembered the efficiency.",
+    "example": "The new machines improved the efficiency of the factory, so orders were finished much sooner.",
+    "distractors": [
+      "nominee",
+      "fort",
+      "pleasure"
+    ],
+    "synset": "oewn-05652372-n",
+    "rev": 2
+  },
+  {
+    "lemma": "comprise",
+    "pos": "verb",
+    "rank": 2901,
+    "cefr": "B2",
+    "definition": "to have certain parts or members that together form the whole",
+    "context": "It may comprise this.",
+    "example": "The flat comprises two bedrooms, a kitchen, a bathroom and a small living room.",
+    "distractors": [
+      "engage",
+      "unfold",
+      "punch"
+    ],
+    "synset": "oewn-02639437-v",
+    "rev": 1
+  },
+  {
+    "lemma": "rugby",
+    "pos": "noun",
+    "rank": 2935,
+    "cefr": "A2",
+    "definition": "a team sport in which players carry, kick and throw an egg-shaped ball",
+    "context": "He remembered the rugby.",
+    "example": "He came home from rugby covered in mud, with the oval ball under his arm.",
+    "distractors": [
+      "pig",
+      "dividend",
+      "flank"
+    ],
+    "synset": "oewn-00472041-n",
+    "rev": 3
+  },
+  {
+    "lemma": "exclude",
+    "pos": "verb",
+    "rank": 2972,
+    "cefr": "B1",
+    "definition": "to leave someone or something out on purpose",
+    "context": "They wanted to exclude him.",
+    "example": "They decided to exclude him from the team because he never came to practice.",
+    "distractors": [
+      "misunderstand",
+      "refresh",
+      "retain"
+    ],
+    "synset": "oewn-00617464-v",
+    "rev": 2
+  }
+]

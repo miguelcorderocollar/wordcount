@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "preemie",
+    "pos": "noun",
+    "rank": 27088,
+    "cefr": "C2",
+    "definition": "a baby born too early",
+    "context": "He remembered the preemie.",
+    "example": "Their daughter was a preemie, born two months early, but she soon grew strong and healthy.",
+    "distractors": [
+      "dromedary",
+      "cytology",
+      "agriculturist"
+    ],
+    "synset": "oewn-10485017-n",
+    "rev": 2
+  },
+  {
+    "lemma": "internee",
+    "pos": "noun",
+    "rank": 27100,
+    "cefr": "C2",
+    "definition": "a person held as a prisoner without trial, especially during a war",
+    "context": "He remembered the internee.",
+    "example": "Each internee slept in a crowded hut and was not allowed to leave the camp until the war ended.",
+    "distractors": [
+      "naris",
+      "felicitation",
+      "terrine"
+    ],
+    "synset": "oewn-10231744-n",
+    "rev": 1
+  },
+  {
+    "lemma": "colostrum",
+    "pos": "noun",
+    "rank": 27122,
+    "cefr": "C2",
+    "definition": "the first milk a mother produces just after giving birth",
+    "context": "She told me about the colostrum.",
+    "example": "The newborn calf drank its mother's colostrum, which helped protect it from disease in its first days.",
+    "distractors": [
+      "rubidium",
+      "myocarditis",
+      "outfall"
+    ],
+    "synset": "oewn-05406699-n",
+    "rev": 1
+  },
+  {
+    "lemma": "cytology",
+    "pos": "noun",
+    "rank": 27124,
+    "cefr": "C2",
+    "definition": "the scientific study of cells",
+    "context": "He remembered the cytology.",
+    "example": "In her cytology class, she looked at cells from plants and animals under a microscope.",
+    "distractors": [
+      "ringlet",
+      "yeller",
+      "misanthrope"
+    ],
+    "synset": "oewn-06080053-n",
+    "rev": 2
+  },
+  {
+    "lemma": "kindhearted",
+    "pos": "adj",
+    "rank": 27146,
+    "cefr": "B2",
+    "definition": "gentle, caring and generous towards others by nature",
+    "context": "She called it kindhearted.",
+    "example": "A kindhearted neighbour brought us hot soup every day while we were ill.",
+    "distractors": [
+      "uncorroborated",
+      "oversubscribed",
+      "inimical"
+    ],
+    "synset": "oewn-01376472-s",
+    "rev": 3
+  },
+  {
+    "lemma": "loamy",
+    "pos": "adj",
+    "rank": 27151,
+    "cefr": "C2",
+    "definition": "made of rich soil with a good mix of sand, clay and dead plants",
+    "context": "They said it was loamy.",
+    "example": "Carrots grow well in loamy soil because it holds water but is still loose.",
+    "distractors": [
+      "mangy",
+      "patellar",
+      "microcrystalline"
+    ],
+    "synset": "oewn-01428173-a",
+    "rev": 2
+  },
+  {
+    "lemma": "monosyllabic",
+    "pos": "adj",
+    "rank": 27156,
+    "cefr": "C1",
+    "definition": "having only one beat when spoken, like the words \"cat\" and \"dog\"",
+    "context": "I thought it was monosyllabic.",
+    "example": "The first reading book uses only monosyllabic words such as \"sun\", \"hat\" and \"big\".",
+    "distractors": [
+      "gangrenous",
+      "genitourinary",
+      "enteric"
+    ],
+    "synset": "oewn-02296750-s",
+    "rev": 3
+  },
+  {
+    "lemma": "statesmanship",
+    "pos": "noun",
+    "rank": 27175,
+    "cefr": "C1",
+    "definition": "the skill of leading a country wisely",
+    "context": "She told me about the statesmanship.",
+    "example": "Her statesmanship was clear when she brought both sides together and ended the long dispute.",
+    "distractors": [
+      "lineament",
+      "fenland",
+      "incomprehension"
+    ],
+    "synset": "oewn-04898060-n",
+    "rev": 3
+  },
+  {
+    "lemma": "outmanoeuvre",
+    "pos": "verb",
+    "rank": 27200,
+    "cefr": "C2",
+    "definition": "to gain an advantage over an opponent by moving or acting in a smarter way",
+    "context": "She tried to outmanoeuvre him.",
+    "example": "The smaller ship managed to outmanoeuvre its larger rival by turning quickly and slipping behind it.",
+    "distractors": [
+      "browbeat",
+      "disinter",
+      "finagle"
+    ],
+    "synset": "oewn-01112658-v",
+    "rev": 1
+  },
+  {
+    "lemma": "vetch",
+    "pos": "noun",
+    "rank": 27218,
+    "cefr": "C2",
+    "definition": "a climbing plant with small flowers, often grown to feed animals or improve soil",
+    "context": "He remembered the vetch.",
+    "example": "The farmer planted vetch over the winter to make the soil richer for his next crop.",
+    "distractors": [
+      "ology",
+      "alehouse",
+      "rollerblading"
+    ],
+    "synset": "oewn-12595827-n",
+    "rev": 2
+  },
+  {
+    "lemma": "handbill",
+    "pos": "noun",
+    "rank": 27249,
+    "cefr": "C2",
+    "definition": "a small printed notice given out to people as an advertisement",
+    "context": "She told me about the handbill.",
+    "example": "A boy outside the station gave me a handbill advertising the new circus.",
+    "distractors": [
+      "stockroom",
+      "yawl",
+      "colostrum"
+    ],
+    "synset": "oewn-07265007-n",
+    "rev": 1
+  },
+  {
+    "lemma": "minicomputer",
+    "pos": "noun",
+    "rank": 27254,
+    "cefr": "C2",
+    "definition": "a medium-sized machine for processing data, common in offices before PCs",
+    "context": "I asked about the minicomputer.",
+    "example": "In the 1970s, the company bought a minicomputer because it could not afford a huge mainframe.",
+    "distractors": [
+      "polder",
+      "insurrectionist",
+      "synchronizer"
+    ],
+    "synset": "oewn-03775759-n",
+    "rev": 1
+  },
+  {
+    "lemma": "dispirited",
+    "pos": "adj",
+    "rank": 27293,
+    "cefr": "C1",
+    "definition": "having lost hope and enthusiasm",
+    "context": "They said it was dispirited.",
+    "example": "After losing five games in a row, the dispirited players walked off the field in silence.",
+    "distractors": [
+      "rudderless",
+      "disunited",
+      "unprompted"
+    ],
+    "synset": "oewn-02289672-s",
+    "rev": 2
+  },
+  {
+    "lemma": "maintainable",
+    "pos": "adj",
+    "rank": 27317,
+    "cefr": "C1",
+    "definition": "able to be kept in good condition or working order",
+    "context": "It seemed maintainable to me.",
+    "example": "They chose a simple garden design that would be maintainable with only an hour of work each week.",
+    "distractors": [
+      "pitiable",
+      "unprompted",
+      "premenstrual"
+    ],
+    "synset": "oewn-01970513-s",
+    "rev": 2
+  },
+  {
+    "lemma": "disabuse",
+    "pos": "verb",
+    "rank": 27373,
+    "cefr": "C2",
+    "definition": "to make someone realize that what they believe is wrong",
+    "context": "She tried to disabuse them of it.",
+    "example": "He thought the job would be easy, but his first day soon helped to disabuse him of that idea.",
+    "distractors": [
+      "outmanoeuvre",
+      "universalize",
+      "browbeat"
+    ],
+    "synset": "oewn-00993609-v",
+    "rev": 2
+  },
+  {
+    "lemma": "bookbinder",
+    "pos": "noun",
+    "rank": 27399,
+    "cefr": "B2",
+    "definition": "a worker who joins pages together and puts covers on them",
+    "context": "She told me about the bookbinder.",
+    "example": "The bookbinder sewed the loose pages together and gave the old diary a new leather cover.",
+    "distractors": [
+      "troller",
+      "splicer",
+      "diskette"
+    ],
+    "synset": "oewn-09885150-n",
+    "rev": 3
+  },
+  {
+    "lemma": "capacious",
+    "pos": "adj",
+    "rank": 27437,
+    "cefr": "C2",
+    "definition": "having a lot of space inside",
+    "context": "It seemed capacious to me.",
+    "example": "She pulled a coat, two books and an umbrella out of her capacious bag.",
+    "distractors": [
+      "corpulent",
+      "oversubscribed",
+      "seemly"
+    ],
+    "synset": "oewn-01387506-s",
+    "rev": 3
+  },
+  {
+    "lemma": "misanthropic",
+    "pos": "adj",
+    "rank": 27476,
+    "cefr": "C2",
+    "definition": "disliking other people and thinking badly of them in general",
+    "context": "They said it was misanthropic.",
+    "example": "The misanthropic old man avoided his neighbors because he believed that all people were selfish and cruel.",
+    "distractors": [
+      "graceless",
+      "accommodative",
+      "multiethnic"
+    ],
+    "synset": "oewn-01141661-s",
+    "rev": 1
+  },
+  {
+    "lemma": "pitiable",
+    "pos": "adj",
+    "rank": 27485,
+    "cefr": "C1",
+    "definition": "in such a bad state that others feel sorry for you",
+    "context": "She called it pitiable.",
+    "example": "The lost dog was in a pitiable state, thin, wet and shaking with cold.",
+    "distractors": [
+      "insurable",
+      "maintainable",
+      "unalienable"
+    ],
+    "synset": "oewn-01054589-s",
+    "rev": 2
+  },
+  {
+    "lemma": "terahertz",
+    "pos": "noun",
+    "rank": 27502,
+    "cefr": "C2",
+    "definition": "a unit equal to one trillion waves or cycles per second",
+    "context": "I asked about the terahertz.",
+    "example": "The scanner uses waves with a frequency of about one terahertz to see through clothing and paper.",
+    "distractors": [
+      "fieldstone",
+      "moire",
+      "amyl"
+    ],
+    "synset": "oewn-15305326-n",
+    "rev": 3
+  },
+  {
+    "lemma": "urinalysis",
+    "pos": "noun",
+    "rank": 27511,
+    "cefr": "C1",
+    "definition": "a medical test of the liquid waste that leaves the body",
+    "context": "He remembered the urinalysis.",
+    "example": "The urinalysis showed too much sugar, so the doctor tested her for diabetes.",
+    "distractors": [
+      "terahertz",
+      "diskette",
+      "messiness"
+    ],
+    "synset": "oewn-00647575-n",
+    "rev": 3
+  },
+  {
+    "lemma": "diskette",
+    "pos": "noun",
+    "rank": 27553,
+    "cefr": "C1",
+    "definition": "a small, flat, magnetic object once used for storing computer data",
+    "context": "I asked about the diskette.",
+    "example": "He found an old diskette with his school essays on it, but no computer that could read it.",
+    "distractors": [
+      "diorite",
+      "chemotaxis",
+      "paca"
+    ],
+    "synset": "oewn-03214631-n",
+    "rev": 3
+  },
+  {
+    "lemma": "agriculturist",
+    "pos": "noun",
+    "rank": 27556,
+    "cefr": "C1",
+    "definition": "an expert in farming",
+    "context": "He remembered the agriculturist.",
+    "example": "An agriculturist visited the village to show people how to grow more wheat on dry land.",
+    "distractors": [
+      "mixologist",
+      "preemie",
+      "dromedary"
+    ],
+    "synset": "oewn-09799231-n",
+    "rev": 2
+  },
+  {
+    "lemma": "interrupter",
+    "pos": "noun",
+    "rank": 27559,
+    "cefr": "C2",
+    "definition": "a device that automatically stops the flow of an electric current",
+    "context": "She told me about the interrupter.",
+    "example": "The interrupter cut the current many times a second, making the old electric bell ring.",
+    "distractors": [
+      "bookbinder",
+      "argosy",
+      "borderer"
+    ],
+    "synset": "oewn-03586159-n",
+    "rev": 3
+  },
+  {
+    "lemma": "locomotor",
+    "pos": "adj",
+    "rank": 27619,
+    "cefr": "C2",
+    "definition": "connected with the ability to move from place to place",
+    "context": "I thought it was locomotor.",
+    "example": "Running, jumping and other locomotor skills develop quickly in young children.",
+    "distractors": [
+      "interrogatory",
+      "euphemistic",
+      "alliterative"
+    ],
+    "synset": "oewn-03005956-a",
+    "rev": 2
+  },
+  {
+    "lemma": "soberly",
+    "pos": "adv",
+    "rank": 27651,
+    "cefr": "C1",
+    "definition": "in a serious and calm way",
+    "context": "She did it soberly.",
+    "example": "The doctor spoke soberly about the risks, and nobody in the room smiled.",
+    "distractors": [
+      "prettily",
+      "inefficiently",
+      "jovially"
+    ],
+    "synset": "oewn-00185309-r",
+    "rev": 3
+  },
+  {
+    "lemma": "mixologist",
+    "pos": "noun",
+    "rank": 27698,
+    "cefr": "C1",
+    "definition": "a person skilled at making cocktails",
+    "context": "I asked about the mixologist.",
+    "example": "The hotel bar hired a mixologist who invents new drinks using fresh herbs and unusual fruit juices.",
+    "distractors": [
+      "agriculturist",
+      "cytology",
+      "ringlet"
+    ],
+    "synset": "oewn-09860576-n",
+    "rev": 2
+  },
+  {
+    "lemma": "naris",
+    "pos": "noun",
+    "rank": 27704,
+    "cefr": "C2",
+    "definition": "either of the two openings in the nose that air passes through",
+    "context": "He remembered the naris.",
+    "example": "The doctor placed the thin tube into the left naris because the right side of the nose was blocked.",
+    "distractors": [
+      "internee",
+      "blunderbuss",
+      "hyponatremia"
+    ],
+    "synset": "oewn-05608186-n",
+    "rev": 1
+  },
+  {
+    "lemma": "dromedary",
+    "pos": "noun",
+    "rank": 27716,
+    "cefr": "C1",
+    "definition": "a camel with one hump",
+    "context": "She told me about the dromedary.",
+    "example": "You can tell a dromedary from other camels because it has only one hump.",
+    "distractors": [
+      "farrago",
+      "undine",
+      "burthen"
+    ],
+    "synset": "oewn-02439943-n",
+    "rev": 2
+  },
+  {
+    "lemma": "sonority",
+    "pos": "noun",
+    "rank": 27719,
+    "cefr": "C2",
+    "definition": "the quality of having a deep, rich, full sound",
+    "context": "I asked about the sonority.",
+    "example": "The sonority of the cello filled the hall, deep and warm even in the back row.",
+    "distractors": [
+      "canoeist",
+      "villainess",
+      "diluent"
+    ],
+    "synset": "oewn-04996893-n",
+    "rev": 3
+  },
+  {
+    "lemma": "acetaldehyde",
+    "pos": "noun",
+    "rank": 27738,
+    "cefr": "C2",
+    "definition": "a clear liquid chemical, also made in the body when it breaks down alcohol",
+    "context": "He remembered the acetaldehyde.",
+    "example": "The liver turns alcohol into acetaldehyde, which is partly to blame for feeling ill the next day.",
+    "distractors": [
+      "hydroid",
+      "bedpan",
+      "bryozoan"
+    ],
+    "synset": "oewn-14735169-n",
+    "rev": 3
+  },
+  {
+    "lemma": "alliterative",
+    "pos": "adj",
+    "rank": 27740,
+    "cefr": "C2",
+    "definition": "using several words close together that begin with the same sound",
+    "context": "She called it alliterative.",
+    "example": "The poet loved alliterative lines such as \"the wild wind whipped the water\".",
+    "distractors": [
+      "pitiable",
+      "abstruse",
+      "loamy"
+    ],
+    "synset": "oewn-01972914-s",
+    "rev": 2
+  },
+  {
+    "lemma": "neurobiological",
+    "pos": "adj",
+    "rank": 27786,
+    "cefr": "C2",
+    "definition": "relating to the scientific study of the brain and nerves",
+    "context": "They said it was neurobiological.",
+    "example": "Neurobiological research has shown how sleep helps the brain store new memories.",
+    "distractors": [
+      "backbreaking",
+      "locomotor",
+      "adoptable"
+    ],
+    "synset": "oewn-02676999-a",
+    "rev": 3
+  },
+  {
+    "lemma": "rubidium",
+    "pos": "noun",
+    "rank": 27802,
+    "cefr": "C2",
+    "definition": "a soft, silver-coloured metal that reacts violently with water",
+    "context": "She told me about the rubidium.",
+    "example": "The teacher explained that rubidium must be kept away from water because the metal can burst into flames.",
+    "distractors": [
+      "organza",
+      "handbill",
+      "saccade"
+    ],
+    "synset": "oewn-14677133-n",
+    "rev": 1
+  },
+  {
+    "lemma": "topcoat",
+    "pos": "noun",
+    "rank": 27821,
+    "cefr": "C1",
+    "definition": "the final layer of paint put on a surface",
+    "context": "They talked about the topcoat.",
+    "example": "Let the first layer of paint dry overnight before you add the topcoat.",
+    "distractors": [
+      "junco",
+      "activewear",
+      "riyal"
+    ],
+    "synset": "oewn-03461607-n",
+    "rev": 2
+  },
+  {
+    "lemma": "alcalde",
+    "pos": "noun",
+    "rank": 27853,
+    "cefr": "C2",
+    "definition": "a mayor of a town in Spain or Latin America",
+    "context": "She told me about the alcalde.",
+    "example": "The alcalde of the small Spanish town opened the summer festival with a short speech.",
+    "distractors": [
+      "chaw",
+      "owlet",
+      "secondo"
+    ],
+    "synset": "oewn-09801245-n",
+    "rev": 2
+  },
+  {
+    "lemma": "adoptable",
+    "pos": "adj",
+    "rank": 27889,
+    "cefr": "C1",
+    "definition": "suitable to be taken into a new family or home",
+    "context": "They said it was adoptable.",
+    "example": "The shelter's website shows photos of all its adoptable dogs, so families can choose one to take home.",
+    "distractors": [
+      "neurobiological",
+      "monosyllabic",
+      "facultative"
+    ],
+    "synset": "oewn-00056005-a",
+    "rev": 3
+  },
+  {
+    "lemma": "inimical",
+    "pos": "adj",
+    "rank": 27925,
+    "cefr": "C2",
+    "definition": "opposed to something and likely to harm it",
+    "context": "It seemed inimical to me.",
+    "example": "The two families were inimical to each other and blocked every plan the other side made.",
+    "distractors": [
+      "kindhearted",
+      "neurobiological",
+      "wormy"
+    ],
+    "synset": "oewn-01249262-s",
+    "rev": 3
+  },
+  {
+    "lemma": "messiness",
+    "pos": "noun",
+    "rank": 27931,
+    "cefr": "B2",
+    "definition": "a state in which things are dirty or out of place",
+    "context": "She told me about the messiness.",
+    "example": "The messiness of his desk made it impossible to find the letter.",
+    "distractors": [
+      "terahertz",
+      "urinalysis",
+      "arteriosclerosis"
+    ],
+    "synset": "oewn-14523631-n",
+    "rev": 3
+  },
+  {
+    "lemma": "spitter",
+    "pos": "noun",
+    "rank": 28000,
+    "cefr": "C1",
+    "definition": "a person who forces liquid out of their mouth",
+    "context": "He remembered the spitter.",
+    "example": "He was a constant spitter, so nobody wanted to stand near him at the bus stop.",
+    "distractors": [
+      "cottager",
+      "rulership",
+      "ganger"
+    ],
+    "synset": "oewn-10656272-n",
+    "rev": 2
+  }
+]

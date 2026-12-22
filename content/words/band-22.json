@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "anticoagulant",
+    "pos": "noun",
+    "rank": 21020,
+    "cefr": "C2",
+    "definition": "a drug that keeps blood thin so that it flows freely",
+    "context": "She told me about the anticoagulant.",
+    "example": "The doctor gave him an anticoagulant after the operation to stop dangerous clots from forming in his blood.",
+    "distractors": [
+      "fistfight",
+      "clef",
+      "biotin"
+    ],
+    "synset": "oewn-02721170-n",
+    "rev": 2
+  },
+  {
+    "lemma": "capacitive",
+    "pos": "adj",
+    "rank": 21051,
+    "cefr": "C2",
+    "definition": "relating to the ability to store electric charge",
+    "context": "They said it was capacitive.",
+    "example": "A capacitive touchscreen notices your finger because your skin changes the electric charge held at that point.",
+    "distractors": [
+      "unadorned",
+      "undignified",
+      "implacable"
+    ],
+    "synset": "oewn-02688738-a",
+    "rev": 1
+  },
+  {
+    "lemma": "midline",
+    "pos": "noun",
+    "rank": 21090,
+    "cefr": "C2",
+    "definition": "the imaginary division between the left and right sides of the body",
+    "context": "I asked about the midline.",
+    "example": "The nose and the navel both lie on the midline of the body.",
+    "distractors": [
+      "coppice",
+      "fistfight",
+      "mycelium"
+    ],
+    "synset": "oewn-13884289-n",
+    "rev": 2
+  },
+  {
+    "lemma": "naira",
+    "pos": "noun",
+    "rank": 21095,
+    "cefr": "C2",
+    "definition": "the basic unit of money in Nigeria",
+    "context": "They talked about the naira.",
+    "example": "At the market in Lagos, she paid two thousand naira for a bag of fruit.",
+    "distractors": [
+      "whippet",
+      "waw",
+      "cluck"
+    ],
+    "synset": "oewn-13711178-n",
+    "rev": 2
+  },
+  {
+    "lemma": "smokeless",
+    "pos": "adj",
+    "rank": 21106,
+    "cefr": "B2",
+    "definition": "producing little or no grey cloud when burned",
+    "context": "They said it was smokeless.",
+    "example": "The city only allows smokeless fuel in home fires, so the winter air is much cleaner now.",
+    "distractors": [
+      "canonized",
+      "intramuscular",
+      "flippant"
+    ],
+    "synset": "oewn-02242230-a",
+    "rev": 2
+  },
+  {
+    "lemma": "speciation",
+    "pos": "noun",
+    "rank": 21108,
+    "cefr": "C2",
+    "definition": "the process by which new kinds of animals or plants develop over time",
+    "context": "I asked about the speciation.",
+    "example": "When a river divides a group of animals for thousands of years, speciation may produce two different kinds.",
+    "distractors": [
+      "diminution",
+      "hypnotist",
+      "anticoagulant"
+    ],
+    "synset": "oewn-13581282-n",
+    "rev": 2
+  },
+  {
+    "lemma": "agglomeration",
+    "pos": "noun",
+    "rank": 21131,
+    "cefr": "C2",
+    "definition": "a large group of different things gathered together in no neat order",
+    "context": "They talked about the agglomeration.",
+    "example": "The old town is an agglomeration of shops, houses and workshops built in many different styles.",
+    "distractors": [
+      "legalisation",
+      "disfigurement",
+      "romper"
+    ],
+    "synset": "oewn-07975883-n",
+    "rev": 3
+  },
+  {
+    "lemma": "viewfinder",
+    "pos": "noun",
+    "rank": 21144,
+    "cefr": "C1",
+    "definition": "the part of a camera you look through to frame a picture",
+    "context": "He remembered the viewfinder.",
+    "example": "He looked through the viewfinder and moved back until the whole family was in the picture.",
+    "distractors": [
+      "sandpiper",
+      "preserver",
+      "miler"
+    ],
+    "synset": "oewn-03345668-n",
+    "rev": 3
+  },
+  {
+    "lemma": "scrounge",
+    "pos": "verb",
+    "rank": 21145,
+    "cefr": "C2",
+    "definition": "to get something for free by asking others instead of paying",
+    "context": "He tried to scrounge it.",
+    "example": "He never buys his own lunch and always tries to scrounge a sandwich from his colleagues.",
+    "distractors": [
+      "snivel",
+      "convulse",
+      "surveil"
+    ],
+    "synset": "oewn-02275010-v",
+    "rev": 3
+  },
+  {
+    "lemma": "hydride",
+    "pos": "noun",
+    "rank": 21163,
+    "cefr": "C2",
+    "definition": "a compound formed when the lightest gas joins with another element, often a metal",
+    "context": "I asked about the hydride.",
+    "example": "When the metal takes in hydrogen gas, it forms a hydride that can store the gas safely.",
+    "distractors": [
+      "largesse",
+      "thimble",
+      "tallow"
+    ],
+    "synset": "oewn-14934899-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cluck",
+    "pos": "noun",
+    "rank": 21194,
+    "cefr": "B2",
+    "definition": "the short, low sound that a hen makes",
+    "context": "They talked about the cluck.",
+    "example": "The hen gave a soft cluck, and all her chicks came running to her across the yard.",
+    "distractors": [
+      "boozer",
+      "waw",
+      "naira"
+    ],
+    "synset": "oewn-07395700-n",
+    "rev": 2
+  },
+  {
+    "lemma": "calcite",
+    "pos": "noun",
+    "rank": 21222,
+    "cefr": "C2",
+    "definition": "a common mineral that is the main part of limestone, chalk and marble",
+    "context": "I asked about the calcite.",
+    "example": "The walls of the limestone cave were covered with white crystals of calcite that shone in our lights.",
+    "distractors": [
+      "lobotomy",
+      "bacteriophage",
+      "gneiss"
+    ],
+    "synset": "oewn-14959889-n",
+    "rev": 2
+  },
+  {
+    "lemma": "finality",
+    "pos": "noun",
+    "rank": 21237,
+    "cefr": "C1",
+    "definition": "the quality of being completely settled and impossible to change",
+    "context": "He remembered the finality.",
+    "example": "She closed the door with such finality that he knew she would never come back.",
+    "distractors": [
+      "commercialism",
+      "tableland",
+      "digitizer"
+    ],
+    "synset": "oewn-04761695-n",
+    "rev": 1
+  },
+  {
+    "lemma": "miler",
+    "pos": "noun",
+    "rank": 21318,
+    "cefr": "C2",
+    "definition": "an athlete who races over a distance of about 1.6 kilometres",
+    "context": "He remembered the miler.",
+    "example": "As a miler, she trained for both speed and strength so she could finish four laps fast.",
+    "distractors": [
+      "mapper",
+      "preserver",
+      "mechanization"
+    ],
+    "synset": "oewn-10335219-n",
+    "rev": 3
+  },
+  {
+    "lemma": "boozer",
+    "pos": "noun",
+    "rank": 21348,
+    "cefr": "C1",
+    "definition": "a person who often drinks too much alcohol",
+    "context": "He remembered the boozer.",
+    "example": "His uncle was a boozer who spent every evening and most of his wages at the bar.",
+    "distractors": [
+      "welter",
+      "rectification",
+      "stargazer"
+    ],
+    "synset": "oewn-09801608-n",
+    "rev": 2
+  },
+  {
+    "lemma": "implacable",
+    "pos": "adj",
+    "rank": 21382,
+    "cefr": "C2",
+    "definition": "impossible to calm or make less angry",
+    "context": "They said it was implacable.",
+    "example": "She apologised many times, but her implacable neighbour stayed angry and refused to forgive her.",
+    "distractors": [
+      "untainted",
+      "unfeasible",
+      "capacitive"
+    ],
+    "synset": "oewn-01789689-a",
+    "rev": 1
+  },
+  {
+    "lemma": "tormentor",
+    "pos": "noun",
+    "rank": 21445,
+    "cefr": "C1",
+    "definition": "a cruel person who keeps making someone suffer",
+    "context": "They talked about the tormentor.",
+    "example": "The boy finally stood up to his tormentor, who had bullied him every day for a year.",
+    "distractors": [
+      "merriment",
+      "orthography",
+      "solemnity"
+    ],
+    "synset": "oewn-10735654-n",
+    "rev": 3
+  },
+  {
+    "lemma": "romper",
+    "pos": "noun",
+    "rank": 21457,
+    "cefr": "C1",
+    "definition": "a one-piece item of clothing for a baby or small child",
+    "context": "She told me about the romper.",
+    "example": "She dressed the baby in a cotton romper that closed with buttons between the legs.",
+    "distractors": [
+      "viewfinder",
+      "bullfighter",
+      "weekender"
+    ],
+    "synset": "oewn-04111864-n",
+    "rev": 3
+  },
+  {
+    "lemma": "thimble",
+    "pos": "noun",
+    "rank": 21477,
+    "cefr": "C1",
+    "definition": "a small hard cap that protects your finger when you sew",
+    "context": "She told me about the thimble.",
+    "example": "My grandmother always wore a thimble so the needle wouldn't hurt her finger while she was sewing.",
+    "distractors": [
+      "hydride",
+      "parsonage",
+      "raglan"
+    ],
+    "synset": "oewn-04430980-n",
+    "rev": 2
+  },
+  {
+    "lemma": "orthography",
+    "pos": "noun",
+    "rank": 21491,
+    "cefr": "C2",
+    "definition": "the system of spelling used in a language",
+    "context": "She told me about the orthography.",
+    "example": "Spanish orthography is quite regular, so learners can usually read new words aloud correctly.",
+    "distractors": [
+      "dalliance",
+      "tupelo",
+      "midstream"
+    ],
+    "synset": "oewn-06362609-n",
+    "rev": 3
+  },
+  {
+    "lemma": "tupelo",
+    "pos": "noun",
+    "rank": 21568,
+    "cefr": "C2",
+    "definition": "a North American tree that grows in wet ground",
+    "context": "They talked about the tupelo.",
+    "example": "The leaves of the tupelo at the edge of the swamp turn bright red in autumn.",
+    "distractors": [
+      "waif",
+      "applet",
+      "subgenus"
+    ],
+    "synset": "oewn-12360900-n",
+    "rev": 3
+  },
+  {
+    "lemma": "evangelize",
+    "pos": "verb",
+    "rank": 21613,
+    "cefr": "C2",
+    "definition": "to try to persuade people to become Christians",
+    "context": "They wanted to evangelize them.",
+    "example": "The missionaries travelled from village to village to evangelize the people and build churches.",
+    "distractors": [
+      "deify",
+      "vacillate",
+      "castigate"
+    ],
+    "synset": "oewn-00387061-v",
+    "rev": 3
+  },
+  {
+    "lemma": "firebrand",
+    "pos": "noun",
+    "rank": 21620,
+    "cefr": "C2",
+    "definition": "a person with strong views who stirs others up to cause trouble",
+    "context": "He remembered the firebrand.",
+    "example": "The young firebrand gave angry speeches and urged the workers to walk out at once.",
+    "distractors": [
+      "solarium",
+      "cephalopod",
+      "pickaxe"
+    ],
+    "synset": "oewn-10228847-n",
+    "rev": 2
+  },
+  {
+    "lemma": "acoustical",
+    "pos": "adj",
+    "rank": 21644,
+    "cefr": "C1",
+    "definition": "relating to sound and the way it travels",
+    "context": "They said it was acoustical.",
+    "example": "The hall's acoustical design lets people in the back row hear every note clearly.",
+    "distractors": [
+      "rabbinical",
+      "physiologic",
+      "inoffensive"
+    ],
+    "synset": "oewn-02879771-a",
+    "rev": 2
+  },
+  {
+    "lemma": "flippant",
+    "pos": "adj",
+    "rank": 21671,
+    "cefr": "C1",
+    "definition": "not showing enough respect about something important",
+    "context": "I thought it was flippant.",
+    "example": "Her flippant joke about his illness upset everyone who was worried about him.",
+    "distractors": [
+      "anarchic",
+      "mortifying",
+      "smokeless"
+    ],
+    "synset": "oewn-02128570-s",
+    "rev": 2
+  },
+  {
+    "lemma": "unexplainable",
+    "pos": "adj",
+    "rank": 21708,
+    "cefr": "C1",
+    "definition": "so strange that nobody can find a reason for it",
+    "context": "They said it was unexplainable.",
+    "example": "The lights went on by themselves every night, which seemed completely unexplainable to the family.",
+    "distractors": [
+      "heritable",
+      "returnable",
+      "sensitized"
+    ],
+    "synset": "oewn-00943377-s",
+    "rev": 3
+  },
+  {
+    "lemma": "solemnity",
+    "pos": "noun",
+    "rank": 21716,
+    "cefr": "C1",
+    "definition": "the quality of being very serious and formal",
+    "context": "He remembered the solemnity.",
+    "example": "The solemnity of the ceremony made even the youngest children sit quietly.",
+    "distractors": [
+      "whetstone",
+      "tormentor",
+      "alkalinity"
+    ],
+    "synset": "oewn-04655183-n",
+    "rev": 3
+  },
+  {
+    "lemma": "looper",
+    "pos": "noun",
+    "rank": 21727,
+    "cefr": "C2",
+    "definition": "a young moth, like a worm with legs, that arches its back when moving",
+    "context": "They talked about the looper.",
+    "example": "The looper crept along the leaf, pulling its back end up to its front legs at every step.",
+    "distractors": [
+      "titration",
+      "exploiter",
+      "destabilization"
+    ],
+    "synset": "oewn-02290920-n",
+    "rev": 1
+  },
+  {
+    "lemma": "destabilization",
+    "pos": "noun",
+    "rank": 21739,
+    "cefr": "C2",
+    "definition": "the process of making a country or system weaker and less secure",
+    "context": "They talked about the destabilization.",
+    "example": "Rising food prices led to the destabilization of the country, and its government soon fell.",
+    "distractors": [
+      "titration",
+      "godliness",
+      "finality"
+    ],
+    "synset": "oewn-01161948-n",
+    "rev": 1
+  },
+  {
+    "lemma": "matey",
+    "pos": "adj",
+    "rank": 21768,
+    "cefr": "C1",
+    "definition": "friendly in a relaxed way, as if you know someone well",
+    "context": "It seemed matey to me.",
+    "example": "The new manager tried to be matey with everyone, telling jokes and using their first names.",
+    "distractors": [
+      "philosophic",
+      "unearthly",
+      "intramuscular"
+    ],
+    "synset": "oewn-01079212-s",
+    "rev": 2
+  },
+  {
+    "lemma": "anthracite",
+    "pos": "noun",
+    "rank": 21790,
+    "cefr": "C2",
+    "definition": "a very hard kind of coal that burns slowly with little smoke",
+    "context": "She told me about the anthracite.",
+    "example": "They heated the house with anthracite because it burned for hours and made very little smoke.",
+    "distractors": [
+      "flotsam",
+      "curlew",
+      "clamshell"
+    ],
+    "synset": "oewn-14839091-n",
+    "rev": 3
+  },
+  {
+    "lemma": "raglan",
+    "pos": "noun",
+    "rank": 21833,
+    "cefr": "C2",
+    "definition": "a coat or sweater whose sleeves reach the neck without shoulder seams",
+    "context": "She told me about the raglan.",
+    "example": "She chose a raglan because its sleeves run right up to the collar and leave her shoulders free.",
+    "distractors": [
+      "midline",
+      "firebrand",
+      "vagus"
+    ],
+    "synset": "oewn-04053370-n",
+    "rev": 2
+  },
+  {
+    "lemma": "sardonic",
+    "pos": "adj",
+    "rank": 21837,
+    "cefr": "C2",
+    "definition": "showing a cruel or bitter sense of humour, with no respect",
+    "context": "She called it sardonic.",
+    "example": "\"What a brilliant plan,\" she said with a sardonic smile as the boat began to sink.",
+    "distractors": [
+      "cerebrospinal",
+      "sensitized",
+      "undesired"
+    ],
+    "synset": "oewn-02086960-s",
+    "rev": 3
+  },
+  {
+    "lemma": "sandpiper",
+    "pos": "noun",
+    "rank": 21875,
+    "cefr": "C2",
+    "definition": "a small shore bird with long legs and a thin bill",
+    "context": "He remembered the sandpiper.",
+    "example": "A sandpiper ran along the edge of the waves, pushing its bill into the mud for food.",
+    "distractors": [
+      "viewfinder",
+      "mapper",
+      "weekender"
+    ],
+    "synset": "oewn-02028713-n",
+    "rev": 3
+  },
+  {
+    "lemma": "castigate",
+    "pos": "verb",
+    "rank": 21885,
+    "cefr": "C2",
+    "definition": "to criticize someone very severely",
+    "context": "They wanted to castigate him.",
+    "example": "The judge went on to castigate the company for lying to its customers about the danger.",
+    "distractors": [
+      "smatter",
+      "disincline",
+      "waylay"
+    ],
+    "synset": "oewn-00825981-v",
+    "rev": 1
+  },
+  {
+    "lemma": "parsonage",
+    "pos": "noun",
+    "rank": 21895,
+    "cefr": "C2",
+    "definition": "a house that a church provides for its priest or minister",
+    "context": "She told me about the parsonage.",
+    "example": "The new minister and his family moved into the old parsonage next to the church.",
+    "distractors": [
+      "angiogenesis",
+      "woodsman",
+      "cytoskeleton"
+    ],
+    "synset": "oewn-03898254-n",
+    "rev": 2
+  },
+  {
+    "lemma": "hypnotist",
+    "pos": "noun",
+    "rank": 21910,
+    "cefr": "B2",
+    "definition": "a person who puts people into a sleep-like state and guides their thoughts",
+    "context": "She told me about the hypnotist.",
+    "example": "The hypnotist told the man to close his eyes and relax, and soon he was following every instruction.",
+    "distractors": [
+      "conversationalist",
+      "calcite",
+      "irresponsibility"
+    ],
+    "synset": "oewn-10214880-n",
+    "rev": 2
+  },
+  {
+    "lemma": "mechanization",
+    "pos": "noun",
+    "rank": 21920,
+    "cefr": "C1",
+    "definition": "the replacement of human or animal labour with powered equipment",
+    "context": "She told me about the mechanization.",
+    "example": "The mechanization of farming meant that one tractor could do the work of many people and horses.",
+    "distractors": [
+      "legalisation",
+      "infliction",
+      "cahoot"
+    ],
+    "synset": "oewn-00103277-n",
+    "rev": 3
+  },
+  {
+    "lemma": "ajar",
+    "pos": "adj",
+    "rank": 21943,
+    "cefr": "C1",
+    "definition": "open by only a small amount",
+    "context": "I thought it was ajar.",
+    "example": "The door was ajar, and through the narrow gap I could hear them talking.",
+    "distractors": [
+      "umpteenth",
+      "burry",
+      "lamentable"
+    ],
+    "synset": "oewn-01657043-s",
+    "rev": 3
+  },
+  {
+    "lemma": "credibly",
+    "pos": "adv",
+    "rank": 21958,
+    "cefr": "C1",
+    "definition": "in a way that people can believe or trust",
+    "context": "They did it credibly.",
+    "example": "She spoke so credibly about the accident that nobody in the room doubted her story.",
+    "distractors": [
+      "amusingly",
+      "precariously",
+      "fearlessly"
+    ],
+    "synset": "oewn-00297385-r",
+    "rev": 2
+  }
+]

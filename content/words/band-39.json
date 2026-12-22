@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "factorize",
+    "pos": "verb",
+    "rank": 38029,
+    "cefr": "C1",
+    "definition": "to break a number into smaller ones that multiply to make it",
+    "context": "They had to factorize it.",
+    "example": "If you factorize 15, you get 3 and 5, because 3 times 5 is 15.",
+    "distractors": [
+      "expostulate",
+      "deracinate",
+      "masculinize"
+    ],
+    "synset": "oewn-00735273-v",
+    "rev": 1
+  },
+  {
+    "lemma": "spitefulness",
+    "pos": "noun",
+    "rank": 38121,
+    "cefr": "C1",
+    "definition": "the quality of wanting to hurt or annoy people in small, mean ways",
+    "context": "He remembered the spitefulness.",
+    "example": "Out of pure spitefulness, he hid his sister's homework just before she left for school.",
+    "distractors": [
+      "sectionalism",
+      "farsightedness",
+      "dowitcher"
+    ],
+    "synset": "oewn-04849746-n",
+    "rev": 2
+  },
+  {
+    "lemma": "unattractiveness",
+    "pos": "noun",
+    "rank": 38136,
+    "cefr": "C1",
+    "definition": "the quality of being unpleasant to look at",
+    "context": "She told me about the unattractiveness.",
+    "example": "Despite the unattractiveness of the grey building, people love the friendly cafe inside it.",
+    "distractors": [
+      "engrossment",
+      "demander",
+      "disjuncture"
+    ],
+    "synset": "oewn-04698824-n",
+    "rev": 3
+  },
+  {
+    "lemma": "expostulate",
+    "pos": "verb",
+    "rank": 38153,
+    "cefr": "C2",
+    "definition": "to argue seriously with someone against what they are doing",
+    "context": "He tried to expostulate with them.",
+    "example": "She tried to expostulate with her son about his plan to leave school, but he would not listen.",
+    "distractors": [
+      "deracinate",
+      "factorize",
+      "reface"
+    ],
+    "synset": "oewn-00775330-v",
+    "rev": 1
+  },
+  {
+    "lemma": "adaxial",
+    "pos": "adj",
+    "rank": 38163,
+    "cefr": "C2",
+    "definition": "on the side facing the central stem or line of a living thing",
+    "context": "She called it adaxial.",
+    "example": "The adaxial surface of the leaf, which faces the stem, is usually the upper one.",
+    "distractors": [
+      "thalamocortical",
+      "casuistic",
+      "nonracial"
+    ],
+    "synset": "oewn-00002527-a",
+    "rev": 2
+  },
+  {
+    "lemma": "antiquark",
+    "pos": "noun",
+    "rank": 38169,
+    "cefr": "C2",
+    "definition": "a particle smaller than a proton, destroyed when it meets its normal matter partner",
+    "context": "I asked about the antiquark.",
+    "example": "When a quark meets its matching antiquark, the two can destroy each other and release energy.",
+    "distractors": [
+      "hinny",
+      "guerdon",
+      "stinkhorn"
+    ],
+    "synset": "oewn-09223195-n",
+    "rev": 1
+  },
+  {
+    "lemma": "hinny",
+    "pos": "noun",
+    "rank": 38207,
+    "cefr": "C2",
+    "definition": "an animal with a horse father and a donkey mother",
+    "context": "I asked about the hinny.",
+    "example": "A mule has a donkey for a father, while a hinny has a horse for a father.",
+    "distractors": [
+      "markka",
+      "schottische",
+      "raillery"
+    ],
+    "synset": "oewn-02392910-n",
+    "rev": 1
+  },
+  {
+    "lemma": "participial",
+    "pos": "adj",
+    "rank": 38240,
+    "cefr": "C2",
+    "definition": "formed from a verb but often used like an adjective",
+    "context": "I thought it was participial.",
+    "example": "In the phrase \"a broken window\", the word \"broken\" is a participial adjective.",
+    "distractors": [
+      "limnological",
+      "ascetical",
+      "arbitrable"
+    ],
+    "synset": "oewn-03108560-a",
+    "rev": 3
+  },
+  {
+    "lemma": "substitutable",
+    "pos": "adj",
+    "rank": 38266,
+    "cefr": "C2",
+    "definition": "able to be used in place of something else",
+    "context": "She called it substitutable.",
+    "example": "Butter and oil are often substitutable in this cake, so use whichever one you have.",
+    "distractors": [
+      "arbitrable",
+      "irremovable",
+      "uncorrectable"
+    ],
+    "synset": "oewn-00920882-s",
+    "rev": 3
+  },
+  {
+    "lemma": "chelonian",
+    "pos": "adj",
+    "rank": 38285,
+    "cefr": "C2",
+    "definition": "relating to turtles and similar animals with hard shells",
+    "context": "She called it chelonian.",
+    "example": "The vet specialises in chelonian health and treats dozens of pet tortoises every spring.",
+    "distractors": [
+      "stormproof",
+      "denticulate",
+      "distrait"
+    ],
+    "synset": "oewn-02703208-a",
+    "rev": 2
+  },
+  {
+    "lemma": "epiphenomenon",
+    "pos": "noun",
+    "rank": 38286,
+    "cefr": "C2",
+    "definition": "a secondary effect that happens alongside the main process",
+    "context": "He remembered the epiphenomenon.",
+    "example": "He saw the noise of the engine as a mere epiphenomenon, a by-product of its real work.",
+    "distractors": [
+      "electrocardiograph",
+      "extensiveness",
+      "electromyogram"
+    ],
+    "synset": "oewn-11474152-n",
+    "rev": 3
+  },
+  {
+    "lemma": "analyzable",
+    "pos": "adj",
+    "rank": 38304,
+    "cefr": "C1",
+    "definition": "able to be studied in detail, part by part",
+    "context": "They said it was analyzable.",
+    "example": "Once the long interviews were typed up and sorted by topic, they became analyzable.",
+    "distractors": [
+      "zygomorphic",
+      "gentlemanlike",
+      "costate"
+    ],
+    "synset": "oewn-02184301-s",
+    "rev": 1
+  },
+  {
+    "lemma": "ascetical",
+    "pos": "adj",
+    "rank": 38306,
+    "cefr": "C2",
+    "definition": "living a strict, simple life without pleasures, often for religious reasons",
+    "context": "It seemed ascetical to me.",
+    "example": "The monks followed an ascetical way of life, with plain food, hard beds and long hours of prayer.",
+    "distractors": [
+      "azygos",
+      "participial",
+      "limnological"
+    ],
+    "synset": "oewn-02654828-a",
+    "rev": 3
+  },
+  {
+    "lemma": "deconsecrate",
+    "pos": "verb",
+    "rank": 38321,
+    "cefr": "C2",
+    "definition": "to officially end the holy status of a church or other place",
+    "context": "They wanted to deconsecrate it.",
+    "example": "The bishop agreed to deconsecrate the old chapel so that it could be turned into a library.",
+    "distractors": [
+      "dandify",
+      "expostulate",
+      "reinsure"
+    ],
+    "synset": "oewn-00868726-v",
+    "rev": 3
+  },
+  {
+    "lemma": "origanum",
+    "pos": "noun",
+    "rank": 38367,
+    "cefr": "C2",
+    "definition": "any of a group of sweet-smelling herbs often used in Italian and Greek cooking",
+    "context": "He remembered the origanum.",
+    "example": "She grew origanum by the kitchen door and added its fragrant leaves to soups and sauces.",
+    "distractors": [
+      "switchman",
+      "southernwood",
+      "nomogram"
+    ],
+    "synset": "oewn-12873840-n",
+    "rev": 2
+  },
+  {
+    "lemma": "peperomia",
+    "pos": "noun",
+    "rank": 38374,
+    "cefr": "C2",
+    "definition": "a small plant kept indoors for its thick, attractive leaves",
+    "context": "She told me about the peperomia.",
+    "example": "The peperomia on her desk needs little water because it stores plenty in its thick leaves.",
+    "distractors": [
+      "mydriasis",
+      "washerman",
+      "praenomen"
+    ],
+    "synset": "oewn-13171671-n",
+    "rev": 2
+  },
+  {
+    "lemma": "sectionalism",
+    "pos": "noun",
+    "rank": 38390,
+    "cefr": "C2",
+    "definition": "an excessive loyalty to one's own region or group over the whole",
+    "context": "She told me about the sectionalism.",
+    "example": "Sectionalism held the company back, as each department protected its own budget and ignored the others.",
+    "distractors": [
+      "cellularity",
+      "philistinism",
+      "medfly"
+    ],
+    "synset": "oewn-06212164-n",
+    "rev": 2
+  },
+  {
+    "lemma": "coexistent",
+    "pos": "adj",
+    "rank": 38440,
+    "cefr": "C2",
+    "definition": "present at the same time as something else",
+    "context": "They said it was coexistent.",
+    "example": "The two coexistent traditions have shaped the town's festivals for hundreds of years.",
+    "distractors": [
+      "percipient",
+      "irreproducible",
+      "unmarred"
+    ],
+    "synset": "oewn-02386915-s",
+    "rev": 3
+  },
+  {
+    "lemma": "electromyogram",
+    "pos": "noun",
+    "rank": 38444,
+    "cefr": "C2",
+    "definition": "a chart showing the tiny currents produced by working muscles",
+    "context": "He remembered the electromyogram.",
+    "example": "The electromyogram showed that the muscles in his left arm were responding too weakly.",
+    "distractors": [
+      "electrocautery",
+      "darnel",
+      "counterplan"
+    ],
+    "synset": "oewn-07017538-n",
+    "rev": 3
+  },
+  {
+    "lemma": "lamasery",
+    "pos": "noun",
+    "rank": 38464,
+    "cefr": "C2",
+    "definition": "a place where Tibetan Buddhist monks live and pray together",
+    "context": "I asked about the lamasery.",
+    "example": "High in the mountains, the travellers were welcomed by the monks of an ancient lamasery.",
+    "distractors": [
+      "peperomia",
+      "ectotherm",
+      "almandine"
+    ],
+    "synset": "oewn-03640323-n",
+    "rev": 2
+  },
+  {
+    "lemma": "needlecraft",
+    "pos": "noun",
+    "rank": 38475,
+    "cefr": "C1",
+    "definition": "the skill or activity of sewing and decorating cloth with thread",
+    "context": "I asked about the needlecraft.",
+    "example": "Her grandmother taught her needlecraft, and soon she was making her own embroidered cushions.",
+    "distractors": [
+      "bootblack",
+      "modiolus",
+      "archosaur"
+    ],
+    "synset": "oewn-00911768-n",
+    "rev": 2
+  },
+  {
+    "lemma": "polysynthetic",
+    "pos": "adj",
+    "rank": 38484,
+    "cefr": "C2",
+    "definition": "using very long words built from many small meaningful parts",
+    "context": "It seemed polysynthetic to me.",
+    "example": "In a polysynthetic language, a single long word can say what English needs a whole sentence to say.",
+    "distractors": [
+      "aphotic",
+      "eulogistic",
+      "multinucleate"
+    ],
+    "synset": "oewn-00112829-s",
+    "rev": 3
+  },
+  {
+    "lemma": "thyrotoxicosis",
+    "pos": "noun",
+    "rank": 38507,
+    "cefr": "C2",
+    "definition": "an illness caused by too much of a hormone made in the neck",
+    "context": "He remembered the thyrotoxicosis.",
+    "example": "Her fast heartbeat and weight loss were signs of thyrotoxicosis, so the doctor checked her hormone levels.",
+    "distractors": [
+      "exteriorization",
+      "corvee",
+      "cyclothymia"
+    ],
+    "synset": "oewn-14144249-n",
+    "rev": 3
+  },
+  {
+    "lemma": "bootblack",
+    "pos": "noun",
+    "rank": 38552,
+    "cefr": "C2",
+    "definition": "a person who cleans and polishes people's shoes for money",
+    "context": "They talked about the bootblack.",
+    "example": "The bootblack outside the station polished the shoes of businessmen on their way to work.",
+    "distractors": [
+      "lamasery",
+      "rissole",
+      "guerdon"
+    ],
+    "synset": "oewn-09886223-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bordelaise",
+    "pos": "noun",
+    "rank": 38553,
+    "cefr": "C2",
+    "definition": "a brown French sauce made with red wine and bone marrow",
+    "context": "He remembered the bordelaise.",
+    "example": "The chef poured a rich bordelaise, dark with red wine, over the grilled steak.",
+    "distractors": [
+      "needlecraft",
+      "spitefulness",
+      "playgoer"
+    ],
+    "synset": "oewn-07851799-n",
+    "rev": 2
+  },
+  {
+    "lemma": "darnel",
+    "pos": "noun",
+    "rank": 38562,
+    "cefr": "C2",
+    "definition": "a wild grass that grows as a weed among wheat",
+    "context": "They talked about the darnel.",
+    "example": "The farmer pulled the darnel out of his wheat field before its seeds could spoil the harvest.",
+    "distractors": [
+      "laelia",
+      "yellowthroat",
+      "thyrsus"
+    ],
+    "synset": "oewn-12145700-n",
+    "rev": 3
+  },
+  {
+    "lemma": "electrocautery",
+    "pos": "noun",
+    "rank": 38568,
+    "cefr": "C2",
+    "definition": "the burning of body tissue with a heated medical instrument",
+    "context": "He remembered the electrocautery.",
+    "example": "The doctor removed the small wart by electrocautery, using a hot needle to destroy the tissue.",
+    "distractors": [
+      "ribaldry",
+      "paratyphoid",
+      "suprematist"
+    ],
+    "synset": "oewn-00698987-n",
+    "rev": 3
+  },
+  {
+    "lemma": "sensualist",
+    "pos": "noun",
+    "rank": 38629,
+    "cefr": "C2",
+    "definition": "a person who loves physical pleasures, such as good food and soft fabrics",
+    "context": "They talked about the sensualist.",
+    "example": "A true sensualist, he filled his days with rich food, warm baths and silk sheets.",
+    "distractors": [
+      "pollinium",
+      "phytologist",
+      "murkiness"
+    ],
+    "synset": "oewn-09652434-n",
+    "rev": 1
+  },
+  {
+    "lemma": "eparchy",
+    "pos": "noun",
+    "rank": 38690,
+    "cefr": "C2",
+    "definition": "an area under the care of a bishop in an Eastern church",
+    "context": "They talked about the eparchy.",
+    "example": "The new bishop visited every Orthodox parish in his eparchy during his first year.",
+    "distractors": [
+      "expectoration",
+      "pignut",
+      "calx"
+    ],
+    "synset": "oewn-08568871-n",
+    "rev": 2
+  },
+  {
+    "lemma": "guerdon",
+    "pos": "noun",
+    "rank": 38702,
+    "cefr": "C2",
+    "definition": "a thing given to a person in return for good service",
+    "context": "He remembered the guerdon.",
+    "example": "As a guerdon for saving the village, the knight received land and a bag of gold.",
+    "distractors": [
+      "antiquark",
+      "kurrajong",
+      "cathexis"
+    ],
+    "synset": "oewn-13305306-n",
+    "rev": 1
+  },
+  {
+    "lemma": "phytologist",
+    "pos": "noun",
+    "rank": 38731,
+    "cefr": "C2",
+    "definition": "a scientist who studies plants",
+    "context": "They talked about the phytologist.",
+    "example": "The phytologist spent years in the rainforest recording how rare orchids and ferns grow.",
+    "distractors": [
+      "airmanship",
+      "vulgarism",
+      "sensualist"
+    ],
+    "synset": "oewn-09887676-n",
+    "rev": 1
+  },
+  {
+    "lemma": "unmarred",
+    "pos": "adj",
+    "rank": 38764,
+    "cefr": "C2",
+    "definition": "in perfect condition, with nothing spoiling it",
+    "context": "I thought it was unmarred.",
+    "example": "After the storm, the fresh snow lay smooth and unmarred by a single footprint.",
+    "distractors": [
+      "limnological",
+      "participial",
+      "ascetical"
+    ],
+    "synset": "oewn-00247880-a",
+    "rev": 3
+  },
+  {
+    "lemma": "dandify",
+    "pos": "verb",
+    "rank": 38818,
+    "cefr": "C2",
+    "definition": "to dress someone in very elegant clothes that attract attention",
+    "context": "They wanted to dandify him.",
+    "example": "His cousins tried to dandify him for the wedding with a silk scarf, white gloves and a cane.",
+    "distractors": [
+      "expostulate",
+      "deconsecrate",
+      "unloose"
+    ],
+    "synset": "oewn-00051659-v",
+    "rev": 3
+  },
+  {
+    "lemma": "denticulate",
+    "pos": "adj",
+    "rank": 38821,
+    "cefr": "C2",
+    "definition": "having an edge with very small teeth, like some leaves",
+    "context": "It seemed denticulate to me.",
+    "example": "You can recognise the plant by its denticulate leaves, whose edges look like a tiny saw.",
+    "distractors": [
+      "bracteate",
+      "diametrical",
+      "decollete"
+    ],
+    "synset": "oewn-02254477-s",
+    "rev": 2
+  },
+  {
+    "lemma": "playgoer",
+    "pos": "noun",
+    "rank": 38872,
+    "cefr": "C1",
+    "definition": "a person who often watches shows at the theatre",
+    "context": "He remembered the playgoer.",
+    "example": "A keen playgoer, she sees something new at the local theatre almost every week.",
+    "distractors": [
+      "bordelaise",
+      "electrometer",
+      "indivisibility"
+    ],
+    "synset": "oewn-10460291-n",
+    "rev": 2
+  },
+  {
+    "lemma": "tautness",
+    "pos": "noun",
+    "rank": 38889,
+    "cefr": "C2",
+    "definition": "the state of being pulled or stretched tight",
+    "context": "I asked about the tautness.",
+    "example": "He checked the tautness of the rope to make sure the tent would not sag overnight.",
+    "distractors": [
+      "insidiousness",
+      "roundedness",
+      "disinterestedness"
+    ],
+    "synset": "oewn-14567937-n",
+    "rev": 2
+  },
+  {
+    "lemma": "unsparingly",
+    "pos": "adv",
+    "rank": 38905,
+    "cefr": "C2",
+    "definition": "in a severe way that shows no mercy",
+    "context": "They did it unsparingly.",
+    "example": "The critic wrote unsparingly about the film, listing every weakness in its story and acting.",
+    "distractors": [
+      "girlishly",
+      "tautly",
+      "meagerly"
+    ],
+    "synset": "oewn-00448330-r",
+    "rev": 3
+  },
+  {
+    "lemma": "disjuncture",
+    "pos": "noun",
+    "rank": 38948,
+    "cefr": "C2",
+    "definition": "a lack of connection between two things",
+    "context": "He remembered the disjuncture.",
+    "example": "There is a clear disjuncture between what the company promises and what its customers receive.",
+    "distractors": [
+      "stableman",
+      "unattractiveness",
+      "forepart"
+    ],
+    "synset": "oewn-14441101-n",
+    "rev": 3
+  },
+  {
+    "lemma": "paronychia",
+    "pos": "noun",
+    "rank": 38981,
+    "cefr": "C2",
+    "definition": "an infection of the skin around a nail on a finger or toe",
+    "context": "She told me about the paronychia.",
+    "example": "The skin beside his thumbnail was red and swollen, and the doctor said it was paronychia.",
+    "distractors": [
+      "scallopini",
+      "squilla",
+      "eparchy"
+    ],
+    "synset": "oewn-14202276-n",
+    "rev": 2
+  },
+  {
+    "lemma": "profitless",
+    "pos": "adj",
+    "rank": 38994,
+    "cefr": "C1",
+    "definition": "bringing no money, benefit or useful result",
+    "context": "She called it profitless.",
+    "example": "After three profitless years, the owners decided to close the shop and try something else.",
+    "distractors": [
+      "antithetic",
+      "unanimated",
+      "denticulate"
+    ],
+    "synset": "oewn-02023509-s",
+    "rev": 2
+  }
+]

@@ -1,0 +1,626 @@
+[
+  {
+    "lemma": "undefined",
+    "pos": "adj",
+    "rank": 15011,
+    "cefr": "C1",
+    "definition": "not clearly explained or given exact limits",
+    "context": "I thought it was undefined.",
+    "example": "Her role in the project was undefined, so nobody knew which tasks she was supposed to do.",
+    "distractors": [
+      "undiscovered",
+      "recombinant",
+      "chuffed"
+    ],
+    "synset": "oewn-00700834-a",
+    "rev": 2
+  },
+  {
+    "lemma": "dandelion",
+    "pos": "noun",
+    "rank": 15074,
+    "cefr": "B2",
+    "definition": "a common wild plant with yellow flowers and fluffy round seed heads",
+    "context": "She told me about the dandelion.",
+    "example": "The child picked a dandelion from the grass and blew its fluffy white seeds into the air.",
+    "distractors": [
+      "lathe",
+      "splat",
+      "seaport"
+    ],
+    "synset": "oewn-12044645-n",
+    "rev": 1
+  },
+  {
+    "lemma": "organically",
+    "pos": "adv",
+    "rank": 15164,
+    "cefr": "C1",
+    "definition": "in a slow, natural way, without being forced or planned",
+    "context": "It happened organically.",
+    "example": "The group grew organically, as members brought their friends along week after week.",
+    "distractors": [
+      "posthumously",
+      "foolishly",
+      "cleanly"
+    ],
+    "synset": "oewn-00114629-r",
+    "rev": 3
+  },
+  {
+    "lemma": "radiating",
+    "pos": "adj",
+    "rank": 15168,
+    "cefr": "C1",
+    "definition": "spreading out in many directions from a central point",
+    "context": "She called it radiating.",
+    "example": "The old city has a central square with radiating streets that lead out to each of its gates.",
+    "distractors": [
+      "intoxicating",
+      "expectant",
+      "unexplored"
+    ],
+    "synset": "oewn-00615603-s",
+    "rev": 2
+  },
+  {
+    "lemma": "seaport",
+    "pos": "noun",
+    "rank": 15171,
+    "cefr": "B1",
+    "definition": "a coastal town where large ships load and unload goods",
+    "context": "They talked about the seaport.",
+    "example": "Ships from all over the world bring goods to this busy seaport on the south coast.",
+    "distractors": [
+      "honoree",
+      "coot",
+      "denunciation"
+    ],
+    "synset": "oewn-08656633-n",
+    "rev": 1
+  },
+  {
+    "lemma": "nosy",
+    "pos": "adj",
+    "rank": 15213,
+    "cefr": "B2",
+    "definition": "too interested in other people's private lives",
+    "context": "I thought it was nosy.",
+    "example": "Our nosy neighbour always asks who visited us and how long they stayed.",
+    "distractors": [
+      "cautionary",
+      "infertile",
+      "monotonous"
+    ],
+    "synset": "oewn-00668361-s",
+    "rev": 3
+  },
+  {
+    "lemma": "undertone",
+    "pos": "noun",
+    "rank": 15215,
+    "cefr": "C1",
+    "definition": "a feeling or meaning that is present but not openly expressed",
+    "context": "She told me about the undertone.",
+    "example": "His words were polite, but there was an undertone of anger that made everyone uncomfortable.",
+    "distractors": [
+      "melatonin",
+      "leprechaun",
+      "dandelion"
+    ],
+    "synset": "oewn-05931441-n",
+    "rev": 1
+  },
+  {
+    "lemma": "lathe",
+    "pos": "noun",
+    "rank": 15237,
+    "cefr": "C1",
+    "definition": "a machine that spins wood or metal against a tool to shape it",
+    "context": "She told me about the lathe.",
+    "example": "She fixed the block of wood to the lathe and shaped it into a smooth bowl as it spun.",
+    "distractors": [
+      "dandelion",
+      "chinook",
+      "flathead"
+    ],
+    "synset": "oewn-03651610-n",
+    "rev": 1
+  },
+  {
+    "lemma": "waveform",
+    "pos": "noun",
+    "rank": 15239,
+    "cefr": "C2",
+    "definition": "the shape of a sound or electrical signal shown on a graph",
+    "context": "I asked about the waveform.",
+    "example": "On the screen, the waveform of her voice rose and fell as she spoke into the microphone.",
+    "distractors": [
+      "wheelbarrow",
+      "methamphetamine",
+      "thrombosis"
+    ],
+    "synset": "oewn-07362264-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cleanly",
+    "pos": "adv",
+    "rank": 15263,
+    "cefr": "C1",
+    "definition": "smoothly and exactly, without any difficulty",
+    "context": "It was done cleanly.",
+    "example": "The sharp knife cut cleanly through the rope with a single stroke.",
+    "distractors": [
+      "organically",
+      "foolishly",
+      "posthumously"
+    ],
+    "synset": "oewn-00232612-r",
+    "rev": 3
+  },
+  {
+    "lemma": "fanatical",
+    "pos": "adj",
+    "rank": 15271,
+    "cefr": "C1",
+    "definition": "having far too much enthusiasm for something",
+    "context": "They said it was fanatical.",
+    "example": "He is so fanatical about football that he missed his own sister's wedding to watch a match.",
+    "distractors": [
+      "undiscovered",
+      "emotive",
+      "unexplored"
+    ],
+    "synset": "oewn-01731073-s",
+    "rev": 2
+  },
+  {
+    "lemma": "disassemble",
+    "pos": "verb",
+    "rank": 15350,
+    "cefr": "C1",
+    "definition": "to take something such as a machine to pieces",
+    "context": "They had to disassemble it.",
+    "example": "We had to disassemble the bed because it was too wide to fit through the door.",
+    "distractors": [
+      "empathize",
+      "contravene",
+      "pucker"
+    ],
+    "synset": "oewn-01661660-v",
+    "rev": 3
+  },
+  {
+    "lemma": "rune",
+    "pos": "noun",
+    "rank": 15387,
+    "cefr": "C2",
+    "definition": "a letter of an ancient alphabet once used in northern Europe",
+    "context": "He remembered the rune.",
+    "example": "Each rune cut into the old Viking stone stood for a different sound.",
+    "distractors": [
+      "mumps",
+      "zealot",
+      "hajji"
+    ],
+    "synset": "oewn-06853237-n",
+    "rev": 2
+  },
+  {
+    "lemma": "experimentally",
+    "pos": "adv",
+    "rank": 15414,
+    "cefr": "C1",
+    "definition": "by means of scientific tests",
+    "context": "It was done experimentally.",
+    "example": "The idea looked good on paper, but it was only proved experimentally after years of laboratory tests.",
+    "distractors": [
+      "optimally",
+      "fearlessly",
+      "prematurely"
+    ],
+    "synset": "oewn-00085689-r",
+    "rev": 1
+  },
+  {
+    "lemma": "roux",
+    "pos": "noun",
+    "rank": 15439,
+    "cefr": "C2",
+    "definition": "a cooked mixture of flour and fat used to make sauces less thin",
+    "context": "They talked about the roux.",
+    "example": "Melt the butter, stir in the flour to make a roux, and then slowly add the milk.",
+    "distractors": [
+      "crustacean",
+      "solute",
+      "hajji"
+    ],
+    "synset": "oewn-07855454-n",
+    "rev": 3
+  },
+  {
+    "lemma": "transcendental",
+    "pos": "adj",
+    "rank": 15461,
+    "cefr": "C2",
+    "definition": "going beyond the physical world and ordinary human experience",
+    "context": "They said it was transcendental.",
+    "example": "For her, meditation was a transcendental experience, as if she had left her body and the everyday world.",
+    "distractors": [
+      "doctrinal",
+      "compositional",
+      "inertial"
+    ],
+    "synset": "oewn-01581495-s",
+    "rev": 1
+  },
+  {
+    "lemma": "methamphetamine",
+    "pos": "noun",
+    "rank": 15479,
+    "cefr": "C2",
+    "definition": "a strong, very addictive illegal drug that makes people feel more active",
+    "context": "They talked about the methamphetamine.",
+    "example": "The clinic helps people who are addicted to methamphetamine to stop taking the drug and recover.",
+    "distractors": [
+      "keyhole",
+      "anagram",
+      "waveform"
+    ],
+    "synset": "oewn-03759824-n",
+    "rev": 2
+  },
+  {
+    "lemma": "mica",
+    "pos": "noun",
+    "rank": 15496,
+    "cefr": "C2",
+    "definition": "a shiny mineral that splits easily into very thin sheets",
+    "context": "He remembered the mica.",
+    "example": "The rock sparkled because it contained thin, shiny flakes of mica.",
+    "distractors": [
+      "plop",
+      "gynecology",
+      "seaport"
+    ],
+    "synset": "oewn-14705716-n",
+    "rev": 3
+  },
+  {
+    "lemma": "gynecology",
+    "pos": "noun",
+    "rank": 15535,
+    "cefr": "C1",
+    "definition": "the area of medicine that deals with women's health",
+    "context": "They talked about the gynecology.",
+    "example": "After years of general medicine, the doctor chose gynecology so that she could focus on women's health.",
+    "distractors": [
+      "spangle",
+      "facelift",
+      "agate"
+    ],
+    "synset": "oewn-06060432-n",
+    "rev": 3
+  },
+  {
+    "lemma": "undiscovered",
+    "pos": "adj",
+    "rank": 15591,
+    "cefr": "B2",
+    "definition": "not yet found or known about",
+    "context": "They said it was undiscovered.",
+    "example": "Scientists believe that many undiscovered animals live in the deepest parts of the ocean.",
+    "distractors": [
+      "undefined",
+      "emotive",
+      "intoxicating"
+    ],
+    "synset": "oewn-01380745-s",
+    "rev": 2
+  },
+  {
+    "lemma": "misogynist",
+    "pos": "noun",
+    "rank": 15650,
+    "cefr": "C1",
+    "definition": "a person who hates women or thinks they are worth less",
+    "context": "I asked about the misogynist.",
+    "example": "He was called a misogynist after saying that women were not clever enough to run a company.",
+    "distractors": [
+      "divider",
+      "meringue",
+      "hotshot"
+    ],
+    "synset": "oewn-10342306-n",
+    "rev": 2
+  },
+  {
+    "lemma": "dram",
+    "pos": "noun",
+    "rank": 15655,
+    "cefr": "C2",
+    "definition": "a small drink of strong alcohol, especially whisky",
+    "context": "I asked about the dram.",
+    "example": "The old sailor poured himself a dram of whisky and sat down by the fire.",
+    "distractors": [
+      "yore",
+      "miso",
+      "archway"
+    ],
+    "synset": "oewn-13741913-n",
+    "rev": 3
+  },
+  {
+    "lemma": "minuscule",
+    "pos": "adj",
+    "rank": 15657,
+    "cefr": "C1",
+    "definition": "so small that it is hard to see or notice",
+    "context": "I thought it was minuscule.",
+    "example": "The writing on the label was so minuscule that I needed a magnifying glass.",
+    "distractors": [
+      "scalar",
+      "cautionary",
+      "grayish"
+    ],
+    "synset": "oewn-01397180-s",
+    "rev": 3
+  },
+  {
+    "lemma": "writhe",
+    "pos": "verb",
+    "rank": 15690,
+    "cefr": "C2",
+    "definition": "to twist the body about, often because of great pain",
+    "context": "They began to writhe.",
+    "example": "The player began to writhe on the ground in pain, holding his injured knee.",
+    "distractors": [
+      "extrude",
+      "unbox",
+      "overburden"
+    ],
+    "synset": "oewn-01872363-v",
+    "rev": 2
+  },
+  {
+    "lemma": "apologetic",
+    "pos": "adj",
+    "rank": 15695,
+    "cefr": "B2",
+    "definition": "showing that you are sorry for something",
+    "context": "It seemed apologetic to me.",
+    "example": "The waiter was very apologetic about the mistake and said sorry several times.",
+    "distractors": [
+      "audiovisual",
+      "disconcerting",
+      "faceless"
+    ],
+    "synset": "oewn-01635891-a",
+    "rev": 1
+  },
+  {
+    "lemma": "divider",
+    "pos": "noun",
+    "rank": 15780,
+    "cefr": "B2",
+    "definition": "a screen or other object that separates one area from another",
+    "context": "He remembered the divider.",
+    "example": "They put a tall wooden divider in the middle of the room so that each child had some privacy.",
+    "distractors": [
+      "hypothermia",
+      "monomer",
+      "snatcher"
+    ],
+    "synset": "oewn-03900076-n",
+    "rev": 2
+  },
+  {
+    "lemma": "facelift",
+    "pos": "noun",
+    "rank": 15795,
+    "cefr": "C1",
+    "definition": "an operation to tighten the skin and make someone look younger",
+    "context": "He remembered the facelift.",
+    "example": "The actor looked ten years younger after his facelift, with hardly a wrinkle left.",
+    "distractors": [
+      "sleet",
+      "radon",
+      "skeet"
+    ],
+    "synset": "oewn-00675401-n",
+    "rev": 3
+  },
+  {
+    "lemma": "crustacean",
+    "pos": "noun",
+    "rank": 15806,
+    "cefr": "C1",
+    "definition": "a creature with a hard shell and many legs, such as a crab",
+    "context": "They talked about the crustacean.",
+    "example": "The lobster is a large crustacean with a hard shell and two strong claws.",
+    "distractors": [
+      "roux",
+      "kelp",
+      "dateline"
+    ],
+    "synset": "oewn-01977414-n",
+    "rev": 3
+  },
+  {
+    "lemma": "hajji",
+    "pos": "noun",
+    "rank": 15832,
+    "cefr": "C2",
+    "definition": "a Muslim who has made the great holy journey of their religion",
+    "context": "They talked about the hajji.",
+    "example": "After returning from Mecca, the old man was proud to be called a hajji by his neighbours.",
+    "distractors": [
+      "shad",
+      "poi",
+      "waveform"
+    ],
+    "synset": "oewn-10175844-n",
+    "rev": 2
+  },
+  {
+    "lemma": "spacy",
+    "pos": "adj",
+    "rank": 15834,
+    "cefr": "C2",
+    "definition": "not thinking clearly or fully aware of what is happening around you",
+    "context": "She called it spacy.",
+    "example": "The medicine made her feel spacy, and she kept forgetting what people had just said to her.",
+    "distractors": [
+      "presumptuous",
+      "radiating",
+      "khaki"
+    ],
+    "synset": "oewn-00612329-s",
+    "rev": 2
+  },
+  {
+    "lemma": "stiffen",
+    "pos": "verb",
+    "rank": 15835,
+    "cefr": "C1",
+    "definition": "to become hard to bend or move",
+    "context": "I felt it stiffen.",
+    "example": "Wet leather will stiffen as it dries, so rub some oil into your boots.",
+    "distractors": [
+      "expunge",
+      "imbibe",
+      "peruse"
+    ],
+    "synset": "oewn-00419488-v",
+    "rev": 3
+  },
+  {
+    "lemma": "slurry",
+    "pos": "noun",
+    "rank": 15847,
+    "cefr": "C2",
+    "definition": "a thick mixture of a liquid and tiny solid pieces",
+    "context": "He remembered the slurry.",
+    "example": "Mix the clay powder with water until you have a smooth slurry that you can pour.",
+    "distractors": [
+      "milieu",
+      "battlefront",
+      "bevel"
+    ],
+    "synset": "oewn-14615513-n",
+    "rev": 2
+  },
+  {
+    "lemma": "faceless",
+    "pos": "adj",
+    "rank": 15864,
+    "cefr": "C1",
+    "definition": "having no clear identity or character, and so seeming cold",
+    "context": "She called it faceless.",
+    "example": "I was tired of writing to a faceless company where nobody ever gave me their name.",
+    "distractors": [
+      "inertial",
+      "apologetic",
+      "transcendental"
+    ],
+    "synset": "oewn-00238075-a",
+    "rev": 1
+  },
+  {
+    "lemma": "figuratively",
+    "pos": "adv",
+    "rank": 15867,
+    "cefr": "C1",
+    "definition": "in a way that uses words beyond their basic, exact meaning",
+    "context": "They did it figuratively.",
+    "example": "He was speaking figuratively when he said his head was on fire; he only had a bad headache.",
+    "distractors": [
+      "gratis",
+      "meticulously",
+      "blatantly"
+    ],
+    "synset": "oewn-00341730-r",
+    "rev": 2
+  },
+  {
+    "lemma": "hypothermia",
+    "pos": "noun",
+    "rank": 15872,
+    "cefr": "C1",
+    "definition": "a dangerous condition in which the body becomes far too cold",
+    "context": "He remembered the hypothermia.",
+    "example": "After hours lost in the snow, the climber was treated for hypothermia and slowly warmed up.",
+    "distractors": [
+      "slurry",
+      "faerie",
+      "bodega"
+    ],
+    "synset": "oewn-14067936-n",
+    "rev": 2
+  },
+  {
+    "lemma": "spangle",
+    "pos": "noun",
+    "rank": 15951,
+    "cefr": "C2",
+    "definition": "a small shiny disc sewn onto clothes as decoration",
+    "context": "I asked about the spangle.",
+    "example": "A silver spangle fell off her costume and glittered on the dance floor.",
+    "distractors": [
+      "gynecology",
+      "archway",
+      "houseboat"
+    ],
+    "synset": "oewn-04180759-n",
+    "rev": 3
+  },
+  {
+    "lemma": "scalar",
+    "pos": "adj",
+    "rank": 15961,
+    "cefr": "C2",
+    "definition": "having size but no direction, like mass or temperature",
+    "context": "It seemed scalar to me.",
+    "example": "Speed is a scalar quantity because it tells you how fast something moves, but not which way.",
+    "distractors": [
+      "nosy",
+      "tatty",
+      "recyclable"
+    ],
+    "synset": "oewn-03146439-a",
+    "rev": 3
+  },
+  {
+    "lemma": "mourner",
+    "pos": "noun",
+    "rank": 15989,
+    "cefr": "C1",
+    "definition": "a person who feels deep sadness because someone has died",
+    "context": "They talked about the mourner.",
+    "example": "Each mourner placed a white flower on the grave and said a quiet goodbye.",
+    "distractors": [
+      "trawler",
+      "marauder",
+      "caterer"
+    ],
+    "synset": "oewn-10354959-n",
+    "rev": 3
+  },
+  {
+    "lemma": "caterer",
+    "pos": "noun",
+    "rank": 15997,
+    "cefr": "C1",
+    "definition": "a business that supplies meals and drinks for parties and events",
+    "context": "She told me about the caterer.",
+    "example": "The caterer brought sandwiches, cakes and drinks for all eighty wedding guests.",
+    "distractors": [
+      "mourner",
+      "cynic",
+      "chowder"
+    ],
+    "synset": "oewn-09921095-n",
+    "rev": 3
+  }
+]

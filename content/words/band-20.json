@@ -1,0 +1,610 @@
+[
+  {
+    "lemma": "vestry",
+    "pos": "noun",
+    "rank": 19003,
+    "cefr": "C2",
+    "definition": "a room in a church where priests' robes and holy objects are kept",
+    "context": "They talked about the vestry.",
+    "example": "The priest went into the vestry to put on his robes before the service began.",
+    "distractors": [
+      "clef",
+      "molybdenum",
+      "fishnet"
+    ],
+    "synset": "oewn-04539799-n",
+    "rev": 2
+  },
+  {
+    "lemma": "innkeeper",
+    "pos": "noun",
+    "rank": 19007,
+    "cefr": "B2",
+    "definition": "a person who runs a small hotel or pub, especially in the past",
+    "context": "She told me about the innkeeper.",
+    "example": "The innkeeper gave the tired travellers a hot meal and showed them to their rooms.",
+    "distractors": [
+      "thrasher",
+      "looper",
+      "underling"
+    ],
+    "synset": "oewn-10206393-n",
+    "rev": 1
+  },
+  {
+    "lemma": "dystopia",
+    "pos": "noun",
+    "rank": 19029,
+    "cefr": "C1",
+    "definition": "an imagined society where life is extremely bad and unfair",
+    "context": "I asked about the dystopia.",
+    "example": "The novel is set in a dystopia where the state watches everyone and books are against the law.",
+    "distractors": [
+      "tussle",
+      "coot",
+      "honoree"
+    ],
+    "synset": "oewn-13955246-n",
+    "rev": 1
+  },
+  {
+    "lemma": "thrasher",
+    "pos": "noun",
+    "rank": 19034,
+    "cefr": "C2",
+    "definition": "a long-tailed bird of the Americas that can copy the songs of other birds",
+    "context": "I asked about the thrasher.",
+    "example": "A thrasher sat on the fence, singing bits of songs it had copied from other birds.",
+    "distractors": [
+      "looper",
+      "innkeeper",
+      "flathead"
+    ],
+    "synset": "oewn-01590475-n",
+    "rev": 1
+  },
+  {
+    "lemma": "sweatshop",
+    "pos": "noun",
+    "rank": 19063,
+    "cefr": "C1",
+    "definition": "a factory where people work long hours in bad conditions for little money",
+    "context": "They talked about the sweatshop.",
+    "example": "The shirts were made in a sweatshop where people worked fourteen hours a day for very low pay.",
+    "distractors": [
+      "cephalopod",
+      "adjuvant",
+      "midline"
+    ],
+    "synset": "oewn-04377687-n",
+    "rev": 2
+  },
+  {
+    "lemma": "appropriateness",
+    "pos": "noun",
+    "rank": 19083,
+    "cefr": "C1",
+    "definition": "the quality of being right for a particular situation",
+    "context": "She told me about the appropriateness.",
+    "example": "Some parents questioned the appropriateness of showing such a frightening film to young children.",
+    "distractors": [
+      "manse",
+      "dystopia",
+      "destabilization"
+    ],
+    "synset": "oewn-04723223-n",
+    "rev": 1
+  },
+  {
+    "lemma": "inhospitable",
+    "pos": "adj",
+    "rank": 19118,
+    "cefr": "C1",
+    "definition": "difficult to live or stay in because of harsh conditions",
+    "context": "She called it inhospitable.",
+    "example": "Few plants can survive in this inhospitable desert, where it is burning hot and almost never rains.",
+    "distractors": [
+      "voluptuous",
+      "canonized",
+      "ectopic"
+    ],
+    "synset": "oewn-01245363-a",
+    "rev": 2
+  },
+  {
+    "lemma": "plaything",
+    "pos": "noun",
+    "rank": 19135,
+    "cefr": "C1",
+    "definition": "an object used for fun, like a doll or a ball",
+    "context": "She told me about the plaything.",
+    "example": "The cat ignored its expensive new plaything and chased a piece of paper instead.",
+    "distractors": [
+      "nihilism",
+      "sandpiper",
+      "dateline"
+    ],
+    "synset": "oewn-03971038-n",
+    "rev": 3
+  },
+  {
+    "lemma": "riparian",
+    "pos": "adj",
+    "rank": 19138,
+    "cefr": "C2",
+    "definition": "relating to the banks of a river",
+    "context": "They said it was riparian.",
+    "example": "Riparian trees such as willows hold the soil together and keep the river bank from washing away.",
+    "distractors": [
+      "raspy",
+      "chuffed",
+      "trophic"
+    ],
+    "synset": "oewn-02950609-a",
+    "rev": 3
+  },
+  {
+    "lemma": "yeshiva",
+    "pos": "noun",
+    "rank": 19193,
+    "cefr": "C2",
+    "definition": "a school where Jewish students study religious texts",
+    "context": "They talked about the yeshiva.",
+    "example": "He spent three years at a yeshiva in Jerusalem, studying the Talmud every day with his teachers.",
+    "distractors": [
+      "promontory",
+      "keystroke",
+      "naira"
+    ],
+    "synset": "oewn-08294953-n",
+    "rev": 2
+  },
+  {
+    "lemma": "coot",
+    "pos": "noun",
+    "rank": 19203,
+    "cefr": "C2",
+    "definition": "a black water bird that looks a little like a duck",
+    "context": "He remembered the coot.",
+    "example": "A black coot with a white mark above its beak swam across the pond between the ducks.",
+    "distractors": [
+      "guppy",
+      "delicatessen",
+      "godliness"
+    ],
+    "synset": "oewn-02020681-n",
+    "rev": 1
+  },
+  {
+    "lemma": "houseboat",
+    "pos": "noun",
+    "rank": 19213,
+    "cefr": "C1",
+    "definition": "a vessel on the water that people live in",
+    "context": "I asked about the houseboat.",
+    "example": "They sold their flat and moved to a houseboat on a canal in Amsterdam.",
+    "distractors": [
+      "aerodrome",
+      "tupelo",
+      "faun"
+    ],
+    "synset": "oewn-03550650-n",
+    "rev": 3
+  },
+  {
+    "lemma": "tussle",
+    "pos": "noun",
+    "rank": 19226,
+    "cefr": "C1",
+    "definition": "a short, rough struggle between people, often to get something",
+    "context": "He remembered the tussle.",
+    "example": "The two players got into a tussle over the ball, pushing and pulling until the referee stopped them.",
+    "distractors": [
+      "dystopia",
+      "lyceum",
+      "meiosis"
+    ],
+    "synset": "oewn-01174931-n",
+    "rev": 1
+  },
+  {
+    "lemma": "egotistical",
+    "pos": "adj",
+    "rank": 19257,
+    "cefr": "C1",
+    "definition": "thinking you are better and more important than other people",
+    "context": "She called it egotistical.",
+    "example": "He is so egotistical that he turns every conversation into a story about his own success.",
+    "distractors": [
+      "cerebrospinal",
+      "sardonic",
+      "unexplainable"
+    ],
+    "synset": "oewn-02105974-s",
+    "rev": 3
+  },
+  {
+    "lemma": "reductive",
+    "pos": "adj",
+    "rank": 19280,
+    "cefr": "C2",
+    "definition": "explaining something complicated in a way that is too simple",
+    "context": "She called it reductive.",
+    "example": "It is reductive to say that he failed only because he was lazy, as there were many other causes.",
+    "distractors": [
+      "inhospitable",
+      "postoperative",
+      "unearthly"
+    ],
+    "synset": "oewn-00050666-s",
+    "rev": 2
+  },
+  {
+    "lemma": "skeet",
+    "pos": "noun",
+    "rank": 19297,
+    "cefr": "C2",
+    "definition": "a sport of shooting at clay targets thrown into the air",
+    "context": "He remembered the skeet.",
+    "example": "He practises skeet at the club every Sunday and can now hit most of the clay discs.",
+    "distractors": [
+      "insole",
+      "cahoot",
+      "lawman"
+    ],
+    "synset": "oewn-00125162-n",
+    "rev": 3
+  },
+  {
+    "lemma": "promontory",
+    "pos": "noun",
+    "rank": 19334,
+    "cefr": "C2",
+    "definition": "a high piece of land that sticks out into the sea",
+    "context": "They talked about the promontory.",
+    "example": "The lighthouse stands at the end of a rocky promontory, with the sea on three sides.",
+    "distractors": [
+      "parsonage",
+      "thimble",
+      "hydride"
+    ],
+    "synset": "oewn-09422467-n",
+    "rev": 2
+  },
+  {
+    "lemma": "molybdenum",
+    "pos": "noun",
+    "rank": 19399,
+    "cefr": "C2",
+    "definition": "a silver-grey metal added to steel to make it harder and stronger",
+    "context": "She told me about the molybdenum.",
+    "example": "The engineers added a little molybdenum to the steel so that it would stay strong at high temperatures.",
+    "distractors": [
+      "raglan",
+      "hypnotist",
+      "vestry"
+    ],
+    "synset": "oewn-14669839-n",
+    "rev": 2
+  },
+  {
+    "lemma": "nihilism",
+    "pos": "noun",
+    "rank": 19400,
+    "cefr": "C2",
+    "definition": "the belief that life has no meaning and no moral rules matter",
+    "context": "He remembered the nihilism.",
+    "example": "After years of disappointment he sank into nihilism, insisting that nothing people did had any value.",
+    "distractors": [
+      "exterminator",
+      "viewfinder",
+      "romper"
+    ],
+    "synset": "oewn-13996767-n",
+    "rev": 3
+  },
+  {
+    "lemma": "imbibe",
+    "pos": "verb",
+    "rank": 19482,
+    "cefr": "C2",
+    "definition": "to drink something, especially alcohol",
+    "context": "They wanted to imbibe it.",
+    "example": "The guests had imbibed plenty of wine by midnight, so they all took taxis home.",
+    "distractors": [
+      "deify",
+      "energise",
+      "unbox"
+    ],
+    "synset": "oewn-01172332-v",
+    "rev": 3
+  },
+  {
+    "lemma": "voluptuous",
+    "pos": "adj",
+    "rank": 19570,
+    "cefr": "C1",
+    "definition": "having a full, attractive female body with large curves",
+    "context": "They said it was voluptuous.",
+    "example": "The painter was known for his portraits of voluptuous women with round hips and soft arms.",
+    "distractors": [
+      "acoustical",
+      "flippant",
+      "tsarist"
+    ],
+    "synset": "oewn-02146404-s",
+    "rev": 2
+  },
+  {
+    "lemma": "exterminator",
+    "pos": "noun",
+    "rank": 19595,
+    "cefr": "C1",
+    "definition": "a worker paid to kill insects, rats or other pests in buildings",
+    "context": "They talked about the exterminator.",
+    "example": "When they found cockroaches in the kitchen, they called an exterminator to get rid of them.",
+    "distractors": [
+      "antimony",
+      "tormentor",
+      "anthracite"
+    ],
+    "synset": "oewn-10094127-n",
+    "rev": 3
+  },
+  {
+    "lemma": "energise",
+    "pos": "verb",
+    "rank": 19621,
+    "cefr": "B2",
+    "definition": "to make someone feel more active and lively",
+    "context": "It seemed to energise them.",
+    "example": "A short walk in the fresh air can energise you when you feel tired after lunch.",
+    "distractors": [
+      "embattle",
+      "instantiate",
+      "overburden"
+    ],
+    "synset": "oewn-00022679-v",
+    "rev": 2
+  },
+  {
+    "lemma": "overburden",
+    "pos": "verb",
+    "rank": 19640,
+    "cefr": "C1",
+    "definition": "to give someone more work or duties than they can manage",
+    "context": "They didn't want to overburden her.",
+    "example": "The school tries not to overburden new teachers, so they have fewer classes in their first year.",
+    "distractors": [
+      "unbox",
+      "surveil",
+      "carjack"
+    ],
+    "synset": "oewn-00752848-v",
+    "rev": 2
+  },
+  {
+    "lemma": "unbox",
+    "pos": "verb",
+    "rank": 19654,
+    "cefr": "B2",
+    "definition": "to take a new product out of its packaging",
+    "context": "They wanted to unbox it.",
+    "example": "She couldn't wait to unbox her new laptop and turn it on for the first time.",
+    "distractors": [
+      "overburden",
+      "overstay",
+      "unroll"
+    ],
+    "synset": "oewn-01488019-v",
+    "rev": 2
+  },
+  {
+    "lemma": "gunnery",
+    "pos": "noun",
+    "rank": 19688,
+    "cefr": "C2",
+    "definition": "the skill of firing heavy military weapons",
+    "context": "They talked about the gunnery.",
+    "example": "The sailors spent the morning on gunnery practice, firing at targets floating far out at sea.",
+    "distractors": [
+      "tactician",
+      "yore",
+      "solemnity"
+    ],
+    "synset": "oewn-03474955-n",
+    "rev": 3
+  },
+  {
+    "lemma": "ouster",
+    "pos": "noun",
+    "rank": 19700,
+    "cefr": "C2",
+    "definition": "the act of forcing someone out of a job or position of power",
+    "context": "I asked about the ouster.",
+    "example": "After his sudden ouster as head of the company, the board began looking for a new leader.",
+    "distractors": [
+      "speciation",
+      "snatcher",
+      "fluorine"
+    ],
+    "synset": "oewn-00209646-n",
+    "rev": 2
+  },
+  {
+    "lemma": "postoperative",
+    "pos": "adj",
+    "rank": 19703,
+    "cefr": "C1",
+    "definition": "connected with a patient's recovery once surgery is finished",
+    "context": "They said it was postoperative.",
+    "example": "Good postoperative care helped him recover quickly, and he left the hospital two days after his surgery.",
+    "distractors": [
+      "aberrant",
+      "reductive",
+      "presumptuous"
+    ],
+    "synset": "oewn-01173204-s",
+    "rev": 2
+  },
+  {
+    "lemma": "flathead",
+    "pos": "noun",
+    "rank": 19740,
+    "cefr": "C2",
+    "definition": "a long-bodied Pacific fish that lives on the sea floor, caught for food",
+    "context": "She told me about the flathead.",
+    "example": "They caught a large flathead near the sandy sea floor and cooked it for dinner.",
+    "distractors": [
+      "thrasher",
+      "toucan",
+      "lyceum"
+    ],
+    "synset": "oewn-02652176-n",
+    "rev": 1
+  },
+  {
+    "lemma": "hyperventilate",
+    "pos": "verb",
+    "rank": 19771,
+    "cefr": "C2",
+    "definition": "to breathe much faster and deeper than normal, often in panic",
+    "context": "He began to hyperventilate.",
+    "example": "She began to hyperventilate before the exam, so her teacher told her to take slow breaths.",
+    "distractors": [
+      "vacillate",
+      "overspend",
+      "overcompensate"
+    ],
+    "synset": "oewn-00002942-v",
+    "rev": 3
+  },
+  {
+    "lemma": "solute",
+    "pos": "noun",
+    "rank": 19779,
+    "cefr": "C2",
+    "definition": "a substance, such as salt, that has mixed completely into a liquid",
+    "context": "She told me about the solute.",
+    "example": "In salt water, the salt is the solute and the water is the solvent.",
+    "distractors": [
+      "nihilism",
+      "wheelbase",
+      "houseboat"
+    ],
+    "synset": "oewn-15072416-n",
+    "rev": 3
+  },
+  {
+    "lemma": "overspend",
+    "pos": "verb",
+    "rank": 19806,
+    "cefr": "B2",
+    "definition": "to use more money than you planned or can afford",
+    "context": "They tend to overspend.",
+    "example": "It is easy to overspend at the sales, so I always take a list and a fixed budget.",
+    "distractors": [
+      "scrounge",
+      "convulse",
+      "hyperventilate"
+    ],
+    "synset": "oewn-02272572-v",
+    "rev": 3
+  },
+  {
+    "lemma": "encircling",
+    "pos": "adj",
+    "rank": 19823,
+    "cefr": "C1",
+    "definition": "surrounding something on all sides",
+    "context": "It seemed encircling to me.",
+    "example": "The castle was protected by an encircling wall with only one gate.",
+    "distractors": [
+      "ajar",
+      "dastardly",
+      "tatty"
+    ],
+    "synset": "oewn-00332989-s",
+    "rev": 3
+  },
+  {
+    "lemma": "grabber",
+    "pos": "noun",
+    "rank": 19827,
+    "cefr": "C1",
+    "definition": "a person or device that quickly takes hold of things",
+    "context": "She told me about the grabber.",
+    "example": "My little brother is a real grabber and always takes the biggest piece of cake first.",
+    "distractors": [
+      "preserver",
+      "miler",
+      "romper"
+    ],
+    "synset": "oewn-10160203-n",
+    "rev": 3
+  },
+  {
+    "lemma": "dateline",
+    "pos": "noun",
+    "rank": 19926,
+    "cefr": "C2",
+    "definition": "the place and day printed at the start of a news report",
+    "context": "I asked about the dateline.",
+    "example": "The dateline at the top of the article showed that it had been written in Cairo on Monday.",
+    "distractors": [
+      "megabyte",
+      "econometrics",
+      "sheepskin"
+    ],
+    "synset": "oewn-06360400-n",
+    "rev": 3
+  },
+  {
+    "lemma": "chuffed",
+    "pos": "adj",
+    "rank": 19962,
+    "cefr": "C1",
+    "definition": "very pleased about something, in informal British English",
+    "context": "She called it chuffed.",
+    "example": "I was really chuffed when my boss praised my work in front of the whole team.",
+    "distractors": [
+      "verdant",
+      "acoustical",
+      "lustrous"
+    ],
+    "synset": "oewn-01810867-s",
+    "rev": 2
+  },
+  {
+    "lemma": "fluorine",
+    "pos": "noun",
+    "rank": 19971,
+    "cefr": "C1",
+    "definition": "a pale yellow, poisonous gas that is the lightest of its chemical family",
+    "context": "She told me about the fluorine.",
+    "example": "Because fluorine reacts with almost everything it touches, the gas must be stored in special containers.",
+    "distractors": [
+      "lobotomy",
+      "pickaxe",
+      "calcite"
+    ],
+    "synset": "oewn-14661685-n",
+    "rev": 2
+  },
+  {
+    "lemma": "nightmarish",
+    "pos": "adj",
+    "rank": 19983,
+    "cefr": "C1",
+    "definition": "extremely frightening or unpleasant, like a very bad dream",
+    "context": "She called it nightmarish.",
+    "example": "After a nightmarish flight through a violent storm, the passengers were shaking and in tears.",
+    "distractors": [
+      "starchy",
+      "counterintuitive",
+      "adulterous"
+    ],
+    "synset": "oewn-00196418-s",
+    "rev": 1
+  }
+]

@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "enigmatic",
+    "pos": "adj",
+    "rank": 14022,
+    "cefr": "C1",
+    "definition": "mysterious and hard to understand",
+    "context": "It seemed enigmatic to me.",
+    "example": "She gave an enigmatic smile, and nobody could tell what she was thinking.",
+    "distractors": [
+      "pectoral",
+      "unholy",
+      "xenophobic"
+    ],
+    "synset": "oewn-00536744-s",
+    "rev": 3
+  },
+  {
+    "lemma": "tenacity",
+    "pos": "noun",
+    "rank": 14041,
+    "cefr": "C1",
+    "definition": "the quality of refusing to give up",
+    "context": "They talked about the tenacity.",
+    "example": "Her tenacity paid off when, after ten failed attempts, she finally passed the pilot's exam.",
+    "distractors": [
+      "purveyor",
+      "mote",
+      "despot"
+    ],
+    "synset": "oewn-04871746-n",
+    "rev": 1
+  },
+  {
+    "lemma": "wishful",
+    "pos": "adj",
+    "rank": 14048,
+    "cefr": "C1",
+    "definition": "based on what someone hopes for, rather than on facts",
+    "context": "I thought it was wishful.",
+    "example": "Expecting sunshine all week was wishful thinking, as the forecast had promised rain.",
+    "distractors": [
+      "minuscule",
+      "scalar",
+      "rheumatoid"
+    ],
+    "synset": "oewn-00891011-a",
+    "rev": 3
+  },
+  {
+    "lemma": "redact",
+    "pos": "verb",
+    "rank": 14061,
+    "cefr": "C2",
+    "definition": "to hide or remove secret parts of a document before sharing it",
+    "context": "They had to redact it.",
+    "example": "The office will redact all names and addresses before it releases the letters.",
+    "distractors": [
+      "contravene",
+      "disclaim",
+      "excommunicate"
+    ],
+    "synset": "oewn-00200761-v",
+    "rev": 3
+  },
+  {
+    "lemma": "preservative",
+    "pos": "noun",
+    "rank": 14081,
+    "cefr": "C1",
+    "definition": "a substance added to food to stop it going bad",
+    "context": "She told me about the preservative.",
+    "example": "This bread contains no preservative, so it goes mouldy after a few days.",
+    "distractors": [
+      "mourner",
+      "radon",
+      "plop"
+    ],
+    "synset": "oewn-15022096-n",
+    "rev": 3
+  },
+  {
+    "lemma": "aeronautics",
+    "pos": "noun",
+    "rank": 14133,
+    "cefr": "C1",
+    "definition": "the science of designing, building and flying planes",
+    "context": "He remembered the aeronautics.",
+    "example": "She studied aeronautics because she had always dreamed of designing faster and safer planes.",
+    "distractors": [
+      "spangle",
+      "eatery",
+      "dram"
+    ],
+    "synset": "oewn-06106520-n",
+    "rev": 3
+  },
+  {
+    "lemma": "custodial",
+    "pos": "adj",
+    "rank": 14149,
+    "cefr": "C2",
+    "definition": "connected with guarding or taking care of someone or something",
+    "context": "It seemed custodial to me.",
+    "example": "The museum has a custodial role, keeping these old paintings safe for future visitors.",
+    "distractors": [
+      "sacrificial",
+      "holographic",
+      "dismal"
+    ],
+    "synset": "oewn-01894116-s",
+    "rev": 2
+  },
+  {
+    "lemma": "takedown",
+    "pos": "noun",
+    "rank": 14198,
+    "cefr": "C1",
+    "definition": "a wrestling move that brings a standing opponent to the ground",
+    "context": "I asked about the takedown.",
+    "example": "The wrestler grabbed his opponent's legs and scored points for a takedown when both landed on the mat.",
+    "distractors": [
+      "leprechaun",
+      "flax",
+      "melatonin"
+    ],
+    "synset": "oewn-07486654-n",
+    "rev": 1
+  },
+  {
+    "lemma": "irradiation",
+    "pos": "noun",
+    "rank": 14231,
+    "cefr": "C2",
+    "definition": "the process of exposing something to X-rays or similar energy",
+    "context": "They talked about the irradiation.",
+    "example": "Irradiation of the spices kills harmful bacteria without heating them.",
+    "distractors": [
+      "dispensation",
+      "prospector",
+      "cynic"
+    ],
+    "synset": "oewn-14601298-n",
+    "rev": 3
+  },
+  {
+    "lemma": "thoroughbred",
+    "pos": "noun",
+    "rank": 14235,
+    "cefr": "C1",
+    "definition": "a horse from a pure family line, usually raised for racing",
+    "context": "I asked about the thoroughbred.",
+    "example": "The young thoroughbred came from a long line of champions and won its first race easily.",
+    "distractors": [
+      "leprechaun",
+      "undertone",
+      "strangulation"
+    ],
+    "synset": "oewn-02385883-n",
+    "rev": 1
+  },
+  {
+    "lemma": "whiten",
+    "pos": "verb",
+    "rank": 14256,
+    "cefr": "B2",
+    "definition": "to become the colour of snow",
+    "context": "I saw it whiten.",
+    "example": "His beard began to whiten when he was fifty, and now it looks like snow.",
+    "distractors": [
+      "expunge",
+      "stiffen",
+      "peruse"
+    ],
+    "synset": "oewn-00281071-v",
+    "rev": 3
+  },
+  {
+    "lemma": "catchment",
+    "pos": "noun",
+    "rank": 14257,
+    "cefr": "C2",
+    "definition": "an area of land from which rain flows into one river or lake",
+    "context": "I asked about the catchment.",
+    "example": "Heavy rain across the whole catchment caused the river to rise quickly.",
+    "distractors": [
+      "tensor",
+      "kelp",
+      "centipede"
+    ],
+    "synset": "oewn-02986812-n",
+    "rev": 3
+  },
+  {
+    "lemma": "bistro",
+    "pos": "noun",
+    "rank": 14274,
+    "cefr": "B2",
+    "definition": "a small, informal restaurant, often in French style",
+    "context": "I asked about the bistro.",
+    "example": "We had onion soup and a glass of wine at a cozy little bistro near our hotel in Paris.",
+    "distractors": [
+      "despot",
+      "flak",
+      "caw"
+    ],
+    "synset": "oewn-02847452-n",
+    "rev": 1
+  },
+  {
+    "lemma": "genitalia",
+    "pos": "noun",
+    "rank": 14293,
+    "cefr": "C2",
+    "definition": "the outer sex organs of a person or animal",
+    "context": "She told me about the genitalia.",
+    "example": "The vet looked at the kitten's genitalia to find out whether it was male or female.",
+    "distractors": [
+      "zig",
+      "milieu",
+      "physiotherapy"
+    ],
+    "synset": "oewn-05521732-n",
+    "rev": 2
+  },
+  {
+    "lemma": "tensor",
+    "pos": "noun",
+    "rank": 14333,
+    "cefr": "C2",
+    "definition": "a mathematical object that extends the idea of a vector to more dimensions",
+    "context": "She told me about the tensor.",
+    "example": "In physics, a tensor can describe how forces act in different directions inside a solid object.",
+    "distractors": [
+      "catchment",
+      "prospector",
+      "mahatma"
+    ],
+    "synset": "oewn-05873065-n",
+    "rev": 3
+  },
+  {
+    "lemma": "zig",
+    "pos": "noun",
+    "rank": 14396,
+    "cefr": "C2",
+    "definition": "a sudden sharp turn in one direction",
+    "context": "They talked about the zig.",
+    "example": "With a quick zig to the left, the rabbit escaped from the dog chasing it.",
+    "distractors": [
+      "hysterectomy",
+      "stalwart",
+      "candor"
+    ],
+    "synset": "oewn-13910012-n",
+    "rev": 2
+  },
+  {
+    "lemma": "metaphysics",
+    "pos": "noun",
+    "rank": 14440,
+    "cefr": "C2",
+    "definition": "the part of philosophy that studies what exists and what reality is",
+    "context": "She told me about the metaphysics.",
+    "example": "In her metaphysics class, the students discussed whether time is real and what it means to exist.",
+    "distractors": [
+      "keyhole",
+      "hyperbole",
+      "poi"
+    ],
+    "synset": "oewn-06172369-n",
+    "rev": 2
+  },
+  {
+    "lemma": "meticulously",
+    "pos": "adv",
+    "rank": 14441,
+    "cefr": "C1",
+    "definition": "with great care and attention to every small detail",
+    "context": "They did it meticulously.",
+    "example": "She meticulously checked every number in the report twice, so not a single mistake was left.",
+    "distractors": [
+      "instinctively",
+      "comically",
+      "figuratively"
+    ],
+    "synset": "oewn-00195747-r",
+    "rev": 2
+  },
+  {
+    "lemma": "sacrificial",
+    "pos": "adj",
+    "rank": 14455,
+    "cefr": "C2",
+    "definition": "given or used as an offering to a god",
+    "context": "They said it was sacrificial.",
+    "example": "The priests placed sacrificial gifts of grain and fruit before the statue to please their god.",
+    "distractors": [
+      "fanatical",
+      "undefined",
+      "healthful"
+    ],
+    "synset": "oewn-03124939-a",
+    "rev": 2
+  },
+  {
+    "lemma": "visor",
+    "pos": "noun",
+    "rank": 14478,
+    "cefr": "C1",
+    "definition": "the part of a helmet that can be lowered over the face",
+    "context": "They talked about the visor.",
+    "example": "The motorcyclist lifted the visor of his helmet so that she could see his face.",
+    "distractors": [
+      "agitator",
+      "arbiter",
+      "thoroughbred"
+    ],
+    "synset": "oewn-04546173-n",
+    "rev": 2
+  },
+  {
+    "lemma": "expendable",
+    "pos": "adj",
+    "rank": 14480,
+    "cefr": "C1",
+    "definition": "not important enough to be worth keeping or saving",
+    "context": "It seemed expendable to me.",
+    "example": "When the company needed to save money, it decided the small design team was expendable and closed it.",
+    "distractors": [
+      "transcendental",
+      "bottomless",
+      "compositional"
+    ],
+    "synset": "oewn-00935964-a",
+    "rev": 1
+  },
+  {
+    "lemma": "arbiter",
+    "pos": "noun",
+    "rank": 14496,
+    "cefr": "C2",
+    "definition": "a person with the power to make the final decision in a dispute",
+    "context": "I asked about the arbiter.",
+    "example": "When the two companies could not agree, they asked a retired judge to act as arbiter.",
+    "distractors": [
+      "adjuster",
+      "homemaker",
+      "metaphysics"
+    ],
+    "synset": "oewn-09822852-n",
+    "rev": 2
+  },
+  {
+    "lemma": "ukulele",
+    "pos": "noun",
+    "rank": 14530,
+    "cefr": "B2",
+    "definition": "a musical instrument like a small guitar with four strings",
+    "context": "She told me about the ukulele.",
+    "example": "He learned to play the ukulele first because its four strings were easier for his small hands.",
+    "distractors": [
+      "hotshot",
+      "acacia",
+      "hajji"
+    ],
+    "synset": "oewn-04513584-n",
+    "rev": 2
+  },
+  {
+    "lemma": "mahatma",
+    "pos": "noun",
+    "rank": 14557,
+    "cefr": "C2",
+    "definition": "a title of respect in India for a wise and holy teacher",
+    "context": "I asked about the mahatma.",
+    "example": "The villagers called the old teacher a mahatma because of his wisdom and his love for all people.",
+    "distractors": [
+      "polygamy",
+      "bosh",
+      "acetone"
+    ],
+    "synset": "oewn-10301593-n",
+    "rev": 3
+  },
+  {
+    "lemma": "polygamy",
+    "pos": "noun",
+    "rank": 14604,
+    "cefr": "C1",
+    "definition": "the practice of having more than one husband or wife at once",
+    "context": "She told me about the polygamy.",
+    "example": "In societies that allow polygamy, a man may have two or three wives.",
+    "distractors": [
+      "ard",
+      "wristwatch",
+      "eyeglasses"
+    ],
+    "synset": "oewn-13990322-n",
+    "rev": 3
+  },
+  {
+    "lemma": "unholy",
+    "pos": "adj",
+    "rank": 14614,
+    "cefr": "C1",
+    "definition": "wicked, as if coming from the devil",
+    "context": "I thought it was unholy.",
+    "example": "In the old story, a wizard makes an unholy bargain with a demon to live forever.",
+    "distractors": [
+      "infertile",
+      "nether",
+      "cursory"
+    ],
+    "synset": "oewn-01136015-s",
+    "rev": 3
+  },
+  {
+    "lemma": "flak",
+    "pos": "noun",
+    "rank": 14648,
+    "cefr": "C1",
+    "definition": "a lot of strong criticism",
+    "context": "He remembered the flak.",
+    "example": "The restaurant took a lot of flak from angry customers after it doubled its prices overnight.",
+    "distractors": [
+      "gam",
+      "caw",
+      "tenacity"
+    ],
+    "synset": "oewn-06724098-n",
+    "rev": 1
+  },
+  {
+    "lemma": "tiara",
+    "pos": "noun",
+    "rank": 14732,
+    "cefr": "C1",
+    "definition": "a piece of jewellery like a small crown, worn by women",
+    "context": "They talked about the tiara.",
+    "example": "The bride wore a long white dress and a silver tiara that sparkled in her hair.",
+    "distractors": [
+      "methamphetamine",
+      "wormhole",
+      "waveform"
+    ],
+    "synset": "oewn-04439337-n",
+    "rev": 2
+  },
+  {
+    "lemma": "xenophobic",
+    "pos": "adj",
+    "rank": 14740,
+    "cefr": "C1",
+    "definition": "showing hatred or fear of people from other countries",
+    "context": "They said it was xenophobic.",
+    "example": "The club was criticized for its xenophobic rule against foreign members.",
+    "distractors": [
+      "stylistic",
+      "apical",
+      "femoral"
+    ],
+    "synset": "oewn-00081983-s",
+    "rev": 3
+  },
+  {
+    "lemma": "eavesdrop",
+    "pos": "verb",
+    "rank": 14766,
+    "cefr": "C1",
+    "definition": "to listen secretly to other people's conversation",
+    "context": "I saw him eavesdrop.",
+    "example": "He stood behind the door to eavesdrop on his sisters as they planned his birthday party.",
+    "distractors": [
+      "whiten",
+      "stiffen",
+      "disassemble"
+    ],
+    "synset": "oewn-02194160-v",
+    "rev": 3
+  },
+  {
+    "lemma": "stalwart",
+    "pos": "noun",
+    "rank": 14768,
+    "cefr": "C2",
+    "definition": "a loyal supporter who can always be depended on",
+    "context": "He remembered the stalwart.",
+    "example": "Maria is a stalwart of the village theatre and has helped with every show for thirty years.",
+    "distractors": [
+      "zig",
+      "physiotherapy",
+      "faerie"
+    ],
+    "synset": "oewn-10295092-n",
+    "rev": 2
+  },
+  {
+    "lemma": "underwriter",
+    "pos": "noun",
+    "rank": 14822,
+    "cefr": "C2",
+    "definition": "a person who judges risks and approves insurance for a company",
+    "context": "They talked about the underwriter.",
+    "example": "The underwriter studied the age and condition of the ship before agreeing to insure it.",
+    "distractors": [
+      "misogynist",
+      "looter",
+      "monomer"
+    ],
+    "synset": "oewn-10229332-n",
+    "rev": 2
+  },
+  {
+    "lemma": "eatery",
+    "pos": "noun",
+    "rank": 14825,
+    "cefr": "C1",
+    "definition": "an informal place such as a cafe that serves meals",
+    "context": "I asked about the eatery.",
+    "example": "They had lunch at a small eatery near the station that serves cheap noodles.",
+    "distractors": [
+      "selenium",
+      "mica",
+      "preservative"
+    ],
+    "synset": "oewn-04088393-n",
+    "rev": 3
+  },
+  {
+    "lemma": "acacia",
+    "pos": "noun",
+    "rank": 14828,
+    "cefr": "C2",
+    "definition": "a tree or bush of warm countries, often with sharp thorns",
+    "context": "I asked about the acacia.",
+    "example": "A giraffe stretched its long neck to eat leaves from between the thorns of an acacia.",
+    "distractors": [
+      "tiara",
+      "meringue",
+      "bevel"
+    ],
+    "synset": "oewn-11776561-n",
+    "rev": 2
+  },
+  {
+    "lemma": "flax",
+    "pos": "noun",
+    "rank": 14869,
+    "cefr": "C1",
+    "definition": "a blue-flowered plant grown for its seeds and for making linen",
+    "context": "They talked about the flax.",
+    "example": "Farmers here grow flax, whose stems give the fibers that are made into linen cloth.",
+    "distractors": [
+      "takedown",
+      "chinook",
+      "showman"
+    ],
+    "synset": "oewn-12507079-n",
+    "rev": 1
+  },
+  {
+    "lemma": "holographic",
+    "pos": "adj",
+    "rank": 14871,
+    "cefr": "C1",
+    "definition": "using laser light to make a picture that looks solid",
+    "context": "She called it holographic.",
+    "example": "Visitors walked around the holographic image of the ship, which seemed to float in the air.",
+    "distractors": [
+      "anorexic",
+      "custodial",
+      "spacy"
+    ],
+    "synset": "oewn-03012936-a",
+    "rev": 2
+  },
+  {
+    "lemma": "peruse",
+    "pos": "verb",
+    "rank": 14906,
+    "cefr": "C2",
+    "definition": "to read something slowly and with care",
+    "context": "She wanted to peruse it.",
+    "example": "He sat down to peruse the contract, checking every line before he signed it.",
+    "distractors": [
+      "eavesdrop",
+      "expunge",
+      "whiten"
+    ],
+    "synset": "oewn-02157242-v",
+    "rev": 3
+  },
+  {
+    "lemma": "foretell",
+    "pos": "verb",
+    "rank": 14910,
+    "cefr": "C1",
+    "definition": "to say what will happen in the future",
+    "context": "She tried to foretell it.",
+    "example": "In the story, an old woman can foretell the future by looking at the stars.",
+    "distractors": [
+      "flay",
+      "tiptoe",
+      "venerate"
+    ],
+    "synset": "oewn-00919743-v",
+    "rev": 1
+  },
+  {
+    "lemma": "wormhole",
+    "pos": "noun",
+    "rank": 14922,
+    "cefr": "C2",
+    "definition": "an imagined tunnel linking two distant places in space and time",
+    "context": "I asked about the wormhole.",
+    "example": "In the film, the crew flies through a wormhole and comes out in a distant galaxy seconds later.",
+    "distractors": [
+      "zealot",
+      "grimace",
+      "rune"
+    ],
+    "synset": "oewn-09504166-n",
+    "rev": 2
+  },
+  {
+    "lemma": "rheumatoid",
+    "pos": "adj",
+    "rank": 15000,
+    "cefr": "C2",
+    "definition": "connected with a disease that makes joints swell and hurt",
+    "context": "It seemed rheumatoid to me.",
+    "example": "Because of her rheumatoid arthritis, her finger joints are swollen and painful in the mornings.",
+    "distractors": [
+      "minuscule",
+      "meandering",
+      "wishful"
+    ],
+    "synset": "oewn-01177339-s",
+    "rev": 3
+  }
+]

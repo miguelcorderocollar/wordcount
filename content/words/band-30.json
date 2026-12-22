@@ -1,0 +1,626 @@
+[
+  {
+    "lemma": "hyperpigmentation",
+    "pos": "noun",
+    "rank": 29010,
+    "cefr": "C2",
+    "definition": "a condition in which areas of skin become darker than usual",
+    "context": "He remembered the hyperpigmentation.",
+    "example": "Years of strong sun had caused hyperpigmentation, leaving dark patches on her cheeks.",
+    "distractors": [
+      "vulcanization",
+      "expatriation",
+      "diorite"
+    ],
+    "synset": "oewn-14314383-n",
+    "rev": 3
+  },
+  {
+    "lemma": "stockroom",
+    "pos": "noun",
+    "rank": 29044,
+    "cefr": "B2",
+    "definition": "a room where a shop or business keeps its extra goods",
+    "context": "She told me about the stockroom.",
+    "example": "There were no size eight shoes on the shelf, so the assistant went to look in the stockroom.",
+    "distractors": [
+      "prepuce",
+      "yawl",
+      "myocarditis"
+    ],
+    "synset": "oewn-04331525-n",
+    "rev": 1
+  },
+  {
+    "lemma": "junco",
+    "pos": "noun",
+    "rank": 29098,
+    "cefr": "C2",
+    "definition": "a small North American bird often seen in winter",
+    "context": "She told me about the junco.",
+    "example": "Every winter, a grey junco hops across the snow in our Canadian garden, looking for seeds.",
+    "distractors": [
+      "lorikeet",
+      "dotage",
+      "cosmogony"
+    ],
+    "synset": "oewn-01537074-n",
+    "rev": 2
+  },
+  {
+    "lemma": "yawl",
+    "pos": "noun",
+    "rank": 29108,
+    "cefr": "C2",
+    "definition": "a sailing boat with two masts, the smaller one near the back",
+    "context": "They talked about the yawl.",
+    "example": "They sailed the old yawl around the island, using only the small sail at the back in strong winds.",
+    "distractors": [
+      "matchlock",
+      "farad",
+      "polder"
+    ],
+    "synset": "oewn-04619730-n",
+    "rev": 1
+  },
+  {
+    "lemma": "accommodative",
+    "pos": "adj",
+    "rank": 29115,
+    "cefr": "C2",
+    "definition": "willing to change your position to suit other people or reach agreement",
+    "context": "She called it accommodative.",
+    "example": "The manager became more accommodative in the talks and agreed to let staff choose their own hours.",
+    "distractors": [
+      "graceless",
+      "mazy",
+      "sensate"
+    ],
+    "synset": "oewn-00515313-s",
+    "rev": 1
+  },
+  {
+    "lemma": "activewear",
+    "pos": "noun",
+    "rank": 29116,
+    "cefr": "B2",
+    "definition": "the comfortable clothes used for sport or exercise",
+    "context": "They talked about the activewear.",
+    "example": "The shop sells activewear such as running tops, leggings and shorts.",
+    "distractors": [
+      "junco",
+      "paratroops",
+      "ghrelin"
+    ],
+    "synset": "oewn-04292941-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bryozoan",
+    "pos": "noun",
+    "rank": 29127,
+    "cefr": "C2",
+    "definition": "a tiny water animal that lives in groups that often look like moss",
+    "context": "I asked about the bryozoan.",
+    "example": "What looked like moss on the stone was really a bryozoan colony made of hundreds of tiny animals.",
+    "distractors": [
+      "falchion",
+      "somite",
+      "amyl"
+    ],
+    "synset": "oewn-02316361-n",
+    "rev": 3
+  },
+  {
+    "lemma": "falchion",
+    "pos": "noun",
+    "rank": 29148,
+    "cefr": "C2",
+    "definition": "a short, wide sword with a curved edge, used in the Middle Ages",
+    "context": "She told me about the falchion.",
+    "example": "The museum displays a falchion whose broad, curved blade was made in the thirteenth century.",
+    "distractors": [
+      "crossbill",
+      "kyanite",
+      "chemotaxis"
+    ],
+    "synset": "oewn-03323810-n",
+    "rev": 3
+  },
+  {
+    "lemma": "riband",
+    "pos": "noun",
+    "rank": 29181,
+    "cefr": "C2",
+    "definition": "a long, narrow strip of cloth used as a decoration",
+    "context": "I asked about the riband.",
+    "example": "The winner's medal hung from a blue riband around her neck.",
+    "distractors": [
+      "bedsit",
+      "balderdash",
+      "chaw"
+    ],
+    "synset": "oewn-04094544-n",
+    "rev": 3
+  },
+  {
+    "lemma": "unalienable",
+    "pos": "adj",
+    "rank": 29199,
+    "cefr": "C2",
+    "definition": "impossible to take away or give to someone else",
+    "context": "She called it unalienable.",
+    "example": "They believed that freedom was an unalienable right that no ruler could take away.",
+    "distractors": [
+      "representable",
+      "unprompted",
+      "euphemistic"
+    ],
+    "synset": "oewn-00094663-a",
+    "rev": 2
+  },
+  {
+    "lemma": "soffit",
+    "pos": "noun",
+    "rank": 29216,
+    "cefr": "C2",
+    "definition": "the surface underneath a part of a building, such as an arch",
+    "context": "I asked about the soffit.",
+    "example": "Birds had built a nest against the soffit, just under the edge of the roof.",
+    "distractors": [
+      "profiterole",
+      "moire",
+      "arteriosclerosis"
+    ],
+    "synset": "oewn-04263868-n",
+    "rev": 3
+  },
+  {
+    "lemma": "finagle",
+    "pos": "verb",
+    "rank": 29226,
+    "cefr": "C2",
+    "definition": "to get something in a clever, indirect way, often by tricking people",
+    "context": "They tried to finagle it.",
+    "example": "She managed to finagle a free hotel room by pretending that she was writing a travel guide.",
+    "distractors": [
+      "disinter",
+      "mollycoddle",
+      "reface"
+    ],
+    "synset": "oewn-02533097-v",
+    "rev": 1
+  },
+  {
+    "lemma": "felicitation",
+    "pos": "noun",
+    "rank": 29251,
+    "cefr": "C2",
+    "definition": "an expression of joy at another person's success or good fortune",
+    "context": "He remembered the felicitation.",
+    "example": "When her son was born, she received a warm felicitation from every member of the village council.",
+    "distractors": [
+      "splenectomy",
+      "yawl",
+      "specialness"
+    ],
+    "synset": "oewn-07155056-n",
+    "rev": 1
+  },
+  {
+    "lemma": "lory",
+    "pos": "noun",
+    "rank": 29268,
+    "cefr": "C2",
+    "definition": "a small, colourful parrot that feeds on flowers and soft fruit",
+    "context": "I asked about the lory.",
+    "example": "The lory pushed its brush-tipped tongue into the flower to drink the nectar.",
+    "distractors": [
+      "activewear",
+      "cigarillo",
+      "inkblot"
+    ],
+    "synset": "oewn-01822989-n",
+    "rev": 2
+  },
+  {
+    "lemma": "splicer",
+    "pos": "noun",
+    "rank": 29361,
+    "cefr": "C2",
+    "definition": "a device for joining two pieces of film or tape",
+    "context": "She told me about the splicer.",
+    "example": "The editor cut out the bad scene and joined the two ends of film with a splicer.",
+    "distractors": [
+      "hyperpigmentation",
+      "incomprehension",
+      "ganger"
+    ],
+    "synset": "oewn-04289369-n",
+    "rev": 3
+  },
+  {
+    "lemma": "ganger",
+    "pos": "noun",
+    "rank": 29369,
+    "cefr": "C2",
+    "definition": "the person in charge of a group of workmen",
+    "context": "They talked about the ganger.",
+    "example": "The ganger told his men to stop digging and move their tools off the railway line.",
+    "distractors": [
+      "rulership",
+      "pledger",
+      "nullity"
+    ],
+    "synset": "oewn-10139531-n",
+    "rev": 2
+  },
+  {
+    "lemma": "polder",
+    "pos": "noun",
+    "rank": 29370,
+    "cefr": "C2",
+    "definition": "an area of low land taken from the sea and protected by banks or walls",
+    "context": "They talked about the polder.",
+    "example": "Farmers now grow potatoes on the polder, which was under the sea until walls were built around it.",
+    "distractors": [
+      "aridity",
+      "synchronizer",
+      "respecter"
+    ],
+    "synset": "oewn-09419876-n",
+    "rev": 1
+  },
+  {
+    "lemma": "housebreak",
+    "pos": "verb",
+    "rank": 29384,
+    "cefr": "C1",
+    "definition": "to train a pet to go to the toilet in the right place",
+    "context": "They wanted to housebreak it.",
+    "example": "It took us a month to housebreak the puppy, and the carpet suffered until then.",
+    "distractors": [
+      "suborn",
+      "putrefy",
+      "strangulate"
+    ],
+    "synset": "oewn-00605620-v",
+    "rev": 3
+  },
+  {
+    "lemma": "ramekin",
+    "pos": "noun",
+    "rank": 29412,
+    "cefr": "C2",
+    "definition": "a small dish for baking and serving food for one person",
+    "context": "They talked about the ramekin.",
+    "example": "Pour the mixture into each ramekin and bake the little puddings for twelve minutes.",
+    "distractors": [
+      "catenary",
+      "polytetrafluoroethylene",
+      "lory"
+    ],
+    "synset": "oewn-04058045-n",
+    "rev": 2
+  },
+  {
+    "lemma": "premenstrual",
+    "pos": "adj",
+    "rank": 29466,
+    "cefr": "C1",
+    "definition": "happening in the days before a woman's period",
+    "context": "She called it premenstrual.",
+    "example": "Many women have premenstrual symptoms such as headaches and tiredness a few days before their period.",
+    "distractors": [
+      "representable",
+      "symbolical",
+      "insurable"
+    ],
+    "synset": "oewn-02794991-a",
+    "rev": 2
+  },
+  {
+    "lemma": "proprioception",
+    "pos": "noun",
+    "rank": 29469,
+    "cefr": "C2",
+    "definition": "the sense that tells you where your body parts are and how they move",
+    "context": "He remembered the proprioception.",
+    "example": "Thanks to proprioception, you can touch your nose with your eyes closed.",
+    "distractors": [
+      "novation",
+      "exacta",
+      "chlorella"
+    ],
+    "synset": "oewn-05667466-n",
+    "rev": 3
+  },
+  {
+    "lemma": "redfish",
+    "pos": "noun",
+    "rank": 29471,
+    "cefr": "C2",
+    "definition": "a large copper-coloured sea creature caught for food off the American coast",
+    "context": "They talked about the redfish.",
+    "example": "He caught a large redfish off the coast of Texas and cooked it for dinner.",
+    "distractors": [
+      "ology",
+      "lory",
+      "freesia"
+    ],
+    "synset": "oewn-02598332-n",
+    "rev": 2
+  },
+  {
+    "lemma": "rulership",
+    "pos": "noun",
+    "rank": 29473,
+    "cefr": "C2",
+    "definition": "the position of having power over a country or people",
+    "context": "They talked about the rulership.",
+    "example": "Under the queen's rulership, the small kingdom enjoyed forty years of peace.",
+    "distractors": [
+      "ghrelin",
+      "animist",
+      "elision"
+    ],
+    "synset": "oewn-00600349-n",
+    "rev": 2
+  },
+  {
+    "lemma": "borderer",
+    "pos": "noun",
+    "rank": 29513,
+    "cefr": "C2",
+    "definition": "a person who lives near the line between two countries",
+    "context": "They talked about the borderer.",
+    "example": "As a borderer, he did his shopping in England and slept at home in Scotland.",
+    "distractors": [
+      "splicer",
+      "sheepherder",
+      "arteriosclerosis"
+    ],
+    "synset": "oewn-09886560-n",
+    "rev": 3
+  },
+  {
+    "lemma": "ology",
+    "pos": "noun",
+    "rank": 29525,
+    "cefr": "C2",
+    "definition": "any subject of study, especially a science, named in an informal or joking way",
+    "context": "They talked about the ology.",
+    "example": "My uncle jokes that every student in our family is studying some ology or other.",
+    "distractors": [
+      "freesia",
+      "redfish",
+      "pinscher"
+    ],
+    "synset": "oewn-06007902-n",
+    "rev": 2
+  },
+  {
+    "lemma": "jati",
+    "pos": "noun",
+    "rank": 29645,
+    "cefr": "C2",
+    "definition": "a Hindu social group, often linked to a particular job, that people are born into",
+    "context": "They talked about the jati.",
+    "example": "In the village, most families in the same jati had worked as potters for centuries.",
+    "distractors": [
+      "antiproton",
+      "hydroid",
+      "bryozoan"
+    ],
+    "synset": "oewn-08323301-n",
+    "rev": 3
+  },
+  {
+    "lemma": "crotchety",
+    "pos": "adj",
+    "rank": 29697,
+    "cefr": "C2",
+    "definition": "often in a bad mood and easily annoyed",
+    "context": "It seemed crotchety to me.",
+    "example": "My crotchety uncle complains about the noise, the weather and the food at every family party.",
+    "distractors": [
+      "interrogatory",
+      "seemly",
+      "tubercular"
+    ],
+    "synset": "oewn-01139173-s",
+    "rev": 3
+  },
+  {
+    "lemma": "euphemistic",
+    "pos": "adj",
+    "rank": 29706,
+    "cefr": "C1",
+    "definition": "using mild or indirect words to talk about something unpleasant",
+    "context": "She called it euphemistic.",
+    "example": "\"Passed away\" is a euphemistic way of saying that someone has died.",
+    "distractors": [
+      "demagogic",
+      "leprous",
+      "isentropic"
+    ],
+    "synset": "oewn-00911705-a",
+    "rev": 2
+  },
+  {
+    "lemma": "unprompted",
+    "pos": "adj",
+    "rank": 29770,
+    "cefr": "C1",
+    "definition": "said or done without anyone asking or suggesting it",
+    "context": "I thought it was unprompted.",
+    "example": "His unprompted apology surprised her, because nobody had asked him to say sorry.",
+    "distractors": [
+      "unimpaired",
+      "unbleached",
+      "disunited"
+    ],
+    "synset": "oewn-02290385-s",
+    "rev": 2
+  },
+  {
+    "lemma": "hydroid",
+    "pos": "noun",
+    "rank": 29784,
+    "cefr": "C2",
+    "definition": "a tiny water animal shaped like a tube, usually living joined to many others",
+    "context": "I asked about the hydroid.",
+    "example": "Under the microscope, the feathery hydroid on the shell turned out to be a colony of tiny animals.",
+    "distractors": [
+      "exacta",
+      "jati",
+      "soffit"
+    ],
+    "synset": "oewn-01914480-n",
+    "rev": 3
+  },
+  {
+    "lemma": "ruiner",
+    "pos": "noun",
+    "rank": 29787,
+    "cefr": "C2",
+    "definition": "a person who destroys or completely spoils something",
+    "context": "He remembered the ruiner.",
+    "example": "My brother is a ruiner of surprises, because he always tells people about their presents too early.",
+    "distractors": [
+      "ganger",
+      "riyal",
+      "hryvnia"
+    ],
+    "synset": "oewn-10028370-n",
+    "rev": 2
+  },
+  {
+    "lemma": "myocarditis",
+    "pos": "noun",
+    "rank": 29856,
+    "cefr": "C2",
+    "definition": "a swelling of the heart muscle, often caused by an infection",
+    "context": "I asked about the myocarditis.",
+    "example": "After a virus gave him myocarditis, he was told to avoid sport until his heart recovered.",
+    "distractors": [
+      "saccade",
+      "anchorite",
+      "frippery"
+    ],
+    "synset": "oewn-14362792-n",
+    "rev": 1
+  },
+  {
+    "lemma": "seemly",
+    "pos": "adj",
+    "rank": 29874,
+    "cefr": "C2",
+    "definition": "proper and polite according to what society expects",
+    "context": "It seemed seemly to me.",
+    "example": "It was not thought seemly to laugh loudly during the ceremony, so we kept quiet.",
+    "distractors": [
+      "premenstrual",
+      "uncorroborated",
+      "burbling"
+    ],
+    "synset": "oewn-01884969-s",
+    "rev": 3
+  },
+  {
+    "lemma": "freesia",
+    "pos": "noun",
+    "rank": 29907,
+    "cefr": "C2",
+    "definition": "a garden plant with sweet-smelling, tube-shaped flowers in white, yellow or pink",
+    "context": "I asked about the freesia.",
+    "example": "The sweet smell of a single freesia in a vase filled the whole kitchen.",
+    "distractors": [
+      "ology",
+      "naturopathy",
+      "nudibranch"
+    ],
+    "synset": "oewn-12437567-n",
+    "rev": 2
+  },
+  {
+    "lemma": "riyal",
+    "pos": "noun",
+    "rank": 29919,
+    "cefr": "C2",
+    "definition": "the unit of money used in Saudi Arabia",
+    "context": "He remembered the riyal.",
+    "example": "She changed her euros at the airport in Saudi Arabia and got just over four riyals for each one.",
+    "distractors": [
+      "elision",
+      "ruiner",
+      "streambed"
+    ],
+    "synset": "oewn-13720811-n",
+    "rev": 2
+  },
+  {
+    "lemma": "insurrectionist",
+    "pos": "noun",
+    "rank": 29936,
+    "cefr": "C2",
+    "definition": "a person who takes part in a violent attempt to overthrow a government",
+    "context": "I asked about the insurrectionist.",
+    "example": "The insurrectionist and his armed followers seized the palace, hoping to remove the king from power.",
+    "distractors": [
+      "respecter",
+      "groundling",
+      "felicitation"
+    ],
+    "synset": "oewn-10229738-n",
+    "rev": 1
+  },
+  {
+    "lemma": "amyl",
+    "pos": "noun",
+    "rank": 29964,
+    "cefr": "C2",
+    "definition": "a chemical group with five carbon atoms, found in many compounds",
+    "context": "I asked about the amyl.",
+    "example": "The chemist explained that amyl contains five carbon atoms and forms part of many fruit-scented compounds.",
+    "distractors": [
+      "riband",
+      "ramekin",
+      "dustpan"
+    ],
+    "synset": "oewn-14642012-n",
+    "rev": 3
+  },
+  {
+    "lemma": "ghrelin",
+    "pos": "noun",
+    "rank": 29990,
+    "cefr": "C2",
+    "definition": "a hormone from the stomach that makes you feel hungry",
+    "context": "He remembered the ghrelin.",
+    "example": "When your stomach is empty, it releases ghrelin, which tells your brain that you need food.",
+    "distractors": [
+      "siskin",
+      "bedsit",
+      "chaw"
+    ],
+    "synset": "oewn-05417006-n",
+    "rev": 2
+  },
+  {
+    "lemma": "incomprehension",
+    "pos": "noun",
+    "rank": 29994,
+    "cefr": "C1",
+    "definition": "a failure to understand something",
+    "context": "She told me about the incomprehension.",
+    "example": "She explained the rules twice, but his look of incomprehension told her he was still lost.",
+    "distractors": [
+      "lineament",
+      "orthogonality",
+      "emendation"
+    ],
+    "synset": "oewn-05814239-n",
+    "rev": 3
+  }
+]

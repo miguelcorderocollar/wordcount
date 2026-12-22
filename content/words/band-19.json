@@ -1,0 +1,610 @@
+[
+  {
+    "lemma": "bodega",
+    "pos": "noun",
+    "rank": 18138,
+    "cefr": "C1",
+    "definition": "a small local shop selling food and drinks, especially in New York",
+    "context": "They talked about the bodega.",
+    "example": "She ran down to the bodega on the corner to buy milk and a sandwich.",
+    "distractors": [
+      "wheelbarrow",
+      "committal",
+      "biotin"
+    ],
+    "synset": "oewn-02864626-n",
+    "rev": 2
+  },
+  {
+    "lemma": "showman",
+    "pos": "noun",
+    "rank": 18166,
+    "cefr": "C1",
+    "definition": "a performer who is very good at entertaining and impressing a crowd",
+    "context": "She told me about the showman.",
+    "example": "A born showman, the magician kept the crowd laughing and gasping until the very last trick.",
+    "distractors": [
+      "coot",
+      "tussle",
+      "underling"
+    ],
+    "synset": "oewn-86969303-n",
+    "rev": 1
+  },
+  {
+    "lemma": "mote",
+    "pos": "noun",
+    "rank": 18179,
+    "cefr": "C2",
+    "definition": "a very small bit of something, especially dust",
+    "context": "They talked about the mote.",
+    "example": "In the beam of sunlight, he could see every mote of dust floating in the air.",
+    "distractors": [
+      "honoree",
+      "splat",
+      "tussle"
+    ],
+    "synset": "oewn-14609699-n",
+    "rev": 1
+  },
+  {
+    "lemma": "gonorrhea",
+    "pos": "noun",
+    "rank": 18194,
+    "cefr": "C1",
+    "definition": "an infection passed on by sex that often causes pain when using the toilet",
+    "context": "I asked about the gonorrhea.",
+    "example": "The doctor explained that gonorrhea is caused by bacteria and can usually be treated with antibiotics.",
+    "distractors": [
+      "rapporteur",
+      "calcite",
+      "adjuvant"
+    ],
+    "synset": "oewn-14157025-n",
+    "rev": 2
+  },
+  {
+    "lemma": "drowsy",
+    "pos": "adj",
+    "rank": 18214,
+    "cefr": "B2",
+    "definition": "tired and almost asleep",
+    "context": "She called it drowsy.",
+    "example": "The warm room and the soft music made me so drowsy that I could hardly keep my eyes open.",
+    "distractors": [
+      "implacable",
+      "girlish",
+      "nightmarish"
+    ],
+    "synset": "oewn-00189924-s",
+    "rev": 1
+  },
+  {
+    "lemma": "auger",
+    "pos": "noun",
+    "rank": 18315,
+    "cefr": "C2",
+    "definition": "a tool with a twisting blade for making deep holes",
+    "context": "He remembered the auger.",
+    "example": "He used an auger to drill holes in the ground for the fence posts.",
+    "distractors": [
+      "chowder",
+      "miler",
+      "reenactment"
+    ],
+    "synset": "oewn-02761495-n",
+    "rev": 3
+  },
+  {
+    "lemma": "rapporteur",
+    "pos": "noun",
+    "rank": 18326,
+    "cefr": "C2",
+    "definition": "a person chosen by a group to study something and tell them the results",
+    "context": "I asked about the rapporteur.",
+    "example": "The committee chose her as rapporteur, so she studied the problem and presented her findings to them.",
+    "distractors": [
+      "anagram",
+      "fluorine",
+      "irresponsibility"
+    ],
+    "synset": "oewn-10527158-n",
+    "rev": 2
+  },
+  {
+    "lemma": "consternation",
+    "pos": "noun",
+    "rank": 18339,
+    "cefr": "C1",
+    "definition": "a feeling of shock and worry",
+    "context": "They talked about the consternation.",
+    "example": "To the consternation of the passengers, the captain announced that one engine had stopped working.",
+    "distractors": [
+      "throe",
+      "rectification",
+      "cluck"
+    ],
+    "synset": "oewn-07535012-n",
+    "rev": 2
+  },
+  {
+    "lemma": "mumps",
+    "pos": "noun",
+    "rank": 18358,
+    "cefr": "C1",
+    "definition": "an infectious disease that makes the neck and face swell",
+    "context": "They talked about the mumps.",
+    "example": "When he had mumps, his cheeks were so swollen that he could hardly eat.",
+    "distractors": [
+      "yeshiva",
+      "ribosome",
+      "battlefront"
+    ],
+    "synset": "oewn-14161660-n",
+    "rev": 2
+  },
+  {
+    "lemma": "disclaim",
+    "pos": "verb",
+    "rank": 18375,
+    "cefr": "C2",
+    "definition": "to say that you are not responsible for something",
+    "context": "They tried to disclaim it.",
+    "example": "The hotel disclaimed all responsibility for items stolen from the guests' rooms.",
+    "distractors": [
+      "scrounge",
+      "convulse",
+      "evangelize"
+    ],
+    "synset": "oewn-00759420-v",
+    "rev": 3
+  },
+  {
+    "lemma": "hysterectomy",
+    "pos": "noun",
+    "rank": 18396,
+    "cefr": "C1",
+    "definition": "a medical operation to remove the womb",
+    "context": "She told me about the hysterectomy.",
+    "example": "After her hysterectomy, she could no longer become pregnant, but her pain was finally gone.",
+    "distractors": [
+      "battlefront",
+      "boozer",
+      "cluck"
+    ],
+    "synset": "oewn-00678417-n",
+    "rev": 2
+  },
+  {
+    "lemma": "denunciation",
+    "pos": "noun",
+    "rank": 18409,
+    "cefr": "C2",
+    "definition": "a strong public statement that someone or something is very wrong",
+    "context": "I asked about the denunciation.",
+    "example": "The mayor's angry denunciation of the factory for poisoning the river was printed in every newspaper.",
+    "distractors": [
+      "finality",
+      "strangulation",
+      "innkeeper"
+    ],
+    "synset": "oewn-07247648-n",
+    "rev": 1
+  },
+  {
+    "lemma": "extrude",
+    "pos": "verb",
+    "rank": 18419,
+    "cefr": "C2",
+    "definition": "to shape a material by forcing it through an opening",
+    "context": "They wanted to extrude it.",
+    "example": "The machine is used to extrude soft plastic through a small hole to make long tubes.",
+    "distractors": [
+      "overburden",
+      "unbox",
+      "overstay"
+    ],
+    "synset": "oewn-01679675-v",
+    "rev": 2
+  },
+  {
+    "lemma": "wristwatch",
+    "pos": "noun",
+    "rank": 18422,
+    "cefr": "B1",
+    "definition": "a small clock worn on a strap around the lower arm",
+    "context": "She told me about the wristwatch.",
+    "example": "He looked at his wristwatch and saw that the train was already ten minutes late.",
+    "distractors": [
+      "dateline",
+      "lawman",
+      "wheelbase"
+    ],
+    "synset": "oewn-04615227-n",
+    "rev": 3
+  },
+  {
+    "lemma": "honoree",
+    "pos": "noun",
+    "rank": 18427,
+    "cefr": "C2",
+    "definition": "a person who is given an award or public praise",
+    "context": "I asked about the honoree.",
+    "example": "Each honoree walked onto the stage to receive a medal for their work with sick children.",
+    "distractors": [
+      "showman",
+      "delicatessen",
+      "appropriateness"
+    ],
+    "synset": "oewn-10203376-n",
+    "rev": 1
+  },
+  {
+    "lemma": "throe",
+    "pos": "noun",
+    "rank": 18455,
+    "cefr": "C2",
+    "definition": "a sudden, violent attack of pain",
+    "context": "She told me about the throe.",
+    "example": "With each throe of pain, she held the nurse's hand tightly and tried to breathe slowly.",
+    "distractors": [
+      "consternation",
+      "naira",
+      "hysterectomy"
+    ],
+    "synset": "oewn-14348081-n",
+    "rev": 2
+  },
+  {
+    "lemma": "healthful",
+    "pos": "adj",
+    "rank": 18492,
+    "cefr": "C1",
+    "definition": "good for your body and helping you stay well",
+    "context": "It seemed healthful to me.",
+    "example": "They swapped fried snacks for more healthful foods such as fruit, nuts and vegetables.",
+    "distractors": [
+      "voluptuous",
+      "smokeless",
+      "inhospitable"
+    ],
+    "synset": "oewn-01168307-a",
+    "rev": 2
+  },
+  {
+    "lemma": "anagram",
+    "pos": "noun",
+    "rank": 18543,
+    "cefr": "C1",
+    "definition": "a word made by changing the order of the letters in another word",
+    "context": "I asked about the anagram.",
+    "example": "The word \"listen\" is an anagram of \"silent\" because both use exactly the same letters.",
+    "distractors": [
+      "sweatshop",
+      "vestry",
+      "mycelium"
+    ],
+    "synset": "oewn-06298291-n",
+    "rev": 2
+  },
+  {
+    "lemma": "chowder",
+    "pos": "noun",
+    "rank": 18589,
+    "cefr": "C2",
+    "definition": "a thick soup made with milk, potatoes and often fish",
+    "context": "I asked about the chowder.",
+    "example": "On cold evenings, the restaurant by the harbour serves hot clam chowder with fresh bread.",
+    "distractors": [
+      "preschooler",
+      "sandpiper",
+      "auger"
+    ],
+    "synset": "oewn-07603012-n",
+    "rev": 3
+  },
+  {
+    "lemma": "tantalize",
+    "pos": "verb",
+    "rank": 18621,
+    "cefr": "C2",
+    "definition": "to tease someone with something they want but cannot have",
+    "context": "It seemed to tantalize them.",
+    "example": "The smell of fresh bread tantalized the hungry children as they waited outside the closed bakery.",
+    "distractors": [
+      "empathize",
+      "pucker",
+      "evangelize"
+    ],
+    "synset": "oewn-00852181-v",
+    "rev": 3
+  },
+  {
+    "lemma": "acetone",
+    "pos": "noun",
+    "rank": 18629,
+    "cefr": "C2",
+    "definition": "a clear liquid that burns easily, used to remove nail polish",
+    "context": "They talked about the acetone.",
+    "example": "She dipped some cotton in acetone and wiped the red polish off her nails.",
+    "distractors": [
+      "broomstick",
+      "plaything",
+      "skeet"
+    ],
+    "synset": "oewn-14624684-n",
+    "rev": 3
+  },
+  {
+    "lemma": "eyeglasses",
+    "pos": "noun",
+    "rank": 18650,
+    "cefr": "B1",
+    "definition": "a pair of lenses in a frame, worn to see better",
+    "context": "She told me about the eyeglasses.",
+    "example": "Grandpa cannot read the newspaper without his eyeglasses, and he is always losing them.",
+    "distractors": [
+      "miso",
+      "swordfish",
+      "anthracite"
+    ],
+    "synset": "oewn-04279164-n",
+    "rev": 3
+  },
+  {
+    "lemma": "recyclable",
+    "pos": "adj",
+    "rank": 18715,
+    "cefr": "B2",
+    "definition": "able to be processed and made into new products",
+    "context": "She called it recyclable.",
+    "example": "Glass bottles are recyclable, so please put them in the green bin and not in the rubbish.",
+    "distractors": [
+      "unexplainable",
+      "healthful",
+      "heritable"
+    ],
+    "synset": "oewn-02506224-s",
+    "rev": 3
+  },
+  {
+    "lemma": "reenactment",
+    "pos": "noun",
+    "rank": 18737,
+    "cefr": "C1",
+    "definition": "a performance that shows how a past event happened",
+    "context": "She told me about the reenactment.",
+    "example": "Hundreds of people in old uniforms took part in a reenactment of the famous battle.",
+    "distractors": [
+      "merriment",
+      "mechanization",
+      "disfigurement"
+    ],
+    "synset": "oewn-00552950-n",
+    "rev": 3
+  },
+  {
+    "lemma": "splat",
+    "pos": "noun",
+    "rank": 18738,
+    "cefr": "C1",
+    "definition": "the sound of something soft and wet hitting a hard surface",
+    "context": "She told me about the splat.",
+    "example": "The tomato slipped out of my hand and hit the kitchen floor with a splat.",
+    "distractors": [
+      "guppy",
+      "coot",
+      "strangulation"
+    ],
+    "synset": "oewn-07409903-n",
+    "rev": 1
+  },
+  {
+    "lemma": "embattle",
+    "pos": "verb",
+    "rank": 18783,
+    "cefr": "C2",
+    "definition": "to make an army ready to fight",
+    "context": "They wanted to embattle them.",
+    "example": "The king ordered his generals to embattle the troops before the enemy crossed the river.",
+    "distractors": [
+      "energise",
+      "extrude",
+      "denominate"
+    ],
+    "synset": "oewn-01762024-v",
+    "rev": 2
+  },
+  {
+    "lemma": "optimally",
+    "pos": "adv",
+    "rank": 18809,
+    "cefr": "C1",
+    "definition": "in the best possible way",
+    "context": "It was done optimally.",
+    "example": "Plants grow optimally when they get the right amount of light, water and warmth.",
+    "distractors": [
+      "fearlessly",
+      "experimentally",
+      "irresponsibly"
+    ],
+    "synset": "oewn-00416070-r",
+    "rev": 1
+  },
+  {
+    "lemma": "preschooler",
+    "pos": "noun",
+    "rank": 18814,
+    "cefr": "B2",
+    "definition": "a child of about three or four",
+    "context": "She told me about the preschooler.",
+    "example": "The museum has a play area where preschoolers can paint while their older brothers and sisters take a tour.",
+    "distractors": [
+      "grabber",
+      "gunnery",
+      "zoologist"
+    ],
+    "synset": "oewn-10485626-n",
+    "rev": 3
+  },
+  {
+    "lemma": "wheelbarrow",
+    "pos": "noun",
+    "rank": 18888,
+    "cefr": "B2",
+    "definition": "a small cart with two handles that you push to move things",
+    "context": "I asked about the wheelbarrow.",
+    "example": "He filled the wheelbarrow with soil and pushed it to the other end of the garden.",
+    "distractors": [
+      "firebrand",
+      "bodega",
+      "fistfight"
+    ],
+    "synset": "oewn-02800454-n",
+    "rev": 2
+  },
+  {
+    "lemma": "anorexic",
+    "pos": "adj",
+    "rank": 18889,
+    "cefr": "C1",
+    "definition": "having an illness that makes a person eat far too little",
+    "context": "It seemed anorexic to me.",
+    "example": "The clinic helps anorexic patients to eat normally again and return to a safe weight.",
+    "distractors": [
+      "ectopic",
+      "postoperative",
+      "matey"
+    ],
+    "synset": "oewn-00992003-s",
+    "rev": 2
+  },
+  {
+    "lemma": "tatty",
+    "pos": "adj",
+    "rank": 18899,
+    "cefr": "C2",
+    "definition": "old, worn and in poor condition",
+    "context": "I thought it was tatty.",
+    "example": "He refused to throw away his tatty old slippers, even though they were full of holes.",
+    "distractors": [
+      "ajar",
+      "drowsy",
+      "riparian"
+    ],
+    "synset": "oewn-02593481-s",
+    "rev": 3
+  },
+  {
+    "lemma": "archway",
+    "pos": "noun",
+    "rank": 18905,
+    "cefr": "C1",
+    "definition": "an entrance or passage with a curved top",
+    "context": "He remembered the archway.",
+    "example": "We walked through a stone archway into a quiet garden behind the church.",
+    "distractors": [
+      "tactician",
+      "houseboat",
+      "orthography"
+    ],
+    "synset": "oewn-02737222-n",
+    "rev": 3
+  },
+  {
+    "lemma": "battlefront",
+    "pos": "noun",
+    "rank": 18920,
+    "cefr": "C1",
+    "definition": "the line where enemy armies meet and fight",
+    "context": "She told me about the battlefront.",
+    "example": "Trucks carried food and medicine to the soldiers at the battlefront.",
+    "distractors": [
+      "yeshiva",
+      "keystroke",
+      "sty"
+    ],
+    "synset": "oewn-08591221-n",
+    "rev": 2
+  },
+  {
+    "lemma": "comically",
+    "pos": "adv",
+    "rank": 18927,
+    "cefr": "C1",
+    "definition": "in a way that makes people laugh",
+    "context": "They did it comically.",
+    "example": "The clown's shoes were comically large, and the children laughed every time he fell over them.",
+    "distractors": [
+      "unbeknownst",
+      "credibly",
+      "optimally"
+    ],
+    "synset": "oewn-00081725-r",
+    "rev": 2
+  },
+  {
+    "lemma": "miso",
+    "pos": "noun",
+    "rank": 18955,
+    "cefr": "C1",
+    "definition": "a salty paste made from soya beans, used in Japanese cooking",
+    "context": "I asked about the miso.",
+    "example": "She stirred a spoonful of miso into the hot water to make a simple soup.",
+    "distractors": [
+      "eyeglasses",
+      "bung",
+      "tupelo"
+    ],
+    "synset": "oewn-07873146-n",
+    "rev": 3
+  },
+  {
+    "lemma": "unbeknownst",
+    "pos": "adv",
+    "rank": 18973,
+    "cefr": "C1",
+    "definition": "without a particular person being aware of it",
+    "context": "It was done unbeknownst to them.",
+    "example": "Unbeknownst to Maria, her friends had planned a surprise party and were hiding in the kitchen.",
+    "distractors": [
+      "comically",
+      "gratis",
+      "fearlessly"
+    ],
+    "synset": "oewn-00486260-r",
+    "rev": 2
+  },
+  {
+    "lemma": "voracious",
+    "pos": "adj",
+    "rank": 18977,
+    "cefr": "C2",
+    "definition": "wanting to eat huge amounts of food",
+    "context": "I thought it was voracious.",
+    "example": "Caterpillars are voracious eaters and can strip a plant of its leaves in a few days.",
+    "distractors": [
+      "bulbous",
+      "curative",
+      "lustrous"
+    ],
+    "synset": "oewn-00010745-s",
+    "rev": 3
+  },
+  {
+    "lemma": "strangulation",
+    "pos": "noun",
+    "rank": 18987,
+    "cefr": "C1",
+    "definition": "the act of pressing on the throat so that breathing stops",
+    "context": "He remembered the strangulation.",
+    "example": "Keep long window cords away from babies, because a cord around the neck can cause strangulation.",
+    "distractors": [
+      "denunciation",
+      "destabilization",
+      "thrasher"
+    ],
+    "synset": "oewn-00226653-n",
+    "rev": 1
+  }
+]

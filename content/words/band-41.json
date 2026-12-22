@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "mydriasis",
+    "pos": "noun",
+    "rank": 40038,
+    "cefr": "C2",
+    "definition": "the widening of the dark centre of the eye",
+    "context": "They talked about the mydriasis.",
+    "example": "The eye drops cause mydriasis, so your pupils will stay large for several hours.",
+    "distractors": [
+      "dishrag",
+      "washerman",
+      "praenomen"
+    ],
+    "synset": "oewn-00867757-n",
+    "rev": 2
+  },
+  {
+    "lemma": "allegoric",
+    "pos": "adj",
+    "rank": 40084,
+    "cefr": "C2",
+    "definition": "using characters and events as symbols to express a deeper message",
+    "context": "I thought it was allegoric.",
+    "example": "In this allegoric painting, the old man stands for time and the child for hope.",
+    "distractors": [
+      "casuistic",
+      "petaloid",
+      "bracteate"
+    ],
+    "synset": "oewn-01988981-s",
+    "rev": 2
+  },
+  {
+    "lemma": "electrocardiograph",
+    "pos": "noun",
+    "rank": 40117,
+    "cefr": "C2",
+    "definition": "a machine that records the activity of the heart",
+    "context": "They talked about the electrocardiograph.",
+    "example": "The nurse connected him to an electrocardiograph to check whether his heart was beating normally.",
+    "distractors": [
+      "insidiousness",
+      "yellowthroat",
+      "laelia"
+    ],
+    "synset": "oewn-02966939-n",
+    "rev": 3
+  },
+  {
+    "lemma": "forcemeat",
+    "pos": "noun",
+    "rank": 40126,
+    "cefr": "C2",
+    "definition": "a mixture of seasoned meat cut very small, often used as stuffing",
+    "context": "He remembered the forcemeat.",
+    "example": "The cook filled the chicken with a forcemeat of finely chopped pork, onions and herbs.",
+    "distractors": [
+      "cyclothymia",
+      "thyrsus",
+      "frogmouth"
+    ],
+    "synset": "oewn-07694885-n",
+    "rev": 3
+  },
+  {
+    "lemma": "irascibility",
+    "pos": "noun",
+    "rank": 40143,
+    "cefr": "C2",
+    "definition": "a tendency to become angry very easily",
+    "context": "They talked about the irascibility.",
+    "example": "His irascibility was well known, and even a small mistake could make him shout.",
+    "distractors": [
+      "porringer",
+      "demander",
+      "nescience"
+    ],
+    "synset": "oewn-07568015-n",
+    "rev": 3
+  },
+  {
+    "lemma": "kurrajong",
+    "pos": "noun",
+    "rank": 40146,
+    "cefr": "C2",
+    "definition": "an Australian tree with tough bark fibre and leaves fed to cattle",
+    "context": "They talked about the kurrajong.",
+    "example": "During the drought, the farmer cut branches from a kurrajong so that his cattle could eat the leaves.",
+    "distractors": [
+      "omphalocele",
+      "sprag",
+      "hogget"
+    ],
+    "synset": "oewn-12217211-n",
+    "rev": 1
+  },
+  {
+    "lemma": "nonracial",
+    "pos": "adj",
+    "rank": 40169,
+    "cefr": "C1",
+    "definition": "not connected with people's skin colour or ethnic origin",
+    "context": "I thought it was nonracial.",
+    "example": "The club has always been nonracial, welcoming players of every background and skin colour.",
+    "distractors": [
+      "diametrical",
+      "petaloid",
+      "specifiable"
+    ],
+    "synset": "oewn-01934780-a",
+    "rev": 2
+  },
+  {
+    "lemma": "pantropical",
+    "pos": "adj",
+    "rank": 40173,
+    "cefr": "C2",
+    "definition": "found in hot regions all around the world",
+    "context": "She called it pantropical.",
+    "example": "The plant is pantropical, growing wild in the warm parts of Africa, Asia and the Americas.",
+    "distractors": [
+      "costate",
+      "tertian",
+      "subacid"
+    ],
+    "synset": "oewn-02452871-s",
+    "rev": 1
+  },
+  {
+    "lemma": "paratyphoid",
+    "pos": "noun",
+    "rank": 40174,
+    "cefr": "C2",
+    "definition": "a serious infection with fever, spread by bacteria in food or water",
+    "context": "I asked about the paratyphoid.",
+    "example": "Several travellers caught paratyphoid from dirty water and had a high fever for days.",
+    "distractors": [
+      "corvee",
+      "forcemeat",
+      "bladderwort"
+    ],
+    "synset": "oewn-14162020-n",
+    "rev": 3
+  },
+  {
+    "lemma": "zygomorphic",
+    "pos": "adj",
+    "rank": 40233,
+    "cefr": "C2",
+    "definition": "having two matching sides when divided along one line only",
+    "context": "They said it was zygomorphic.",
+    "example": "An orchid is zygomorphic: its left and right sides match, but its top and bottom do not.",
+    "distractors": [
+      "auscultatory",
+      "gentlemanlike",
+      "unhewn"
+    ],
+    "synset": "oewn-02383265-a",
+    "rev": 1
+  },
+  {
+    "lemma": "archosaur",
+    "pos": "noun",
+    "rank": 40237,
+    "cefr": "C2",
+    "definition": "any member of the ancient reptile group that crocodiles and birds belong to",
+    "context": "I asked about the archosaur.",
+    "example": "The fossil belonged to an early archosaur, a distant relative of both modern crocodiles and birds.",
+    "distractors": [
+      "almandine",
+      "pignut",
+      "inula"
+    ],
+    "synset": "oewn-01698322-n",
+    "rev": 2
+  },
+  {
+    "lemma": "eulogistic",
+    "pos": "adj",
+    "rank": 40270,
+    "cefr": "C2",
+    "definition": "full of formal praise for somebody or something",
+    "context": "They said it was eulogistic.",
+    "example": "The newspaper printed a eulogistic article that praised the retired teacher's long career.",
+    "distractors": [
+      "propaedeutic",
+      "justificatory",
+      "hadal"
+    ],
+    "synset": "oewn-00909321-s",
+    "rev": 3
+  },
+  {
+    "lemma": "insidiousness",
+    "pos": "noun",
+    "rank": 40286,
+    "cefr": "C2",
+    "definition": "the quality of causing harm slowly without being noticed",
+    "context": "I asked about the insidiousness.",
+    "example": "The insidiousness of the disease is that patients feel well until serious damage has been done.",
+    "distractors": [
+      "unprofitability",
+      "mydriasis",
+      "ambitiousness"
+    ],
+    "synset": "oewn-05173787-n",
+    "rev": 2
+  },
+  {
+    "lemma": "ovolo",
+    "pos": "noun",
+    "rank": 40305,
+    "cefr": "C2",
+    "definition": "a rounded decorative edge, shaped like a quarter of a circle",
+    "context": "I asked about the ovolo.",
+    "example": "The carpenter cut an ovolo along the edge of the shelf to give it a soft, rounded shape.",
+    "distractors": [
+      "lymphangioma",
+      "confutation",
+      "thyrsus"
+    ],
+    "synset": "oewn-03872399-n",
+    "rev": 3
+  },
+  {
+    "lemma": "azygos",
+    "pos": "adj",
+    "rank": 40351,
+    "cefr": "C2",
+    "definition": "existing alone in the body, rather than as one of two",
+    "context": "She called it azygos.",
+    "example": "The azygos vein runs up the right side of the spine and has no matching vein opposite.",
+    "distractors": [
+      "airsick",
+      "multinucleate",
+      "aphotic"
+    ],
+    "synset": "oewn-02222035-s",
+    "rev": 3
+  },
+  {
+    "lemma": "forepart",
+    "pos": "noun",
+    "rank": 40379,
+    "cefr": "C2",
+    "definition": "the front section of something",
+    "context": "I asked about the forepart.",
+    "example": "The forepart of the ship was damaged when it hit the rocks, but the back was fine.",
+    "distractors": [
+      "nescience",
+      "bondwoman",
+      "irascibility"
+    ],
+    "synset": "oewn-08591019-n",
+    "rev": 3
+  },
+  {
+    "lemma": "hogget",
+    "pos": "noun",
+    "rank": 40381,
+    "cefr": "C2",
+    "definition": "a young sheep, older than a lamb but not fully grown",
+    "context": "They talked about the hogget.",
+    "example": "At about a year old, the animal was no longer a lamb but a hogget.",
+    "distractors": [
+      "asepsis",
+      "chukker",
+      "stinkhorn"
+    ],
+    "synset": "oewn-02415433-n",
+    "rev": 1
+  },
+  {
+    "lemma": "irreproducible",
+    "pos": "adj",
+    "rank": 40389,
+    "cefr": "C2",
+    "definition": "impossible to copy or make happen in the same way twice",
+    "context": "It seemed irreproducible to me.",
+    "example": "Other laboratories repeated the experiment many times, but the surprising result proved irreproducible.",
+    "distractors": [
+      "azygos",
+      "aphotic",
+      "multinucleate"
+    ],
+    "synset": "oewn-01874252-a",
+    "rev": 3
+  },
+  {
+    "lemma": "modiolus",
+    "pos": "noun",
+    "rank": 40405,
+    "cefr": "C2",
+    "definition": "the cone-shaped bone at the centre of the inner ear",
+    "context": "I asked about the modiolus.",
+    "example": "The scan showed the modiolus, the bony core around which the spiral tube of the inner ear winds.",
+    "distractors": [
+      "ectotherm",
+      "rubeola",
+      "archosaur"
+    ],
+    "synset": "oewn-05330283-n",
+    "rev": 2
+  },
+  {
+    "lemma": "nomogram",
+    "pos": "noun",
+    "rank": 40411,
+    "cefr": "C2",
+    "definition": "a chart with number scales, used to find a value without calculating",
+    "context": "I asked about the nomogram.",
+    "example": "By laying a ruler across the nomogram, the nurse read the correct dose from the third scale.",
+    "distractors": [
+      "filaria",
+      "roundedness",
+      "prolificacy"
+    ],
+    "synset": "oewn-03833256-n",
+    "rev": 2
+  },
+  {
+    "lemma": "subacid",
+    "pos": "adj",
+    "rank": 40442,
+    "cefr": "C2",
+    "definition": "slightly sour in taste",
+    "context": "She called it subacid.",
+    "example": "The fruit has a pleasant subacid flavour, much milder than the sharp taste of a lemon.",
+    "distractors": [
+      "pantropical",
+      "tertian",
+      "gentlemanlike"
+    ],
+    "synset": "oewn-02378251-s",
+    "rev": 1
+  },
+  {
+    "lemma": "thyrsus",
+    "pos": "noun",
+    "rank": 40449,
+    "cefr": "C2",
+    "definition": "a staff with a pine cone on top, carried by Bacchus",
+    "context": "They talked about the thyrsus.",
+    "example": "In the painting, the wine god Bacchus holds a thyrsus, a long staff topped with a pine cone.",
+    "distractors": [
+      "athetosis",
+      "laelia",
+      "spearpoint"
+    ],
+    "synset": "oewn-13153515-n",
+    "rev": 3
+  },
+  {
+    "lemma": "exteriorization",
+    "pos": "noun",
+    "rank": 40507,
+    "cefr": "C2",
+    "definition": "the expression of inner thoughts or feelings in a form others can see",
+    "context": "I asked about the exteriorization.",
+    "example": "For her, painting was an exteriorization of feelings that she could never put into words.",
+    "distractors": [
+      "expectoration",
+      "confutation",
+      "tawdriness"
+    ],
+    "synset": "oewn-00934439-n",
+    "rev": 3
+  },
+  {
+    "lemma": "ectotherm",
+    "pos": "noun",
+    "rank": 40597,
+    "cefr": "C2",
+    "definition": "an animal whose body heat depends on the temperature around it",
+    "context": "She told me about the ectotherm.",
+    "example": "A lizard is an ectotherm, so it lies in the sun to warm its body.",
+    "distractors": [
+      "washerman",
+      "southernwood",
+      "devotedness"
+    ],
+    "synset": "oewn-01318072-n",
+    "rev": 2
+  },
+  {
+    "lemma": "hadal",
+    "pos": "adj",
+    "rank": 40607,
+    "cefr": "C2",
+    "definition": "relating to the very deepest parts of the ocean",
+    "context": "I thought it was hadal.",
+    "example": "Special equipment is needed to study hadal fish, which live more than six thousand metres down.",
+    "distractors": [
+      "satyrical",
+      "eulogistic",
+      "irreproducible"
+    ],
+    "synset": "oewn-02985938-a",
+    "rev": 3
+  },
+  {
+    "lemma": "petaloid",
+    "pos": "adj",
+    "rank": 40636,
+    "cefr": "C2",
+    "definition": "looking like one of the coloured outer parts of a flower",
+    "context": "She called it petaloid.",
+    "example": "The plant's bright petaloid leaves are often mistaken for the flower itself.",
+    "distractors": [
+      "distrait",
+      "stormproof",
+      "decollete"
+    ],
+    "synset": "oewn-02787303-a",
+    "rev": 2
+  },
+  {
+    "lemma": "girlishly",
+    "pos": "adv",
+    "rank": 40709,
+    "cefr": "C2",
+    "definition": "in the manner of a young female",
+    "context": "She did it girlishly.",
+    "example": "My grandmother laughed girlishly as she remembered dancing in the rain when she was twelve.",
+    "distractors": [
+      "meagerly",
+      "patrilineally",
+      "autocratically"
+    ],
+    "synset": "oewn-00108663-r",
+    "rev": 3
+  },
+  {
+    "lemma": "omphalocele",
+    "pos": "noun",
+    "rank": 40745,
+    "cefr": "C2",
+    "definition": "a birth condition where a baby's bowel sticks out through its belly button",
+    "context": "I asked about the omphalocele.",
+    "example": "The baby was born with an omphalocele, so surgeons moved the bowel back inside and closed the opening.",
+    "distractors": [
+      "teliospore",
+      "kurrajong",
+      "schottische"
+    ],
+    "synset": "oewn-14320991-n",
+    "rev": 1
+  },
+  {
+    "lemma": "switchman",
+    "pos": "noun",
+    "rank": 40777,
+    "cefr": "C2",
+    "definition": "a railway worker who moves the rails to send trains onto different tracks",
+    "context": "She told me about the switchman.",
+    "example": "The switchman pulled the lever, and the freight train rolled safely onto the side track.",
+    "distractors": [
+      "squilla",
+      "calx",
+      "jackscrew"
+    ],
+    "synset": "oewn-10704021-n",
+    "rev": 2
+  },
+  {
+    "lemma": "washerman",
+    "pos": "noun",
+    "rank": 40790,
+    "cefr": "C1",
+    "definition": "one who cleans other people's clothes for a living",
+    "context": "They talked about the washerman.",
+    "example": "Every Monday the washerman collected the family's dirty clothes and returned them clean and folded.",
+    "distractors": [
+      "ectotherm",
+      "noontide",
+      "rissole"
+    ],
+    "synset": "oewn-10788752-n",
+    "rev": 2
+  },
+  {
+    "lemma": "almandine",
+    "pos": "noun",
+    "rank": 40797,
+    "cefr": "C2",
+    "definition": "a deep red precious stone, slightly purple, containing iron and aluminium",
+    "context": "I asked about the almandine.",
+    "example": "The ring held a dark red almandine that glowed almost purple in the evening light.",
+    "distractors": [
+      "modiolus",
+      "nomogram",
+      "scallopini"
+    ],
+    "synset": "oewn-14700647-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bracteate",
+    "pos": "adj",
+    "rank": 40805,
+    "cefr": "C2",
+    "definition": "having small special leaves just below the flowers",
+    "context": "I thought it was bracteate.",
+    "example": "The plant is bracteate, with a small green leaf growing just under each of its flowers.",
+    "distractors": [
+      "allegoric",
+      "specifiable",
+      "antithetic"
+    ],
+    "synset": "oewn-02680321-a",
+    "rev": 2
+  },
+  {
+    "lemma": "confutation",
+    "pos": "noun",
+    "rank": 40810,
+    "cefr": "C2",
+    "definition": "the act of proving that a claim or argument is wrong",
+    "context": "I asked about the confutation.",
+    "example": "Her essay was a careful confutation of the theory, showing the error in each of its claims.",
+    "distractors": [
+      "typification",
+      "frequentative",
+      "prosthodontist"
+    ],
+    "synset": "oewn-07215765-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cyclothymia",
+    "pos": "noun",
+    "rank": 40816,
+    "cefr": "C2",
+    "definition": "a long-lasting condition with repeated mild changes between high and low moods",
+    "context": "They talked about the cyclothymia.",
+    "example": "Because of his cyclothymia, he moved between mildly low and unusually cheerful periods for years.",
+    "distractors": [
+      "exteriorization",
+      "forcemeat",
+      "paratyphoid"
+    ],
+    "synset": "oewn-14416267-n",
+    "rev": 3
+  },
+  {
+    "lemma": "patrilineally",
+    "pos": "adv",
+    "rank": 40863,
+    "cefr": "C2",
+    "definition": "through the father's side of the family",
+    "context": "It was done patrilineally.",
+    "example": "In that society land passes patrilineally, from a father to his sons and then to their sons.",
+    "distractors": [
+      "limitedly",
+      "disbelievingly",
+      "unfashionably"
+    ],
+    "synset": "oewn-00393801-r",
+    "rev": 2
+  },
+  {
+    "lemma": "praenomen",
+    "pos": "noun",
+    "rank": 40871,
+    "cefr": "C2",
+    "definition": "the first, personal name of a man in ancient Rome",
+    "context": "He remembered the praenomen.",
+    "example": "Roman families used so few first names that many men shared the praenomen Marcus.",
+    "distractors": [
+      "washerman",
+      "dishrag",
+      "hogget"
+    ],
+    "synset": "oewn-06348964-n",
+    "rev": 2
+  },
+  {
+    "lemma": "uncorrectable",
+    "pos": "adj",
+    "rank": 40899,
+    "cefr": "C2",
+    "definition": "impossible to put right",
+    "context": "I thought it was uncorrectable.",
+    "example": "The error in the printed books was uncorrectable, so the publisher had to print them all afresh.",
+    "distractors": [
+      "misogynous",
+      "placatory",
+      "percipient"
+    ],
+    "synset": "oewn-00638592-s",
+    "rev": 3
+  },
+  {
+    "lemma": "chukker",
+    "pos": "noun",
+    "rank": 40927,
+    "cefr": "C2",
+    "definition": "one of the periods of play in a polo match",
+    "context": "He remembered the chukker.",
+    "example": "The polo players changed horses after each chukker, so that no animal became too tired.",
+    "distractors": [
+      "warrener",
+      "pilferer",
+      "germander"
+    ],
+    "synset": "oewn-15280452-n",
+    "rev": 1
+  },
+  {
+    "lemma": "engrossment",
+    "pos": "noun",
+    "rank": 40945,
+    "cefr": "C2",
+    "definition": "the state of giving something all your attention",
+    "context": "She told me about the engrossment.",
+    "example": "Such was her engrossment in the novel that she never heard the doorbell ring.",
+    "distractors": [
+      "courtliness",
+      "insidiousness",
+      "playday"
+    ],
+    "synset": "oewn-05708052-n",
+    "rev": 3
+  },
+  {
+    "lemma": "gentlemanlike",
+    "pos": "adj",
+    "rank": 40954,
+    "cefr": "C2",
+    "definition": "showing the good manners expected of a well-bred male",
+    "context": "She called it gentlemanlike.",
+    "example": "In a gentlemanlike gesture, he stood up and politely offered the old lady his seat.",
+    "distractors": [
+      "auscultatory",
+      "zygomorphic",
+      "subacid"
+    ],
+    "synset": "oewn-01955395-s",
+    "rev": 1
+  }
+]

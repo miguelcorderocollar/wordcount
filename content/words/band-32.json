@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "chaotically",
+    "pos": "adv",
+    "rank": 31109,
+    "cefr": "C1",
+    "definition": "in a confused way, without any order or control",
+    "context": "It was done chaotically.",
+    "example": "Papers were piled chaotically on every chair, and nobody could find the document they needed.",
+    "distractors": [
+      "fortissimo",
+      "sociologically",
+      "anachronistically"
+    ],
+    "synset": "oewn-00285172-r",
+    "rev": 1
+  },
+  {
+    "lemma": "conjointly",
+    "pos": "adv",
+    "rank": 31112,
+    "cefr": "C2",
+    "definition": "together with another person or thing",
+    "context": "They did it conjointly.",
+    "example": "The two universities run the course conjointly, sharing both the teaching and the costs.",
+    "distractors": [
+      "frontally",
+      "fortissimo",
+      "obtusely"
+    ],
+    "synset": "oewn-00117989-r",
+    "rev": 2
+  },
+  {
+    "lemma": "dotage",
+    "pos": "noun",
+    "rank": 31116,
+    "cefr": "C2",
+    "definition": "the time in old age when the mind becomes weak",
+    "context": "She told me about the dotage.",
+    "example": "In his dotage, my grandfather often forgot our names and told the same story again and again.",
+    "distractors": [
+      "lorikeet",
+      "siskin",
+      "burthen"
+    ],
+    "synset": "oewn-15179150-n",
+    "rev": 2
+  },
+  {
+    "lemma": "gigahertz",
+    "pos": "noun",
+    "rank": 31127,
+    "cefr": "C1",
+    "definition": "a unit for measuring frequency, equal to one billion cycles per second",
+    "context": "I asked about the gigahertz.",
+    "example": "The computer's processor runs at three gigahertz, which means it completes three billion cycles every second.",
+    "distractors": [
+      "splenectomy",
+      "diffidence",
+      "nasopharynx"
+    ],
+    "synset": "oewn-15303677-n",
+    "rev": 1
+  },
+  {
+    "lemma": "illegitimately",
+    "pos": "adv",
+    "rank": 31134,
+    "cefr": "C2",
+    "definition": "in a way that rules or customs do not allow",
+    "context": "It was done illegitimately.",
+    "example": "The company had obtained the data illegitimately, without asking the customers for permission.",
+    "distractors": [
+      "primitively",
+      "abjectly",
+      "biochemically"
+    ],
+    "synset": "oewn-00364794-r",
+    "rev": 2
+  },
+  {
+    "lemma": "specialness",
+    "pos": "noun",
+    "rank": 31159,
+    "cefr": "C1",
+    "definition": "the quality of being different from and better than what is usual",
+    "context": "They talked about the specialness.",
+    "example": "Eating the cake only on birthdays added to its specialness, because we never had it at any other time.",
+    "distractors": [
+      "farad",
+      "recessional",
+      "matchlock"
+    ],
+    "synset": "oewn-04771180-n",
+    "rev": 1
+  },
+  {
+    "lemma": "uncorroborated",
+    "pos": "adj",
+    "rank": 31172,
+    "cefr": "C2",
+    "definition": "having no other evidence to support it",
+    "context": "I thought it was uncorroborated.",
+    "example": "The report was based on one uncorroborated story, so the editor refused to print it.",
+    "distractors": [
+      "barehanded",
+      "unimpaired",
+      "burbling"
+    ],
+    "synset": "oewn-02362155-s",
+    "rev": 3
+  },
+  {
+    "lemma": "reinforcer",
+    "pos": "noun",
+    "rank": 31191,
+    "cefr": "C2",
+    "definition": "a reward or other result that makes a behaviour more likely to happen",
+    "context": "I asked about the reinforcer.",
+    "example": "For most dogs, food is a strong reinforcer, so they quickly learn to sit for a biscuit.",
+    "distractors": [
+      "pinscher",
+      "gigahertz",
+      "villainess"
+    ],
+    "synset": "oewn-05836876-n",
+    "rev": 3
+  },
+  {
+    "lemma": "universalize",
+    "pos": "verb",
+    "rank": 31217,
+    "cefr": "C2",
+    "definition": "to make something apply to all people or cases",
+    "context": "They wanted to universalize it.",
+    "example": "The country worked to universalize basic education, so that every child could go to school.",
+    "distractors": [
+      "aquaplane",
+      "magnetise",
+      "mollycoddle"
+    ],
+    "synset": "oewn-01024749-v",
+    "rev": 2
+  },
+  {
+    "lemma": "balderdash",
+    "pos": "noun",
+    "rank": 31233,
+    "cefr": "C2",
+    "definition": "any talk or writing that is silly and makes no sense",
+    "context": "She told me about the balderdash.",
+    "example": "He claimed that his cat could speak French, which was complete balderdash.",
+    "distractors": [
+      "milliwatt",
+      "limonite",
+      "dustpan"
+    ],
+    "synset": "oewn-06620496-n",
+    "rev": 3
+  },
+  {
+    "lemma": "chemotaxis",
+    "pos": "noun",
+    "rank": 31247,
+    "cefr": "C2",
+    "definition": "the movement of a cell towards or away from a substance around it",
+    "context": "She told me about the chemotaxis.",
+    "example": "By chemotaxis, white blood cells follow chemical signals and reach the place of an infection.",
+    "distractors": [
+      "crudity",
+      "neoclassicism",
+      "landside"
+    ],
+    "synset": "oewn-00864537-n",
+    "rev": 3
+  },
+  {
+    "lemma": "fortissimo",
+    "pos": "adv",
+    "rank": 31265,
+    "cefr": "C2",
+    "definition": "very loudly, as an instruction to musicians",
+    "context": "They did it fortissimo.",
+    "example": "The whole orchestra played the final bars fortissimo, and the sound shook the windows of the hall.",
+    "distractors": [
+      "skywards",
+      "chaotically",
+      "entertainingly"
+    ],
+    "synset": "oewn-00345869-r",
+    "rev": 1
+  },
+  {
+    "lemma": "sociologically",
+    "pos": "adv",
+    "rank": 31304,
+    "cefr": "C2",
+    "definition": "in a way that relates to how people live and behave in groups",
+    "context": "It was done sociologically.",
+    "example": "Looked at sociologically, the rise in people living alone shows how family life and communities have changed.",
+    "distractors": [
+      "anachronistically",
+      "incontrovertibly",
+      "advisedly"
+    ],
+    "synset": "oewn-00463045-r",
+    "rev": 1
+  },
+  {
+    "lemma": "inkblot",
+    "pos": "noun",
+    "rank": 31368,
+    "cefr": "C1",
+    "definition": "a mark made when liquid from a pen is spilled",
+    "context": "They talked about the inkblot.",
+    "example": "His old pen leaked and left a large inkblot in the middle of the letter.",
+    "distractors": [
+      "bronchospasm",
+      "potsherd",
+      "hryvnia"
+    ],
+    "synset": "oewn-04702450-n",
+    "rev": 2
+  },
+  {
+    "lemma": "burthen",
+    "pos": "noun",
+    "rank": 31382,
+    "cefr": "C2",
+    "definition": "a heavy load that is hard to carry",
+    "context": "He remembered the burthen.",
+    "example": "In the old poem, a tired traveller lays down his heavy burthen and rests beside the road.",
+    "distractors": [
+      "gristmill",
+      "equipage",
+      "potsherd"
+    ],
+    "synset": "oewn-02927407-n",
+    "rev": 2
+  },
+  {
+    "lemma": "diorite",
+    "pos": "noun",
+    "rank": 31394,
+    "cefr": "C2",
+    "definition": "a hard, grey rock formed deep underground from hot liquid rock",
+    "context": "I asked about the diorite.",
+    "example": "The ancient statue was carved from diorite, a grey rock so hard that it has barely worn.",
+    "distractors": [
+      "vulcanization",
+      "gatepost",
+      "industrialism"
+    ],
+    "synset": "oewn-14956692-n",
+    "rev": 3
+  },
+  {
+    "lemma": "tubercular",
+    "pos": "adj",
+    "rank": 31442,
+    "cefr": "C2",
+    "definition": "having or caused by a serious infectious disease of the lungs",
+    "context": "She called it tubercular.",
+    "example": "In the past, tubercular patients were sent to the mountains to rest and breathe clean air.",
+    "distractors": [
+      "piebald",
+      "impolitic",
+      "transposable"
+    ],
+    "synset": "oewn-02557624-s",
+    "rev": 3
+  },
+  {
+    "lemma": "unflagging",
+    "pos": "adj",
+    "rank": 31447,
+    "cefr": "C2",
+    "definition": "continuing with the same energy and never getting tired",
+    "context": "They said it was unflagging.",
+    "example": "Thanks to her unflagging energy, the project kept moving forward through ten long years.",
+    "distractors": [
+      "caecal",
+      "representable",
+      "unreasoning"
+    ],
+    "synset": "oewn-00586322-s",
+    "rev": 2
+  },
+  {
+    "lemma": "unimpaired",
+    "pos": "adj",
+    "rank": 31448,
+    "cefr": "C2",
+    "definition": "not damaged or made weaker in any way",
+    "context": "I thought it was unimpaired.",
+    "example": "Although she was ninety, her memory was unimpaired and she could name all her old classmates.",
+    "distractors": [
+      "unschooled",
+      "pinstriped",
+      "leprous"
+    ],
+    "synset": "oewn-01278505-a",
+    "rev": 2
+  },
+  {
+    "lemma": "synchronizer",
+    "pos": "noun",
+    "rank": 31489,
+    "cefr": "C2",
+    "definition": "a device that makes separate moving parts of a machine work at the same speed",
+    "context": "They talked about the synchronizer.",
+    "example": "The pilot used the synchronizer to make both propellers turn at exactly the same speed.",
+    "distractors": [
+      "backslider",
+      "respecter",
+      "estriol"
+    ],
+    "synset": "oewn-04383013-n",
+    "rev": 1
+  },
+  {
+    "lemma": "suborn",
+    "pos": "verb",
+    "rank": 31496,
+    "cefr": "C2",
+    "definition": "to persuade someone to do something illegal, often by paying them",
+    "context": "They tried to suborn him.",
+    "example": "The company was accused of trying to suborn a witness by offering him money to lie.",
+    "distractors": [
+      "putrefy",
+      "sparge",
+      "housebreak"
+    ],
+    "synset": "oewn-02587361-v",
+    "rev": 3
+  },
+  {
+    "lemma": "cigarillo",
+    "pos": "noun",
+    "rank": 31504,
+    "cefr": "C2",
+    "definition": "a short, thin roll of tobacco wrapped in tobacco leaf for smoking",
+    "context": "I asked about the cigarillo.",
+    "example": "He lit a thin cigarillo, which was wrapped in brown tobacco leaf instead of white paper.",
+    "distractors": [
+      "dapsone",
+      "nudibranch",
+      "efflorescence"
+    ],
+    "synset": "oewn-03035291-n",
+    "rev": 2
+  },
+  {
+    "lemma": "siskin",
+    "pos": "noun",
+    "rank": 31509,
+    "cefr": "C2",
+    "definition": "a small yellow and black European bird that eats seeds",
+    "context": "She told me about the siskin.",
+    "example": "A yellow and black siskin used its sharp little beak to pull seeds from the cone.",
+    "distractors": [
+      "polytetrafluoroethylene",
+      "orison",
+      "filariasis"
+    ],
+    "synset": "oewn-01534153-n",
+    "rev": 2
+  },
+  {
+    "lemma": "farrago",
+    "pos": "noun",
+    "rank": 31557,
+    "cefr": "C2",
+    "definition": "a confused mixture of very different things",
+    "context": "She told me about the farrago.",
+    "example": "His report was a farrago of facts, guesses, old jokes and stories that had nothing in common.",
+    "distractors": [
+      "cosmogony",
+      "basileus",
+      "icosahedron"
+    ],
+    "synset": "oewn-08416934-n",
+    "rev": 2
+  },
+  {
+    "lemma": "mollycoddle",
+    "pos": "verb",
+    "rank": 31583,
+    "cefr": "C2",
+    "definition": "to protect someone too much and make their life too easy",
+    "context": "They used to mollycoddle him.",
+    "example": "His parents mollycoddle him so much that, at twenty, he has never cooked a meal or washed a shirt.",
+    "distractors": [
+      "masculinize",
+      "reface",
+      "disinter"
+    ],
+    "synset": "oewn-02576182-v",
+    "rev": 1
+  },
+  {
+    "lemma": "transposable",
+    "pos": "adj",
+    "rank": 31613,
+    "cefr": "C2",
+    "definition": "able to change places or be put in a different order",
+    "context": "I thought it was transposable.",
+    "example": "The two middle sections are transposable, so you can play either one first.",
+    "distractors": [
+      "insupportable",
+      "surficial",
+      "piebald"
+    ],
+    "synset": "oewn-00921314-s",
+    "rev": 3
+  },
+  {
+    "lemma": "villainess",
+    "pos": "noun",
+    "rank": 31618,
+    "cefr": "C1",
+    "definition": "a wicked woman in a story, film or play",
+    "context": "I asked about the villainess.",
+    "example": "The villainess of the film steals the crown and locks her sister in a tower.",
+    "distractors": [
+      "forcefulness",
+      "orthogonality",
+      "industrialism"
+    ],
+    "synset": "oewn-10773585-n",
+    "rev": 3
+  },
+  {
+    "lemma": "nudibranch",
+    "pos": "noun",
+    "rank": 31649,
+    "cefr": "C2",
+    "definition": "a soft sea animal with no shell and often bright colours",
+    "context": "He remembered the nudibranch.",
+    "example": "The diver photographed a bright blue nudibranch, a sea slug without a shell, crawling over the rock.",
+    "distractors": [
+      "camarilla",
+      "auscultation",
+      "phlebitis"
+    ],
+    "synset": "oewn-01953372-n",
+    "rev": 2
+  },
+  {
+    "lemma": "abjectly",
+    "pos": "adv",
+    "rank": 31671,
+    "cefr": "C2",
+    "definition": "in a way that shows no hope or pride",
+    "context": "They did it abjectly.",
+    "example": "He apologized abjectly, with his head down, and begged them to give him one last chance.",
+    "distractors": [
+      "primitively",
+      "conjointly",
+      "illegitimately"
+    ],
+    "synset": "oewn-00265770-r",
+    "rev": 2
+  },
+  {
+    "lemma": "hilar",
+    "pos": "adj",
+    "rank": 31700,
+    "cefr": "C2",
+    "definition": "near the place where blood vessels and nerves enter an organ",
+    "context": "It seemed hilar to me.",
+    "example": "The X-ray showed swelling in the hilar area, where the blood vessels enter the lung.",
+    "distractors": [
+      "looseleaf",
+      "microcrystalline",
+      "unflagging"
+    ],
+    "synset": "oewn-02959136-a",
+    "rev": 2
+  },
+  {
+    "lemma": "kyanite",
+    "pos": "noun",
+    "rank": 31708,
+    "cefr": "C2",
+    "definition": "a mineral, usually blue, that forms in rocks and can withstand great heat",
+    "context": "She told me about the kyanite.",
+    "example": "The long blue crystals in the rock were kyanite, a mineral used to make heat-proof materials.",
+    "distractors": [
+      "somite",
+      "chlorpyrifos",
+      "rigatoni"
+    ],
+    "synset": "oewn-14703745-n",
+    "rev": 3
+  },
+  {
+    "lemma": "meningeal",
+    "pos": "adj",
+    "rank": 31712,
+    "cefr": "C2",
+    "definition": "relating to the thin layers that cover the brain and spinal cord",
+    "context": "I thought it was meningeal.",
+    "example": "The scan showed meningeal swelling, which meant that the layers around the brain were infected.",
+    "distractors": [
+      "bifocal",
+      "demagogic",
+      "microcrystalline"
+    ],
+    "synset": "oewn-02772023-a",
+    "rev": 2
+  },
+  {
+    "lemma": "piebald",
+    "pos": "adj",
+    "rank": 31725,
+    "cefr": "C2",
+    "definition": "covered in patches of two different colours, usually black and white",
+    "context": "It seemed piebald to me.",
+    "example": "She rode a piebald pony whose black and white patches made it easy to spot.",
+    "distractors": [
+      "tubercular",
+      "gangrenous",
+      "genitourinary"
+    ],
+    "synset": "oewn-00400039-s",
+    "rev": 3
+  },
+  {
+    "lemma": "respecter",
+    "pos": "noun",
+    "rank": 31777,
+    "cefr": "C2",
+    "definition": "one who treats a person or thing as important and worth careful attention",
+    "context": "They talked about the respecter.",
+    "example": "She was a great respecter of privacy and never asked her guests personal questions.",
+    "distractors": [
+      "backslider",
+      "synchronizer",
+      "groundling"
+    ],
+    "synset": "oewn-10543816-n",
+    "rev": 1
+  },
+  {
+    "lemma": "palpitate",
+    "pos": "verb",
+    "rank": 31801,
+    "cefr": "C2",
+    "definition": "to beat very quickly and strongly",
+    "context": "It began to palpitate.",
+    "example": "His heart began to palpitate as he waited for his name to be called.",
+    "distractors": [
+      "demyelinate",
+      "channelize",
+      "homogenise"
+    ],
+    "synset": "oewn-01883921-v",
+    "rev": 3
+  },
+  {
+    "lemma": "crossways",
+    "pos": "adv",
+    "rank": 31838,
+    "cefr": "C1",
+    "definition": "from one side to the other rather than along the length",
+    "context": "They did it crossways.",
+    "example": "The sofa was too long to fit crossways, so we put it along the wall.",
+    "distractors": [
+      "macroscopically",
+      "obligatorily",
+      "sociologically"
+    ],
+    "synset": "oewn-00274275-r",
+    "rev": 3
+  },
+  {
+    "lemma": "dustpan",
+    "pos": "noun",
+    "rank": 31846,
+    "cefr": "B1",
+    "definition": "a flat container with a handle that you sweep dirt into",
+    "context": "I asked about the dustpan.",
+    "example": "He swept the broken glass into a dustpan and emptied it into the bin.",
+    "distractors": [
+      "diorite",
+      "elemi",
+      "pompon"
+    ],
+    "synset": "oewn-03263712-n",
+    "rev": 3
+  },
+  {
+    "lemma": "leprous",
+    "pos": "adj",
+    "rank": 31871,
+    "cefr": "C2",
+    "definition": "having a serious disease that damages the skin and nerves",
+    "context": "I thought it was leprous.",
+    "example": "In the old story, a leprous man with damaged skin is cared for by a kind doctor.",
+    "distractors": [
+      "vaporous",
+      "symbolical",
+      "unreasoning"
+    ],
+    "synset": "oewn-02840596-a",
+    "rev": 2
+  },
+  {
+    "lemma": "strangulate",
+    "pos": "verb",
+    "rank": 31929,
+    "cefr": "C2",
+    "definition": "to squeeze a body part so tightly that blood cannot flow through",
+    "context": "It started to strangulate it.",
+    "example": "The surgeon acted quickly because the twisted tissue could strangulate the bowel and stop its blood supply.",
+    "distractors": [
+      "demyelinate",
+      "deoxygenate",
+      "homogenise"
+    ],
+    "synset": "oewn-01391307-v",
+    "rev": 3
+  },
+  {
+    "lemma": "exacta",
+    "pos": "noun",
+    "rank": 31963,
+    "cefr": "C2",
+    "definition": "a bet on which two will finish first and second, in the right order",
+    "context": "They talked about the exacta.",
+    "example": "She won the exacta by naming the first and second horses in the correct order.",
+    "distractors": [
+      "profiterole",
+      "placket",
+      "handgrip"
+    ],
+    "synset": "oewn-00508036-n",
+    "rev": 3
+  }
+]

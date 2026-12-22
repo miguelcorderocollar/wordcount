@@ -1,0 +1,626 @@
+[
+  {
+    "lemma": "noiseless",
+    "pos": "adj",
+    "rank": 30003,
+    "cefr": "B2",
+    "definition": "so quiet that it cannot be heard",
+    "context": "She called it noiseless.",
+    "example": "The new electric bus was almost noiseless, and we did not hear it arrive.",
+    "distractors": [
+      "corpulent",
+      "barehanded",
+      "wormy"
+    ],
+    "synset": "oewn-01925681-s",
+    "rev": 3
+  },
+  {
+    "lemma": "nullity",
+    "pos": "noun",
+    "rank": 30006,
+    "cefr": "C2",
+    "definition": "a thing that has no legal force or effect",
+    "context": "I asked about the nullity.",
+    "example": "Because one partner was already married, the court declared the marriage a nullity, as if it had never happened.",
+    "distractors": [
+      "aridity",
+      "orison",
+      "qoph"
+    ],
+    "synset": "oewn-06544754-n",
+    "rev": 1
+  },
+  {
+    "lemma": "wormy",
+    "pos": "adj",
+    "rank": 30043,
+    "cefr": "C1",
+    "definition": "full of small, soft creatures that eat into it",
+    "context": "She called it wormy.",
+    "example": "She bit into the apple, saw that it was wormy, and threw it away at once.",
+    "distractors": [
+      "piebald",
+      "genitourinary",
+      "interrogatory"
+    ],
+    "synset": "oewn-02594641-s",
+    "rev": 3
+  },
+  {
+    "lemma": "alehouse",
+    "pos": "noun",
+    "rank": 30044,
+    "cefr": "C2",
+    "definition": "an old-fashioned place where people go to buy and drink beer",
+    "context": "He remembered the alehouse.",
+    "example": "In the old village, farmers met at the alehouse each evening to drink beer and share news.",
+    "distractors": [
+      "efflorescence",
+      "naturopathy",
+      "chlorpyrifos"
+    ],
+    "synset": "oewn-02699024-n",
+    "rev": 2
+  },
+  {
+    "lemma": "genitourinary",
+    "pos": "adj",
+    "rank": 30113,
+    "cefr": "C2",
+    "definition": "relating to the body parts used for reproduction and for passing liquid waste",
+    "context": "She called it genitourinary.",
+    "example": "The clinic treats genitourinary problems, including kidney and bladder infections.",
+    "distractors": [
+      "heterogenous",
+      "apocrine",
+      "tubercular"
+    ],
+    "synset": "oewn-02893015-a",
+    "rev": 3
+  },
+  {
+    "lemma": "graceless",
+    "pos": "adj",
+    "rank": 30114,
+    "cefr": "C2",
+    "definition": "moving in an awkward way that is not attractive to watch",
+    "context": "She called it graceless.",
+    "example": "With a graceless jump, he tripped over his own feet and landed flat on the stage.",
+    "distractors": [
+      "accommodative",
+      "unacquainted",
+      "voidable"
+    ],
+    "synset": "oewn-01144758-s",
+    "rev": 1
+  },
+  {
+    "lemma": "insurable",
+    "pos": "adj",
+    "rank": 30125,
+    "cefr": "C2",
+    "definition": "that a company will agree to cover against loss or damage",
+    "context": "They said it was insurable.",
+    "example": "The old house was not insurable because it flooded every year and no company would accept the risk.",
+    "distractors": [
+      "graceless",
+      "meningeal",
+      "unsurpassable"
+    ],
+    "synset": "oewn-02104203-s",
+    "rev": 2
+  },
+  {
+    "lemma": "bedsit",
+    "pos": "noun",
+    "rank": 30190,
+    "cefr": "C1",
+    "definition": "a rented room used for both living and sleeping in",
+    "context": "He remembered the bedsit.",
+    "example": "As a student she rented a tiny bedsit, where she cooked, studied and slept in one room.",
+    "distractors": [
+      "owlet",
+      "polytetrafluoroethylene",
+      "orison"
+    ],
+    "synset": "oewn-02825199-n",
+    "rev": 2
+  },
+  {
+    "lemma": "saccade",
+    "pos": "noun",
+    "rank": 30205,
+    "cefr": "C2",
+    "definition": "a quick jump of the eyes from one point to another",
+    "context": "I asked about the saccade.",
+    "example": "As you read this line, your eyes make a tiny saccade from one group of words to the next.",
+    "distractors": [
+      "diffidence",
+      "gigahertz",
+      "fadeout"
+    ],
+    "synset": "oewn-00339097-n",
+    "rev": 1
+  },
+  {
+    "lemma": "pinscher",
+    "pos": "noun",
+    "rank": 30236,
+    "cefr": "C2",
+    "definition": "a dog of a breed whose ears and tail are often cut short",
+    "context": "She told me about the pinscher.",
+    "example": "Their pinscher still had its natural ears and tail, because the owners refused to have them cut.",
+    "distractors": [
+      "novation",
+      "glassblower",
+      "pledger"
+    ],
+    "synset": "oewn-02109618-n",
+    "rev": 2
+  },
+  {
+    "lemma": "chaw",
+    "pos": "noun",
+    "rank": 30261,
+    "cefr": "C2",
+    "definition": "a lump of tobacco that someone keeps in the mouth",
+    "context": "I asked about the chaw.",
+    "example": "The old farmer put a chaw of tobacco in his cheek and went back to work.",
+    "distractors": [
+      "paratroops",
+      "siskin",
+      "secondo"
+    ],
+    "synset": "oewn-07594964-n",
+    "rev": 2
+  },
+  {
+    "lemma": "chlorella",
+    "pos": "noun",
+    "rank": 30262,
+    "cefr": "C2",
+    "definition": "a tiny, green, single-celled living thing from water, sold as a health food",
+    "context": "I asked about the chlorella.",
+    "example": "She stirs a spoonful of chlorella into her juice, which turns it dark green.",
+    "distractors": [
+      "novation",
+      "neoconservatism",
+      "naturopathy"
+    ],
+    "synset": "oewn-01414091-n",
+    "rev": 3
+  },
+  {
+    "lemma": "fieldstone",
+    "pos": "noun",
+    "rank": 30276,
+    "cefr": "C2",
+    "definition": "a rough natural rock used for building walls and houses",
+    "context": "I asked about the fieldstone.",
+    "example": "The farmer built the low wall from fieldstone he had cleared from his own land.",
+    "distractors": [
+      "alehouse",
+      "moire",
+      "phagocyte"
+    ],
+    "synset": "oewn-14892267-n",
+    "rev": 3
+  },
+  {
+    "lemma": "antiproton",
+    "pos": "noun",
+    "rank": 30362,
+    "cefr": "C2",
+    "definition": "a tiny particle, the negative opposite of a positive one found in every atom",
+    "context": "He remembered the antiproton.",
+    "example": "When an antiproton meets a proton, the two destroy each other and release energy.",
+    "distractors": [
+      "exacta",
+      "reinforcer",
+      "crossbill"
+    ],
+    "synset": "oewn-09223071-n",
+    "rev": 3
+  },
+  {
+    "lemma": "interrogatory",
+    "pos": "adj",
+    "rank": 30371,
+    "cefr": "C2",
+    "definition": "seeming to ask a question or demand an answer",
+    "context": "They said it was interrogatory.",
+    "example": "She gave him an interrogatory look, so he explained why he was late.",
+    "distractors": [
+      "unflagging",
+      "hilar",
+      "unalienable"
+    ],
+    "synset": "oewn-00690440-a",
+    "rev": 2
+  },
+  {
+    "lemma": "entertainingly",
+    "pos": "adv",
+    "rank": 30398,
+    "cefr": "C1",
+    "definition": "in a way that is amusing and enjoyable",
+    "context": "She did it entertainingly.",
+    "example": "He spoke so entertainingly about his travels that the children laughed and begged for more stories.",
+    "distractors": [
+      "fortissimo",
+      "chaotically",
+      "advisedly"
+    ],
+    "synset": "oewn-00330871-r",
+    "rev": 1
+  },
+  {
+    "lemma": "novation",
+    "pos": "noun",
+    "rank": 30425,
+    "cefr": "C2",
+    "definition": "the agreed replacement of an old contract or party with a new one",
+    "context": "I asked about the novation.",
+    "example": "Through a novation, the new owner took the seller's place in the contract, and everyone involved agreed.",
+    "distractors": [
+      "auscultation",
+      "pinscher",
+      "macer"
+    ],
+    "synset": "oewn-00197697-n",
+    "rev": 2
+  },
+  {
+    "lemma": "elision",
+    "pos": "noun",
+    "rank": 30494,
+    "cefr": "C2",
+    "definition": "the leaving out of a sound when speaking",
+    "context": "She told me about the elision.",
+    "example": "The elision of the first vowel in \"it is\" gives us the shorter form \"'tis\".",
+    "distractors": [
+      "farrago",
+      "gristmill",
+      "antiarrhythmic"
+    ],
+    "synset": "oewn-13494739-n",
+    "rev": 2
+  },
+  {
+    "lemma": "gangrenous",
+    "pos": "adj",
+    "rank": 30537,
+    "cefr": "C2",
+    "definition": "having flesh that has died, often because blood cannot reach it",
+    "context": "It seemed gangrenous to me.",
+    "example": "The climber's frozen toes had become gangrenous, and doctors had to remove two of them.",
+    "distractors": [
+      "transposable",
+      "heterogenous",
+      "impolitic"
+    ],
+    "synset": "oewn-01180517-s",
+    "rev": 3
+  },
+  {
+    "lemma": "moire",
+    "pos": "noun",
+    "rank": 30546,
+    "cefr": "C2",
+    "definition": "a silk cloth with a pattern that looks like waves on water",
+    "context": "I asked about the moire.",
+    "example": "Her evening dress was made of green moire that seemed to ripple like water as she moved.",
+    "distractors": [
+      "expectorant",
+      "rigatoni",
+      "bedpan"
+    ],
+    "synset": "oewn-03784779-n",
+    "rev": 3
+  },
+  {
+    "lemma": "groundling",
+    "pos": "noun",
+    "rank": 30606,
+    "cefr": "C2",
+    "definition": "a person who watched plays from the cheap standing area in Shakespeare's time",
+    "context": "They talked about the groundling.",
+    "example": "For a penny, a groundling could stand in the open yard and watch the play in the rain.",
+    "distractors": [
+      "respecter",
+      "insurrectionist",
+      "synchronizer"
+    ],
+    "synset": "oewn-10168062-n",
+    "rev": 1
+  },
+  {
+    "lemma": "phagocyte",
+    "pos": "noun",
+    "rank": 30611,
+    "cefr": "C2",
+    "definition": "a cell that surrounds and destroys germs and waste in the body",
+    "context": "I asked about the phagocyte.",
+    "example": "When bacteria enter a cut, a phagocyte can surround them, take them in and destroy them.",
+    "distractors": [
+      "parvo",
+      "catenary",
+      "wellpoint"
+    ],
+    "synset": "oewn-05458464-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bedpan",
+    "pos": "noun",
+    "rank": 30632,
+    "cefr": "C1",
+    "definition": "a container used as a toilet by someone too ill to get up",
+    "context": "He remembered the bedpan.",
+    "example": "The nurse brought a bedpan because the patient could not walk to the bathroom.",
+    "distractors": [
+      "antiproton",
+      "kyanite",
+      "somite"
+    ],
+    "synset": "oewn-02824337-n",
+    "rev": 3
+  },
+  {
+    "lemma": "lineament",
+    "pos": "noun",
+    "rank": 30638,
+    "cefr": "C2",
+    "definition": "a feature of a person's face",
+    "context": "He remembered the lineament.",
+    "example": "The artist studied every lineament of the old man's face before he began to draw.",
+    "distractors": [
+      "fenland",
+      "emendation",
+      "antidiabetic"
+    ],
+    "synset": "oewn-05609513-n",
+    "rev": 3
+  },
+  {
+    "lemma": "putrefy",
+    "pos": "verb",
+    "rank": 30643,
+    "cefr": "C2",
+    "definition": "to rot and give off a very bad smell",
+    "context": "It began to putrefy.",
+    "example": "In the summer heat the dead fish began to putrefy, and the smell filled the harbour.",
+    "distractors": [
+      "suborn",
+      "channelize",
+      "sparge"
+    ],
+    "synset": "oewn-00400459-v",
+    "rev": 3
+  },
+  {
+    "lemma": "disinter",
+    "pos": "verb",
+    "rank": 30736,
+    "cefr": "C2",
+    "definition": "to dig up a dead body from the place where it was buried",
+    "context": "They had to disinter him.",
+    "example": "The court gave permission to disinter the body so that experts could find out how the man died.",
+    "distractors": [
+      "masculinize",
+      "reface",
+      "mollycoddle"
+    ],
+    "synset": "oewn-02462490-v",
+    "rev": 1
+  },
+  {
+    "lemma": "secondo",
+    "pos": "noun",
+    "rank": 30782,
+    "cefr": "C2",
+    "definition": "the lower part in a piano piece for two players",
+    "context": "He remembered the secondo.",
+    "example": "My teacher played the secondo at the low end of the piano while I played the tune above.",
+    "distractors": [
+      "dotage",
+      "inkblot",
+      "punnet"
+    ],
+    "synset": "oewn-07044888-n",
+    "rev": 2
+  },
+  {
+    "lemma": "aridity",
+    "pos": "noun",
+    "rank": 30789,
+    "cefr": "C2",
+    "definition": "the state of being very dry, especially because of too little rain",
+    "context": "She told me about the aridity.",
+    "example": "Few crops can survive the aridity of the plateau, where it may not rain for years.",
+    "distractors": [
+      "nullity",
+      "recessional",
+      "splenectomy"
+    ],
+    "synset": "oewn-14560852-n",
+    "rev": 1
+  },
+  {
+    "lemma": "biochemically",
+    "pos": "adv",
+    "rank": 30794,
+    "cefr": "C2",
+    "definition": "in terms of the substances and reactions inside living things",
+    "context": "They are different biochemically.",
+    "example": "The two plants look the same, but they are biochemically different because their cells make different proteins.",
+    "distractors": [
+      "frontally",
+      "illegitimately",
+      "obtusely"
+    ],
+    "synset": "oewn-00134797-r",
+    "rev": 2
+  },
+  {
+    "lemma": "catenary",
+    "pos": "noun",
+    "rank": 30798,
+    "cefr": "C2",
+    "definition": "the curve made by a chain hanging freely between two points",
+    "context": "They talked about the catenary.",
+    "example": "Hold a chain at both ends and let it hang, and it will form a catenary.",
+    "distractors": [
+      "nudibranch",
+      "alehouse",
+      "secondo"
+    ],
+    "synset": "oewn-13891246-n",
+    "rev": 2
+  },
+  {
+    "lemma": "ectoderm",
+    "pos": "noun",
+    "rank": 30811,
+    "cefr": "C2",
+    "definition": "the outer layer of cells in an early embryo",
+    "context": "He remembered the ectoderm.",
+    "example": "In the growing embryo, the ectoderm later forms the skin and the nervous system.",
+    "distractors": [
+      "villainess",
+      "feticide",
+      "itraconazole"
+    ],
+    "synset": "oewn-01466380-n",
+    "rev": 3
+  },
+  {
+    "lemma": "fenland",
+    "pos": "noun",
+    "rank": 30902,
+    "cefr": "C2",
+    "definition": "a low, flat, wet area, often drained for farming",
+    "context": "I asked about the fenland.",
+    "example": "Much of the fenland was drained long ago, and its wet ground was turned into farms.",
+    "distractors": [
+      "ectoderm",
+      "cryptanalysis",
+      "premie"
+    ],
+    "synset": "oewn-09370676-n",
+    "rev": 3
+  },
+  {
+    "lemma": "troller",
+    "pos": "noun",
+    "rank": 30923,
+    "cefr": "C2",
+    "definition": "a person who catches fish by pulling lines behind a slow boat",
+    "context": "I asked about the troller.",
+    "example": "The troller moved his boat slowly along the coast, dragging several lines to catch salmon.",
+    "distractors": [
+      "hoper",
+      "pledger",
+      "housebuilder"
+    ],
+    "synset": "oewn-09813387-n",
+    "rev": 3
+  },
+  {
+    "lemma": "pledger",
+    "pos": "noun",
+    "rank": 30933,
+    "cefr": "C2",
+    "definition": "a person who makes a serious promise, often to give money",
+    "context": "He remembered the pledger.",
+    "example": "Each pledger promised to give ten pounds a month to the animal hospital.",
+    "distractors": [
+      "filariasis",
+      "ammeter",
+      "entailment"
+    ],
+    "synset": "oewn-10461268-n",
+    "rev": 2
+  },
+  {
+    "lemma": "owlet",
+    "pos": "noun",
+    "rank": 30940,
+    "cefr": "C1",
+    "definition": "a young bird of a kind that hunts at night",
+    "context": "She told me about the owlet.",
+    "example": "The fluffy owlet waited in the nest while its mother hunted for mice in the dark.",
+    "distractors": [
+      "icosahedron",
+      "burthen",
+      "phagocyte"
+    ],
+    "synset": "oewn-01624276-n",
+    "rev": 2
+  },
+  {
+    "lemma": "arteriosclerosis",
+    "pos": "noun",
+    "rank": 30955,
+    "cefr": "C2",
+    "definition": "a disease in which blood vessel walls become thick and hard",
+    "context": "He remembered the arteriosclerosis.",
+    "example": "Because of his arteriosclerosis, blood could not flow easily through the hardened vessels to his heart.",
+    "distractors": [
+      "catenary",
+      "saccade",
+      "feticide"
+    ],
+    "synset": "oewn-14131806-n",
+    "rev": 3
+  },
+  {
+    "lemma": "disunited",
+    "pos": "adj",
+    "rank": 30970,
+    "cefr": "C2",
+    "definition": "split by disagreement and no longer working together",
+    "context": "I thought it was disunited.",
+    "example": "The team was so disunited that the players argued with each other throughout the match.",
+    "distractors": [
+      "unschooled",
+      "pinstriped",
+      "unimpaired"
+    ],
+    "synset": "oewn-02490690-s",
+    "rev": 2
+  },
+  {
+    "lemma": "frontally",
+    "pos": "adv",
+    "rank": 30980,
+    "cefr": "C2",
+    "definition": "at or towards the side that faces forward",
+    "context": "It was done frontally.",
+    "example": "The statue is meant to be seen frontally, so its back was left rough and plain.",
+    "distractors": [
+      "conjointly",
+      "biochemically",
+      "abjectly"
+    ],
+    "synset": "oewn-00142726-r",
+    "rev": 2
+  },
+  {
+    "lemma": "naturopathy",
+    "pos": "noun",
+    "rank": 31000,
+    "cefr": "C2",
+    "definition": "the treatment of illness with things like diet, exercise and plants, avoiding drugs",
+    "context": "I asked about the naturopathy.",
+    "example": "She turned to naturopathy, and was told to change her diet and exercise instead of taking drugs.",
+    "distractors": [
+      "rigatoni",
+      "cigarillo",
+      "ctenophore"
+    ],
+    "synset": "oewn-00709585-n",
+    "rev": 2
+  }
+]

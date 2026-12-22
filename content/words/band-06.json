@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "innings",
+    "pos": "noun",
+    "rank": 5013,
+    "cefr": "C1",
+    "definition": "a period in cricket when one team or player is batting",
+    "context": "She told me about the innings.",
+    "example": "The home team scored 250 runs in its first innings before the last batter was out.",
+    "distractors": [
+      "homicide",
+      "berth",
+      "mythology"
+    ],
+    "synset": "oewn-00458252-n",
+    "rev": 3
+  },
+  {
+    "lemma": "transparent",
+    "pos": "adj",
+    "rank": 5097,
+    "cefr": "B2",
+    "definition": "so clear that you can see what is on the other side",
+    "context": "They said it was transparent.",
+    "example": "The box has a transparent lid, so you can see the biscuits inside without opening it.",
+    "distractors": [
+      "aboriginal",
+      "inherent",
+      "auburn"
+    ],
+    "synset": "oewn-00433489-s",
+    "rev": 2
+  },
+  {
+    "lemma": "kindness",
+    "pos": "noun",
+    "rank": 5115,
+    "cefr": "B1",
+    "definition": "the quality of being gentle, caring and helpful to others",
+    "context": "I asked about the kindness.",
+    "example": "I will never forget the kindness of the stranger who helped me find my way home.",
+    "distractors": [
+      "nipple",
+      "affiliation",
+      "tandem"
+    ],
+    "synset": "oewn-04847242-n",
+    "rev": 3
+  },
+  {
+    "lemma": "ramp",
+    "pos": "noun",
+    "rank": 5166,
+    "cefr": "B2",
+    "definition": "a sloping surface that joins two different levels",
+    "context": "She told me about the ramp.",
+    "example": "They built a ramp beside the steps so that wheelchair users could enter the library.",
+    "distractors": [
+      "onset",
+      "awe",
+      "downfall"
+    ],
+    "synset": "oewn-04058661-n",
+    "rev": 3
+  },
+  {
+    "lemma": "interference",
+    "pos": "noun",
+    "rank": 5172,
+    "cefr": "B2",
+    "definition": "the act of getting in the way of something and disturbing it",
+    "context": "They talked about the interference.",
+    "example": "She wanted to finish the project by herself, without any interference from her older brothers.",
+    "distractors": [
+      "griffin",
+      "nun",
+      "scarf"
+    ],
+    "synset": "oewn-01075919-n",
+    "rev": 2
+  },
+  {
+    "lemma": "contributor",
+    "pos": "noun",
+    "rank": 5173,
+    "cefr": "B2",
+    "definition": "a person who gives money or help to a shared cause",
+    "context": "He remembered the contributor.",
+    "example": "Every contributor to the hospital fund received a letter of thanks.",
+    "distractors": [
+      "mythology",
+      "constituency",
+      "policeman"
+    ],
+    "synset": "oewn-10689749-n",
+    "rev": 3
+  },
+  {
+    "lemma": "statute",
+    "pos": "noun",
+    "rank": 5176,
+    "cefr": "C1",
+    "definition": "a written law passed by a parliament",
+    "context": "She told me about the statute.",
+    "example": "Under a statute passed last year, all new houses must have smoke alarms.",
+    "distractors": [
+      "goodwill",
+      "handicap",
+      "restroom"
+    ],
+    "synset": "oewn-06576378-n",
+    "rev": 2
+  },
+  {
+    "lemma": "embed",
+    "pos": "verb",
+    "rank": 5198,
+    "cefr": "C1",
+    "definition": "to fix something firmly and deeply inside something else",
+    "context": "They wanted to embed it.",
+    "example": "The builders embedded small coloured stones in the wet concrete to make a pattern on the path.",
+    "distractors": [
+      "practise",
+      "despise",
+      "shrug"
+    ],
+    "synset": "oewn-01531609-v",
+    "rev": 2
+  },
+  {
+    "lemma": "ounce",
+    "pos": "noun",
+    "rank": 5213,
+    "cefr": "B1",
+    "definition": "a small unit of weight equal to about 28 grams",
+    "context": "She told me about the ounce.",
+    "example": "The recipe needs only one ounce of butter, which is about two spoonfuls.",
+    "distractors": [
+      "goodwill",
+      "sultan",
+      "paddy"
+    ],
+    "synset": "oewn-13742027-n",
+    "rev": 2
+  },
+  {
+    "lemma": "tailor",
+    "pos": "noun",
+    "rank": 5273,
+    "cefr": "B1",
+    "definition": "a person whose job is making and repairing clothes, especially men's suits",
+    "context": "He remembered the tailor.",
+    "example": "The tailor measured his arms and shoulders before cutting the cloth for the suit.",
+    "distractors": [
+      "nun",
+      "tractor",
+      "supervisor"
+    ],
+    "synset": "oewn-10709060-n",
+    "rev": 2
+  },
+  {
+    "lemma": "biography",
+    "pos": "noun",
+    "rank": 5284,
+    "cefr": "B1",
+    "definition": "a book about someone's life, written by another person",
+    "context": "She told me about the biography.",
+    "example": "I am reading a biography of a famous painter, from his childhood to his last years.",
+    "distractors": [
+      "duct",
+      "homicide",
+      "catalyst"
+    ],
+    "synset": "oewn-06527818-n",
+    "rev": 3
+  },
+  {
+    "lemma": "detention",
+    "pos": "noun",
+    "rank": 5296,
+    "cefr": "C1",
+    "definition": "the state of being kept locked up by the police or government",
+    "context": "She told me about the detention.",
+    "example": "The suspect was released after two days in detention because there was no evidence.",
+    "distractors": [
+      "probation",
+      "persecution",
+      "umpire"
+    ],
+    "synset": "oewn-14023148-n",
+    "rev": 3
+  },
+  {
+    "lemma": "boycott",
+    "pos": "verb",
+    "rank": 5381,
+    "cefr": "B2",
+    "definition": "to refuse to buy or take part in something as a protest",
+    "context": "They wanted to boycott it.",
+    "example": "Customers decided to boycott the shop until it paid its workers fairly.",
+    "distractors": [
+      "seduce",
+      "char",
+      "legalize"
+    ],
+    "synset": "oewn-02470917-v",
+    "rev": 3
+  },
+  {
+    "lemma": "reef",
+    "pos": "noun",
+    "rank": 5386,
+    "cefr": "B2",
+    "definition": "a long line of rocks at or just below the surface of the sea",
+    "context": "They talked about the reef.",
+    "example": "The captain steered carefully, because a hidden reef could tear a hole in the bottom of the boat.",
+    "distractors": [
+      "stereotype",
+      "lantern",
+      "sausage"
+    ],
+    "synset": "oewn-09429671-n",
+    "rev": 1
+  },
+  {
+    "lemma": "terrain",
+    "pos": "noun",
+    "rank": 5440,
+    "cefr": "C1",
+    "definition": "an area of land, considered by its natural features",
+    "context": "They talked about the terrain.",
+    "example": "The rocky terrain was too steep for cars, so we had to continue on foot.",
+    "distractors": [
+      "electrode",
+      "debris",
+      "blossom"
+    ],
+    "synset": "oewn-08692301-n",
+    "rev": 1
+  },
+  {
+    "lemma": "policeman",
+    "pos": "noun",
+    "rank": 5449,
+    "cefr": "A2",
+    "definition": "an officer whose job is to catch criminals and keep order",
+    "context": "He remembered the policeman.",
+    "example": "A policeman stopped the traffic so that the children could cross the road safely.",
+    "distractors": [
+      "mommy",
+      "buffalo",
+      "wavelength"
+    ],
+    "synset": "oewn-80600405-n",
+    "rev": 3
+  },
+  {
+    "lemma": "stereotype",
+    "pos": "noun",
+    "rank": 5451,
+    "cefr": "B2",
+    "definition": "a fixed and too simple idea of what a group of people is like",
+    "context": "I asked about the stereotype.",
+    "example": "The film repeats the old stereotype that all scientists are shy men with messy hair.",
+    "distractors": [
+      "reef",
+      "electrode",
+      "sustainability"
+    ],
+    "synset": "oewn-05936372-n",
+    "rev": 1
+  },
+  {
+    "lemma": "absurd",
+    "pos": "adj",
+    "rank": 5472,
+    "cefr": "B2",
+    "definition": "so far from good sense that it seems silly",
+    "context": "They said it was absurd.",
+    "example": "It was absurd to wear a thick winter coat on the hottest day of the year.",
+    "distractors": [
+      "accustomed",
+      "lifelong",
+      "unsafe"
+    ],
+    "synset": "oewn-01433985-s",
+    "rev": 2
+  },
+  {
+    "lemma": "flank",
+    "pos": "noun",
+    "rank": 5549,
+    "cefr": "C1",
+    "definition": "the side of an animal's body between the ribs and the hip",
+    "context": "She told me about the flank.",
+    "example": "The rider gently patted the horse on its flank to calm it down.",
+    "distractors": [
+      "wavelength",
+      "turnover",
+      "relevance"
+    ],
+    "synset": "oewn-02466854-n",
+    "rev": 3
+  },
+  {
+    "lemma": "fatigue",
+    "pos": "noun",
+    "rank": 5556,
+    "cefr": "B2",
+    "definition": "a feeling of being extremely tired after hard work",
+    "context": "I asked about the fatigue.",
+    "example": "After three night shifts in a row, the nurse was struggling with fatigue.",
+    "distractors": [
+      "syrup",
+      "facet",
+      "midterm"
+    ],
+    "synset": "oewn-14039832-n",
+    "rev": 3
+  },
+  {
+    "lemma": "hedge",
+    "pos": "noun",
+    "rank": 5566,
+    "cefr": "B2",
+    "definition": "a row of bushes planted close together along the edge of a garden",
+    "context": "I asked about the hedge.",
+    "example": "They planted a thick hedge around the garden so that people in the street could not look in.",
+    "distractors": [
+      "crease",
+      "puck",
+      "sausage"
+    ],
+    "synset": "oewn-03516319-n",
+    "rev": 1
+  },
+  {
+    "lemma": "rover",
+    "pos": "noun",
+    "rank": 5591,
+    "cefr": "C2",
+    "definition": "a person who keeps travelling and never settles in one place",
+    "context": "He remembered the rover.",
+    "example": "My uncle was a rover who never stayed in any town for longer than a few months.",
+    "distractors": [
+      "heater",
+      "hangover",
+      "golfer"
+    ],
+    "synset": "oewn-10785347-n",
+    "rev": 2
+  },
+  {
+    "lemma": "automotive",
+    "pos": "adj",
+    "rank": 5601,
+    "cefr": "C1",
+    "definition": "connected with cars and the business of making them",
+    "context": "She called it automotive.",
+    "example": "He works in the automotive industry, designing brakes and engines for new cars.",
+    "distractors": [
+      "intensive",
+      "absurd",
+      "transparent"
+    ],
+    "synset": "oewn-02938249-a",
+    "rev": 2
+  },
+  {
+    "lemma": "woo",
+    "pos": "verb",
+    "rank": 5624,
+    "cefr": "C1",
+    "definition": "to try to win someone's love",
+    "context": "He tried to woo her.",
+    "example": "He tried to woo her with flowers, poems and long walks by the river.",
+    "distractors": [
+      "entrust",
+      "redirect",
+      "trespass"
+    ],
+    "synset": "oewn-02540158-v",
+    "rev": 3
+  },
+  {
+    "lemma": "practise",
+    "pos": "verb",
+    "rank": 5657,
+    "cefr": "A1",
+    "definition": "to do something again and again to get better at it",
+    "context": "They wanted to practise it.",
+    "example": "She practises the piano for an hour every evening because she wants to play in the school concert.",
+    "distractors": [
+      "despise",
+      "rewrite",
+      "purge"
+    ],
+    "synset": "oewn-00607488-v",
+    "rev": 2
+  },
+  {
+    "lemma": "griffin",
+    "pos": "noun",
+    "rank": 5658,
+    "cefr": "C2",
+    "definition": "an animal in old stories that is part eagle and part lion",
+    "context": "They talked about the griffin.",
+    "example": "In the old story, a griffin spread its eagle wings and guarded the gold with its lion's claws.",
+    "distractors": [
+      "scarf",
+      "spade",
+      "tyranny"
+    ],
+    "synset": "oewn-09519093-n",
+    "rev": 2
+  },
+  {
+    "lemma": "baked",
+    "pos": "adj",
+    "rank": 5669,
+    "cefr": "A2",
+    "definition": "cooked by dry heat in an oven",
+    "context": "She called it baked.",
+    "example": "The kitchen smelled of freshly baked bread and warm apple pie.",
+    "distractors": [
+      "vanished",
+      "unveiled",
+      "misleading"
+    ],
+    "synset": "oewn-00619151-s",
+    "rev": 3
+  },
+  {
+    "lemma": "debris",
+    "pos": "noun",
+    "rank": 5674,
+    "cefr": "C1",
+    "definition": "the broken pieces left after something has been destroyed",
+    "context": "I asked about the debris.",
+    "example": "After the storm, workers cleared the debris of broken roofs and fallen walls from the streets.",
+    "distractors": [
+      "clipper",
+      "terrain",
+      "apparatus"
+    ],
+    "synset": "oewn-14882048-n",
+    "rev": 1
+  },
+  {
+    "lemma": "sausage",
+    "pos": "noun",
+    "rank": 5684,
+    "cefr": "A2",
+    "definition": "a long, thin skin filled with meat cut very small and mixed with spices",
+    "context": "She told me about the sausage.",
+    "example": "He fried a pork sausage until its skin was brown, then ate it in a bread roll.",
+    "distractors": [
+      "batsman",
+      "tin",
+      "rapper"
+    ],
+    "synset": "oewn-07691372-n",
+    "rev": 1
+  },
+  {
+    "lemma": "mommy",
+    "pos": "noun",
+    "rank": 5704,
+    "cefr": "A1",
+    "definition": "a female parent, in the words of a small child",
+    "context": "They talked about the mommy.",
+    "example": "The little girl ran to her mommy and showed her the picture she had made.",
+    "distractors": [
+      "screenplay",
+      "torque",
+      "biography"
+    ],
+    "synset": "oewn-10297825-n",
+    "rev": 3
+  },
+  {
+    "lemma": "flourish",
+    "pos": "verb",
+    "rank": 5715,
+    "cefr": "C1",
+    "definition": "to grow or develop very well",
+    "context": "I saw it flourish.",
+    "example": "Tomatoes flourish in this part of the garden because it gets sun all day long.",
+    "distractors": [
+      "aspire",
+      "equate",
+      "behave"
+    ],
+    "synset": "oewn-00311168-v",
+    "rev": 2
+  },
+  {
+    "lemma": "feminine",
+    "pos": "adj",
+    "rank": 5743,
+    "cefr": "B2",
+    "definition": "having qualities that people traditionally connect with women",
+    "context": "She called it feminine.",
+    "example": "She chose a soft, feminine dress with lace and small pink flowers.",
+    "distractors": [
+      "baked",
+      "timely",
+      "funky"
+    ],
+    "synset": "oewn-01488294-a",
+    "rev": 3
+  },
+  {
+    "lemma": "tractor",
+    "pos": "noun",
+    "rank": 5769,
+    "cefr": "A2",
+    "definition": "a strong farm vehicle with big wheels, used for pulling heavy equipment",
+    "context": "He remembered the tractor.",
+    "example": "The farmer hitched the plough to his tractor and drove slowly across the muddy field.",
+    "distractors": [
+      "tailor",
+      "finch",
+      "decor"
+    ],
+    "synset": "oewn-04472736-n",
+    "rev": 2
+  },
+  {
+    "lemma": "turnover",
+    "pos": "noun",
+    "rank": 5791,
+    "cefr": "C1",
+    "definition": "the rate at which workers leave a company and others replace them",
+    "context": "They talked about the turnover.",
+    "example": "Staff turnover is high at the restaurant, and few waiters stay longer than a year.",
+    "distractors": [
+      "wrestler",
+      "rover",
+      "tanker"
+    ],
+    "synset": "oewn-13848434-n",
+    "rev": 3
+  },
+  {
+    "lemma": "blossom",
+    "pos": "noun",
+    "rank": 5806,
+    "cefr": "B2",
+    "definition": "a flower on a tree, especially a fruit tree",
+    "context": "She told me about the blossom.",
+    "example": "In spring the cherry trees are covered in pink blossom, weeks before any fruit appears.",
+    "distractors": [
+      "auntie",
+      "neutron",
+      "calcium"
+    ],
+    "synset": "oewn-11689786-n",
+    "rev": 1
+  },
+  {
+    "lemma": "misleading",
+    "pos": "adj",
+    "rank": 5815,
+    "cefr": "B2",
+    "definition": "giving people a wrong idea about something",
+    "context": "I thought it was misleading.",
+    "example": "The advert was misleading because it made the tiny hotel room look twice its real size.",
+    "distractors": [
+      "automotive",
+      "emphasized",
+      "improper"
+    ],
+    "synset": "oewn-01226942-s",
+    "rev": 2
+  },
+  {
+    "lemma": "aspire",
+    "pos": "verb",
+    "rank": 5828,
+    "cefr": "C1",
+    "definition": "to have a strong wish to achieve something important",
+    "context": "They aspire to it.",
+    "example": "Many young players aspire to join the national team, and they train hard every day.",
+    "distractors": [
+      "practise",
+      "rebind",
+      "embed"
+    ],
+    "synset": "oewn-00707283-v",
+    "rev": 2
+  },
+  {
+    "lemma": "unfold",
+    "pos": "verb",
+    "rank": 5859,
+    "cefr": "B2",
+    "definition": "to open and spread out something, such as a map or cloth",
+    "context": "They wanted to unfold it.",
+    "example": "Help me unfold this blanket so that we can spread it on the grass and sit down.",
+    "distractors": [
+      "overdose",
+      "subside",
+      "comprise"
+    ],
+    "synset": "oewn-01582662-v",
+    "rev": 1
+  },
+  {
+    "lemma": "homicide",
+    "pos": "noun",
+    "rank": 5941,
+    "cefr": "C1",
+    "definition": "the killing of one person by another, whether planned or not",
+    "context": "They talked about the homicide.",
+    "example": "The police are treating the death as a homicide and are looking for witnesses.",
+    "distractors": [
+      "trumpet",
+      "innings",
+      "duct"
+    ],
+    "synset": "oewn-00220890-n",
+    "rev": 3
+  },
+  {
+    "lemma": "nun",
+    "pos": "noun",
+    "rank": 5991,
+    "cefr": "B2",
+    "definition": "a woman who belongs to a religious community and promises never to marry",
+    "context": "I asked about the nun.",
+    "example": "The nun has lived and prayed with the other sisters in the convent for forty years.",
+    "distractors": [
+      "serum",
+      "interference",
+      "proton"
+    ],
+    "synset": "oewn-10387708-n",
+    "rev": 2
+  }
+]

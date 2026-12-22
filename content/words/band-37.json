@@ -1,0 +1,642 @@
+[
+  {
+    "lemma": "cuneate",
+    "pos": "adj",
+    "rank": 36009,
+    "cefr": "C2",
+    "definition": "shaped like a wedge, as some leaves are",
+    "context": "She called it cuneate.",
+    "example": "The plant has cuneate leaves, wide at the tip and narrow where they join the stem.",
+    "distractors": [
+      "pentavalent",
+      "unmarred",
+      "coexistent"
+    ],
+    "synset": "oewn-02175297-s",
+    "rev": 3
+  },
+  {
+    "lemma": "farsightedness",
+    "pos": "noun",
+    "rank": 36021,
+    "cefr": "B2",
+    "definition": "an eye condition that makes near things harder to see than distant ones",
+    "context": "I asked about the farsightedness.",
+    "example": "Because of his farsightedness, he can read distant road signs but needs glasses to read a book.",
+    "distractors": [
+      "disinterestedness",
+      "spitefulness",
+      "cellularity"
+    ],
+    "synset": "oewn-14577603-n",
+    "rev": 2
+  },
+  {
+    "lemma": "icepick",
+    "pos": "noun",
+    "rank": 36033,
+    "cefr": "C1",
+    "definition": "a sharp pointed tool for breaking up frozen blocks",
+    "context": "She told me about the icepick.",
+    "example": "The barman used an icepick to break the large frozen block into pieces for the drinks.",
+    "distractors": [
+      "dishrag",
+      "noontide",
+      "lamasery"
+    ],
+    "synset": "oewn-03563187-n",
+    "rev": 2
+  },
+  {
+    "lemma": "looseleaf",
+    "pos": "adj",
+    "rank": 36042,
+    "cefr": "C1",
+    "definition": "having pages that can easily be taken out and put back",
+    "context": "It seemed looseleaf to me.",
+    "example": "She keeps her recipes in a looseleaf binder so that she can add new pages or change their order.",
+    "distractors": [
+      "petaloid",
+      "unploughed",
+      "unvented"
+    ],
+    "synset": "oewn-00258445-s",
+    "rev": 2
+  },
+  {
+    "lemma": "primly",
+    "pos": "adv",
+    "rank": 36062,
+    "cefr": "C2",
+    "definition": "in a very proper way, as if easily shocked",
+    "context": "She did it primly.",
+    "example": "She sat primly on the edge of the chair and said that such jokes were not suitable at dinner.",
+    "distractors": [
+      "deceivingly",
+      "imperially",
+      "tautly"
+    ],
+    "synset": "oewn-00433542-r",
+    "rev": 2
+  },
+  {
+    "lemma": "bondman",
+    "pos": "noun",
+    "rank": 36112,
+    "cefr": "C2",
+    "definition": "a servant forced to work for a master without pay",
+    "context": "I asked about the bondman.",
+    "example": "The bondman worked his master's fields for years and never received a coin.",
+    "distractors": [
+      "parathion",
+      "lagomorph",
+      "ribaldry"
+    ],
+    "synset": "oewn-09884374-n",
+    "rev": 3
+  },
+  {
+    "lemma": "ataraxia",
+    "pos": "noun",
+    "rank": 36129,
+    "cefr": "C2",
+    "definition": "a state of complete calm, free from worry",
+    "context": "He remembered the ataraxia.",
+    "example": "The philosopher taught that giving up useless desires leads to ataraxia, a deep and lasting calm.",
+    "distractors": [
+      "electromyogram",
+      "disjuncture",
+      "labetalol"
+    ],
+    "synset": "oewn-04911737-n",
+    "rev": 3
+  },
+  {
+    "lemma": "undiplomatic",
+    "pos": "adj",
+    "rank": 36221,
+    "cefr": "C1",
+    "definition": "likely to offend people by being too direct",
+    "context": "I thought it was undiplomatic.",
+    "example": "It was undiplomatic to tell your host that the soup tasted like dishwater.",
+    "distractors": [
+      "pleomorphic",
+      "thready",
+      "eulogistic"
+    ],
+    "synset": "oewn-00763003-a",
+    "rev": 3
+  },
+  {
+    "lemma": "swage",
+    "pos": "noun",
+    "rank": 36239,
+    "cefr": "C2",
+    "definition": "a tool used for shaping metal by hammering or pressing",
+    "context": "They talked about the swage.",
+    "example": "The blacksmith laid the hot bar in the swage and hammered it until it was perfectly round.",
+    "distractors": [
+      "peperomia",
+      "washerman",
+      "praenomen"
+    ],
+    "synset": "oewn-04522739-n",
+    "rev": 2
+  },
+  {
+    "lemma": "barkeeper",
+    "pos": "noun",
+    "rank": 36254,
+    "cefr": "B2",
+    "definition": "a person whose job is to serve alcoholic drinks",
+    "context": "They talked about the barkeeper.",
+    "example": "The barkeeper wiped the counter and asked what we would like to drink.",
+    "distractors": [
+      "labetalol",
+      "peeress",
+      "epenthesis"
+    ],
+    "synset": "oewn-09860576-n",
+    "rev": 3
+  },
+  {
+    "lemma": "decomposable",
+    "pos": "adj",
+    "rank": 36265,
+    "cefr": "C2",
+    "definition": "able to be separated into smaller or simpler parts",
+    "context": "It seemed decomposable to me.",
+    "example": "The task is decomposable into five small steps, so different people can work on each one.",
+    "distractors": [
+      "contrasty",
+      "univalent",
+      "tertian"
+    ],
+    "synset": "oewn-02184301-s",
+    "rev": 1
+  },
+  {
+    "lemma": "faille",
+    "pos": "noun",
+    "rank": 36270,
+    "cefr": "C2",
+    "definition": "a woven cloth with fine raised lines, often made of silk",
+    "context": "She told me about the faille.",
+    "example": "The evening dress was made of black faille, and you could feel the fine ribs in the cloth.",
+    "distractors": [
+      "francium",
+      "ovolo",
+      "electrocautery"
+    ],
+    "synset": "oewn-03322834-n",
+    "rev": 3
+  },
+  {
+    "lemma": "kalmia",
+    "pos": "noun",
+    "rank": 36287,
+    "cefr": "C2",
+    "definition": "an American shrub with shiny leaves and clusters of pink or white cup-shaped flowers",
+    "context": "They talked about the kalmia.",
+    "example": "The kalmia by the gate keeps its shiny leaves all winter and has clusters of pink flowers in early summer.",
+    "distractors": [
+      "origanum",
+      "flavivirus",
+      "phimosis"
+    ],
+    "synset": "oewn-12258003-n",
+    "rev": 2
+  },
+  {
+    "lemma": "raggedly",
+    "pos": "adv",
+    "rank": 36314,
+    "cefr": "C2",
+    "definition": "in an uneven way that lacks order",
+    "context": "It was done raggedly.",
+    "example": "The choir began raggedly, with some singers coming in a beat late.",
+    "distractors": [
+      "spuriously",
+      "noiselessly",
+      "unsparingly"
+    ],
+    "synset": "oewn-00441018-r",
+    "rev": 3
+  },
+  {
+    "lemma": "urokinase",
+    "pos": "noun",
+    "rank": 36332,
+    "cefr": "C2",
+    "definition": "an enzyme from the kidneys that helps to break down blood clots",
+    "context": "I asked about the urokinase.",
+    "example": "The doctors gave the patient urokinase to dissolve a dangerous blood clot in his leg.",
+    "distractors": [
+      "hinny",
+      "kurrajong",
+      "cyprinid"
+    ],
+    "synset": "oewn-15008625-n",
+    "rev": 1
+  },
+  {
+    "lemma": "vaquita",
+    "pos": "noun",
+    "rank": 36333,
+    "cefr": "C2",
+    "definition": "a very small, endangered sea animal like a dolphin, found only near Mexico",
+    "context": "I asked about the vaquita.",
+    "example": "The vaquita is close to dying out, because these small porpoises often get trapped in fishing nets in Mexican waters.",
+    "distractors": [
+      "tangram",
+      "coquetry",
+      "lyssavirus"
+    ],
+    "synset": "oewn-02073428-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bomblet",
+    "pos": "noun",
+    "rank": 36377,
+    "cefr": "C2",
+    "definition": "a small explosive released with many others from one larger weapon",
+    "context": "He remembered the bomblet.",
+    "example": "The clearance team found an unexploded bomblet in the field and closed the road until it was removed.",
+    "distractors": [
+      "needlecraft",
+      "rissole",
+      "ectotherm"
+    ],
+    "synset": "oewn-02871580-n",
+    "rev": 2
+  },
+  {
+    "lemma": "melasma",
+    "pos": "noun",
+    "rank": 36424,
+    "cefr": "C2",
+    "definition": "a skin condition causing brown patches on the face, often during pregnancy",
+    "context": "I asked about the melasma.",
+    "example": "During her pregnancy she developed melasma, and brown patches appeared on her cheeks and forehead.",
+    "distractors": [
+      "stonecrop",
+      "eparchy",
+      "spitefulness"
+    ],
+    "synset": "oewn-14326172-n",
+    "rev": 2
+  },
+  {
+    "lemma": "litterbug",
+    "pos": "noun",
+    "rank": 36486,
+    "cefr": "C1",
+    "definition": "a person who drops rubbish in public places",
+    "context": "I asked about the litterbug.",
+    "example": "Some litterbug had left empty cans and sandwich wrappers all over the beach.",
+    "distractors": [
+      "ataraxia",
+      "bondman",
+      "epiphenomenon"
+    ],
+    "synset": "oewn-10286863-n",
+    "rev": 3
+  },
+  {
+    "lemma": "bashfully",
+    "pos": "adv",
+    "rank": 36516,
+    "cefr": "C1",
+    "definition": "in a shy and easily embarrassed way",
+    "context": "He did it bashfully.",
+    "example": "The little boy smiled bashfully and hid behind his mother when the visitors said hello.",
+    "distractors": [
+      "indefatigably",
+      "unrepentantly",
+      "sketchily"
+    ],
+    "synset": "oewn-00230526-r",
+    "rev": 1
+  },
+  {
+    "lemma": "hairiness",
+    "pos": "noun",
+    "rank": 36555,
+    "cefr": "B2",
+    "definition": "the quality of having a lot of fur or a thick beard",
+    "context": "They talked about the hairiness.",
+    "example": "The dog's hairiness meant that we had to sweep the floor every day.",
+    "distractors": [
+      "farsightedness",
+      "eulogist",
+      "faille"
+    ],
+    "synset": "oewn-04690810-n",
+    "rev": 3
+  },
+  {
+    "lemma": "indefatigably",
+    "pos": "adv",
+    "rank": 36562,
+    "cefr": "C2",
+    "definition": "with endless energy, never seeming to get tired",
+    "context": "She did it indefatigably.",
+    "example": "He campaigned indefatigably for cleaner rivers, giving talks every evening for twenty years without ever slowing down.",
+    "distractors": [
+      "bashfully",
+      "unrepentantly",
+      "sketchily"
+    ],
+    "synset": "oewn-00053027-r",
+    "rev": 1
+  },
+  {
+    "lemma": "inhabitation",
+    "pos": "noun",
+    "rank": 36565,
+    "cefr": "C2",
+    "definition": "the act of living in a place as a permanent home",
+    "context": "I asked about the inhabitation.",
+    "example": "Old fireplaces and broken pots show that human inhabitation of the cave lasted for thousands of years.",
+    "distractors": [
+      "canalisation",
+      "murkiness",
+      "backwoodsman"
+    ],
+    "synset": "oewn-01056469-n",
+    "rev": 1
+  },
+  {
+    "lemma": "clevis",
+    "pos": "noun",
+    "rank": 36661,
+    "cefr": "C2",
+    "definition": "a U-shaped metal connector with a pin or bolt through its ends",
+    "context": "I asked about the clevis.",
+    "example": "He slid the pin through the clevis to join the trailer to the tractor.",
+    "distractors": [
+      "thyrotoxicosis",
+      "paratyphoid",
+      "cyclothymia"
+    ],
+    "synset": "oewn-03046124-n",
+    "rev": 3
+  },
+  {
+    "lemma": "sensuously",
+    "pos": "adv",
+    "rank": 36737,
+    "cefr": "C2",
+    "definition": "in a way that gives pleasure through touch, taste, sound or sight",
+    "context": "It was done sensuously.",
+    "example": "The silk slid sensuously over her skin, so soft and cool that she closed her eyes.",
+    "distractors": [
+      "primly",
+      "unfashionably",
+      "imperially"
+    ],
+    "synset": "oewn-00451059-r",
+    "rev": 2
+  },
+  {
+    "lemma": "spuriously",
+    "pos": "adv",
+    "rank": 36743,
+    "cefr": "C2",
+    "definition": "in a way that seems true but is false",
+    "context": "It was done spuriously.",
+    "example": "The painting was spuriously sold as the work of a famous artist, but a student had made it.",
+    "distractors": [
+      "autocratically",
+      "raggedly",
+      "coquettishly"
+    ],
+    "synset": "oewn-00466752-r",
+    "rev": 3
+  },
+  {
+    "lemma": "univalent",
+    "pos": "adj",
+    "rank": 36761,
+    "cefr": "C2",
+    "definition": "able to form only one chemical bond with another atom",
+    "context": "It seemed univalent to me.",
+    "example": "Hydrogen is univalent, so each of its atoms can join with only one other atom.",
+    "distractors": [
+      "decomposable",
+      "polyatomic",
+      "gentlemanlike"
+    ],
+    "synset": "oewn-01550389-a",
+    "rev": 1
+  },
+  {
+    "lemma": "reinsure",
+    "pos": "verb",
+    "rank": 36767,
+    "cefr": "C2",
+    "definition": "to pass part of a policy's financial risk to another company",
+    "context": "They wanted to reinsure it.",
+    "example": "The company chose to reinsure its storm policies so that one hurricane could not ruin it.",
+    "distractors": [
+      "deconsecrate",
+      "bouse",
+      "exfiltrate"
+    ],
+    "synset": "oewn-00893255-v",
+    "rev": 3
+  },
+  {
+    "lemma": "elasmobranch",
+    "pos": "noun",
+    "rank": 36771,
+    "cefr": "C2",
+    "definition": "a fish whose skeleton has no real bone, such as a shark or ray",
+    "context": "She told me about the elasmobranch.",
+    "example": "The ray is an elasmobranch, so its skeleton is made of cartilage instead of bone.",
+    "distractors": [
+      "clevis",
+      "popinjay",
+      "gemfibrozil"
+    ],
+    "synset": "oewn-01484712-n",
+    "rev": 3
+  },
+  {
+    "lemma": "factuality",
+    "pos": "noun",
+    "rank": 36820,
+    "cefr": "C2",
+    "definition": "the quality of being true and based on evidence",
+    "context": "She told me about the factuality.",
+    "example": "Reporters checked the factuality of each claim before the story was printed.",
+    "distractors": [
+      "propinquity",
+      "joviality",
+      "theologist"
+    ],
+    "synset": "oewn-04766683-n",
+    "rev": 3
+  },
+  {
+    "lemma": "groundfish",
+    "pos": "noun",
+    "rank": 36826,
+    "cefr": "C2",
+    "definition": "any sea creature caught near the bottom, such as cod",
+    "context": "He remembered the groundfish.",
+    "example": "The boats drag their nets along the seabed to catch cod, haddock and other groundfish.",
+    "distractors": [
+      "paronychia",
+      "motoneuron",
+      "bootblack"
+    ],
+    "synset": "oewn-02515986-n",
+    "rev": 2
+  },
+  {
+    "lemma": "imperially",
+    "pos": "adv",
+    "rank": 36836,
+    "cefr": "C2",
+    "definition": "in a grand and commanding way, like a powerful ruler",
+    "context": "She did it imperially.",
+    "example": "She waved her hand imperially, and the waiters hurried to bring her a better chair.",
+    "distractors": [
+      "sensuously",
+      "deceivingly",
+      "primly"
+    ],
+    "synset": "oewn-00143799-r",
+    "rev": 2
+  },
+  {
+    "lemma": "lyssavirus",
+    "pos": "noun",
+    "rank": 36846,
+    "cefr": "C2",
+    "definition": "any of a group of germs causing a deadly brain disease spread by bites",
+    "context": "He remembered the lyssavirus.",
+    "example": "Anyone bitten by a bat should see a doctor quickly, as it may carry a lyssavirus such as rabies.",
+    "distractors": [
+      "vaquita",
+      "tangram",
+      "greenshank"
+    ],
+    "synset": "oewn-01343426-n",
+    "rev": 2
+  },
+  {
+    "lemma": "popinjay",
+    "pos": "noun",
+    "rank": 36864,
+    "cefr": "C2",
+    "definition": "a vain person who talks a lot and likes to show off",
+    "context": "She told me about the popinjay.",
+    "example": "The young popinjay strutted about in his bright silk coat, boasting to everyone he met.",
+    "distractors": [
+      "albuginea",
+      "hairiness",
+      "roughcast"
+    ],
+    "synset": "oewn-10474201-n",
+    "rev": 3
+  },
+  {
+    "lemma": "weensy",
+    "pos": "adj",
+    "rank": 36900,
+    "cefr": "C1",
+    "definition": "extremely small",
+    "context": "I thought it was weensy.",
+    "example": "Could I have just a weensy slice of cake, since I have already eaten two big ones?",
+    "distractors": [
+      "lightless",
+      "looseleaf",
+      "contrasty"
+    ],
+    "synset": "oewn-01395585-s",
+    "rev": 2
+  },
+  {
+    "lemma": "coquetry",
+    "pos": "noun",
+    "rank": 36939,
+    "cefr": "C2",
+    "definition": "the act of behaving in a teasing way to attract someone's romantic interest",
+    "context": "He remembered the coquetry.",
+    "example": "With playful coquetry, she smiled at him over her fan and then quickly looked away.",
+    "distractors": [
+      "greenshank",
+      "kalmia",
+      "paronychia"
+    ],
+    "synset": "oewn-00513533-n",
+    "rev": 2
+  },
+  {
+    "lemma": "exosphere",
+    "pos": "noun",
+    "rank": 36953,
+    "cefr": "C2",
+    "definition": "the highest and thinnest layer of gases around a planet",
+    "context": "He remembered the exosphere.",
+    "example": "In the exosphere, the air is so thin that some gas particles escape into space.",
+    "distractors": [
+      "hogget",
+      "asepsis",
+      "antiquark"
+    ],
+    "synset": "oewn-09300338-n",
+    "rev": 1
+  },
+  {
+    "lemma": "hyson",
+    "pos": "noun",
+    "rank": 36961,
+    "cefr": "C2",
+    "definition": "a Chinese green tea with twisted leaves",
+    "context": "She told me about the hyson.",
+    "example": "He poured hot water over the twisted green leaves and served his guests cups of hyson.",
+    "distractors": [
+      "guerdon",
+      "antiquark",
+      "phytologist"
+    ],
+    "synset": "oewn-07951528-n",
+    "rev": 1
+  },
+  {
+    "lemma": "indivisibility",
+    "pos": "noun",
+    "rank": 36969,
+    "cefr": "C2",
+    "definition": "the quality of being impossible to separate into parts",
+    "context": "He remembered the indivisibility.",
+    "example": "Early thinkers believed in the indivisibility of the atom, but scientists later managed to split it.",
+    "distractors": [
+      "icepick",
+      "swage",
+      "loiterer"
+    ],
+    "synset": "oewn-92417426-n",
+    "rev": 2
+  },
+  {
+    "lemma": "katabatic",
+    "pos": "adj",
+    "rank": 36972,
+    "cefr": "C2",
+    "definition": "describing wind that flows down a slope because the air is cold",
+    "context": "It seemed katabatic to me.",
+    "example": "At night, a katabatic wind rushed down from the ice and shook the tents below.",
+    "distractors": [
+      "polysynthetic",
+      "participial",
+      "coexistent"
+    ],
+    "synset": "oewn-00110593-a",
+    "rev": 3
+  }
+]

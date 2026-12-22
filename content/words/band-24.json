@@ -1,0 +1,626 @@
+[
+  {
+    "lemma": "waif",
+    "pos": "noun",
+    "rank": 23001,
+    "cefr": "C2",
+    "definition": "a thin, poor child who has no home or family",
+    "context": "They talked about the waif.",
+    "example": "In the story, a kind baker takes in a hungry waif who has been sleeping in the street.",
+    "distractors": [
+      "cottontail",
+      "deportee",
+      "scamp"
+    ],
+    "synset": "oewn-10782743-n",
+    "rev": 3
+  },
+  {
+    "lemma": "weekender",
+    "pos": "noun",
+    "rank": 23003,
+    "cefr": "C1",
+    "definition": "a person who visits a place from Friday or Saturday until Sunday",
+    "context": "She told me about the weekender.",
+    "example": "The village is quiet until Friday evening, when the first weekender arrives from the city.",
+    "distractors": [
+      "bullfighter",
+      "pinner",
+      "rapeseed"
+    ],
+    "synset": "oewn-10792140-n",
+    "rev": 3
+  },
+  {
+    "lemma": "angiogenesis",
+    "pos": "noun",
+    "rank": 23023,
+    "cefr": "C2",
+    "definition": "the growth of new blood vessels in the body",
+    "context": "I asked about the angiogenesis.",
+    "example": "Tumours need a blood supply, so some cancer drugs work by blocking angiogenesis.",
+    "distractors": [
+      "extensor",
+      "whippet",
+      "topcoat"
+    ],
+    "synset": "oewn-13453165-n",
+    "rev": 2
+  },
+  {
+    "lemma": "legalisation",
+    "pos": "noun",
+    "rank": 23045,
+    "cefr": "C1",
+    "definition": "the act of changing the rules of a country to allow something",
+    "context": "She told me about the legalisation.",
+    "example": "Since the legalisation of electric scooters on public roads, many more people ride them to work.",
+    "distractors": [
+      "stigmatization",
+      "weekender",
+      "flotsam"
+    ],
+    "synset": "oewn-01197870-n",
+    "rev": 3
+  },
+  {
+    "lemma": "applet",
+    "pos": "noun",
+    "rank": 23123,
+    "cefr": "C2",
+    "definition": "a small computer program that runs inside a larger one",
+    "context": "They talked about the applet.",
+    "example": "The web page used a small applet to let visitors play chess in their browser.",
+    "distractors": [
+      "midstream",
+      "blain",
+      "blacktop"
+    ],
+    "synset": "oewn-06582823-n",
+    "rev": 3
+  },
+  {
+    "lemma": "undignified",
+    "pos": "adj",
+    "rank": 23220,
+    "cefr": "C1",
+    "definition": "making someone look silly and less worthy of respect",
+    "context": "She called it undignified.",
+    "example": "The mayor slipped on the ice and made an undignified landing on his bottom in front of everyone.",
+    "distractors": [
+      "unadorned",
+      "untainted",
+      "unfeasible"
+    ],
+    "synset": "oewn-00755913-a",
+    "rev": 1
+  },
+  {
+    "lemma": "unfeasible",
+    "pos": "adj",
+    "rank": 23221,
+    "cefr": "C1",
+    "definition": "not possible to do in practice",
+    "context": "It seemed unfeasible to me.",
+    "example": "Building a bridge there proved unfeasible because the water was too deep and the cost far too high.",
+    "distractors": [
+      "girlish",
+      "untainted",
+      "multiethnic"
+    ],
+    "synset": "oewn-01829060-s",
+    "rev": 1
+  },
+  {
+    "lemma": "welter",
+    "pos": "noun",
+    "rank": 23261,
+    "cefr": "C2",
+    "definition": "a large and confusing number of things",
+    "context": "I asked about the welter.",
+    "example": "Lost in a welter of forms, emails and phone calls, she forgot what she had been trying to do.",
+    "distractors": [
+      "presbyter",
+      "ardor",
+      "misanthrope"
+    ],
+    "synset": "oewn-14524151-n",
+    "rev": 2
+  },
+  {
+    "lemma": "kindergartner",
+    "pos": "noun",
+    "rank": 23285,
+    "cefr": "B2",
+    "definition": "a child of about five in the class before first grade",
+    "context": "She told me about the kindergartner.",
+    "example": "The kindergartner proudly showed her parents the first letters she had learned to write at school.",
+    "distractors": [
+      "stargazer",
+      "welter",
+      "armorer"
+    ],
+    "synset": "oewn-10485626-n",
+    "rev": 2
+  },
+  {
+    "lemma": "manse",
+    "pos": "noun",
+    "rank": 23300,
+    "cefr": "C2",
+    "definition": "the house where a church minister lives",
+    "context": "He remembered the manse.",
+    "example": "The new minister and his family moved into the manse beside the church.",
+    "distractors": [
+      "tableland",
+      "niceness",
+      "topside"
+    ],
+    "synset": "oewn-03724474-n",
+    "rev": 1
+  },
+  {
+    "lemma": "heritable",
+    "pos": "adj",
+    "rank": 23334,
+    "cefr": "C2",
+    "definition": "able to be passed from parents to their children",
+    "context": "They said it was heritable.",
+    "example": "Eye colour is heritable, so children often have the same colour as one of their parents.",
+    "distractors": [
+      "adoptable",
+      "burry",
+      "unexplainable"
+    ],
+    "synset": "oewn-01316883-a",
+    "rev": 3
+  },
+  {
+    "lemma": "reflexively",
+    "pos": "adv",
+    "rank": 23360,
+    "cefr": "C1",
+    "definition": "immediately and automatically, without thinking",
+    "context": "She did it reflexively.",
+    "example": "When the ball flew towards his face, he reflexively raised his hands to block it.",
+    "distractors": [
+      "amusingly",
+      "precariously",
+      "operatively"
+    ],
+    "synset": "oewn-00193383-r",
+    "rev": 2
+  },
+  {
+    "lemma": "sensitively",
+    "pos": "adv",
+    "rank": 23363,
+    "cefr": "B2",
+    "definition": "in a way that shows care for other people's feelings",
+    "context": "They did it sensitively.",
+    "example": "The teacher spoke sensitively to the boy about his poor marks, careful not to upset him.",
+    "distractors": [
+      "extravagantly",
+      "qualitatively",
+      "credibly"
+    ],
+    "synset": "oewn-00379694-r",
+    "rev": 3
+  },
+  {
+    "lemma": "innervate",
+    "pos": "verb",
+    "rank": 23391,
+    "cefr": "C2",
+    "definition": "to supply a body part with fibres that carry feeling and movement signals",
+    "context": "They seemed to innervate it.",
+    "example": "Several nerves innervate the hand, allowing it to feel touch and make precise movements.",
+    "distractors": [
+      "reunify",
+      "rededicate",
+      "instantiate"
+    ],
+    "synset": "oewn-02231488-v",
+    "rev": 2
+  },
+  {
+    "lemma": "sensitized",
+    "pos": "adj",
+    "rank": 23463,
+    "cefr": "C2",
+    "definition": "having become likely to react badly to a particular substance",
+    "context": "They said it was sensitized.",
+    "example": "After years of working with the glue, his sensitized skin turned red whenever he touched it.",
+    "distractors": [
+      "umpteenth",
+      "sunless",
+      "neurobiological"
+    ],
+    "synset": "oewn-02369499-s",
+    "rev": 3
+  },
+  {
+    "lemma": "toucan",
+    "pos": "noun",
+    "rank": 23464,
+    "cefr": "C1",
+    "definition": "a bird of hot American forests with a very large, colourful bill",
+    "context": "They talked about the toucan.",
+    "example": "High in the rainforest tree, a toucan used its huge orange beak to pick fruit.",
+    "distractors": [
+      "sandbank",
+      "topside",
+      "handbill"
+    ],
+    "synset": "oewn-01846024-n",
+    "rev": 1
+  },
+  {
+    "lemma": "girlish",
+    "pos": "adj",
+    "rank": 23499,
+    "cefr": "C1",
+    "definition": "typical of a young female child",
+    "context": "They said it was girlish.",
+    "example": "At eighty, my grandmother still has a girlish giggle that makes her sound about ten years old.",
+    "distractors": [
+      "unfeasible",
+      "untainted",
+      "misanthropic"
+    ],
+    "synset": "oewn-01653140-s",
+    "rev": 1
+  },
+  {
+    "lemma": "lamentable",
+    "pos": "adj",
+    "rank": 23512,
+    "cefr": "C2",
+    "definition": "very bad and deserving regret or disappointment",
+    "context": "She called it lamentable.",
+    "example": "The house was in a lamentable state, with broken windows and water running down the walls.",
+    "distractors": [
+      "returnable",
+      "heritable",
+      "vociferous"
+    ],
+    "synset": "oewn-01130672-s",
+    "rev": 3
+  },
+  {
+    "lemma": "midstream",
+    "pos": "noun",
+    "rank": 23517,
+    "cefr": "C2",
+    "definition": "the part of a river far from both banks",
+    "context": "I asked about the midstream.",
+    "example": "The boat stopped in midstream, too far from either bank for anyone to jump off.",
+    "distractors": [
+      "whetstone",
+      "chambermaid",
+      "waif"
+    ],
+    "synset": "oewn-09377408-n",
+    "rev": 3
+  },
+  {
+    "lemma": "stargazer",
+    "pos": "noun",
+    "rank": 23583,
+    "cefr": "C1",
+    "definition": "a person who watches the night sky, often as a hobby",
+    "context": "They talked about the stargazer.",
+    "example": "On clear nights the keen stargazer took her telescope up the hill to look at the planets.",
+    "distractors": [
+      "armorer",
+      "kindergartner",
+      "beeper"
+    ],
+    "synset": "oewn-09837748-n",
+    "rev": 2
+  },
+  {
+    "lemma": "topside",
+    "pos": "noun",
+    "rank": 23584,
+    "cefr": "C2",
+    "definition": "the outer part of a ship that is above the water",
+    "context": "She told me about the topside.",
+    "example": "The crew painted the topside of the ship white and the part below the waterline red.",
+    "distractors": [
+      "glucosamine",
+      "naris",
+      "internee"
+    ],
+    "synset": "oewn-04463106-n",
+    "rev": 1
+  },
+  {
+    "lemma": "instantiate",
+    "pos": "verb",
+    "rank": 23599,
+    "cefr": "C2",
+    "definition": "to represent a general idea by a particular example",
+    "context": "They wanted to instantiate it.",
+    "example": "The two stories instantiate the same theme, each showing a different person who learns to forgive.",
+    "distractors": [
+      "innervate",
+      "propound",
+      "undersell"
+    ],
+    "synset": "oewn-02160229-v",
+    "rev": 2
+  },
+  {
+    "lemma": "amusingly",
+    "pos": "adv",
+    "rank": 23611,
+    "cefr": "B2",
+    "definition": "in a way that makes people smile and laugh",
+    "context": "They did it amusingly.",
+    "example": "She amusingly described her terrible holiday, and soon the whole table was laughing.",
+    "distractors": [
+      "operatively",
+      "reflexively",
+      "axially"
+    ],
+    "synset": "oewn-00094727-r",
+    "rev": 2
+  },
+  {
+    "lemma": "extravagantly",
+    "pos": "adv",
+    "rank": 23640,
+    "cefr": "C1",
+    "definition": "in a way that costs or uses far more than necessary",
+    "context": "They did it extravagantly.",
+    "example": "They spent extravagantly on the wedding and were still paying for it five years later.",
+    "distractors": [
+      "sensitively",
+      "qualitatively",
+      "greedily"
+    ],
+    "synset": "oewn-00337069-r",
+    "rev": 3
+  },
+  {
+    "lemma": "rapeseed",
+    "pos": "noun",
+    "rank": 23676,
+    "cefr": "C1",
+    "definition": "the tiny grains of a yellow-flowered plant, crushed to make cooking oil",
+    "context": "She told me about the rapeseed.",
+    "example": "The farm presses its own rapeseed to make a golden oil for cooking.",
+    "distractors": [
+      "trilby",
+      "triplicate",
+      "echolocation"
+    ],
+    "synset": "oewn-11900364-n",
+    "rev": 2
+  },
+  {
+    "lemma": "presidium",
+    "pos": "noun",
+    "rank": 23703,
+    "cefr": "C2",
+    "definition": "a permanent committee that acts for a larger governing body in communist countries",
+    "context": "I asked about the presidium.",
+    "example": "When the full assembly was not meeting, the presidium made decisions in its place.",
+    "distractors": [
+      "curlew",
+      "hypochondriac",
+      "reuptake"
+    ],
+    "synset": "oewn-08344320-n",
+    "rev": 3
+  },
+  {
+    "lemma": "vacillate",
+    "pos": "verb",
+    "rank": 23711,
+    "cefr": "C2",
+    "definition": "to keep changing your mind and be unable to decide",
+    "context": "They began to vacillate.",
+    "example": "He continued to vacillate between the two jobs until both companies had chosen somebody else.",
+    "distractors": [
+      "instantiate",
+      "overcompensate",
+      "fluoridate"
+    ],
+    "synset": "oewn-02711906-v",
+    "rev": 3
+  },
+  {
+    "lemma": "largesse",
+    "pos": "noun",
+    "rank": 23728,
+    "cefr": "C2",
+    "definition": "the generous giving of money and gifts, especially by someone rich",
+    "context": "He remembered the largesse.",
+    "example": "Thanks to the largesse of a wealthy former student, the school built a new library.",
+    "distractors": [
+      "dolman",
+      "tallow",
+      "goldenrod"
+    ],
+    "synset": "oewn-04839947-n",
+    "rev": 2
+  },
+  {
+    "lemma": "mortifying",
+    "pos": "adj",
+    "rank": 23813,
+    "cefr": "C1",
+    "definition": "making you feel extremely embarrassed",
+    "context": "She called it mortifying.",
+    "example": "It was mortifying to realise that I had called my new boss by the wrong name all day.",
+    "distractors": [
+      "dispirited",
+      "unfeasible",
+      "girlish"
+    ],
+    "synset": "oewn-01808452-s",
+    "rev": 2
+  },
+  {
+    "lemma": "vociferous",
+    "pos": "adj",
+    "rank": 23842,
+    "cefr": "C2",
+    "definition": "expressing opinions or complaints loudly and with force",
+    "context": "They said it was vociferous.",
+    "example": "The plan to close the library met vociferous protests from parents, who shouted throughout the meeting.",
+    "distractors": [
+      "returnable",
+      "lamentable",
+      "ambidextrous"
+    ],
+    "synset": "oewn-01926766-s",
+    "rev": 3
+  },
+  {
+    "lemma": "tallow",
+    "pos": "noun",
+    "rank": 23873,
+    "cefr": "C2",
+    "definition": "a hard animal fat used to make candles and soap",
+    "context": "He remembered the tallow.",
+    "example": "Before electric light, many families burned cheap candles made from tallow instead of wax.",
+    "distractors": [
+      "peephole",
+      "largesse",
+      "domine"
+    ],
+    "synset": "oewn-15087035-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cephalopod",
+    "pos": "noun",
+    "rank": 23887,
+    "cefr": "C2",
+    "definition": "a sea animal with a large head and long arms around its mouth",
+    "context": "She told me about the cephalopod.",
+    "example": "The squid is a cephalopod that can shoot out dark ink to escape its enemies.",
+    "distractors": [
+      "biofeedback",
+      "beatnik",
+      "solarium"
+    ],
+    "synset": "oewn-01970956-n",
+    "rev": 2
+  },
+  {
+    "lemma": "prefab",
+    "pos": "noun",
+    "rank": 23910,
+    "cefr": "C2",
+    "definition": "a building made in sections in a factory and quickly put together elsewhere",
+    "context": "She told me about the prefab.",
+    "example": "Their first home was a prefab that arrived on a truck and was put together in two days.",
+    "distractors": [
+      "pachinko",
+      "poinsettia",
+      "lockstep"
+    ],
+    "synset": "oewn-04005422-n",
+    "rev": 3
+  },
+  {
+    "lemma": "titration",
+    "pos": "noun",
+    "rank": 23915,
+    "cefr": "C2",
+    "definition": "a test of a solution's strength by slowly adding another chemical until they react",
+    "context": "He remembered the titration.",
+    "example": "In the titration, she added the base drop by drop until the acid turned pink, then calculated its concentration.",
+    "distractors": [
+      "albinism",
+      "otherness",
+      "toucan"
+    ],
+    "synset": "oewn-00649480-n",
+    "rev": 1
+  },
+  {
+    "lemma": "mapper",
+    "pos": "noun",
+    "rank": 23928,
+    "cefr": "C1",
+    "definition": "a person who makes drawings showing where places are",
+    "context": "He remembered the mapper.",
+    "example": "The mapper walked every path in the valley and marked each one on her drawing.",
+    "distractors": [
+      "welter",
+      "kindergartner",
+      "weekender"
+    ],
+    "synset": "oewn-10462147-n",
+    "rev": 3
+  },
+  {
+    "lemma": "commercialism",
+    "pos": "noun",
+    "rank": 23944,
+    "cefr": "C1",
+    "definition": "the attitude that making money matters more than anything else",
+    "context": "I asked about the commercialism.",
+    "example": "Many people dislike the commercialism of Christmas, when shops push us to buy more and more.",
+    "distractors": [
+      "bookbinding",
+      "supernatant",
+      "rubidium"
+    ],
+    "synset": "oewn-01092370-n",
+    "rev": 1
+  },
+  {
+    "lemma": "philosophic",
+    "pos": "adj",
+    "rank": 23971,
+    "cefr": "C1",
+    "definition": "relating to the study of ideas about life, truth and knowledge",
+    "context": "She called it philosophic.",
+    "example": "The book explores philosophic questions, such as whether we can ever know anything for certain.",
+    "distractors": [
+      "enteric",
+      "efferent",
+      "homonymous"
+    ],
+    "synset": "oewn-02869320-a",
+    "rev": 2
+  },
+  {
+    "lemma": "physiologic",
+    "pos": "adj",
+    "rank": 23973,
+    "cefr": "C2",
+    "definition": "relating to how a living body normally works",
+    "context": "She called it physiologic.",
+    "example": "A faster heartbeat during exercise is a normal physiologic response, not a sign of disease.",
+    "distractors": [
+      "enteric",
+      "philosophic",
+      "rambunctious"
+    ],
+    "synset": "oewn-01784103-s",
+    "rev": 2
+  },
+  {
+    "lemma": "unearthly",
+    "pos": "adj",
+    "rank": 23993,
+    "cefr": "C1",
+    "definition": "strange and mysterious in a way that does not seem natural",
+    "context": "I thought it was unearthly.",
+    "example": "An unearthly glow filled the empty house, though there was no lamp or moon to explain it.",
+    "distractors": [
+      "alliterative",
+      "intramuscular",
+      "maintainable"
+    ],
+    "synset": "oewn-01579817-s",
+    "rev": 2
+  }
+]
