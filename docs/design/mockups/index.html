@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wordcount mockups</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="wordcount.css">
+<style>
+  main { padding: var(--wc-space-6) var(--wc-gutter); }
+  section { margin-top: var(--wc-space-7); }
+  .pair { display: flex; gap: var(--wc-space-5); align-items: flex-start; overflow-x: auto; padding: 2px 2px var(--wc-space-3); }
+  .frame { flex: none; overflow: hidden; border-radius: 16px; box-shadow: 0 0 0 1px var(--wc-line-strong); }
+  .m { width: 273px; height: 591px; } .m iframe { width: 390px; height: 844px; transform: scale(.7); }
+  .d { width: 896px; height: 591px; } .d iframe { width: 1280px; height: 844px; transform: scale(.7); }
+  iframe { border: 0; transform-origin: 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1 class="display">Wordcount mockups</h1>
+  <p class="lede">Live pages at phone and desktop size. Switch your system to dark mode to see the dark theme.</p>
+  <div id="list"></div>
+  <section><h2 class="h2">Share card</h2><img src="../og/og-card.png" alt="Share card: I know about 9,400 English words, C1 Advanced" style="width:min(100%,896px);border-radius:16px;box-shadow:0 0 0 1px var(--wc-line-strong)"></section>
+</main>
+<script>
+  const pages = [["home", "Home"], ["question-meaning", "Question: word to meaning"], ["batch-switch", "Batch switch"], ["question-word", "Question: meaning to word"], ["feedback", "Answer feedback"], ["result", "Result"], ["practice", "Practice"], ["how-it-works", "How it works"]];
+  document.getElementById("list").innerHTML = pages.map(([f, t]) => `<section><h2 class="h2"><a href="${f}.html">${t}</a></h2><div class="pair"><div class="frame m"><iframe src="${f}.html" title="${t}, phone" loading="lazy"></iframe></div><div class="frame d"><iframe src="${f}.html" title="${t}, desktop" loading="lazy"></iframe></div></div></section>`).join("");
+</script>
+</body>
+</html>

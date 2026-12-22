@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Practice, Wordcount</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="wordcount.css">
+
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="test-bar">
+      <a class="icon-btn" href="home.html" aria-label="Leave practice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+      <div class="stats">
+        <span class="stat"><span class="stat-label">Rating</span> <b>1,486</b> <span class="delta">+14</span></span>
+        <span class="stat"><span class="tally"><svg viewBox="0 0 44 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 3v14M10 3v14M15 3v14M20 3v14M2 14L23 6M32 3v14M37 3v14"/></svg></span> 7 in a row</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="question question--practice" id="main">
+    <div class="prompt">
+      <span class="task">Pick the meaning</span>
+      <h1 class="word">frugal</h1>
+      <span class="pos">adjective</span>
+      <p class="context">They led a <b>frugal</b> life in a small flat.</p>
+    </div>
+    <div class="answers is-locked" role="group" aria-label="Answers">
+      <button class="option is-right" disabled><span class="key">1</span><span class="option-text">careful to spend very little</span><span class="verdict"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="sr-only">Right</span></span></button>
+      <button class="option is-dim" disabled><span class="key">2</span><span class="option-text">quiet and shy with strangers</span></button>
+      <button class="option is-dim" disabled><span class="key">3</span><span class="option-text">full of noise and movement</span></button>
+      <button class="option is-dim" disabled><span class="key">4</span><span class="option-text">proud of being successful</span></button>
+    </div>
+  </main>
+
+  <aside class="sheet" aria-live="polite">
+    <div class="sheet-inner">
+      <p class="verdict-line right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Right</p>
+      <p class="why">You missed this one before. It's back in the pile of words you know.</p>
+      <button class="btn btn--block">Next word <span class="key key--on-ink">Enter</span></button>
+    </div>
+  </aside>
+</div>
+<script>/* mockup only */ if (innerWidth >= 960) document.documentElement.classList.add("show-keys");</script>
+</body>
+</html>

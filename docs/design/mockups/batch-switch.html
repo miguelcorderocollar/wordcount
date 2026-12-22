@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Now pick the word, Wordcount</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="wordcount.css">
+
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="test-bar">
+      <a class="icon-btn" href="home.html" aria-label="Quit the test"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+      <div class="count">11 of 50</div>
+      <span></span>
+    </div>
+    <div class="progress-wrap"><div class="progress" role="progressbar" aria-label="Test progress" aria-valuemin="0" aria-valuemax="50" aria-valuenow="10"><span style="width:20%"></span></div></div>
+  </header>
+
+  <!-- Shown once when the question type changes. Waits for a tap or Enter: it never times out. -->
+  <main class="switch" id="main">
+    <h1 class="display">Now pick the <span class="mark is-drawing">word</span></h1>
+    <p class="lede">You'll read a meaning. Choose the word that fits it.</p>
+    <a class="btn btn--block" href="question-word.html" style="margin-top:var(--wc-space-6)">Continue <span class="key key--on-ink">Enter</span></a>
+  </main>
+</div>
+<script>/* mockup only */ if (innerWidth >= 960) document.documentElement.classList.add("show-keys");</script>
+</body>
+</html>

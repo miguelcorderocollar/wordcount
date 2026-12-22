@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Question 23 of 50, Wordcount</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="wordcount.css">
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="test-bar">
+      <a class="icon-btn" href="home.html" aria-label="Quit the test"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+      <div class="count" aria-live="polite">23 of 50</div>
+      <span></span>
+    </div>
+    <div class="progress-wrap"><div class="progress" role="progressbar" aria-label="Test progress" aria-valuemin="0" aria-valuemax="50" aria-valuenow="22"><span style="width:44%"></span></div></div>
+  </header>
+
+  <main class="question" id="main">
+    <div class="prompt">
+      <span class="task">Pick the word</span>
+      <!-- The definition is the prompt here: medium weight, wider, not the condensed display cut. -->
+      <h1 class="definition">to make pain or a problem less severe</h1>
+      <span class="pos" style="display:block;margin-top:var(--wc-space-2)">verb</span>
+    </div>
+
+    <!-- Single words fit two to a row: bigger targets, shorter reach. Keys run left to right, top to bottom. -->
+    <div class="answers answers--grid" role="group" aria-label="Answers">
+      <button class="option option--word"><span class="key">1</span><span class="option-text">procure</span></button>
+      <button class="option option--word"><span class="key">2</span><span class="option-text">reiterate</span></button>
+      <button class="option option--word"><span class="key">3</span><span class="option-text">alleviate</span></button>
+      <button class="option option--word"><span class="key">4</span><span class="option-text">dwindle</span></button>
+      <button class="idk"><span>I don't know</span><span class="key">5</span></button>
+    </div>
+  </main>
+</div>
+<script>/* mockup only */ if (innerWidth >= 960) document.documentElement.classList.add("show-keys");</script>
+</body>
+</html>
