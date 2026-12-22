@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "grandiosely",
+    "pos": "adv",
+    "rank": 41308,
+    "cefr": "C2",
+    "definition": "in a way meant to seem more important than is true",
+    "context": "He did it grandiosely.",
+    "example": "He grandiosely called his tiny garden shed \"the International Centre for Science\".",
+    "distractors": [
+      "remorsefully",
+      "sketchily",
+      "plastically"
+    ],
+    "synset": "oewn-00271019-r",
+    "rev": 1
+  },
+  {
+    "lemma": "markka",
+    "pos": "noun",
+    "rank": 41328,
+    "cefr": "C2",
+    "definition": "the money used in Finland before the euro",
+    "context": "He remembered the markka.",
+    "example": "Finland gave up the markka in 2002, when euro notes and coins came into use.",
+    "distractors": [
+      "asepsis",
+      "vulgarism",
+      "warrener"
+    ],
+    "synset": "oewn-13710552-n",
+    "rev": 1
+  },
+  {
+    "lemma": "schottische",
+    "pos": "noun",
+    "rank": 41465,
+    "cefr": "C2",
+    "definition": "an old, rather slow German dance that couples do in a circle",
+    "context": "He remembered the schottische.",
+    "example": "The band slowed down after the polka, and the couples danced a schottische around the hall.",
+    "distractors": [
+      "teliospore",
+      "omphalocele",
+      "raillery"
+    ],
+    "synset": "oewn-00539303-n",
+    "rev": 1
+  },
+  {
+    "lemma": "warrener",
+    "pos": "noun",
+    "rank": 41487,
+    "cefr": "C2",
+    "definition": "a person whose job is to keep and catch rabbits",
+    "context": "They talked about the warrener.",
+    "example": "The warrener looked after hundreds of rabbits and sold their meat and fur at the market.",
+    "distractors": [
+      "pilferer",
+      "chukker",
+      "raillery"
+    ],
+    "synset": "oewn-10788173-n",
+    "rev": 1
+  },
+  {
+    "lemma": "sprag",
+    "pos": "noun",
+    "rank": 41566,
+    "cefr": "C2",
+    "definition": "a bar put against a wheel to stop a vehicle rolling downhill",
+    "context": "I asked about the sprag.",
+    "example": "The driver jammed a sprag between the spokes so the wagon could not roll down the hill.",
+    "distractors": [
+      "schottische",
+      "markka",
+      "teliospore"
+    ],
+    "synset": "oewn-04294589-n",
+    "rev": 1
+  },
+  {
+    "lemma": "unhewn",
+    "pos": "adj",
+    "rank": 41570,
+    "cefr": "C2",
+    "definition": "still rough because it has not been cut into shape",
+    "context": "They said it was unhewn.",
+    "example": "The ancient wall was built of unhewn stones, piled up just as they were found in the fields.",
+    "distractors": [
+      "auscultatory",
+      "costate",
+      "zygomorphic"
+    ],
+    "synset": "oewn-01009975-s",
+    "rev": 1
+  },
+  {
+    "lemma": "asepsis",
+    "pos": "noun",
+    "rank": 41595,
+    "cefr": "C2",
+    "definition": "the state of being free from germs that cause disease",
+    "context": "He remembered the asepsis.",
+    "example": "To maintain asepsis in the operating room, all the tools are heated to kill any germs.",
+    "distractors": [
+      "markka",
+      "stinkhorn",
+      "sprag"
+    ],
+    "synset": "oewn-14518814-n",
+    "rev": 1
+  },
+  {
+    "lemma": "teliospore",
+    "pos": "noun",
+    "rank": 41947,
+    "cefr": "C2",
+    "definition": "a cell that a rust fungus makes in its last life stage",
+    "context": "They talked about the teliospore.",
+    "example": "The rust fungus survives the winter as a teliospore, a tough cell that starts to grow in spring.",
+    "distractors": [
+      "sprag",
+      "germander",
+      "chatterer"
+    ],
+    "synset": "oewn-11570089-n",
+    "rev": 1
+  }
+]

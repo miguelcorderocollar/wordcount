@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "kurrajong",
+    "pos": "noun",
+    "rank": 40146,
+    "cefr": "C2",
+    "definition": "an Australian tree with tough bark fibre and leaves fed to cattle",
+    "context": "They talked about the kurrajong.",
+    "example": "During the drought, the farmer cut branches from a kurrajong so that his cattle could eat the leaves.",
+    "distractors": [
+      "omphalocele",
+      "sprag",
+      "hogget"
+    ],
+    "synset": "oewn-12217211-n",
+    "rev": 1
+  },
+  {
+    "lemma": "pantropical",
+    "pos": "adj",
+    "rank": 40173,
+    "cefr": "C2",
+    "definition": "found in hot regions all around the world",
+    "context": "She called it pantropical.",
+    "example": "The plant is pantropical, growing wild in the warm parts of Africa, Asia and the Americas.",
+    "distractors": [
+      "costate",
+      "tertian",
+      "subacid"
+    ],
+    "synset": "oewn-02452871-s",
+    "rev": 1
+  },
+  {
+    "lemma": "zygomorphic",
+    "pos": "adj",
+    "rank": 40233,
+    "cefr": "C2",
+    "definition": "having two matching sides when divided along one line only",
+    "context": "They said it was zygomorphic.",
+    "example": "An orchid is zygomorphic: its left and right sides match, but its top and bottom do not.",
+    "distractors": [
+      "auscultatory",
+      "gentlemanlike",
+      "unhewn"
+    ],
+    "synset": "oewn-02383265-a",
+    "rev": 1
+  },
+  {
+    "lemma": "hogget",
+    "pos": "noun",
+    "rank": 40381,
+    "cefr": "C2",
+    "definition": "a young sheep, older than a lamb but not fully grown",
+    "context": "They talked about the hogget.",
+    "example": "At about a year old, the animal was no longer a lamb but a hogget.",
+    "distractors": [
+      "asepsis",
+      "chukker",
+      "stinkhorn"
+    ],
+    "synset": "oewn-02415433-n",
+    "rev": 1
+  },
+  {
+    "lemma": "subacid",
+    "pos": "adj",
+    "rank": 40442,
+    "cefr": "C2",
+    "definition": "slightly sour in taste",
+    "context": "She called it subacid.",
+    "example": "The fruit has a pleasant subacid flavour, much milder than the sharp taste of a lemon.",
+    "distractors": [
+      "pantropical",
+      "tertian",
+      "gentlemanlike"
+    ],
+    "synset": "oewn-02378251-s",
+    "rev": 1
+  },
+  {
+    "lemma": "omphalocele",
+    "pos": "noun",
+    "rank": 40745,
+    "cefr": "C2",
+    "definition": "a birth condition where a baby's bowel sticks out through its belly button",
+    "context": "I asked about the omphalocele.",
+    "example": "The baby was born with an omphalocele, so surgeons moved the bowel back inside and closed the opening.",
+    "distractors": [
+      "teliospore",
+      "kurrajong",
+      "schottische"
+    ],
+    "synset": "oewn-14320991-n",
+    "rev": 1
+  },
+  {
+    "lemma": "chukker",
+    "pos": "noun",
+    "rank": 40927,
+    "cefr": "C2",
+    "definition": "one of the periods of play in a polo match",
+    "context": "He remembered the chukker.",
+    "example": "The polo players changed horses after each chukker, so that no animal became too tired.",
+    "distractors": [
+      "warrener",
+      "pilferer",
+      "germander"
+    ],
+    "synset": "oewn-15280452-n",
+    "rev": 1
+  },
+  {
+    "lemma": "gentlemanlike",
+    "pos": "adj",
+    "rank": 40954,
+    "cefr": "C2",
+    "definition": "showing the good manners expected of a well-bred male",
+    "context": "She called it gentlemanlike.",
+    "example": "In a gentlemanlike gesture, he stood up and politely offered the old lady his seat.",
+    "distractors": [
+      "auscultatory",
+      "zygomorphic",
+      "subacid"
+    ],
+    "synset": "oewn-01955395-s",
+    "rev": 1
+  }
+]

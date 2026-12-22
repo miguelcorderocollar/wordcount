@@ -1,0 +1,98 @@
+[
+  {
+    "lemma": "buffalo",
+    "pos": "noun",
+    "rank": 4152,
+    "cefr": "B1",
+    "definition": "a large, heavy animal like a cow, with long curved horns",
+    "context": "He remembered the buffalo.",
+    "example": "The farmer used a buffalo with huge curved horns to pull the plough through the wet field.",
+    "distractors": [
+      "calcium",
+      "puck",
+      "climax"
+    ],
+    "synset": "oewn-02410605-n",
+    "rev": 1
+  },
+  {
+    "lemma": "instructor",
+    "pos": "noun",
+    "rank": 4182,
+    "cefr": "B1",
+    "definition": "a person who teaches a skill or sport",
+    "context": "I asked about the instructor.",
+    "example": "My driving instructor showed me how to park the car in a small space.",
+    "distractors": [
+      "debris",
+      "blossom",
+      "terrain"
+    ],
+    "synset": "oewn-10713754-n",
+    "rev": 1
+  },
+  {
+    "lemma": "tin",
+    "pos": "noun",
+    "rank": 4485,
+    "cefr": "B1",
+    "definition": "a soft silver-coloured metal, often used to cover and protect other metals",
+    "context": "He remembered the tin.",
+    "example": "Steel cans are covered with a thin layer of tin to stop them from rusting.",
+    "distractors": [
+      "clause",
+      "hedge",
+      "phenomenon"
+    ],
+    "synset": "oewn-14683034-n",
+    "rev": 1
+  },
+  {
+    "lemma": "clause",
+    "pos": "noun",
+    "rank": 4510,
+    "cefr": "B1",
+    "definition": "a part of a sentence that has its own subject and action word",
+    "context": "She told me about the clause.",
+    "example": "The sentence \"I stayed home because it rained\" has two parts, and each one is a clause.",
+    "distractors": [
+      "stereotype",
+      "lantern",
+      "sausage"
+    ],
+    "synset": "oewn-06325134-n",
+    "rev": 1
+  },
+  {
+    "lemma": "invisible",
+    "pos": "adj",
+    "rank": 4536,
+    "cefr": "B1",
+    "definition": "impossible to see",
+    "context": "She called it invisible.",
+    "example": "The glass door was so clean that it was almost invisible, and I walked straight into it.",
+    "distractors": [
+      "unlikely",
+      "satisfactory",
+      "emerging"
+    ],
+    "synset": "oewn-02527322-a",
+    "rev": 1
+  },
+  {
+    "lemma": "rapper",
+    "pos": "noun",
+    "rank": 4547,
+    "cefr": "B1",
+    "definition": "a performer who speaks words quickly in time to music with a strong beat",
+    "context": "She told me about the rapper.",
+    "example": "The rapper spoke so fast over the beat that I could not catch all the rhymes.",
+    "distractors": [
+      "reef",
+      "stereotype",
+      "hedge"
+    ],
+    "synset": "oewn-10527075-n",
+    "rev": 1
+  }
+]

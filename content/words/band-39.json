@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "factorize",
+    "pos": "verb",
+    "rank": 38029,
+    "cefr": "C1",
+    "definition": "to break a number into smaller ones that multiply to make it",
+    "context": "They had to factorize it.",
+    "example": "If you factorize 15, you get 3 and 5, because 3 times 5 is 15.",
+    "distractors": [
+      "expostulate",
+      "deracinate",
+      "masculinize"
+    ],
+    "synset": "oewn-00735273-v",
+    "rev": 1
+  },
+  {
+    "lemma": "expostulate",
+    "pos": "verb",
+    "rank": 38153,
+    "cefr": "C2",
+    "definition": "to argue seriously with someone against what they are doing",
+    "context": "He tried to expostulate with them.",
+    "example": "She tried to expostulate with her son about his plan to leave school, but he would not listen.",
+    "distractors": [
+      "deracinate",
+      "factorize",
+      "reface"
+    ],
+    "synset": "oewn-00775330-v",
+    "rev": 1
+  },
+  {
+    "lemma": "antiquark",
+    "pos": "noun",
+    "rank": 38169,
+    "cefr": "C2",
+    "definition": "a particle smaller than a proton, destroyed when it meets its normal matter partner",
+    "context": "I asked about the antiquark.",
+    "example": "When a quark meets its matching antiquark, the two can destroy each other and release energy.",
+    "distractors": [
+      "hinny",
+      "guerdon",
+      "stinkhorn"
+    ],
+    "synset": "oewn-09223195-n",
+    "rev": 1
+  },
+  {
+    "lemma": "hinny",
+    "pos": "noun",
+    "rank": 38207,
+    "cefr": "C2",
+    "definition": "an animal with a horse father and a donkey mother",
+    "context": "I asked about the hinny.",
+    "example": "A mule has a donkey for a father, while a hinny has a horse for a father.",
+    "distractors": [
+      "markka",
+      "schottische",
+      "raillery"
+    ],
+    "synset": "oewn-02392910-n",
+    "rev": 1
+  },
+  {
+    "lemma": "analyzable",
+    "pos": "adj",
+    "rank": 38304,
+    "cefr": "C1",
+    "definition": "able to be studied in detail, part by part",
+    "context": "They said it was analyzable.",
+    "example": "Once the long interviews were typed up and sorted by topic, they became analyzable.",
+    "distractors": [
+      "zygomorphic",
+      "gentlemanlike",
+      "costate"
+    ],
+    "synset": "oewn-02184301-s",
+    "rev": 1
+  },
+  {
+    "lemma": "sensualist",
+    "pos": "noun",
+    "rank": 38629,
+    "cefr": "C2",
+    "definition": "a person who loves physical pleasures, such as good food and soft fabrics",
+    "context": "They talked about the sensualist.",
+    "example": "A true sensualist, he filled his days with rich food, warm baths and silk sheets.",
+    "distractors": [
+      "pollinium",
+      "phytologist",
+      "murkiness"
+    ],
+    "synset": "oewn-09652434-n",
+    "rev": 1
+  },
+  {
+    "lemma": "guerdon",
+    "pos": "noun",
+    "rank": 38702,
+    "cefr": "C2",
+    "definition": "a thing given to a person in return for good service",
+    "context": "He remembered the guerdon.",
+    "example": "As a guerdon for saving the village, the knight received land and a bag of gold.",
+    "distractors": [
+      "antiquark",
+      "kurrajong",
+      "cathexis"
+    ],
+    "synset": "oewn-13305306-n",
+    "rev": 1
+  },
+  {
+    "lemma": "phytologist",
+    "pos": "noun",
+    "rank": 38731,
+    "cefr": "C2",
+    "definition": "a scientist who studies plants",
+    "context": "They talked about the phytologist.",
+    "example": "The phytologist spent years in the rainforest recording how rare orchids and ferns grow.",
+    "distractors": [
+      "airmanship",
+      "vulgarism",
+      "sensualist"
+    ],
+    "synset": "oewn-09887676-n",
+    "rev": 1
+  }
+]

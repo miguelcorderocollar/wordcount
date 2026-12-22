@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "care",
+    "pos": "noun",
+    "rank": 205,
+    "cefr": "B1",
+    "definition": "the work of looking after someone who needs help",
+    "context": "He remembered the care.",
+    "example": "After the operation, he needed care day and night, so a nurse stayed at his home.",
+    "distractors": [
+      "coach",
+      "pleasure",
+      "handle"
+    ],
+    "synset": "oewn-00656128-n",
+    "rev": 1
+  },
+  {
+    "lemma": "however",
+    "pos": "adv",
+    "rank": 234,
+    "cefr": "A2",
+    "definition": "despite what has just been said",
+    "context": "They did it, however.",
+    "example": "The hotel was old and rather small; however, the rooms were clean and very comfortable.",
+    "distractors": [
+      "immediately",
+      "slightly",
+      "naturally"
+    ],
+    "synset": "oewn-00027761-r",
+    "rev": 1
+  },
+  {
+    "lemma": "everything",
+    "pos": "noun",
+    "rank": 263,
+    "cefr": "A1",
+    "definition": "the whole of what there is, with nothing left out",
+    "context": "I asked about the everything.",
+    "example": "She packed everything she owned into two bags and left the room completely empty.",
+    "distractors": [
+      "option",
+      "buck",
+      "position"
+    ],
+    "synset": "oewn-90004801-n",
+    "rev": 1
+  },
+  {
+    "lemma": "position",
+    "pos": "noun",
+    "rank": 456,
+    "cefr": "B1",
+    "definition": "the place where someone or something is",
+    "context": "I asked about the position.",
+    "example": "The sailors used the stars to work out the position of their ship on the map.",
+    "distractors": [
+      "everything",
+      "prince",
+      "option"
+    ],
+    "synset": "oewn-08639173-n",
+    "rev": 1
+  },
+  {
+    "lemma": "science",
+    "pos": "noun",
+    "rank": 648,
+    "cefr": "A2",
+    "definition": "the study of the natural world by watching carefully and doing tests",
+    "context": "They talked about the science.",
+    "example": "In science we learned why ice floats and how plants make their own food.",
+    "distractors": [
+      "handle",
+      "squad",
+      "coach"
+    ],
+    "synset": "oewn-06008975-n",
+    "rev": 1
+  },
+  {
+    "lemma": "coach",
+    "pos": "noun",
+    "rank": 760,
+    "cefr": "A2",
+    "definition": "a person who trains a sports player or team",
+    "context": "They talked about the coach.",
+    "example": "The coach made the players practise their passing for an hour before the big match.",
+    "distractors": [
+      "care",
+      "option",
+      "core"
+    ],
+    "synset": "oewn-09951098-n",
+    "rev": 1
+  },
+  {
+    "lemma": "option",
+    "pos": "noun",
+    "rank": 901,
+    "cefr": "B1",
+    "definition": "one of the things that you can choose",
+    "context": "He remembered the option.",
+    "example": "You can go by bus or by train, but the train is the faster option.",
+    "distractors": [
+      "prince",
+      "position",
+      "care"
+    ],
+    "synset": "oewn-05798949-n",
+    "rev": 1
+  },
+  {
+    "lemma": "handle",
+    "pos": "noun",
+    "rank": 923,
+    "cefr": "B1",
+    "definition": "the part of an object that you hold to use or move it",
+    "context": "I asked about the handle.",
+    "example": "The handle of the pan was so hot that she had to pick it up with a cloth.",
+    "distractors": [
+      "science",
+      "pool",
+      "pizza"
+    ],
+    "synset": "oewn-03491080-n",
+    "rev": 1
+  }
+]

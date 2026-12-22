@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "unacquainted",
+    "pos": "adj",
+    "rank": 33045,
+    "cefr": "C1",
+    "definition": "having no knowledge or experience of something",
+    "context": "It seemed unacquainted to me.",
+    "example": "Visitors who are unacquainted with local customs may not know that they should remove their shoes.",
+    "distractors": [
+      "lexicographical",
+      "mazy",
+      "sensate"
+    ],
+    "synset": "oewn-00970149-s",
+    "rev": 1
+  },
+  {
+    "lemma": "matchlock",
+    "pos": "noun",
+    "rank": 33107,
+    "cefr": "C2",
+    "definition": "an early gun fired by touching a slow-burning cord to the powder",
+    "context": "He remembered the matchlock.",
+    "example": "The soldier's matchlock was useless in heavy rain, because the burning cord went out before he could fire.",
+    "distractors": [
+      "recessional",
+      "estriol",
+      "anamnesis"
+    ],
+    "synset": "oewn-03734973-n",
+    "rev": 1
+  },
+  {
+    "lemma": "forcefulness",
+    "pos": "noun",
+    "rank": 33144,
+    "cefr": "C1",
+    "definition": "the quality of being strong, powerful and full of energy",
+    "context": "He remembered the forcefulness.",
+    "example": "He argued his case with such forcefulness that nobody in the room dared to interrupt him.",
+    "distractors": [
+      "impetuosity",
+      "exosphere",
+      "inhabitation"
+    ],
+    "synset": "oewn-05042508-n",
+    "rev": 1
+  },
+  {
+    "lemma": "recessional",
+    "pos": "noun",
+    "rank": 33329,
+    "cefr": "C2",
+    "definition": "a hymn sung while the priest and choir leave after a church service",
+    "context": "She told me about the recessional.",
+    "example": "As the organ played the recessional, the priest and choir walked slowly out of the church.",
+    "distractors": [
+      "coxcomb",
+      "barbette",
+      "matchlock"
+    ],
+    "synset": "oewn-07050978-n",
+    "rev": 1
+  },
+  {
+    "lemma": "skywards",
+    "pos": "adv",
+    "rank": 33492,
+    "cefr": "C1",
+    "definition": "up into the air, in the direction of the clouds",
+    "context": "It went skywards.",
+    "example": "The rocket shot skywards, leaving a long trail of white smoke above the launch site.",
+    "distractors": [
+      "indefatigably",
+      "bashfully",
+      "plastically"
+    ],
+    "synset": "oewn-00262350-r",
+    "rev": 1
+  },
+  {
+    "lemma": "farad",
+    "pos": "noun",
+    "rank": 33520,
+    "cefr": "C2",
+    "definition": "the standard unit for how much electric charge a device can store",
+    "context": "I asked about the farad.",
+    "example": "One farad is a very large amount, so most capacitors store only a tiny fraction of it.",
+    "distractors": [
+      "nasopharynx",
+      "fadeout",
+      "backwoodsman"
+    ],
+    "synset": "oewn-13657765-n",
+    "rev": 1
+  },
+  {
+    "lemma": "reface",
+    "pos": "verb",
+    "rank": 33703,
+    "cefr": "C2",
+    "definition": "to give a wall, building or other object a new outer surface",
+    "context": "They wanted to reface it.",
+    "example": "Instead of buying new kitchen cupboards, they chose to reface the old ones with thin sheets of oak.",
+    "distractors": [
+      "masculinize",
+      "factorize",
+      "finagle"
+    ],
+    "synset": "oewn-01274342-v",
+    "rev": 1
+  },
+  {
+    "lemma": "frippery",
+    "pos": "noun",
+    "rank": 33708,
+    "cefr": "C2",
+    "definition": "a fancy and unnecessary thing that has little real value",
+    "context": "I asked about the frippery.",
+    "example": "He wanted a plain, useful kitchen without gold taps, glass lights or any other frippery.",
+    "distractors": [
+      "forcefulness",
+      "grandnephew",
+      "qoph"
+    ],
+    "synset": "oewn-02777507-n",
+    "rev": 1
+  }
+]

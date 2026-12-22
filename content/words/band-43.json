@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "germander",
+    "pos": "noun",
+    "rank": 42007,
+    "cefr": "C2",
+    "definition": "a small plant of the mint family, often grown as a low hedge",
+    "context": "She told me about the germander.",
+    "example": "She planted germander around the herb garden and cut it into a neat, low hedge.",
+    "distractors": [
+      "omphalocele",
+      "wolframite",
+      "stinkhorn"
+    ],
+    "synset": "oewn-12890238-n",
+    "rev": 1
+  },
+  {
+    "lemma": "costate",
+    "pos": "adj",
+    "rank": 42229,
+    "cefr": "C2",
+    "definition": "having ribs, or raised lines that look like them",
+    "context": "They said it was costate.",
+    "example": "The shell is costate, with strong raised ribs running from the top to the outer edge.",
+    "distractors": [
+      "auscultatory",
+      "analyzable",
+      "pantropical"
+    ],
+    "synset": "oewn-02028877-s",
+    "rev": 1
+  },
+  {
+    "lemma": "remorsefully",
+    "pos": "adv",
+    "rank": 42302,
+    "cefr": "C1",
+    "definition": "in a way that shows deep regret for doing wrong",
+    "context": "She did it remorsefully.",
+    "example": "\"I should never have lied to you,\" she said remorsefully, with tears in her eyes.",
+    "distractors": [
+      "grandiosely",
+      "sketchily",
+      "unrepentantly"
+    ],
+    "synset": "oewn-00219478-r",
+    "rev": 1
+  },
+  {
+    "lemma": "raillery",
+    "pos": "noun",
+    "rank": 42406,
+    "cefr": "C2",
+    "definition": "a friendly exchange of jokes in which people make fun of each other",
+    "context": "She told me about the raillery.",
+    "example": "The old friends' raillery about each other's cooking kept everyone at the table laughing.",
+    "distractors": [
+      "stinkhorn",
+      "asepsis",
+      "vulgarism"
+    ],
+    "synset": "oewn-06790633-n",
+    "rev": 1
+  },
+  {
+    "lemma": "pilferer",
+    "pos": "noun",
+    "rank": 42507,
+    "cefr": "C2",
+    "definition": "a person who steals small things of little value",
+    "context": "They talked about the pilferer.",
+    "example": "The office pilferer took pens, tea bags and coins, but never anything expensive.",
+    "distractors": [
+      "warrener",
+      "germander",
+      "vulgarism"
+    ],
+    "synset": "oewn-10635720-n",
+    "rev": 1
+  },
+  {
+    "lemma": "stinkhorn",
+    "pos": "noun",
+    "rank": 42756,
+    "cefr": "C2",
+    "definition": "a fungus with a tall stem and a very bad smell",
+    "context": "I asked about the stinkhorn.",
+    "example": "We smelled the stinkhorn before we saw it, standing among the leaves and covered in flies.",
+    "distractors": [
+      "cathexis",
+      "schottische",
+      "raillery"
+    ],
+    "synset": "oewn-13061063-n",
+    "rev": 1
+  },
+  {
+    "lemma": "vulgarism",
+    "pos": "noun",
+    "rank": 42773,
+    "cefr": "C2",
+    "definition": "a rude word that many people find offensive",
+    "context": "She told me about the vulgarism.",
+    "example": "The teacher told him to replace the vulgarism in his essay with a more polite word.",
+    "distractors": [
+      "pilferer",
+      "germander",
+      "raillery"
+    ],
+    "synset": "oewn-07139048-n",
+    "rev": 1
+  },
+  {
+    "lemma": "auscultatory",
+    "pos": "adj",
+    "rank": 42900,
+    "cefr": "C2",
+    "definition": "relating to listening to sounds inside the body, especially the heart",
+    "context": "I thought it was auscultatory.",
+    "example": "Using a stethoscope, the doctor made an auscultatory check of the patient's heart and lungs.",
+    "distractors": [
+      "unhewn",
+      "costate",
+      "gentlemanlike"
+    ],
+    "synset": "oewn-02660919-a",
+    "rev": 1
+  }
+]

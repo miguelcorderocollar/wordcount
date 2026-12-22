@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "pleasure",
+    "pos": "noun",
+    "rank": 2042,
+    "cefr": "B1",
+    "definition": "the happy feeling you get from something you enjoy",
+    "context": "She told me about the pleasure.",
+    "example": "He smiled with pleasure as he tasted the soup his grandmother used to make.",
+    "distractors": [
+      "blossom",
+      "mall",
+      "phenomenon"
+    ],
+    "synset": "oewn-07505853-n",
+    "rev": 1
+  },
+  {
+    "lemma": "assistance",
+    "pos": "noun",
+    "rank": 2122,
+    "cefr": "B1",
+    "definition": "the help that is given to someone",
+    "context": "They talked about the assistance.",
+    "example": "The old man could not lift his suitcase without assistance, so a guard carried it for him.",
+    "distractors": [
+      "buck",
+      "instructor",
+      "breakup"
+    ],
+    "synset": "oewn-01210099-n",
+    "rev": 1
+  },
+  {
+    "lemma": "punch",
+    "pos": "verb",
+    "rank": 2217,
+    "cefr": "B1",
+    "definition": "to hit hard with a closed hand",
+    "context": "I saw him punch it.",
+    "example": "The boxer learned to punch the heavy bag with both hands without hurting his fingers.",
+    "distractors": [
+      "engage",
+      "utilize",
+      "comprise"
+    ],
+    "synset": "oewn-01417939-v",
+    "rev": 1
+  },
+  {
+    "lemma": "superior",
+    "pos": "adj",
+    "rank": 2527,
+    "cefr": "B2",
+    "definition": "better in quality than others",
+    "context": "I thought it was superior.",
+    "example": "The new camera is far superior to my old one and takes clear pictures even at night.",
+    "distractors": [
+      "emerging",
+      "unlikely",
+      "invisible"
+    ],
+    "synset": "oewn-02349336-a",
+    "rev": 1
+  },
+  {
+    "lemma": "naturally",
+    "pos": "adv",
+    "rank": 2587,
+    "cefr": "B1",
+    "definition": "without being caused, made or changed by people",
+    "context": "It was naturally like that.",
+    "example": "Her hair is naturally curly, so she never has to do anything to it.",
+    "distractors": [
+      "immediately",
+      "slightly",
+      "professionally"
+    ],
+    "synset": "oewn-00141437-r",
+    "rev": 1
+  },
+  {
+    "lemma": "pizza",
+    "pos": "noun",
+    "rank": 2654,
+    "cefr": "A1",
+    "definition": "a flat round bread baked with cheese and other food on top",
+    "context": "I asked about the pizza.",
+    "example": "We ordered a large pizza with extra cheese and mushrooms and cut it into eight slices.",
+    "distractors": [
+      "equality",
+      "tin",
+      "buffalo"
+    ],
+    "synset": "oewn-07889783-n",
+    "rev": 1
+  },
+  {
+    "lemma": "buck",
+    "pos": "noun",
+    "rank": 2790,
+    "cefr": "B1",
+    "definition": "a dollar, in everyday speech",
+    "context": "They talked about the buck.",
+    "example": "The sandwich cost only five bucks, so I paid with a ten and got change.",
+    "distractors": [
+      "assistance",
+      "debris",
+      "diva"
+    ],
+    "synset": "oewn-13417070-n",
+    "rev": 1
+  },
+  {
+    "lemma": "comprise",
+    "pos": "verb",
+    "rank": 2901,
+    "cefr": "B2",
+    "definition": "to have certain parts or members that together form the whole",
+    "context": "It may comprise this.",
+    "example": "The flat comprises two bedrooms, a kitchen, a bathroom and a small living room.",
+    "distractors": [
+      "engage",
+      "unfold",
+      "punch"
+    ],
+    "synset": "oewn-02639437-v",
+    "rev": 1
+  }
+]

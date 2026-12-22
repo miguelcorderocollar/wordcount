@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "nasopharynx",
+    "pos": "noun",
+    "rank": 35089,
+    "cefr": "C2",
+    "definition": "the top part of the throat, above the back of the mouth",
+    "context": "I asked about the nasopharynx.",
+    "example": "The nurse pushed a thin swab through his nostril until it reached the nasopharynx at the back.",
+    "distractors": [
+      "urokinase",
+      "antiquark",
+      "impetuosity"
+    ],
+    "synset": "oewn-05536487-n",
+    "rev": 1
+  },
+  {
+    "lemma": "polyatomic",
+    "pos": "adj",
+    "rank": 35110,
+    "cefr": "C2",
+    "definition": "describing a molecule built from several smaller units of matter",
+    "context": "She called it polyatomic.",
+    "example": "Ammonia is a polyatomic molecule because it contains one nitrogen atom and three hydrogen atoms.",
+    "distractors": [
+      "univalent",
+      "zygomorphic",
+      "analyzable"
+    ],
+    "synset": "oewn-02896380-a",
+    "rev": 1
+  },
+  {
+    "lemma": "barbette",
+    "pos": "noun",
+    "rank": 35166,
+    "cefr": "C2",
+    "definition": "a raised platform in a fort for firing large guns over the wall",
+    "context": "They talked about the barbette.",
+    "example": "From the barbette, the soldiers could fire their cannon over the fort's wall in almost any direction.",
+    "distractors": [
+      "wolframite",
+      "pollinium",
+      "sensualist"
+    ],
+    "synset": "oewn-02794408-n",
+    "rev": 1
+  },
+  {
+    "lemma": "anamnesis",
+    "pos": "noun",
+    "rank": 35318,
+    "cefr": "C2",
+    "definition": "a patient's own account of their past illnesses and health",
+    "context": "She told me about the anamnesis.",
+    "example": "During the anamnesis, the patient told the doctor about her childhood asthma and two earlier operations.",
+    "distractors": [
+      "electrometer",
+      "cathexis",
+      "inhabitation"
+    ],
+    "synset": "oewn-06527288-n",
+    "rev": 1
+  },
+  {
+    "lemma": "impetuosity",
+    "pos": "noun",
+    "rank": 35495,
+    "cefr": "C2",
+    "definition": "the tendency to act suddenly without thinking about the results",
+    "context": "She told me about the impetuosity.",
+    "example": "With typical impetuosity, he quit his job one morning without having any idea what to do next.",
+    "distractors": [
+      "electrometer",
+      "backslider",
+      "exosphere"
+    ],
+    "synset": "oewn-04670087-n",
+    "rev": 1
+  },
+  {
+    "lemma": "backslider",
+    "pos": "noun",
+    "rank": 35580,
+    "cefr": "C2",
+    "definition": "a person who returns to bad habits after trying to give them up",
+    "context": "They talked about the backslider.",
+    "example": "He had given up smoking for a year, but he became a backslider after one stressful week.",
+    "distractors": [
+      "chatterer",
+      "impetuosity",
+      "canalisation"
+    ],
+    "synset": "oewn-10530832-n",
+    "rev": 1
+  },
+  {
+    "lemma": "coxcomb",
+    "pos": "noun",
+    "rank": 35597,
+    "cefr": "C2",
+    "definition": "an old-fashioned word for a vain man too proud of his looks",
+    "context": "He remembered the coxcomb.",
+    "example": "The young coxcomb spent hours at the mirror, admiring his fine clothes and expecting everyone to praise him.",
+    "distractors": [
+      "barbette",
+      "murkiness",
+      "hinny"
+    ],
+    "synset": "oewn-09993020-n",
+    "rev": 1
+  },
+  {
+    "lemma": "estriol",
+    "pos": "noun",
+    "rank": 35615,
+    "cefr": "C2",
+    "definition": "a weak female sex hormone that the body makes mainly during pregnancy",
+    "context": "They talked about the estriol.",
+    "example": "Levels of estriol in the mother's blood rise steadily during pregnancy and fall after the birth.",
+    "distractors": [
+      "coxcomb",
+      "guerdon",
+      "canalisation"
+    ],
+    "synset": "oewn-14774801-n",
+    "rev": 1
+  }
+]

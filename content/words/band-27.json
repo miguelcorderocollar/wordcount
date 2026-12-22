@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "supernatant",
+    "pos": "noun",
+    "rank": 26075,
+    "cefr": "C2",
+    "definition": "the clear liquid left above solid material that has settled",
+    "context": "She told me about the supernatant.",
+    "example": "After the solid matter sank to the bottom of the tube, she poured the supernatant into a clean one.",
+    "distractors": [
+      "myocarditis",
+      "colostrum",
+      "outfall"
+    ],
+    "synset": "oewn-09474233-n",
+    "rev": 1
+  },
+  {
+    "lemma": "disincline",
+    "pos": "verb",
+    "rank": 26270,
+    "cefr": "C2",
+    "definition": "to make someone less willing to do something",
+    "context": "It may disincline them.",
+    "example": "The long wait and rude service would disincline anyone to visit that restaurant again.",
+    "distractors": [
+      "browbeat",
+      "mollycoddle",
+      "finagle"
+    ],
+    "synset": "oewn-00683044-v",
+    "rev": 1
+  },
+  {
+    "lemma": "multiethnic",
+    "pos": "adj",
+    "rank": 26303,
+    "cefr": "C1",
+    "definition": "made up of people from several different races and cultures",
+    "context": "They said it was multiethnic.",
+    "example": "She grew up in a multiethnic neighborhood where families from a dozen backgrounds shared their food and festivals.",
+    "distractors": [
+      "metaphoric",
+      "misanthropic",
+      "neoplastic"
+    ],
+    "synset": "oewn-02257081-s",
+    "rev": 1
+  },
+  {
+    "lemma": "bookbinding",
+    "pos": "noun",
+    "rank": 26492,
+    "cefr": "C1",
+    "definition": "the craft of joining pages together inside a cover",
+    "context": "I asked about the bookbinding.",
+    "example": "In the bookbinding class, we learned to sew the pages together and glue them into a leather cover.",
+    "distractors": [
+      "supernatant",
+      "stockroom",
+      "phial"
+    ],
+    "synset": "oewn-00608489-n",
+    "rev": 1
+  },
+  {
+    "lemma": "neoplastic",
+    "pos": "adj",
+    "rank": 26570,
+    "cefr": "C2",
+    "definition": "relating to a tumour or other abnormal new growth in the body",
+    "context": "She called it neoplastic.",
+    "example": "Tests showed that the lump was neoplastic, so doctors checked whether the tumour was harmless or cancerous.",
+    "distractors": [
+      "metaphoric",
+      "multiethnic",
+      "accommodative"
+    ],
+    "synset": "oewn-02779043-a",
+    "rev": 1
+  },
+  {
+    "lemma": "browbeat",
+    "pos": "verb",
+    "rank": 26764,
+    "cefr": "C2",
+    "definition": "to frighten someone with threats or stern words, often to make them obey",
+    "context": "They tried to browbeat her.",
+    "example": "The manager tried to browbeat the staff into working on Sunday by shouting at them and threatening their jobs.",
+    "distractors": [
+      "finagle",
+      "outmanoeuvre",
+      "waylay"
+    ],
+    "synset": "oewn-01037071-v",
+    "rev": 1
+  },
+  {
+    "lemma": "incomparably",
+    "pos": "adv",
+    "rank": 26983,
+    "cefr": "C1",
+    "definition": "by so much that nothing else comes close",
+    "context": "It was incomparably more so.",
+    "example": "The view from the top was incomparably beautiful, far beyond anything we had seen before.",
+    "distractors": [
+      "entertainingly",
+      "contemptuously",
+      "chaotically"
+    ],
+    "synset": "oewn-00372217-r",
+    "rev": 1
+  },
+  {
+    "lemma": "metaphoric",
+    "pos": "adj",
+    "rank": 26993,
+    "cefr": "C1",
+    "definition": "describing one thing as if it were another, not meant as literally true",
+    "context": "They said it was metaphoric.",
+    "example": "When he said he was drowning in work, his words were metaphoric, as there was no water involved.",
+    "distractors": [
+      "neoplastic",
+      "misanthropic",
+      "multiethnic"
+    ],
+    "synset": "oewn-01422657-s",
+    "rev": 1
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "barrel",
+    "pos": "noun",
+    "rank": 3158,
+    "cefr": "B2",
+    "definition": "a large round container with flat ends, used for storing liquids",
+    "context": "I asked about the barrel.",
+    "example": "The wine is kept in a wooden barrel for two years before it is put into bottles.",
+    "distractors": [
+      "sausage",
+      "mall",
+      "diva"
+    ],
+    "synset": "oewn-02798192-n",
+    "rev": 1
+  },
+  {
+    "lemma": "mall",
+    "pos": "noun",
+    "rank": 3175,
+    "cefr": "A2",
+    "definition": "a large building with many shops and places to eat inside",
+    "context": "She told me about the mall.",
+    "example": "We spent the rainy afternoon at the mall, going from shop to shop without getting wet.",
+    "distractors": [
+      "barrel",
+      "clause",
+      "phenomenon"
+    ],
+    "synset": "oewn-03971750-n",
+    "rev": 1
+  },
+  {
+    "lemma": "unlikely",
+    "pos": "adj",
+    "rank": 3333,
+    "cefr": "B1",
+    "definition": "not expected to happen",
+    "context": "It seemed unlikely to me.",
+    "example": "Rain is unlikely today because there is not a single cloud in the sky.",
+    "distractors": [
+      "emerging",
+      "hourly",
+      "superior"
+    ],
+    "synset": "oewn-01415272-a",
+    "rev": 1
+  },
+  {
+    "lemma": "phenomenon",
+    "pos": "noun",
+    "rank": 3493,
+    "cefr": "B2",
+    "definition": "a thing that can be seen to happen or exist, often studied by scientists",
+    "context": "They talked about the phenomenon.",
+    "example": "Lightning is a natural phenomenon that people tried to explain long before they understood electricity.",
+    "distractors": [
+      "clause",
+      "tin",
+      "hedge"
+    ],
+    "synset": "oewn-00034512-n",
+    "rev": 1
+  },
+  {
+    "lemma": "utilize",
+    "pos": "verb",
+    "rank": 3548,
+    "cefr": "B2",
+    "definition": "to put something to work for a practical purpose",
+    "context": "They wanted to utilize it.",
+    "example": "The farm utilizes rain collected from the roof to water its vegetables in summer.",
+    "distractors": [
+      "punch",
+      "overdose",
+      "unfold"
+    ],
+    "synset": "oewn-01161188-v",
+    "rev": 1
+  },
+  {
+    "lemma": "equality",
+    "pos": "noun",
+    "rank": 3560,
+    "cefr": "B2",
+    "definition": "a situation in which everyone has the same rights and chances",
+    "context": "They talked about the equality.",
+    "example": "The school believes in equality, so boys and girls have the same classes and the same chances.",
+    "distractors": [
+      "rapper",
+      "sustainability",
+      "reef"
+    ],
+    "synset": "oewn-13969940-n",
+    "rev": 1
+  },
+  {
+    "lemma": "diva",
+    "pos": "noun",
+    "rank": 3745,
+    "cefr": "C1",
+    "definition": "a famous and very successful female singer, especially in opera",
+    "context": "They talked about the diva.",
+    "example": "The opera house was full because the great diva was singing there for the last time.",
+    "distractors": [
+      "terrain",
+      "apparatus",
+      "equality"
+    ],
+    "synset": "oewn-10491317-n",
+    "rev": 1
+  },
+  {
+    "lemma": "emerging",
+    "pos": "adj",
+    "rank": 3964,
+    "cefr": "B2",
+    "definition": "beginning to grow and become important",
+    "context": "It seemed emerging to me.",
+    "example": "The festival gives emerging artists a chance to show their work before they are well known.",
+    "distractors": [
+      "superior",
+      "unlikely",
+      "fuzzy"
+    ],
+    "synset": "oewn-01737331-s",
+    "rev": 1
+  }
+]

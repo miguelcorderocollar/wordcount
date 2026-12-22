@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "chaotically",
+    "pos": "adv",
+    "rank": 31109,
+    "cefr": "C1",
+    "definition": "in a confused way, without any order or control",
+    "context": "It was done chaotically.",
+    "example": "Papers were piled chaotically on every chair, and nobody could find the document they needed.",
+    "distractors": [
+      "fortissimo",
+      "sociologically",
+      "anachronistically"
+    ],
+    "synset": "oewn-00285172-r",
+    "rev": 1
+  },
+  {
+    "lemma": "gigahertz",
+    "pos": "noun",
+    "rank": 31127,
+    "cefr": "C1",
+    "definition": "a unit for measuring frequency, equal to one billion cycles per second",
+    "context": "I asked about the gigahertz.",
+    "example": "The computer's processor runs at three gigahertz, which means it completes three billion cycles every second.",
+    "distractors": [
+      "splenectomy",
+      "diffidence",
+      "nasopharynx"
+    ],
+    "synset": "oewn-15303677-n",
+    "rev": 1
+  },
+  {
+    "lemma": "specialness",
+    "pos": "noun",
+    "rank": 31159,
+    "cefr": "C1",
+    "definition": "the quality of being different from and better than what is usual",
+    "context": "They talked about the specialness.",
+    "example": "Eating the cake only on birthdays added to its specialness, because we never had it at any other time.",
+    "distractors": [
+      "farad",
+      "recessional",
+      "matchlock"
+    ],
+    "synset": "oewn-04771180-n",
+    "rev": 1
+  },
+  {
+    "lemma": "fortissimo",
+    "pos": "adv",
+    "rank": 31265,
+    "cefr": "C2",
+    "definition": "very loudly, as an instruction to musicians",
+    "context": "They did it fortissimo.",
+    "example": "The whole orchestra played the final bars fortissimo, and the sound shook the windows of the hall.",
+    "distractors": [
+      "skywards",
+      "chaotically",
+      "entertainingly"
+    ],
+    "synset": "oewn-00345869-r",
+    "rev": 1
+  },
+  {
+    "lemma": "sociologically",
+    "pos": "adv",
+    "rank": 31304,
+    "cefr": "C2",
+    "definition": "in a way that relates to how people live and behave in groups",
+    "context": "It was done sociologically.",
+    "example": "Looked at sociologically, the rise in people living alone shows how family life and communities have changed.",
+    "distractors": [
+      "anachronistically",
+      "incontrovertibly",
+      "advisedly"
+    ],
+    "synset": "oewn-00463045-r",
+    "rev": 1
+  },
+  {
+    "lemma": "synchronizer",
+    "pos": "noun",
+    "rank": 31489,
+    "cefr": "C2",
+    "definition": "a device that makes separate moving parts of a machine work at the same speed",
+    "context": "They talked about the synchronizer.",
+    "example": "The pilot used the synchronizer to make both propellers turn at exactly the same speed.",
+    "distractors": [
+      "backslider",
+      "respecter",
+      "estriol"
+    ],
+    "synset": "oewn-04383013-n",
+    "rev": 1
+  },
+  {
+    "lemma": "mollycoddle",
+    "pos": "verb",
+    "rank": 31583,
+    "cefr": "C2",
+    "definition": "to protect someone too much and make their life too easy",
+    "context": "They used to mollycoddle him.",
+    "example": "His parents mollycoddle him so much that, at twenty, he has never cooked a meal or washed a shirt.",
+    "distractors": [
+      "masculinize",
+      "reface",
+      "disinter"
+    ],
+    "synset": "oewn-02576182-v",
+    "rev": 1
+  },
+  {
+    "lemma": "respecter",
+    "pos": "noun",
+    "rank": 31777,
+    "cefr": "C2",
+    "definition": "one who treats a person or thing as important and worth careful attention",
+    "context": "They talked about the respecter.",
+    "example": "She was a great respecter of privacy and never asked her guests personal questions.",
+    "distractors": [
+      "backslider",
+      "synchronizer",
+      "groundling"
+    ],
+    "synset": "oewn-10543816-n",
+    "rev": 1
+  }
+]

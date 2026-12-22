@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "showman",
+    "pos": "noun",
+    "rank": 18166,
+    "cefr": "C1",
+    "definition": "a performer who is very good at entertaining and impressing a crowd",
+    "context": "She told me about the showman.",
+    "example": "A born showman, the magician kept the crowd laughing and gasping until the very last trick.",
+    "distractors": [
+      "coot",
+      "tussle",
+      "underling"
+    ],
+    "synset": "oewn-86969303-n",
+    "rev": 1
+  },
+  {
+    "lemma": "mote",
+    "pos": "noun",
+    "rank": 18179,
+    "cefr": "C2",
+    "definition": "a very small bit of something, especially dust",
+    "context": "They talked about the mote.",
+    "example": "In the beam of sunlight, he could see every mote of dust floating in the air.",
+    "distractors": [
+      "honoree",
+      "splat",
+      "tussle"
+    ],
+    "synset": "oewn-14609699-n",
+    "rev": 1
+  },
+  {
+    "lemma": "drowsy",
+    "pos": "adj",
+    "rank": 18214,
+    "cefr": "B2",
+    "definition": "tired and almost asleep",
+    "context": "She called it drowsy.",
+    "example": "The warm room and the soft music made me so drowsy that I could hardly keep my eyes open.",
+    "distractors": [
+      "implacable",
+      "girlish",
+      "nightmarish"
+    ],
+    "synset": "oewn-00189924-s",
+    "rev": 1
+  },
+  {
+    "lemma": "denunciation",
+    "pos": "noun",
+    "rank": 18409,
+    "cefr": "C2",
+    "definition": "a strong public statement that someone or something is very wrong",
+    "context": "I asked about the denunciation.",
+    "example": "The mayor's angry denunciation of the factory for poisoning the river was printed in every newspaper.",
+    "distractors": [
+      "finality",
+      "strangulation",
+      "innkeeper"
+    ],
+    "synset": "oewn-07247648-n",
+    "rev": 1
+  },
+  {
+    "lemma": "honoree",
+    "pos": "noun",
+    "rank": 18427,
+    "cefr": "C2",
+    "definition": "a person who is given an award or public praise",
+    "context": "I asked about the honoree.",
+    "example": "Each honoree walked onto the stage to receive a medal for their work with sick children.",
+    "distractors": [
+      "showman",
+      "delicatessen",
+      "appropriateness"
+    ],
+    "synset": "oewn-10203376-n",
+    "rev": 1
+  },
+  {
+    "lemma": "splat",
+    "pos": "noun",
+    "rank": 18738,
+    "cefr": "C1",
+    "definition": "the sound of something soft and wet hitting a hard surface",
+    "context": "She told me about the splat.",
+    "example": "The tomato slipped out of my hand and hit the kitchen floor with a splat.",
+    "distractors": [
+      "guppy",
+      "coot",
+      "strangulation"
+    ],
+    "synset": "oewn-07409903-n",
+    "rev": 1
+  },
+  {
+    "lemma": "optimally",
+    "pos": "adv",
+    "rank": 18809,
+    "cefr": "C1",
+    "definition": "in the best possible way",
+    "context": "It was done optimally.",
+    "example": "Plants grow optimally when they get the right amount of light, water and warmth.",
+    "distractors": [
+      "fearlessly",
+      "experimentally",
+      "irresponsibly"
+    ],
+    "synset": "oewn-00416070-r",
+    "rev": 1
+  },
+  {
+    "lemma": "strangulation",
+    "pos": "noun",
+    "rank": 18987,
+    "cefr": "C1",
+    "definition": "the act of pressing on the throat so that breathing stops",
+    "context": "He remembered the strangulation.",
+    "example": "Keep long window cords away from babies, because a cord around the neck can cause strangulation.",
+    "distractors": [
+      "denunciation",
+      "destabilization",
+      "thrasher"
+    ],
+    "synset": "oewn-00226653-n",
+    "rev": 1
+  }
+]

@@ -8,3 +8,6 @@ data/raw/
 data/build/
 pipeline/.venv/
 __pycache__/
+lib/generated/
+review/
+.pnpm-store/

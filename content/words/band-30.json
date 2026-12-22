@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "stockroom",
+    "pos": "noun",
+    "rank": 29044,
+    "cefr": "B2",
+    "definition": "a room where a shop or business keeps its extra goods",
+    "context": "She told me about the stockroom.",
+    "example": "There were no size eight shoes on the shelf, so the assistant went to look in the stockroom.",
+    "distractors": [
+      "prepuce",
+      "yawl",
+      "myocarditis"
+    ],
+    "synset": "oewn-04331525-n",
+    "rev": 1
+  },
+  {
+    "lemma": "yawl",
+    "pos": "noun",
+    "rank": 29108,
+    "cefr": "C2",
+    "definition": "a sailing boat with two masts, the smaller one near the back",
+    "context": "They talked about the yawl.",
+    "example": "They sailed the old yawl around the island, using only the small sail at the back in strong winds.",
+    "distractors": [
+      "matchlock",
+      "farad",
+      "polder"
+    ],
+    "synset": "oewn-04619730-n",
+    "rev": 1
+  },
+  {
+    "lemma": "accommodative",
+    "pos": "adj",
+    "rank": 29115,
+    "cefr": "C2",
+    "definition": "willing to change your position to suit other people or reach agreement",
+    "context": "She called it accommodative.",
+    "example": "The manager became more accommodative in the talks and agreed to let staff choose their own hours.",
+    "distractors": [
+      "graceless",
+      "mazy",
+      "sensate"
+    ],
+    "synset": "oewn-00515313-s",
+    "rev": 1
+  },
+  {
+    "lemma": "finagle",
+    "pos": "verb",
+    "rank": 29226,
+    "cefr": "C2",
+    "definition": "to get something in a clever, indirect way, often by tricking people",
+    "context": "They tried to finagle it.",
+    "example": "She managed to finagle a free hotel room by pretending that she was writing a travel guide.",
+    "distractors": [
+      "disinter",
+      "mollycoddle",
+      "reface"
+    ],
+    "synset": "oewn-02533097-v",
+    "rev": 1
+  },
+  {
+    "lemma": "felicitation",
+    "pos": "noun",
+    "rank": 29251,
+    "cefr": "C2",
+    "definition": "an expression of joy at another person's success or good fortune",
+    "context": "He remembered the felicitation.",
+    "example": "When her son was born, she received a warm felicitation from every member of the village council.",
+    "distractors": [
+      "splenectomy",
+      "yawl",
+      "specialness"
+    ],
+    "synset": "oewn-07155056-n",
+    "rev": 1
+  },
+  {
+    "lemma": "polder",
+    "pos": "noun",
+    "rank": 29370,
+    "cefr": "C2",
+    "definition": "an area of low land taken from the sea and protected by banks or walls",
+    "context": "They talked about the polder.",
+    "example": "Farmers now grow potatoes on the polder, which was under the sea until walls were built around it.",
+    "distractors": [
+      "aridity",
+      "synchronizer",
+      "respecter"
+    ],
+    "synset": "oewn-09419876-n",
+    "rev": 1
+  },
+  {
+    "lemma": "myocarditis",
+    "pos": "noun",
+    "rank": 29856,
+    "cefr": "C2",
+    "definition": "a swelling of the heart muscle, often caused by an infection",
+    "context": "I asked about the myocarditis.",
+    "example": "After a virus gave him myocarditis, he was told to avoid sport until his heart recovered.",
+    "distractors": [
+      "saccade",
+      "anchorite",
+      "frippery"
+    ],
+    "synset": "oewn-14362792-n",
+    "rev": 1
+  },
+  {
+    "lemma": "insurrectionist",
+    "pos": "noun",
+    "rank": 29936,
+    "cefr": "C2",
+    "definition": "a person who takes part in a violent attempt to overthrow a government",
+    "context": "I asked about the insurrectionist.",
+    "example": "The insurrectionist and his armed followers seized the palace, hoping to remove the king from power.",
+    "distractors": [
+      "respecter",
+      "groundling",
+      "felicitation"
+    ],
+    "synset": "oewn-10229738-n",
+    "rev": 1
+  }
+]

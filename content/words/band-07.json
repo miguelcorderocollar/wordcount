@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "inherent",
+    "pos": "adj",
+    "rank": 6328,
+    "cefr": "C1",
+    "definition": "existing as a natural part of something that cannot be removed",
+    "context": "They said it was inherent.",
+    "example": "Some danger is inherent in mountain climbing, however carefully you plan your trip.",
+    "distractors": [
+      "aboriginal",
+      "adjustable",
+      "fertile"
+    ],
+    "synset": "oewn-01351376-s",
+    "rev": 1
+  },
+  {
+    "lemma": "calcium",
+    "pos": "noun",
+    "rank": 6401,
+    "cefr": "B2",
+    "definition": "a chemical element found in milk that makes bones and teeth strong",
+    "context": "They talked about the calcium.",
+    "example": "Milk and cheese contain a lot of calcium, which children need for healthy bones and teeth.",
+    "distractors": [
+      "robotics",
+      "apparatus",
+      "auntie"
+    ],
+    "synset": "oewn-14656826-n",
+    "rev": 1
+  },
+  {
+    "lemma": "aboriginal",
+    "pos": "adj",
+    "rank": 6512,
+    "cefr": "C1",
+    "definition": "belonging to the people who lived in a land before settlers arrived",
+    "context": "She called it aboriginal.",
+    "example": "The aboriginal people of the island had lived there for thousands of years before the first settlers came.",
+    "distractors": [
+      "inherent",
+      "adjustable",
+      "archival"
+    ],
+    "synset": "oewn-01040830-a",
+    "rev": 1
+  },
+  {
+    "lemma": "eternity",
+    "pos": "noun",
+    "rank": 6515,
+    "cefr": "B2",
+    "definition": "a time that never ends",
+    "context": "They talked about the eternity.",
+    "example": "The couple promised to love each other for all eternity, not just for this life.",
+    "distractors": [
+      "breakup",
+      "ascent",
+      "clipper"
+    ],
+    "synset": "oewn-15268787-n",
+    "rev": 1
+  },
+  {
+    "lemma": "apparatus",
+    "pos": "noun",
+    "rank": 6582,
+    "cefr": "C1",
+    "definition": "the equipment needed for a particular scientific or technical task",
+    "context": "She told me about the apparatus.",
+    "example": "The students set up the apparatus for the experiment, including glass tubes, a burner and a thermometer.",
+    "distractors": [
+      "climax",
+      "discord",
+      "neutron"
+    ],
+    "synset": "oewn-02730750-n",
+    "rev": 1
+  },
+  {
+    "lemma": "sustainability",
+    "pos": "noun",
+    "rank": 6792,
+    "cefr": "B2",
+    "definition": "the ability to continue long into the future without using up natural resources",
+    "context": "She told me about the sustainability.",
+    "example": "To improve its sustainability, the company now uses wind power and plants a new tree for each one it cuts.",
+    "distractors": [
+      "calcium",
+      "lantern",
+      "eternity"
+    ],
+    "synset": "oewn-05036760-n",
+    "rev": 1
+  },
+  {
+    "lemma": "professionally",
+    "pos": "adv",
+    "rank": 6874,
+    "cefr": "B2",
+    "definition": "as a paid job rather than as a hobby",
+    "context": "They did it professionally.",
+    "example": "She sang for fun at school, but now she sings professionally and earns a good living from it.",
+    "distractors": [
+      "visibly",
+      "prematurely",
+      "seldom"
+    ],
+    "synset": "oewn-00131209-r",
+    "rev": 1
+  },
+  {
+    "lemma": "lantern",
+    "pos": "noun",
+    "rank": 6930,
+    "cefr": "B2",
+    "definition": "a light inside a clear case, often with a handle for carrying",
+    "context": "He remembered the lantern.",
+    "example": "She lit the candle inside the lantern and carried it along the dark path to the barn.",
+    "distractors": [
+      "electrode",
+      "citadel",
+      "batsman"
+    ],
+    "synset": "oewn-03646302-n",
+    "rev": 1
+  }
+]

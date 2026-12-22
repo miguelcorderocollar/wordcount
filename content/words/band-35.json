@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "fadeout",
+    "pos": "noun",
+    "rank": 34015,
+    "cefr": "C1",
+    "definition": "a slow and gradual disappearance, for example of a sound or picture",
+    "context": "They talked about the fadeout.",
+    "example": "The song ends with a long fadeout, the music growing softer until there is only silence.",
+    "distractors": [
+      "nasopharynx",
+      "urokinase",
+      "estriol"
+    ],
+    "synset": "oewn-07350814-n",
+    "rev": 1
+  },
+  {
+    "lemma": "grandnephew",
+    "pos": "noun",
+    "rank": 34354,
+    "cefr": "B2",
+    "definition": "the son of your brother's or sister's child",
+    "context": "She told me about the grandnephew.",
+    "example": "My sister's daughter has just had a baby boy, so I now have a grandnephew.",
+    "distractors": [
+      "hyson",
+      "qoph",
+      "prepuce"
+    ],
+    "synset": "oewn-10165522-n",
+    "rev": 1
+  },
+  {
+    "lemma": "prepuce",
+    "pos": "noun",
+    "rank": 34433,
+    "cefr": "C2",
+    "definition": "the fold of skin that covers the end of the penis",
+    "context": "She told me about the prepuce.",
+    "example": "The doctor explained that circumcision is an operation to remove the prepuce.",
+    "distractors": [
+      "anamnesis",
+      "backwoodsman",
+      "cyprinid"
+    ],
+    "synset": "oewn-05534590-n",
+    "rev": 1
+  },
+  {
+    "lemma": "incontrovertibly",
+    "pos": "adv",
+    "rank": 34807,
+    "cefr": "C2",
+    "definition": "in a way that is certainly true and impossible to argue against",
+    "context": "It was done incontrovertibly.",
+    "example": "The video proved incontrovertibly that the driver had stopped at the red light, so the case was dropped.",
+    "distractors": [
+      "unrepentantly",
+      "indefatigably",
+      "anachronistically"
+    ],
+    "synset": "oewn-00309952-r",
+    "rev": 1
+  },
+  {
+    "lemma": "anachronistically",
+    "pos": "adv",
+    "rank": 34902,
+    "cefr": "C2",
+    "definition": "in a way that belongs to the wrong period of history",
+    "context": "It was done anachronistically.",
+    "example": "In the film, a Roman soldier anachronistically wears a wristwatch, which had not yet been invented.",
+    "distractors": [
+      "incontrovertibly",
+      "bashfully",
+      "plastically"
+    ],
+    "synset": "oewn-00229728-r",
+    "rev": 1
+  },
+  {
+    "lemma": "lexicographical",
+    "pos": "adj",
+    "rank": 34945,
+    "cefr": "C2",
+    "definition": "connected with the work of writing dictionaries",
+    "context": "They said it was lexicographical.",
+    "example": "His lexicographical work involved collecting new words and writing clear definitions for the next edition of the dictionary.",
+    "distractors": [
+      "sensate",
+      "contrasty",
+      "pantropical"
+    ],
+    "synset": "oewn-02921121-a",
+    "rev": 1
+  },
+  {
+    "lemma": "qoph",
+    "pos": "noun",
+    "rank": 34968,
+    "cefr": "C2",
+    "definition": "the nineteenth letter of the Hebrew alphabet",
+    "context": "She told me about the qoph.",
+    "example": "In Hebrew, qoph comes just before resh and is usually pronounced like an English k.",
+    "distractors": [
+      "grandnephew",
+      "exosphere",
+      "hyson"
+    ],
+    "synset": "oewn-06851702-n",
+    "rev": 1
+  },
+  {
+    "lemma": "sensate",
+    "pos": "adj",
+    "rank": 34975,
+    "cefr": "C2",
+    "definition": "able to feel things physically, for example through touch",
+    "context": "It seemed sensate to me.",
+    "example": "A stone is not sensate, but a dog can feel warmth, cold and pain.",
+    "distractors": [
+      "univalent",
+      "polyatomic",
+      "decomposable"
+    ],
+    "synset": "oewn-00118465-s",
+    "rev": 1
+  }
+]

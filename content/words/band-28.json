@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "internee",
+    "pos": "noun",
+    "rank": 27100,
+    "cefr": "C2",
+    "definition": "a person held as a prisoner without trial, especially during a war",
+    "context": "He remembered the internee.",
+    "example": "Each internee slept in a crowded hut and was not allowed to leave the camp until the war ended.",
+    "distractors": [
+      "naris",
+      "felicitation",
+      "terrine"
+    ],
+    "synset": "oewn-10231744-n",
+    "rev": 1
+  },
+  {
+    "lemma": "colostrum",
+    "pos": "noun",
+    "rank": 27122,
+    "cefr": "C2",
+    "definition": "the first milk a mother produces just after giving birth",
+    "context": "She told me about the colostrum.",
+    "example": "The newborn calf drank its mother's colostrum, which helped protect it from disease in its first days.",
+    "distractors": [
+      "rubidium",
+      "myocarditis",
+      "outfall"
+    ],
+    "synset": "oewn-05406699-n",
+    "rev": 1
+  },
+  {
+    "lemma": "outmanoeuvre",
+    "pos": "verb",
+    "rank": 27200,
+    "cefr": "C2",
+    "definition": "to gain an advantage over an opponent by moving or acting in a smarter way",
+    "context": "She tried to outmanoeuvre him.",
+    "example": "The smaller ship managed to outmanoeuvre its larger rival by turning quickly and slipping behind it.",
+    "distractors": [
+      "browbeat",
+      "disinter",
+      "finagle"
+    ],
+    "synset": "oewn-01112658-v",
+    "rev": 1
+  },
+  {
+    "lemma": "handbill",
+    "pos": "noun",
+    "rank": 27249,
+    "cefr": "C2",
+    "definition": "a small printed notice given out to people as an advertisement",
+    "context": "She told me about the handbill.",
+    "example": "A boy outside the station gave me a handbill advertising the new circus.",
+    "distractors": [
+      "stockroom",
+      "yawl",
+      "colostrum"
+    ],
+    "synset": "oewn-07265007-n",
+    "rev": 1
+  },
+  {
+    "lemma": "minicomputer",
+    "pos": "noun",
+    "rank": 27254,
+    "cefr": "C2",
+    "definition": "a medium-sized machine for processing data, common in offices before PCs",
+    "context": "I asked about the minicomputer.",
+    "example": "In the 1970s, the company bought a minicomputer because it could not afford a huge mainframe.",
+    "distractors": [
+      "polder",
+      "insurrectionist",
+      "synchronizer"
+    ],
+    "synset": "oewn-03775759-n",
+    "rev": 1
+  },
+  {
+    "lemma": "misanthropic",
+    "pos": "adj",
+    "rank": 27476,
+    "cefr": "C2",
+    "definition": "disliking other people and thinking badly of them in general",
+    "context": "They said it was misanthropic.",
+    "example": "The misanthropic old man avoided his neighbors because he believed that all people were selfish and cruel.",
+    "distractors": [
+      "graceless",
+      "accommodative",
+      "multiethnic"
+    ],
+    "synset": "oewn-01141661-s",
+    "rev": 1
+  },
+  {
+    "lemma": "naris",
+    "pos": "noun",
+    "rank": 27704,
+    "cefr": "C2",
+    "definition": "either of the two openings in the nose that air passes through",
+    "context": "He remembered the naris.",
+    "example": "The doctor placed the thin tube into the left naris because the right side of the nose was blocked.",
+    "distractors": [
+      "internee",
+      "blunderbuss",
+      "hyponatremia"
+    ],
+    "synset": "oewn-05608186-n",
+    "rev": 1
+  },
+  {
+    "lemma": "rubidium",
+    "pos": "noun",
+    "rank": 27802,
+    "cefr": "C2",
+    "definition": "a soft, silver-coloured metal that reacts violently with water",
+    "context": "She told me about the rubidium.",
+    "example": "The teacher explained that rubidium must be kept away from water because the metal can burst into flames.",
+    "distractors": [
+      "organza",
+      "handbill",
+      "saccade"
+    ],
+    "synset": "oewn-14677133-n",
+    "rev": 1
+  }
+]

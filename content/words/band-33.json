@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "masculinize",
+    "pos": "verb",
+    "rank": 32116,
+    "cefr": "C2",
+    "definition": "to make someone or something seem more typical of men",
+    "context": "They wanted to masculinize it.",
+    "example": "The designers tried to masculinize the perfume bottle with dark metal and sharp edges to attract male buyers.",
+    "distractors": [
+      "mollycoddle",
+      "disinter",
+      "reface"
+    ],
+    "synset": "oewn-00567972-v",
+    "rev": 1
+  },
+  {
+    "lemma": "orison",
+    "pos": "noun",
+    "rank": 32509,
+    "cefr": "C2",
+    "definition": "a prayer to God, especially in old books and poems",
+    "context": "He remembered the orison.",
+    "example": "The monk knelt before the altar and whispered his evening orison to God.",
+    "distractors": [
+      "grandnephew",
+      "hyson",
+      "frippery"
+    ],
+    "synset": "oewn-07203790-n",
+    "rev": 1
+  },
+  {
+    "lemma": "mazy",
+    "pos": "adj",
+    "rank": 32593,
+    "cefr": "C2",
+    "definition": "full of confusing twists and turns",
+    "context": "It seemed mazy to me.",
+    "example": "We got lost in the mazy lanes of the old town, where every corner looked the same.",
+    "distractors": [
+      "voidable",
+      "lexicographical",
+      "unacquainted"
+    ],
+    "synset": "oewn-02186248-s",
+    "rev": 1
+  },
+  {
+    "lemma": "anchorite",
+    "pos": "noun",
+    "rank": 32648,
+    "cefr": "C2",
+    "definition": "a person who lives alone, away from others, for religious reasons",
+    "context": "She told me about the anchorite.",
+    "example": "The anchorite spent forty years alone in a small stone room, praying and speaking to almost nobody.",
+    "distractors": [
+      "anamnesis",
+      "prepuce",
+      "fadeout"
+    ],
+    "synset": "oewn-10538719-n",
+    "rev": 1
+  },
+  {
+    "lemma": "advisedly",
+    "pos": "adv",
+    "rank": 32832,
+    "cefr": "C2",
+    "definition": "after careful thought, knowing exactly what you are saying or doing",
+    "context": "I did it advisedly.",
+    "example": "She called the plan a disaster, and she used the word advisedly, having studied every detail first.",
+    "distractors": [
+      "incontrovertibly",
+      "skywards",
+      "anachronistically"
+    ],
+    "synset": "oewn-00062868-r",
+    "rev": 1
+  },
+  {
+    "lemma": "diffidence",
+    "pos": "noun",
+    "rank": 32854,
+    "cefr": "C2",
+    "definition": "a lack of confidence in yourself that makes you quiet around others",
+    "context": "She told me about the diffidence.",
+    "example": "Because of her diffidence, she rarely spoke in meetings, even when she knew the right answer.",
+    "distractors": [
+      "anchorite",
+      "urokinase",
+      "coxcomb"
+    ],
+    "synset": "oewn-07538525-n",
+    "rev": 1
+  },
+  {
+    "lemma": "splenectomy",
+    "pos": "noun",
+    "rank": 32910,
+    "cefr": "C2",
+    "definition": "an operation to remove the organ near the stomach that filters blood",
+    "context": "They talked about the splenectomy.",
+    "example": "After a splenectomy, patients need extra vaccines because the body fights some infections less well.",
+    "distractors": [
+      "barbette",
+      "frippery",
+      "farad"
+    ],
+    "synset": "oewn-00689022-n",
+    "rev": 1
+  },
+  {
+    "lemma": "voidable",
+    "pos": "adj",
+    "rank": 32921,
+    "cefr": "C2",
+    "definition": "able to be legally cancelled",
+    "context": "They said it was voidable.",
+    "example": "Because he was only sixteen when he signed, the contract was voidable, and he chose to cancel it.",
+    "distractors": [
+      "mazy",
+      "lexicographical",
+      "unacquainted"
+    ],
+    "synset": "oewn-01764805-s",
+    "rev": 1
+  }
+]

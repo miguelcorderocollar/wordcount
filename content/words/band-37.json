@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "decomposable",
+    "pos": "adj",
+    "rank": 36265,
+    "cefr": "C2",
+    "definition": "able to be separated into smaller or simpler parts",
+    "context": "It seemed decomposable to me.",
+    "example": "The task is decomposable into five small steps, so different people can work on each one.",
+    "distractors": [
+      "contrasty",
+      "univalent",
+      "tertian"
+    ],
+    "synset": "oewn-02184301-s",
+    "rev": 1
+  },
+  {
+    "lemma": "urokinase",
+    "pos": "noun",
+    "rank": 36332,
+    "cefr": "C2",
+    "definition": "an enzyme from the kidneys that helps to break down blood clots",
+    "context": "I asked about the urokinase.",
+    "example": "The doctors gave the patient urokinase to dissolve a dangerous blood clot in his leg.",
+    "distractors": [
+      "hinny",
+      "kurrajong",
+      "cyprinid"
+    ],
+    "synset": "oewn-15008625-n",
+    "rev": 1
+  },
+  {
+    "lemma": "bashfully",
+    "pos": "adv",
+    "rank": 36516,
+    "cefr": "C1",
+    "definition": "in a shy and easily embarrassed way",
+    "context": "He did it bashfully.",
+    "example": "The little boy smiled bashfully and hid behind his mother when the visitors said hello.",
+    "distractors": [
+      "indefatigably",
+      "unrepentantly",
+      "sketchily"
+    ],
+    "synset": "oewn-00230526-r",
+    "rev": 1
+  },
+  {
+    "lemma": "indefatigably",
+    "pos": "adv",
+    "rank": 36562,
+    "cefr": "C2",
+    "definition": "with endless energy, never seeming to get tired",
+    "context": "She did it indefatigably.",
+    "example": "He campaigned indefatigably for cleaner rivers, giving talks every evening for twenty years without ever slowing down.",
+    "distractors": [
+      "bashfully",
+      "unrepentantly",
+      "sketchily"
+    ],
+    "synset": "oewn-00053027-r",
+    "rev": 1
+  },
+  {
+    "lemma": "inhabitation",
+    "pos": "noun",
+    "rank": 36565,
+    "cefr": "C2",
+    "definition": "the act of living in a place as a permanent home",
+    "context": "I asked about the inhabitation.",
+    "example": "Old fireplaces and broken pots show that human inhabitation of the cave lasted for thousands of years.",
+    "distractors": [
+      "canalisation",
+      "murkiness",
+      "backwoodsman"
+    ],
+    "synset": "oewn-01056469-n",
+    "rev": 1
+  },
+  {
+    "lemma": "univalent",
+    "pos": "adj",
+    "rank": 36761,
+    "cefr": "C2",
+    "definition": "able to form only one chemical bond with another atom",
+    "context": "It seemed univalent to me.",
+    "example": "Hydrogen is univalent, so each of its atoms can join with only one other atom.",
+    "distractors": [
+      "decomposable",
+      "polyatomic",
+      "gentlemanlike"
+    ],
+    "synset": "oewn-01550389-a",
+    "rev": 1
+  },
+  {
+    "lemma": "exosphere",
+    "pos": "noun",
+    "rank": 36953,
+    "cefr": "C2",
+    "definition": "the highest and thinnest layer of gases around a planet",
+    "context": "He remembered the exosphere.",
+    "example": "In the exosphere, the air is so thin that some gas particles escape into space.",
+    "distractors": [
+      "hogget",
+      "asepsis",
+      "antiquark"
+    ],
+    "synset": "oewn-09300338-n",
+    "rev": 1
+  },
+  {
+    "lemma": "hyson",
+    "pos": "noun",
+    "rank": 36961,
+    "cefr": "C2",
+    "definition": "a Chinese green tea with twisted leaves",
+    "context": "She told me about the hyson.",
+    "example": "He poured hot water over the twisted green leaves and served his guests cups of hyson.",
+    "distractors": [
+      "guerdon",
+      "antiquark",
+      "phytologist"
+    ],
+    "synset": "oewn-07951528-n",
+    "rev": 1
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "venerate",
+    "pos": "verb",
+    "rank": 17001,
+    "cefr": "C2",
+    "definition": "to feel or show deep respect for someone or something, often as holy",
+    "context": "They used to venerate him.",
+    "example": "Followers of the religion venerate the saint and travel for days to pray at her grave.",
+    "distractors": [
+      "smatter",
+      "flay",
+      "tiptoe"
+    ],
+    "synset": "oewn-01782485-v",
+    "rev": 1
+  },
+  {
+    "lemma": "gam",
+    "pos": "noun",
+    "rank": 17585,
+    "cefr": "C2",
+    "definition": "a group of whales",
+    "context": "They talked about the gam.",
+    "example": "From the boat we watched a gam of about twenty whales swimming slowly north together.",
+    "distractors": [
+      "despot",
+      "caw",
+      "dystopia"
+    ],
+    "synset": "oewn-08011194-n",
+    "rev": 1
+  },
+  {
+    "lemma": "compositional",
+    "pos": "adj",
+    "rank": 17639,
+    "cefr": "C2",
+    "definition": "relating to how the parts of something are arranged together",
+    "context": "I thought it was compositional.",
+    "example": "The painter made a compositional change, moving the tree to the left to balance the picture.",
+    "distractors": [
+      "capacitive",
+      "scrupulous",
+      "disobedient"
+    ],
+    "synset": "oewn-01334411-s",
+    "rev": 1
+  },
+  {
+    "lemma": "caw",
+    "pos": "noun",
+    "rank": 17710,
+    "cefr": "C1",
+    "definition": "a loud, rough cry of a crow",
+    "context": "She told me about the caw.",
+    "example": "With a loud caw, the crow warned the other birds that a cat was near.",
+    "distractors": [
+      "despot",
+      "purveyor",
+      "mote"
+    ],
+    "synset": "oewn-07393282-n",
+    "rev": 1
+  },
+  {
+    "lemma": "despot",
+    "pos": "noun",
+    "rank": 17714,
+    "cefr": "C1",
+    "definition": "a cruel ruler who has total power",
+    "context": "He remembered the despot.",
+    "example": "The despot put anyone who disagreed with him in prison and took their land.",
+    "distractors": [
+      "mote",
+      "caw",
+      "gam"
+    ],
+    "synset": "oewn-10754955-n",
+    "rev": 1
+  },
+  {
+    "lemma": "flay",
+    "pos": "verb",
+    "rank": 17717,
+    "cefr": "C2",
+    "definition": "to remove the skin from a body",
+    "context": "They had to flay it.",
+    "example": "The hunters used sharp knives to flay the deer so that they could make leather from its hide.",
+    "distractors": [
+      "tiptoe",
+      "smatter",
+      "castigate"
+    ],
+    "synset": "oewn-01277221-v",
+    "rev": 1
+  },
+  {
+    "lemma": "leprechaun",
+    "pos": "noun",
+    "rank": 17868,
+    "cefr": "C1",
+    "definition": "a small magical man in Irish stories who likes to play tricks",
+    "context": "They talked about the leprechaun.",
+    "example": "In the old Irish tale, a leprechaun tricks a farmer who is trying to steal his gold.",
+    "distractors": [
+      "guppy",
+      "honoree",
+      "innkeeper"
+    ],
+    "synset": "oewn-09564545-n",
+    "rev": 1
+  },
+  {
+    "lemma": "purveyor",
+    "pos": "noun",
+    "rank": 17919,
+    "cefr": "C1",
+    "definition": "a person or business that supplies goods, especially food",
+    "context": "He remembered the purveyor.",
+    "example": "The restaurant buys its cheese from a local purveyor that also supplies several hotels.",
+    "distractors": [
+      "appropriateness",
+      "denunciation",
+      "strangulation"
+    ],
+    "synset": "oewn-10514884-n",
+    "rev": 1
+  }
+]

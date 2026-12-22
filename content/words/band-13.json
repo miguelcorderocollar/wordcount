@@ -1,0 +1,114 @@
+[
+  {
+    "lemma": "metabolite",
+    "pos": "noun",
+    "rank": 12023,
+    "cefr": "C2",
+    "definition": "a substance made or used in the chemical processes of living things",
+    "context": "I asked about the metabolite.",
+    "example": "When the liver breaks down the drug, it produces a metabolite that can be found in the blood.",
+    "distractors": [
+      "dandelion",
+      "undertone",
+      "seaport"
+    ],
+    "synset": "oewn-15135363-n",
+    "rev": 1
+  },
+  {
+    "lemma": "veneer",
+    "pos": "noun",
+    "rank": 12205,
+    "cefr": "C1",
+    "definition": "a thin layer of good wood covering a cheaper material",
+    "context": "I asked about the veneer.",
+    "example": "The table looks like solid oak, but it is cheap board covered with a thin veneer.",
+    "distractors": [
+      "dispersion",
+      "reagent",
+      "immunization"
+    ],
+    "synset": "oewn-04532712-n",
+    "rev": 1
+  },
+  {
+    "lemma": "drenched",
+    "pos": "adj",
+    "rank": 12478,
+    "cefr": "B2",
+    "definition": "completely wet",
+    "context": "She called it drenched.",
+    "example": "We had no umbrella in the storm and came home drenched, with water running out of our shoes.",
+    "distractors": [
+      "beheaded",
+      "audiovisual",
+      "touchy"
+    ],
+    "synset": "oewn-01700618-s",
+    "rev": 1
+  },
+  {
+    "lemma": "codex",
+    "pos": "noun",
+    "rank": 12522,
+    "cefr": "C2",
+    "definition": "a very old book written by hand, with pages instead of a scroll",
+    "context": "She told me about the codex.",
+    "example": "Unlike a long scroll, the ancient codex had separate pages that monks could turn as they read.",
+    "distractors": [
+      "lathe",
+      "metabolite",
+      "flax"
+    ],
+    "synset": "oewn-06419015-n",
+    "rev": 1
+  },
+  {
+    "lemma": "beheaded",
+    "pos": "adj",
+    "rank": 12593,
+    "cefr": "C1",
+    "definition": "killed by having the neck cut right through",
+    "context": "She called it beheaded.",
+    "example": "According to the legend, the ghost of the beheaded queen walks the castle carrying her own head.",
+    "distractors": [
+      "transcendental",
+      "faceless",
+      "khaki"
+    ],
+    "synset": "oewn-01188127-s",
+    "rev": 1
+  },
+  {
+    "lemma": "meteorology",
+    "pos": "noun",
+    "rank": 12611,
+    "cefr": "B2",
+    "definition": "the scientific study of the weather",
+    "context": "I asked about the meteorology.",
+    "example": "She studied meteorology because she wanted to understand storms and make better weather forecasts.",
+    "distractors": [
+      "flak",
+      "bistro",
+      "slowdown"
+    ],
+    "synset": "oewn-06128170-n",
+    "rev": 1
+  },
+  {
+    "lemma": "dispersion",
+    "pos": "noun",
+    "rank": 12782,
+    "cefr": "C1",
+    "definition": "the process of spreading out over a wide area",
+    "context": "She told me about the dispersion.",
+    "example": "Wind helps the dispersion of seeds, carrying them far away from the parent plant.",
+    "distractors": [
+      "veneer",
+      "thoroughbred",
+      "tenacity"
+    ],
+    "synset": "oewn-07346359-n",
+    "rev": 1
+  }
+]

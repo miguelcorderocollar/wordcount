@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "reef",
+    "pos": "noun",
+    "rank": 5386,
+    "cefr": "B2",
+    "definition": "a long line of rocks at or just below the surface of the sea",
+    "context": "They talked about the reef.",
+    "example": "The captain steered carefully, because a hidden reef could tear a hole in the bottom of the boat.",
+    "distractors": [
+      "stereotype",
+      "lantern",
+      "sausage"
+    ],
+    "synset": "oewn-09429671-n",
+    "rev": 1
+  },
+  {
+    "lemma": "terrain",
+    "pos": "noun",
+    "rank": 5440,
+    "cefr": "C1",
+    "definition": "an area of land, considered by its natural features",
+    "context": "They talked about the terrain.",
+    "example": "The rocky terrain was too steep for cars, so we had to continue on foot.",
+    "distractors": [
+      "electrode",
+      "debris",
+      "blossom"
+    ],
+    "synset": "oewn-08692301-n",
+    "rev": 1
+  },
+  {
+    "lemma": "stereotype",
+    "pos": "noun",
+    "rank": 5451,
+    "cefr": "B2",
+    "definition": "a fixed and too simple idea of what a group of people is like",
+    "context": "I asked about the stereotype.",
+    "example": "The film repeats the old stereotype that all scientists are shy men with messy hair.",
+    "distractors": [
+      "reef",
+      "electrode",
+      "sustainability"
+    ],
+    "synset": "oewn-05936372-n",
+    "rev": 1
+  },
+  {
+    "lemma": "hedge",
+    "pos": "noun",
+    "rank": 5566,
+    "cefr": "B2",
+    "definition": "a row of bushes planted close together along the edge of a garden",
+    "context": "I asked about the hedge.",
+    "example": "They planted a thick hedge around the garden so that people in the street could not look in.",
+    "distractors": [
+      "crease",
+      "puck",
+      "sausage"
+    ],
+    "synset": "oewn-03516319-n",
+    "rev": 1
+  },
+  {
+    "lemma": "debris",
+    "pos": "noun",
+    "rank": 5674,
+    "cefr": "C1",
+    "definition": "the broken pieces left after something has been destroyed",
+    "context": "I asked about the debris.",
+    "example": "After the storm, workers cleared the debris of broken roofs and fallen walls from the streets.",
+    "distractors": [
+      "clipper",
+      "terrain",
+      "apparatus"
+    ],
+    "synset": "oewn-14882048-n",
+    "rev": 1
+  },
+  {
+    "lemma": "sausage",
+    "pos": "noun",
+    "rank": 5684,
+    "cefr": "A2",
+    "definition": "a long, thin skin filled with meat cut very small and mixed with spices",
+    "context": "She told me about the sausage.",
+    "example": "He fried a pork sausage until its skin was brown, then ate it in a bread roll.",
+    "distractors": [
+      "batsman",
+      "tin",
+      "rapper"
+    ],
+    "synset": "oewn-07691372-n",
+    "rev": 1
+  },
+  {
+    "lemma": "blossom",
+    "pos": "noun",
+    "rank": 5806,
+    "cefr": "B2",
+    "definition": "a flower on a tree, especially a fruit tree",
+    "context": "She told me about the blossom.",
+    "example": "In spring the cherry trees are covered in pink blossom, weeks before any fruit appears.",
+    "distractors": [
+      "auntie",
+      "neutron",
+      "calcium"
+    ],
+    "synset": "oewn-11689786-n",
+    "rev": 1
+  },
+  {
+    "lemma": "unfold",
+    "pos": "verb",
+    "rank": 5859,
+    "cefr": "B2",
+    "definition": "to open and spread out something, such as a map or cloth",
+    "context": "They wanted to unfold it.",
+    "example": "Help me unfold this blanket so that we can spread it on the grass and sit down.",
+    "distractors": [
+      "overdose",
+      "subside",
+      "comprise"
+    ],
+    "synset": "oewn-01582662-v",
+    "rev": 1
+  }
+]

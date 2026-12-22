@@ -1,0 +1,114 @@
+[
+  {
+    "lemma": "nullity",
+    "pos": "noun",
+    "rank": 30006,
+    "cefr": "C2",
+    "definition": "a thing that has no legal force or effect",
+    "context": "I asked about the nullity.",
+    "example": "Because one partner was already married, the court declared the marriage a nullity, as if it had never happened.",
+    "distractors": [
+      "aridity",
+      "orison",
+      "qoph"
+    ],
+    "synset": "oewn-06544754-n",
+    "rev": 1
+  },
+  {
+    "lemma": "graceless",
+    "pos": "adj",
+    "rank": 30114,
+    "cefr": "C2",
+    "definition": "moving in an awkward way that is not attractive to watch",
+    "context": "She called it graceless.",
+    "example": "With a graceless jump, he tripped over his own feet and landed flat on the stage.",
+    "distractors": [
+      "accommodative",
+      "unacquainted",
+      "voidable"
+    ],
+    "synset": "oewn-01144758-s",
+    "rev": 1
+  },
+  {
+    "lemma": "saccade",
+    "pos": "noun",
+    "rank": 30205,
+    "cefr": "C2",
+    "definition": "a quick jump of the eyes from one point to another",
+    "context": "I asked about the saccade.",
+    "example": "As you read this line, your eyes make a tiny saccade from one group of words to the next.",
+    "distractors": [
+      "diffidence",
+      "gigahertz",
+      "fadeout"
+    ],
+    "synset": "oewn-00339097-n",
+    "rev": 1
+  },
+  {
+    "lemma": "entertainingly",
+    "pos": "adv",
+    "rank": 30398,
+    "cefr": "C1",
+    "definition": "in a way that is amusing and enjoyable",
+    "context": "She did it entertainingly.",
+    "example": "He spoke so entertainingly about his travels that the children laughed and begged for more stories.",
+    "distractors": [
+      "fortissimo",
+      "chaotically",
+      "advisedly"
+    ],
+    "synset": "oewn-00330871-r",
+    "rev": 1
+  },
+  {
+    "lemma": "groundling",
+    "pos": "noun",
+    "rank": 30606,
+    "cefr": "C2",
+    "definition": "a person who watched plays from the cheap standing area in Shakespeare's time",
+    "context": "They talked about the groundling.",
+    "example": "For a penny, a groundling could stand in the open yard and watch the play in the rain.",
+    "distractors": [
+      "respecter",
+      "insurrectionist",
+      "synchronizer"
+    ],
+    "synset": "oewn-10168062-n",
+    "rev": 1
+  },
+  {
+    "lemma": "disinter",
+    "pos": "verb",
+    "rank": 30736,
+    "cefr": "C2",
+    "definition": "to dig up a dead body from the place where it was buried",
+    "context": "They had to disinter him.",
+    "example": "The court gave permission to disinter the body so that experts could find out how the man died.",
+    "distractors": [
+      "masculinize",
+      "reface",
+      "mollycoddle"
+    ],
+    "synset": "oewn-02462490-v",
+    "rev": 1
+  },
+  {
+    "lemma": "aridity",
+    "pos": "noun",
+    "rank": 30789,
+    "cefr": "C2",
+    "definition": "the state of being very dry, especially because of too little rain",
+    "context": "She told me about the aridity.",
+    "example": "Few crops can survive the aridity of the plateau, where it may not rain for years.",
+    "distractors": [
+      "nullity",
+      "recessional",
+      "splenectomy"
+    ],
+    "synset": "oewn-14560852-n",
+    "rev": 1
+  }
+]

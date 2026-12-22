@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "acidic",
+    "pos": "adj",
+    "rank": 11085,
+    "cefr": "B2",
+    "definition": "tasting sharp and sour, like lemon juice or vinegar",
+    "context": "She called it acidic.",
+    "example": "The lemon dressing was so acidic that she added a spoonful of honey to balance the sour taste.",
+    "distractors": [
+      "barbaric",
+      "bureaucratic",
+      "expendable"
+    ],
+    "synset": "oewn-02377903-s",
+    "rev": 1
+  },
+  {
+    "lemma": "catheter",
+    "pos": "noun",
+    "rank": 11302,
+    "cefr": "C1",
+    "definition": "a thin tube put into the body to move fluids in or out",
+    "context": "They talked about the catheter.",
+    "example": "After the operation, a nurse inserted a catheter to drain urine from his bladder.",
+    "distractors": [
+      "reagent",
+      "immunization",
+      "conductivity"
+    ],
+    "synset": "oewn-02987924-n",
+    "rev": 1
+  },
+  {
+    "lemma": "chunky",
+    "pos": "adj",
+    "rank": 11330,
+    "cefr": "B2",
+    "definition": "full of thick, solid pieces",
+    "context": "She called it chunky.",
+    "example": "I like chunky soup with big pieces of potato and carrot, not the smooth kind.",
+    "distractors": [
+      "touchy",
+      "drenched",
+      "apologetic"
+    ],
+    "synset": "oewn-02148436-s",
+    "rev": 1
+  },
+  {
+    "lemma": "prematurely",
+    "pos": "adv",
+    "rank": 11493,
+    "cefr": "C1",
+    "definition": "too early, before the right or expected time",
+    "context": "They did it prematurely.",
+    "example": "They celebrated prematurely, because the other team scored twice in the last five minutes and won.",
+    "distractors": [
+      "visibly",
+      "experimentally",
+      "seldom"
+    ],
+    "synset": "oewn-00431857-r",
+    "rev": 1
+  },
+  {
+    "lemma": "pretext",
+    "pos": "noun",
+    "rank": 11656,
+    "cefr": "C1",
+    "definition": "a false reason given to hide the real one",
+    "context": "He remembered the pretext.",
+    "example": "She called on the pretext of asking about homework, but she really wanted to hear the gossip.",
+    "distractors": [
+      "takedown",
+      "dispersion",
+      "meteorology"
+    ],
+    "synset": "oewn-06772487-n",
+    "rev": 1
+  },
+  {
+    "lemma": "archival",
+    "pos": "adj",
+    "rank": 11802,
+    "cefr": "C1",
+    "definition": "kept in or connected with a collection of historical records",
+    "context": "I thought it was archival.",
+    "example": "The film uses archival photographs from the city library to show how the streets looked in 1900.",
+    "distractors": [
+      "khaki",
+      "acidic",
+      "beheaded"
+    ],
+    "synset": "oewn-02650874-a",
+    "rev": 1
+  },
+  {
+    "lemma": "solace",
+    "pos": "noun",
+    "rank": 11831,
+    "cefr": "C1",
+    "definition": "the comfort you get when you are sad or disappointed",
+    "context": "They talked about the solace.",
+    "example": "After her husband died, she found solace in music and in long talks with old friends.",
+    "distractors": [
+      "pretext",
+      "meteorology",
+      "slowdown"
+    ],
+    "synset": "oewn-14469627-n",
+    "rev": 1
+  },
+  {
+    "lemma": "barbaric",
+    "pos": "adj",
+    "rank": 11948,
+    "cefr": "C1",
+    "definition": "extremely cruel, in a way no civilized society should accept",
+    "context": "It seemed barbaric to me.",
+    "example": "Keeping the animals in tiny cages without water was called barbaric by everyone who saw it.",
+    "distractors": [
+      "archival",
+      "illegitimate",
+      "brownish"
+    ],
+    "synset": "oewn-00413865-s",
+    "rev": 1
+  }
+]

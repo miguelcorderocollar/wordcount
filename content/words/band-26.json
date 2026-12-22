@@ -1,0 +1,114 @@
+[
+  {
+    "lemma": "tactfully",
+    "pos": "adv",
+    "rank": 25112,
+    "cefr": "C1",
+    "definition": "in a careful way that avoids upsetting or embarrassing people",
+    "context": "She did it tactfully.",
+    "example": "He tactfully suggested another colour instead of telling her that the dress looked awful.",
+    "distractors": [
+      "contemptuously",
+      "incomparably",
+      "rashly"
+    ],
+    "synset": "oewn-00475301-r",
+    "rev": 1
+  },
+  {
+    "lemma": "digitizer",
+    "pos": "noun",
+    "rank": 25149,
+    "cefr": "C2",
+    "definition": "a device that turns sounds, images or signals into computer data",
+    "context": "He remembered the digitizer.",
+    "example": "They used a digitizer to turn the old paper maps into files that a computer could read.",
+    "distractors": [
+      "exploiter",
+      "handbill",
+      "polder"
+    ],
+    "synset": "oewn-03202130-n",
+    "rev": 1
+  },
+  {
+    "lemma": "niceness",
+    "pos": "noun",
+    "rank": 25242,
+    "cefr": "B2",
+    "definition": "the quality of being pleasant and kind to people",
+    "context": "He remembered the niceness.",
+    "example": "His niceness made new students feel welcome, as he always smiled and offered to help them.",
+    "distractors": [
+      "bookbinding",
+      "phial",
+      "outfall"
+    ],
+    "synset": "oewn-04786760-n",
+    "rev": 1
+  },
+  {
+    "lemma": "rashly",
+    "pos": "adv",
+    "rank": 25411,
+    "cefr": "C1",
+    "definition": "too quickly, without thinking about what might go wrong",
+    "context": "They did it rashly.",
+    "example": "She rashly quit her job after one bad day, and regretted it when the bills arrived.",
+    "distractors": [
+      "incomparably",
+      "tactfully",
+      "unconstitutionally"
+    ],
+    "synset": "oewn-00356438-r",
+    "rev": 1
+  },
+  {
+    "lemma": "albinism",
+    "pos": "noun",
+    "rank": 25502,
+    "cefr": "C2",
+    "definition": "a condition from birth causing very pale skin, white hair and pale eyes",
+    "context": "She told me about the albinism.",
+    "example": "Because people with albinism have little natural colour in their skin, they burn easily in the sun.",
+    "distractors": [
+      "blunderbuss",
+      "terrine",
+      "glucosamine"
+    ],
+    "synset": "oewn-14175761-n",
+    "rev": 1
+  },
+  {
+    "lemma": "glucosamine",
+    "pos": "noun",
+    "rank": 25522,
+    "cefr": "C2",
+    "definition": "a natural sugar compound in the body, often sold for joint pain",
+    "context": "I asked about the glucosamine.",
+    "example": "My father takes glucosamine tablets every morning, hoping they will ease the pain in his knees.",
+    "distractors": [
+      "hyponatremia",
+      "yawl",
+      "naris"
+    ],
+    "synset": "oewn-14776502-n",
+    "rev": 1
+  },
+  {
+    "lemma": "waylay",
+    "pos": "verb",
+    "rank": 25912,
+    "cefr": "C2",
+    "definition": "to wait for someone to pass, then stop or attack them",
+    "context": "They wanted to waylay him.",
+    "example": "Robbers used to hide in these woods to waylay travellers and steal their money.",
+    "distractors": [
+      "browbeat",
+      "outmanoeuvre",
+      "disincline"
+    ],
+    "synset": "oewn-01140630-v",
+    "rev": 1
+  }
+]

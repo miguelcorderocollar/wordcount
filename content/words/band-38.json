@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "cyprinid",
+    "pos": "noun",
+    "rank": 37148,
+    "cefr": "C2",
+    "definition": "a fish from a large river and lake family with no teeth in its jaws",
+    "context": "They talked about the cyprinid.",
+    "example": "The carp is a well-known cyprinid that lives in slow rivers and lakes and has no teeth in its jaws.",
+    "distractors": [
+      "wolframite",
+      "omphalocele",
+      "sprag"
+    ],
+    "synset": "oewn-01441762-n",
+    "rev": 1
+  },
+  {
+    "lemma": "murkiness",
+    "pos": "noun",
+    "rank": 37219,
+    "cefr": "C1",
+    "definition": "the quality of being dark, dirty or cloudy and hard to see through",
+    "context": "He remembered the murkiness.",
+    "example": "Because of the murkiness of the lake, the divers could hardly see their own hands.",
+    "distractors": [
+      "sensualist",
+      "pollinium",
+      "cyprinid"
+    ],
+    "synset": "oewn-04711046-n",
+    "rev": 1
+  },
+  {
+    "lemma": "canalisation",
+    "pos": "noun",
+    "rank": 37287,
+    "cefr": "C2",
+    "definition": "the process of turning a river into a man-made waterway",
+    "context": "I asked about the canalisation.",
+    "example": "After its canalisation, the once winding river ran straight and deep enough for large cargo boats.",
+    "distractors": [
+      "inhabitation",
+      "cathexis",
+      "electrometer"
+    ],
+    "synset": "oewn-01145128-n",
+    "rev": 1
+  },
+  {
+    "lemma": "electrometer",
+    "pos": "noun",
+    "rank": 37318,
+    "cefr": "C2",
+    "definition": "an instrument that measures voltage while taking almost no current",
+    "context": "I asked about the electrometer.",
+    "example": "The scientist used an electrometer to measure the tiny voltage between the two charged metal plates.",
+    "distractors": [
+      "chukker",
+      "chatterer",
+      "warrener"
+    ],
+    "synset": "oewn-03281607-n",
+    "rev": 1
+  },
+  {
+    "lemma": "contrasty",
+    "pos": "adj",
+    "rank": 37447,
+    "cefr": "C2",
+    "definition": "having very strong differences between light and dark areas",
+    "context": "She called it contrasty.",
+    "example": "The midday sun made the photo too contrasty, with bright white faces against deep black shadows.",
+    "distractors": [
+      "tertian",
+      "analyzable",
+      "unhewn"
+    ],
+    "synset": "oewn-01025539-a",
+    "rev": 1
+  },
+  {
+    "lemma": "unrepentantly",
+    "pos": "adv",
+    "rank": 37517,
+    "cefr": "C2",
+    "definition": "without feeling sorry for something bad you have done",
+    "context": "She did it unrepentantly.",
+    "example": "\"Yes, I ate the whole cake, and I would do it again,\" he said unrepentantly.",
+    "distractors": [
+      "plastically",
+      "sketchily",
+      "indefatigably"
+    ],
+    "synset": "oewn-00366712-r",
+    "rev": 1
+  },
+  {
+    "lemma": "backwoodsman",
+    "pos": "noun",
+    "rank": 37897,
+    "cefr": "C2",
+    "definition": "a person who lives in a wild forest far from any town",
+    "context": "He remembered the backwoodsman.",
+    "example": "The old backwoodsman hunted for his food and walked to the nearest town only twice a year.",
+    "distractors": [
+      "murkiness",
+      "exosphere",
+      "urokinase"
+    ],
+    "synset": "oewn-10132841-n",
+    "rev": 1
+  },
+  {
+    "lemma": "plastically",
+    "pos": "adv",
+    "rank": 37981,
+    "cefr": "C2",
+    "definition": "in a way that lets something be shaped without breaking",
+    "context": "It did this plastically.",
+    "example": "When heated, the metal bends plastically and keeps its new shape after it cools.",
+    "distractors": [
+      "unrepentantly",
+      "grandiosely",
+      "remorsefully"
+    ],
+    "synset": "oewn-00227180-r",
+    "rev": 1
+  }
+]

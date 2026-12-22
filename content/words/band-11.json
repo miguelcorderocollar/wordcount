@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "illegitimate",
+    "pos": "adj",
+    "rank": 10106,
+    "cefr": "C1",
+    "definition": "born to parents who are not married to each other",
+    "context": "It seemed illegitimate to me.",
+    "example": "The duke never married her mother, so as an illegitimate daughter she could not inherit his title.",
+    "distractors": [
+      "archival",
+      "beheaded",
+      "brownish"
+    ],
+    "synset": "oewn-01410437-a",
+    "rev": 1
+  },
+  {
+    "lemma": "monstrous",
+    "pos": "adj",
+    "rank": 10300,
+    "cefr": "C1",
+    "definition": "very ugly and frightening, like something from a bad dream",
+    "context": "She called it monstrous.",
+    "example": "In the story, a monstrous creature with three heads and rotting skin frightens everyone who sees it.",
+    "distractors": [
+      "acidic",
+      "illegitimate",
+      "bureaucratic"
+    ],
+    "synset": "oewn-00223219-s",
+    "rev": 1
+  },
+  {
+    "lemma": "bureaucratic",
+    "pos": "adj",
+    "rank": 10423,
+    "cefr": "C1",
+    "definition": "involving many official rules and a lot of paperwork",
+    "context": "They said it was bureaucratic.",
+    "example": "Getting a permit is a bureaucratic process, with six forms to fill in and four offices to visit.",
+    "distractors": [
+      "acidic",
+      "barbaric",
+      "monstrous"
+    ],
+    "synset": "oewn-03063024-a",
+    "rev": 1
+  },
+  {
+    "lemma": "anthropologist",
+    "pos": "noun",
+    "rank": 10456,
+    "cefr": "C1",
+    "definition": "a person who studies human societies and customs",
+    "context": "I asked about the anthropologist.",
+    "example": "The anthropologist lived in the village for two years to study the people's customs and beliefs.",
+    "distractors": [
+      "vocalist",
+      "bistro",
+      "solace"
+    ],
+    "synset": "oewn-09815764-n",
+    "rev": 1
+  },
+  {
+    "lemma": "visibly",
+    "pos": "adv",
+    "rank": 10561,
+    "cefr": "B2",
+    "definition": "in a way that other people can easily notice",
+    "context": "It was visibly like that.",
+    "example": "She was visibly nervous before her speech, and everyone could see her hands shaking.",
+    "distractors": [
+      "prematurely",
+      "professionally",
+      "experimentally"
+    ],
+    "synset": "oewn-00384120-r",
+    "rev": 1
+  },
+  {
+    "lemma": "subside",
+    "pos": "verb",
+    "rank": 10659,
+    "cefr": "C1",
+    "definition": "to gradually become less strong or severe",
+    "context": "It began to subside.",
+    "example": "Once the pain began to subside, he was able to stand up and walk slowly to the car.",
+    "distractors": [
+      "utilise",
+      "foretell",
+      "tiptoe"
+    ],
+    "synset": "oewn-00233328-v",
+    "rev": 1
+  },
+  {
+    "lemma": "meatball",
+    "pos": "noun",
+    "rank": 10813,
+    "cefr": "A2",
+    "definition": "a small round piece of chopped beef or pork, often served with pasta",
+    "context": "He remembered the meatball.",
+    "example": "Grandma rolled the minced beef into a meatball and dropped it into the hot tomato sauce.",
+    "distractors": [
+      "metabolite",
+      "codex",
+      "fob"
+    ],
+    "synset": "oewn-07887412-n",
+    "rev": 1
+  },
+  {
+    "lemma": "citadel",
+    "pos": "noun",
+    "rank": 10859,
+    "cefr": "C1",
+    "definition": "a strong castle in or above a city where people could shelter",
+    "context": "He remembered the citadel.",
+    "example": "When the enemy entered the city, the people ran up the hill to the citadel and shut its heavy gates.",
+    "distractors": [
+      "meatball",
+      "codex",
+      "flax"
+    ],
+    "synset": "oewn-02809273-n",
+    "rev": 1
+  }
+]

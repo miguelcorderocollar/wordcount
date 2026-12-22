@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "scrupulous",
+    "pos": "adj",
+    "rank": 22012,
+    "cefr": "C1",
+    "definition": "always careful to be honest and do what is right",
+    "context": "I thought it was scrupulous.",
+    "example": "A scrupulous businessman, he returned the extra money even though the customer had not noticed the mistake.",
+    "distractors": [
+      "adulterous",
+      "multiethnic",
+      "girlish"
+    ],
+    "synset": "oewn-02092595-a",
+    "rev": 1
+  },
+  {
+    "lemma": "starchy",
+    "pos": "adj",
+    "rank": 22017,
+    "cefr": "B2",
+    "definition": "containing a lot of the white substance found in potatoes and rice",
+    "context": "They said it was starchy.",
+    "example": "Starchy foods such as bread, pasta and potatoes give the body plenty of energy.",
+    "distractors": [
+      "unbuttoned",
+      "neoplastic",
+      "adulterous"
+    ],
+    "synset": "oewn-02306729-a",
+    "rev": 1
+  },
+  {
+    "lemma": "meiosis",
+    "pos": "noun",
+    "rank": 22171,
+    "cefr": "C2",
+    "definition": "a cell division that makes sex cells with half the usual chromosomes",
+    "context": "I asked about the meiosis.",
+    "example": "Through meiosis, one human cell with 46 chromosomes produces four cells with 23 chromosomes each.",
+    "distractors": [
+      "sandbank",
+      "toucan",
+      "glucosamine"
+    ],
+    "synset": "oewn-13533928-n",
+    "rev": 1
+  },
+  {
+    "lemma": "delicatessen",
+    "pos": "noun",
+    "rank": 22421,
+    "cefr": "B2",
+    "definition": "a shop that sells cooked meats, cheeses and prepared foods",
+    "context": "She told me about the delicatessen.",
+    "example": "He stopped at the delicatessen to buy sliced ham, olives and a tub of potato salad for lunch.",
+    "distractors": [
+      "topside",
+      "meiosis",
+      "manse"
+    ],
+    "synset": "oewn-03178053-n",
+    "rev": 1
+  },
+  {
+    "lemma": "adulterous",
+    "pos": "adj",
+    "rank": 22427,
+    "cefr": "C1",
+    "definition": "involving a secret love affair by someone who is married",
+    "context": "It seemed adulterous to me.",
+    "example": "His adulterous affair with a colleague ended his marriage when his wife found their letters.",
+    "distractors": [
+      "scrupulous",
+      "unbuttoned",
+      "starchy"
+    ],
+    "synset": "oewn-01555136-s",
+    "rev": 1
+  },
+  {
+    "lemma": "godliness",
+    "pos": "noun",
+    "rank": 22599,
+    "cefr": "C2",
+    "definition": "the quality of being deeply religious and living a good life",
+    "context": "I asked about the godliness.",
+    "example": "The old monk was admired for his godliness, spending his days in prayer and helping the poor.",
+    "distractors": [
+      "delicatessen",
+      "albinism",
+      "exploiter"
+    ],
+    "synset": "oewn-04834734-n",
+    "rev": 1
+  },
+  {
+    "lemma": "irresponsibly",
+    "pos": "adv",
+    "rank": 22905,
+    "cefr": "B2",
+    "definition": "without proper care for your duties or the effects of your actions",
+    "context": "They did it irresponsibly.",
+    "example": "He irresponsibly left the small children alone by the pool while he went to buy a drink.",
+    "distractors": [
+      "unconstitutionally",
+      "greedily",
+      "tactfully"
+    ],
+    "synset": "oewn-00107316-r",
+    "rev": 1
+  },
+  {
+    "lemma": "unbuttoned",
+    "pos": "adj",
+    "rank": 22938,
+    "cefr": "B2",
+    "definition": "worn open at the front, as a shirt or coat can be",
+    "context": "They said it was unbuttoned.",
+    "example": "It was so warm that he wore his shirt unbuttoned over a T-shirt.",
+    "distractors": [
+      "starchy",
+      "unadorned",
+      "undignified"
+    ],
+    "synset": "oewn-00297963-a",
+    "rev": 1
+  }
+]

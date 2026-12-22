@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "dandelion",
+    "pos": "noun",
+    "rank": 15074,
+    "cefr": "B2",
+    "definition": "a common wild plant with yellow flowers and fluffy round seed heads",
+    "context": "She told me about the dandelion.",
+    "example": "The child picked a dandelion from the grass and blew its fluffy white seeds into the air.",
+    "distractors": [
+      "lathe",
+      "splat",
+      "seaport"
+    ],
+    "synset": "oewn-12044645-n",
+    "rev": 1
+  },
+  {
+    "lemma": "seaport",
+    "pos": "noun",
+    "rank": 15171,
+    "cefr": "B1",
+    "definition": "a coastal town where large ships load and unload goods",
+    "context": "They talked about the seaport.",
+    "example": "Ships from all over the world bring goods to this busy seaport on the south coast.",
+    "distractors": [
+      "honoree",
+      "coot",
+      "denunciation"
+    ],
+    "synset": "oewn-08656633-n",
+    "rev": 1
+  },
+  {
+    "lemma": "undertone",
+    "pos": "noun",
+    "rank": 15215,
+    "cefr": "C1",
+    "definition": "a feeling or meaning that is present but not openly expressed",
+    "context": "She told me about the undertone.",
+    "example": "His words were polite, but there was an undertone of anger that made everyone uncomfortable.",
+    "distractors": [
+      "melatonin",
+      "leprechaun",
+      "dandelion"
+    ],
+    "synset": "oewn-05931441-n",
+    "rev": 1
+  },
+  {
+    "lemma": "lathe",
+    "pos": "noun",
+    "rank": 15237,
+    "cefr": "C1",
+    "definition": "a machine that spins wood or metal against a tool to shape it",
+    "context": "She told me about the lathe.",
+    "example": "She fixed the block of wood to the lathe and shaped it into a smooth bowl as it spun.",
+    "distractors": [
+      "dandelion",
+      "chinook",
+      "flathead"
+    ],
+    "synset": "oewn-03651610-n",
+    "rev": 1
+  },
+  {
+    "lemma": "experimentally",
+    "pos": "adv",
+    "rank": 15414,
+    "cefr": "C1",
+    "definition": "by means of scientific tests",
+    "context": "It was done experimentally.",
+    "example": "The idea looked good on paper, but it was only proved experimentally after years of laboratory tests.",
+    "distractors": [
+      "optimally",
+      "fearlessly",
+      "prematurely"
+    ],
+    "synset": "oewn-00085689-r",
+    "rev": 1
+  },
+  {
+    "lemma": "transcendental",
+    "pos": "adj",
+    "rank": 15461,
+    "cefr": "C2",
+    "definition": "going beyond the physical world and ordinary human experience",
+    "context": "They said it was transcendental.",
+    "example": "For her, meditation was a transcendental experience, as if she had left her body and the everyday world.",
+    "distractors": [
+      "doctrinal",
+      "compositional",
+      "inertial"
+    ],
+    "synset": "oewn-01581495-s",
+    "rev": 1
+  },
+  {
+    "lemma": "apologetic",
+    "pos": "adj",
+    "rank": 15695,
+    "cefr": "B2",
+    "definition": "showing that you are sorry for something",
+    "context": "It seemed apologetic to me.",
+    "example": "The waiter was very apologetic about the mistake and said sorry several times.",
+    "distractors": [
+      "audiovisual",
+      "disconcerting",
+      "faceless"
+    ],
+    "synset": "oewn-01635891-a",
+    "rev": 1
+  },
+  {
+    "lemma": "faceless",
+    "pos": "adj",
+    "rank": 15864,
+    "cefr": "C1",
+    "definition": "having no clear identity or character, and so seeming cold",
+    "context": "She called it faceless.",
+    "example": "I was tired of writing to a faceless company where nobody ever gave me their name.",
+    "distractors": [
+      "inertial",
+      "apologetic",
+      "transcendental"
+    ],
+    "synset": "oewn-00238075-a",
+    "rev": 1
+  }
+]

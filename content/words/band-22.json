@@ -1,0 +1,98 @@
+[
+  {
+    "lemma": "capacitive",
+    "pos": "adj",
+    "rank": 21051,
+    "cefr": "C2",
+    "definition": "relating to the ability to store electric charge",
+    "context": "They said it was capacitive.",
+    "example": "A capacitive touchscreen notices your finger because your skin changes the electric charge held at that point.",
+    "distractors": [
+      "unadorned",
+      "undignified",
+      "implacable"
+    ],
+    "synset": "oewn-02688738-a",
+    "rev": 1
+  },
+  {
+    "lemma": "finality",
+    "pos": "noun",
+    "rank": 21237,
+    "cefr": "C1",
+    "definition": "the quality of being completely settled and impossible to change",
+    "context": "He remembered the finality.",
+    "example": "She closed the door with such finality that he knew she would never come back.",
+    "distractors": [
+      "commercialism",
+      "tableland",
+      "digitizer"
+    ],
+    "synset": "oewn-04761695-n",
+    "rev": 1
+  },
+  {
+    "lemma": "implacable",
+    "pos": "adj",
+    "rank": 21382,
+    "cefr": "C2",
+    "definition": "impossible to calm or make less angry",
+    "context": "They said it was implacable.",
+    "example": "She apologised many times, but her implacable neighbour stayed angry and refused to forgive her.",
+    "distractors": [
+      "untainted",
+      "unfeasible",
+      "capacitive"
+    ],
+    "synset": "oewn-01789689-a",
+    "rev": 1
+  },
+  {
+    "lemma": "looper",
+    "pos": "noun",
+    "rank": 21727,
+    "cefr": "C2",
+    "definition": "a young moth, like a worm with legs, that arches its back when moving",
+    "context": "They talked about the looper.",
+    "example": "The looper crept along the leaf, pulling its back end up to its front legs at every step.",
+    "distractors": [
+      "titration",
+      "exploiter",
+      "destabilization"
+    ],
+    "synset": "oewn-02290920-n",
+    "rev": 1
+  },
+  {
+    "lemma": "destabilization",
+    "pos": "noun",
+    "rank": 21739,
+    "cefr": "C2",
+    "definition": "the process of making a country or system weaker and less secure",
+    "context": "They talked about the destabilization.",
+    "example": "Rising food prices led to the destabilization of the country, and its government soon fell.",
+    "distractors": [
+      "titration",
+      "godliness",
+      "finality"
+    ],
+    "synset": "oewn-01161948-n",
+    "rev": 1
+  },
+  {
+    "lemma": "castigate",
+    "pos": "verb",
+    "rank": 21885,
+    "cefr": "C2",
+    "definition": "to criticize someone very severely",
+    "context": "They wanted to castigate him.",
+    "example": "The judge went on to castigate the company for lying to its customers about the danger.",
+    "distractors": [
+      "smatter",
+      "disincline",
+      "waylay"
+    ],
+    "synset": "oewn-00825981-v",
+    "rev": 1
+  }
+]

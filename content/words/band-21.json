@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "underling",
+    "pos": "noun",
+    "rank": 20039,
+    "cefr": "C1",
+    "definition": "a person with a lower rank who takes orders from someone else",
+    "context": "He remembered the underling.",
+    "example": "The boss never made coffee himself; he always ordered an underling to do it.",
+    "distractors": [
+      "commercialism",
+      "godliness",
+      "otherness"
+    ],
+    "synset": "oewn-10689430-n",
+    "rev": 1
+  },
+  {
+    "lemma": "counterintuitive",
+    "pos": "adj",
+    "rank": 20115,
+    "cefr": "C1",
+    "definition": "opposite to what you would naturally expect to be true",
+    "context": "I thought it was counterintuitive.",
+    "example": "It sounds counterintuitive, but adding a new road can sometimes make the traffic worse.",
+    "distractors": [
+      "ulcerative",
+      "implacable",
+      "scrupulous"
+    ],
+    "synset": "oewn-01951521-s",
+    "rev": 1
+  },
+  {
+    "lemma": "fearlessly",
+    "pos": "adv",
+    "rank": 20289,
+    "cefr": "B2",
+    "definition": "in a brave way, without being afraid at all",
+    "context": "She did it fearlessly.",
+    "example": "The firefighter ran fearlessly into the burning house to rescue the old man.",
+    "distractors": [
+      "irresponsibly",
+      "rashly",
+      "greedily"
+    ],
+    "synset": "oewn-00201116-r",
+    "rev": 1
+  },
+  {
+    "lemma": "guppy",
+    "pos": "noun",
+    "rank": 20297,
+    "cefr": "C1",
+    "definition": "a tiny, often colourful fish that people keep in tanks at home",
+    "context": "He remembered the guppy.",
+    "example": "The smallest fish in our tank is a guppy with a bright orange tail.",
+    "distractors": [
+      "lyceum",
+      "underling",
+      "finality"
+    ],
+    "synset": "oewn-01451235-n",
+    "rev": 1
+  },
+  {
+    "lemma": "disobedient",
+    "pos": "adj",
+    "rank": 20444,
+    "cefr": "B2",
+    "definition": "refusing to do what someone in charge tells you",
+    "context": "I thought it was disobedient.",
+    "example": "The disobedient boy kept running in the corridor although his teacher had told him to stop.",
+    "distractors": [
+      "ulcerative",
+      "undignified",
+      "adulterous"
+    ],
+    "synset": "oewn-01618017-a",
+    "rev": 1
+  },
+  {
+    "lemma": "lyceum",
+    "pos": "noun",
+    "rank": 20558,
+    "cefr": "C2",
+    "definition": "a public hall used for talks and concerts, especially in the past",
+    "context": "She told me about the lyceum.",
+    "example": "In the 1840s, townspeople filled the lyceum every week to hear visiting speakers and musicians.",
+    "distractors": [
+      "topside",
+      "meiosis",
+      "sandbank"
+    ],
+    "synset": "oewn-03704057-n",
+    "rev": 1
+  },
+  {
+    "lemma": "ulcerative",
+    "pos": "adj",
+    "rank": 20940,
+    "cefr": "C2",
+    "definition": "causing or having open sores on the skin or inside the body",
+    "context": "It seemed ulcerative to me.",
+    "example": "The ulcerative disease left painful open sores inside his stomach that took months to heal.",
+    "distractors": [
+      "unbuttoned",
+      "counterintuitive",
+      "capacitive"
+    ],
+    "synset": "oewn-03154304-a",
+    "rev": 1
+  },
+  {
+    "lemma": "smatter",
+    "pos": "verb",
+    "rank": 20993,
+    "cefr": "C2",
+    "definition": "to speak a language with only a little knowledge of it",
+    "context": "He used to smatter it.",
+    "example": "She can smatter French well enough to order lunch, but she cannot follow a real conversation.",
+    "distractors": [
+      "waylay",
+      "castigate",
+      "venerate"
+    ],
+    "synset": "oewn-00965993-v",
+    "rev": 1
+  }
+]

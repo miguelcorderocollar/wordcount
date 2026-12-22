@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "fob",
+    "pos": "noun",
+    "rank": 13096,
+    "cefr": "C2",
+    "definition": "a small object that hangs from a key ring or watch chain",
+    "context": "She told me about the fob.",
+    "example": "His keys hung from a leather fob with his initials on it, so they were easy to find.",
+    "distractors": [
+      "chinook",
+      "takedown",
+      "dandelion"
+    ],
+    "synset": "oewn-03379824-n",
+    "rev": 1
+  },
+  {
+    "lemma": "reagent",
+    "pos": "noun",
+    "rank": 13213,
+    "cefr": "C2",
+    "definition": "a substance used to cause a chemical change or test for something",
+    "context": "I asked about the reagent.",
+    "example": "When the chemist added the reagent to the sample, it turned blue, showing that starch was present.",
+    "distractors": [
+      "undertone",
+      "lathe",
+      "conductivity"
+    ],
+    "synset": "oewn-14803141-n",
+    "rev": 1
+  },
+  {
+    "lemma": "conductivity",
+    "pos": "noun",
+    "rank": 13420,
+    "cefr": "C1",
+    "definition": "the degree to which a material lets heat or electricity pass through it",
+    "context": "He remembered the conductivity.",
+    "example": "Copper is used for electrical wires because its high conductivity lets current flow through easily.",
+    "distractors": [
+      "thoroughbred",
+      "fob",
+      "immunization"
+    ],
+    "synset": "oewn-11533251-n",
+    "rev": 1
+  },
+  {
+    "lemma": "khaki",
+    "pos": "adj",
+    "rank": 13446,
+    "cefr": "B2",
+    "definition": "of the dull yellow-brown color often used for army uniforms",
+    "context": "I thought it was khaki.",
+    "example": "The soldiers wore khaki uniforms that were hard to see against the dry, dusty ground.",
+    "distractors": [
+      "doctrinal",
+      "faceless",
+      "disconcerting"
+    ],
+    "synset": "oewn-00377883-s",
+    "rev": 1
+  },
+  {
+    "lemma": "slowdown",
+    "pos": "noun",
+    "rank": 13448,
+    "cefr": "B2",
+    "definition": "a drop in speed or in business activity",
+    "context": "They talked about the slowdown.",
+    "example": "The factory cut its working hours during the slowdown, when far fewer orders were coming in.",
+    "distractors": [
+      "tenacity",
+      "seaport",
+      "bistro"
+    ],
+    "synset": "oewn-01069501-n",
+    "rev": 1
+  },
+  {
+    "lemma": "touchy",
+    "pos": "adj",
+    "rank": 13627,
+    "cefr": "C1",
+    "definition": "easily offended or upset",
+    "context": "She called it touchy.",
+    "example": "He is touchy about his age, so even a friendly joke about birthdays makes him angry.",
+    "distractors": [
+      "drowsy",
+      "brownish",
+      "chunky"
+    ],
+    "synset": "oewn-02113789-s",
+    "rev": 1
+  },
+  {
+    "lemma": "brownish",
+    "pos": "adj",
+    "rank": 13722,
+    "cefr": "B1",
+    "definition": "having a color a bit like wood or soil",
+    "context": "I thought it was brownish.",
+    "example": "The old pages had turned brownish, as if someone had spilled weak tea on them.",
+    "distractors": [
+      "expendable",
+      "bottomless",
+      "inertial"
+    ],
+    "synset": "oewn-00373173-s",
+    "rev": 1
+  },
+  {
+    "lemma": "immunization",
+    "pos": "noun",
+    "rank": 13975,
+    "cefr": "B2",
+    "definition": "the act of protecting someone against a disease, usually by an injection",
+    "context": "They talked about the immunization.",
+    "example": "Thanks to the immunization of nearly all children, measles has become rare in this region.",
+    "distractors": [
+      "conductivity",
+      "reagent",
+      "melatonin"
+    ],
+    "synset": "oewn-00830651-n",
+    "rev": 1
+  }
+]

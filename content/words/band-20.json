@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "innkeeper",
+    "pos": "noun",
+    "rank": 19007,
+    "cefr": "B2",
+    "definition": "a person who runs a small hotel or pub, especially in the past",
+    "context": "She told me about the innkeeper.",
+    "example": "The innkeeper gave the tired travellers a hot meal and showed them to their rooms.",
+    "distractors": [
+      "thrasher",
+      "looper",
+      "underling"
+    ],
+    "synset": "oewn-10206393-n",
+    "rev": 1
+  },
+  {
+    "lemma": "dystopia",
+    "pos": "noun",
+    "rank": 19029,
+    "cefr": "C1",
+    "definition": "an imagined society where life is extremely bad and unfair",
+    "context": "I asked about the dystopia.",
+    "example": "The novel is set in a dystopia where the state watches everyone and books are against the law.",
+    "distractors": [
+      "tussle",
+      "coot",
+      "honoree"
+    ],
+    "synset": "oewn-13955246-n",
+    "rev": 1
+  },
+  {
+    "lemma": "thrasher",
+    "pos": "noun",
+    "rank": 19034,
+    "cefr": "C2",
+    "definition": "a long-tailed bird of the Americas that can copy the songs of other birds",
+    "context": "I asked about the thrasher.",
+    "example": "A thrasher sat on the fence, singing bits of songs it had copied from other birds.",
+    "distractors": [
+      "looper",
+      "innkeeper",
+      "flathead"
+    ],
+    "synset": "oewn-01590475-n",
+    "rev": 1
+  },
+  {
+    "lemma": "appropriateness",
+    "pos": "noun",
+    "rank": 19083,
+    "cefr": "C1",
+    "definition": "the quality of being right for a particular situation",
+    "context": "She told me about the appropriateness.",
+    "example": "Some parents questioned the appropriateness of showing such a frightening film to young children.",
+    "distractors": [
+      "manse",
+      "dystopia",
+      "destabilization"
+    ],
+    "synset": "oewn-04723223-n",
+    "rev": 1
+  },
+  {
+    "lemma": "coot",
+    "pos": "noun",
+    "rank": 19203,
+    "cefr": "C2",
+    "definition": "a black water bird that looks a little like a duck",
+    "context": "He remembered the coot.",
+    "example": "A black coot with a white mark above its beak swam across the pond between the ducks.",
+    "distractors": [
+      "guppy",
+      "delicatessen",
+      "godliness"
+    ],
+    "synset": "oewn-02020681-n",
+    "rev": 1
+  },
+  {
+    "lemma": "tussle",
+    "pos": "noun",
+    "rank": 19226,
+    "cefr": "C1",
+    "definition": "a short, rough struggle between people, often to get something",
+    "context": "He remembered the tussle.",
+    "example": "The two players got into a tussle over the ball, pushing and pulling until the referee stopped them.",
+    "distractors": [
+      "dystopia",
+      "lyceum",
+      "meiosis"
+    ],
+    "synset": "oewn-01174931-n",
+    "rev": 1
+  },
+  {
+    "lemma": "flathead",
+    "pos": "noun",
+    "rank": 19740,
+    "cefr": "C2",
+    "definition": "a long-bodied Pacific fish that lives on the sea floor, caught for food",
+    "context": "She told me about the flathead.",
+    "example": "They caught a large flathead near the sandy sea floor and cooked it for dinner.",
+    "distractors": [
+      "thrasher",
+      "toucan",
+      "lyceum"
+    ],
+    "synset": "oewn-02652176-n",
+    "rev": 1
+  },
+  {
+    "lemma": "nightmarish",
+    "pos": "adj",
+    "rank": 19983,
+    "cefr": "C1",
+    "definition": "extremely frightening or unpleasant, like a very bad dream",
+    "context": "She called it nightmarish.",
+    "example": "After a nightmarish flight through a violent storm, the passengers were shaking and in tears.",
+    "distractors": [
+      "starchy",
+      "counterintuitive",
+      "adulterous"
+    ],
+    "synset": "oewn-00196418-s",
+    "rev": 1
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "outfall",
+    "pos": "noun",
+    "rank": 28200,
+    "cefr": "C2",
+    "definition": "the place where a river, drain or sewer empties out",
+    "context": "They talked about the outfall.",
+    "example": "Swimming is banned near the outfall, where waste water from the town's drains flows into the sea.",
+    "distractors": [
+      "organza",
+      "saccade",
+      "myocarditis"
+    ],
+    "synset": "oewn-03865128-n",
+    "rev": 1
+  },
+  {
+    "lemma": "blunderbuss",
+    "pos": "noun",
+    "rank": 28301,
+    "cefr": "C2",
+    "definition": "an old type of gun with a short, wide barrel that opens out",
+    "context": "He remembered the blunderbuss.",
+    "example": "The guard loaded his blunderbuss, and its wide mouth sent small metal balls flying in all directions.",
+    "distractors": [
+      "gigahertz",
+      "terrine",
+      "hyponatremia"
+    ],
+    "synset": "oewn-02859517-n",
+    "rev": 1
+  },
+  {
+    "lemma": "contemptuously",
+    "pos": "adv",
+    "rank": 28543,
+    "cefr": "C2",
+    "definition": "in a way that shows you think someone deserves no respect",
+    "context": "He did it contemptuously.",
+    "example": "She laughed contemptuously at his offer, as if he were too stupid to deserve an answer.",
+    "distractors": [
+      "sociologically",
+      "advisedly",
+      "entertainingly"
+    ],
+    "synset": "oewn-00080884-r",
+    "rev": 1
+  },
+  {
+    "lemma": "terrine",
+    "pos": "noun",
+    "rank": 28643,
+    "cefr": "C2",
+    "definition": "a cold dish of chopped meat or fish cooked in a deep pot",
+    "context": "She told me about the terrine.",
+    "example": "For the first course, we had slices of cold duck terrine with toast and pickles.",
+    "distractors": [
+      "insurrectionist",
+      "groundling",
+      "blunderbuss"
+    ],
+    "synset": "oewn-07896188-n",
+    "rev": 1
+  },
+  {
+    "lemma": "hyponatremia",
+    "pos": "noun",
+    "rank": 28774,
+    "cefr": "C2",
+    "definition": "a condition in which there is too little sodium in the blood",
+    "context": "I asked about the hyponatremia.",
+    "example": "The runner drank so much water during the race that she developed hyponatremia and needed salt.",
+    "distractors": [
+      "blunderbuss",
+      "gigahertz",
+      "diffidence"
+    ],
+    "synset": "oewn-14294675-n",
+    "rev": 1
+  },
+  {
+    "lemma": "phial",
+    "pos": "noun",
+    "rank": 28808,
+    "cefr": "C2",
+    "definition": "a small glass bottle, especially one for liquid medicine",
+    "context": "He remembered the phial.",
+    "example": "The nurse opened a tiny phial and poured three drops of the medicine into a glass of water.",
+    "distractors": [
+      "yeller",
+      "felicitation",
+      "specialness"
+    ],
+    "synset": "oewn-03929501-n",
+    "rev": 1
+  },
+  {
+    "lemma": "organza",
+    "pos": "noun",
+    "rank": 28869,
+    "cefr": "C2",
+    "definition": "a thin, stiff, almost transparent cloth used for making formal dresses",
+    "context": "I asked about the organza.",
+    "example": "The wedding dress had a skirt of white organza, so light and stiff that it floated around her.",
+    "distractors": [
+      "aridity",
+      "stockroom",
+      "anchorite"
+    ],
+    "synset": "oewn-03860734-n",
+    "rev": 1
+  },
+  {
+    "lemma": "yeller",
+    "pos": "noun",
+    "rank": 28912,
+    "cefr": "C1",
+    "definition": "a person who shouts a lot",
+    "context": "She told me about the yeller.",
+    "example": "Our old coach was a yeller, and you could hear his angry voice from across the field.",
+    "distractors": [
+      "minicomputer",
+      "bookbinding",
+      "outfall"
+    ],
+    "synset": "oewn-10553540-n",
+    "rev": 1
+  }
+]

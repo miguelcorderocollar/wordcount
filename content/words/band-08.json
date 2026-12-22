@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "clipper",
+    "pos": "noun",
+    "rank": 7285,
+    "cefr": "B2",
+    "definition": "a small tool for cutting hair or nails",
+    "context": "They talked about the clipper.",
+    "example": "The barber used an electric clipper to cut the hair at the back of his neck very short.",
+    "distractors": [
+      "vocalist",
+      "superpower",
+      "anthropologist"
+    ],
+    "synset": "oewn-03048919-n",
+    "rev": 1
+  },
+  {
+    "lemma": "hourly",
+    "pos": "adj",
+    "rank": 7293,
+    "cefr": "B1",
+    "definition": "happening once every sixty minutes",
+    "context": "She called it hourly.",
+    "example": "There is an hourly bus to the airport, so if you miss the two o'clock, take the three o'clock.",
+    "distractors": [
+      "fuzzy",
+      "monumental",
+      "victorious"
+    ],
+    "synset": "oewn-01975876-s",
+    "rev": 1
+  },
+  {
+    "lemma": "overdose",
+    "pos": "verb",
+    "rank": 7344,
+    "cefr": "B2",
+    "definition": "to take so much of a drug that it is dangerous",
+    "context": "They did not overdose.",
+    "example": "People can overdose by accident if they take two different medicines that contain the same painkiller.",
+    "distractors": [
+      "utilise",
+      "unfold",
+      "subside"
+    ],
+    "synset": "oewn-00085106-v",
+    "rev": 1
+  },
+  {
+    "lemma": "breakup",
+    "pos": "noun",
+    "rank": 7475,
+    "cefr": "B2",
+    "definition": "the end of a romantic relationship",
+    "context": "He remembered the breakup.",
+    "example": "After the breakup with her boyfriend, she moved out of their flat and stayed with her sister.",
+    "distractors": [
+      "eternity",
+      "solace",
+      "meteorology"
+    ],
+    "synset": "oewn-00216181-n",
+    "rev": 1
+  },
+  {
+    "lemma": "fuzzy",
+    "pos": "adj",
+    "rank": 7670,
+    "cefr": "B2",
+    "definition": "not clear in shape or detail",
+    "context": "They said it was fuzzy.",
+    "example": "The photo was so fuzzy that we could not tell who was standing by the door.",
+    "distractors": [
+      "satisfactory",
+      "victorious",
+      "fertile"
+    ],
+    "synset": "oewn-00785203-s",
+    "rev": 1
+  },
+  {
+    "lemma": "puck",
+    "pos": "noun",
+    "rank": 7688,
+    "cefr": "B2",
+    "definition": "the hard, flat rubber disc that players hit in ice hockey",
+    "context": "She told me about the puck.",
+    "example": "The player hit the puck across the ice and past the goalkeeper to win the hockey match.",
+    "distractors": [
+      "climax",
+      "auntie",
+      "neutron"
+    ],
+    "synset": "oewn-04025935-n",
+    "rev": 1
+  },
+  {
+    "lemma": "climax",
+    "pos": "noun",
+    "rank": 7799,
+    "cefr": "B2",
+    "definition": "the most exciting or important point, usually near the end",
+    "context": "I asked about the climax.",
+    "example": "The film reaches its climax when the two brothers finally meet face to face on the bridge.",
+    "distractors": [
+      "discord",
+      "pretext",
+      "meatball"
+    ],
+    "synset": "oewn-07431643-n",
+    "rev": 1
+  },
+  {
+    "lemma": "electrode",
+    "pos": "noun",
+    "rank": 7941,
+    "cefr": "C1",
+    "definition": "a small metal part that carries current into or out of something",
+    "context": "They talked about the electrode.",
+    "example": "The nurse stuck an electrode to his chest so that the machine could record his heart's electrical signals.",
+    "distractors": [
+      "robotics",
+      "crease",
+      "puck"
+    ],
+    "synset": "oewn-03279707-n",
+    "rev": 1
+  }
+]

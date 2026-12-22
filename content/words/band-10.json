@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "robotics",
+    "pos": "noun",
+    "rank": 9008,
+    "cefr": "B2",
+    "definition": "the science of designing and building machines that can do tasks automatically",
+    "context": "He remembered the robotics.",
+    "example": "In his robotics class, he built a small machine that can pick up toys and put them away.",
+    "distractors": [
+      "citadel",
+      "codex",
+      "catheter"
+    ],
+    "synset": "oewn-06143105-n",
+    "rev": 1
+  },
+  {
+    "lemma": "utilise",
+    "pos": "verb",
+    "rank": 9159,
+    "cefr": "B2",
+    "definition": "to make practical use of something",
+    "context": "They wanted to utilise it.",
+    "example": "The school decided to utilise the empty room by turning it into a small library.",
+    "distractors": [
+      "subside",
+      "foretell",
+      "overdose"
+    ],
+    "synset": "oewn-01161188-v",
+    "rev": 1
+  },
+  {
+    "lemma": "monumental",
+    "pos": "adj",
+    "rank": 9326,
+    "cefr": "C1",
+    "definition": "extremely important and impressive",
+    "context": "I thought it was monumental.",
+    "example": "Landing on the moon was a monumental achievement that changed how people thought about space.",
+    "distractors": [
+      "drenched",
+      "touchy",
+      "chunky"
+    ],
+    "synset": "oewn-02170883-s",
+    "rev": 1
+  },
+  {
+    "lemma": "vocalist",
+    "pos": "noun",
+    "rank": 9345,
+    "cefr": "B2",
+    "definition": "a person who sings, especially with a band",
+    "context": "I asked about the vocalist.",
+    "example": "The band has a guitarist and a drummer, but it still needs a vocalist to sing the songs.",
+    "distractors": [
+      "ascent",
+      "anthropologist",
+      "dispersion"
+    ],
+    "synset": "oewn-10619214-n",
+    "rev": 1
+  },
+  {
+    "lemma": "crease",
+    "pos": "noun",
+    "rank": 9423,
+    "cefr": "B2",
+    "definition": "a line left in cloth or paper after it has been folded",
+    "context": "She told me about the crease.",
+    "example": "She ironed the shirt twice, but there was still a crease where it had been folded.",
+    "distractors": [
+      "robotics",
+      "discord",
+      "fob"
+    ],
+    "synset": "oewn-13930429-n",
+    "rev": 1
+  },
+  {
+    "lemma": "superpower",
+    "pos": "noun",
+    "rank": 9510,
+    "cefr": "B2",
+    "definition": "a country strong enough to influence events all over the world",
+    "context": "I asked about the superpower.",
+    "example": "With its huge army and economy, the country became a superpower that could influence events on every continent.",
+    "distractors": [
+      "veneer",
+      "vocalist",
+      "catheter"
+    ],
+    "synset": "oewn-08194510-n",
+    "rev": 1
+  },
+  {
+    "lemma": "discord",
+    "pos": "noun",
+    "rank": 9671,
+    "cefr": "C1",
+    "definition": "a lack of agreement between people, often leading to arguments",
+    "context": "They talked about the discord.",
+    "example": "The question of who should inherit the house caused discord in the family, and two brothers stopped speaking.",
+    "distractors": [
+      "pretext",
+      "slowdown",
+      "ascent"
+    ],
+    "synset": "oewn-14002549-n",
+    "rev": 1
+  },
+  {
+    "lemma": "ascent",
+    "pos": "noun",
+    "rank": 9709,
+    "cefr": "C1",
+    "definition": "the act of climbing or moving upwards",
+    "context": "I asked about the ascent.",
+    "example": "The ascent to the top of the mountain took six hours, but coming down took only three.",
+    "distractors": [
+      "anthropologist",
+      "vocalist",
+      "solace"
+    ],
+    "synset": "oewn-00325210-n",
+    "rev": 1
+  }
+]

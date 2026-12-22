@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "sketchily",
+    "pos": "adv",
+    "rank": 39115,
+    "cefr": "C2",
+    "definition": "in a rough way that leaves out many details",
+    "context": "It was done sketchily.",
+    "example": "The report covers the accident so sketchily that we still do not know when it happened.",
+    "distractors": [
+      "grandiosely",
+      "remorsefully",
+      "plastically"
+    ],
+    "synset": "oewn-00457913-r",
+    "rev": 1
+  },
+  {
+    "lemma": "deracinate",
+    "pos": "verb",
+    "rank": 39259,
+    "cefr": "C2",
+    "definition": "to force people to leave their homeland and culture",
+    "context": "It could deracinate them.",
+    "example": "Building the dam would deracinate whole villages, sending families to cities where nobody spoke their language.",
+    "distractors": [
+      "expostulate",
+      "factorize",
+      "masculinize"
+    ],
+    "synset": "oewn-02544219-v",
+    "rev": 1
+  },
+  {
+    "lemma": "tertian",
+    "pos": "adj",
+    "rank": 39333,
+    "cefr": "C2",
+    "definition": "describing a fever that returns every other day",
+    "context": "I thought it was tertian.",
+    "example": "His tertian fever struck on Monday, left him well on Tuesday, and came back on Wednesday.",
+    "distractors": [
+      "subacid",
+      "pantropical",
+      "unhewn"
+    ],
+    "synset": "oewn-03135632-a",
+    "rev": 1
+  },
+  {
+    "lemma": "chatterer",
+    "pos": "noun",
+    "rank": 39497,
+    "cefr": "C1",
+    "definition": "a person who talks a lot about things that do not matter",
+    "context": "She told me about the chatterer.",
+    "example": "The chatterer behind us talked about her shopping through the entire film.",
+    "distractors": [
+      "chukker",
+      "pilferer",
+      "teliospore"
+    ],
+    "synset": "oewn-09931028-n",
+    "rev": 1
+  },
+  {
+    "lemma": "wolframite",
+    "pos": "noun",
+    "rank": 39581,
+    "cefr": "C2",
+    "definition": "a dark mineral mined for the hard metal used in light bulb wires",
+    "context": "He remembered the wolframite.",
+    "example": "The miners dug up wolframite, which was later treated to produce tungsten for light bulbs.",
+    "distractors": [
+      "pollinium",
+      "kurrajong",
+      "asepsis"
+    ],
+    "synset": "oewn-15127793-n",
+    "rev": 1
+  },
+  {
+    "lemma": "pollinium",
+    "pos": "noun",
+    "rank": 39679,
+    "cefr": "C2",
+    "definition": "a mass of male flower grains that insects carry away in one piece",
+    "context": "He remembered the pollinium.",
+    "example": "As the bee left the orchid, a whole pollinium was stuck to its head, ready for the next flower.",
+    "distractors": [
+      "sprag",
+      "schottische",
+      "hogget"
+    ],
+    "synset": "oewn-11696189-n",
+    "rev": 1
+  },
+  {
+    "lemma": "cathexis",
+    "pos": "noun",
+    "rank": 39866,
+    "cefr": "C2",
+    "definition": "the fixing of emotional energy on one person, object or idea",
+    "context": "I asked about the cathexis.",
+    "example": "The therapist explained his constant thoughts about his old car as cathexis, with all his feelings invested in it.",
+    "distractors": [
+      "stinkhorn",
+      "raillery",
+      "airmanship"
+    ],
+    "synset": "oewn-09208509-n",
+    "rev": 1
+  },
+  {
+    "lemma": "airmanship",
+    "pos": "noun",
+    "rank": 39973,
+    "cefr": "C2",
+    "definition": "the skill of flying and handling a plane",
+    "context": "She told me about the airmanship.",
+    "example": "Thanks to the pilot's superb airmanship, the damaged plane landed safely in a strong wind.",
+    "distractors": [
+      "phytologist",
+      "markka",
+      "vulgarism"
+    ],
+    "synset": "oewn-05643033-n",
+    "rev": 1
+  }
+]

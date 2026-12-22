@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Favicon: rounded tile, thicker strokes so the tally holds at 16px. -->
+  <rect width="32" height="32" rx="7" fill="#FFE14D"/>
+  <g stroke="#1C1C1F" stroke-width="3.2" stroke-linecap="round" fill="none">
+    <path d="M9.5 8.5 V23.5"/>
+    <path d="M14.5 8.5 V23.5"/>
+    <path d="M19.5 8.5 V23.5"/>
+    <path d="M24.5 8.5 V23.5"/>
+    <path d="M6.5 21.5 L27 10"/>
+  </g>
+</svg>

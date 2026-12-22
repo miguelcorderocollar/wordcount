@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "undignified",
+    "pos": "adj",
+    "rank": 23220,
+    "cefr": "C1",
+    "definition": "making someone look silly and less worthy of respect",
+    "context": "She called it undignified.",
+    "example": "The mayor slipped on the ice and made an undignified landing on his bottom in front of everyone.",
+    "distractors": [
+      "unadorned",
+      "untainted",
+      "unfeasible"
+    ],
+    "synset": "oewn-00755913-a",
+    "rev": 1
+  },
+  {
+    "lemma": "unfeasible",
+    "pos": "adj",
+    "rank": 23221,
+    "cefr": "C1",
+    "definition": "not possible to do in practice",
+    "context": "It seemed unfeasible to me.",
+    "example": "Building a bridge there proved unfeasible because the water was too deep and the cost far too high.",
+    "distractors": [
+      "girlish",
+      "untainted",
+      "multiethnic"
+    ],
+    "synset": "oewn-01829060-s",
+    "rev": 1
+  },
+  {
+    "lemma": "manse",
+    "pos": "noun",
+    "rank": 23300,
+    "cefr": "C2",
+    "definition": "the house where a church minister lives",
+    "context": "He remembered the manse.",
+    "example": "The new minister and his family moved into the manse beside the church.",
+    "distractors": [
+      "tableland",
+      "niceness",
+      "topside"
+    ],
+    "synset": "oewn-03724474-n",
+    "rev": 1
+  },
+  {
+    "lemma": "toucan",
+    "pos": "noun",
+    "rank": 23464,
+    "cefr": "C1",
+    "definition": "a bird of hot American forests with a very large, colourful bill",
+    "context": "They talked about the toucan.",
+    "example": "High in the rainforest tree, a toucan used its huge orange beak to pick fruit.",
+    "distractors": [
+      "sandbank",
+      "topside",
+      "handbill"
+    ],
+    "synset": "oewn-01846024-n",
+    "rev": 1
+  },
+  {
+    "lemma": "girlish",
+    "pos": "adj",
+    "rank": 23499,
+    "cefr": "C1",
+    "definition": "typical of a young female child",
+    "context": "They said it was girlish.",
+    "example": "At eighty, my grandmother still has a girlish giggle that makes her sound about ten years old.",
+    "distractors": [
+      "unfeasible",
+      "untainted",
+      "misanthropic"
+    ],
+    "synset": "oewn-01653140-s",
+    "rev": 1
+  },
+  {
+    "lemma": "topside",
+    "pos": "noun",
+    "rank": 23584,
+    "cefr": "C2",
+    "definition": "the outer part of a ship that is above the water",
+    "context": "She told me about the topside.",
+    "example": "The crew painted the topside of the ship white and the part below the waterline red.",
+    "distractors": [
+      "glucosamine",
+      "naris",
+      "internee"
+    ],
+    "synset": "oewn-04463106-n",
+    "rev": 1
+  },
+  {
+    "lemma": "titration",
+    "pos": "noun",
+    "rank": 23915,
+    "cefr": "C2",
+    "definition": "a test of a solution's strength by slowly adding another chemical until they react",
+    "context": "He remembered the titration.",
+    "example": "In the titration, she added the base drop by drop until the acid turned pink, then calculated its concentration.",
+    "distractors": [
+      "albinism",
+      "otherness",
+      "toucan"
+    ],
+    "synset": "oewn-00649480-n",
+    "rev": 1
+  },
+  {
+    "lemma": "commercialism",
+    "pos": "noun",
+    "rank": 23944,
+    "cefr": "C1",
+    "definition": "the attitude that making money matters more than anything else",
+    "context": "I asked about the commercialism.",
+    "example": "Many people dislike the commercialism of Christmas, when shops push us to buy more and more.",
+    "distractors": [
+      "bookbinding",
+      "supernatant",
+      "rubidium"
+    ],
+    "synset": "oewn-01092370-n",
+    "rev": 1
+  }
+]

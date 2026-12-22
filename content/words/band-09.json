@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "seldom",
+    "pos": "adv",
+    "rank": 8005,
+    "cefr": "B2",
+    "definition": "not often",
+    "context": "They seldom did it.",
+    "example": "We seldom eat in restaurants because it costs too much, so tonight is a special treat.",
+    "distractors": [
+      "visibly",
+      "prematurely",
+      "professionally"
+    ],
+    "synset": "oewn-00035772-r",
+    "rev": 1
+  },
+  {
+    "lemma": "fertile",
+    "pos": "adj",
+    "rank": 8097,
+    "cefr": "B2",
+    "definition": "able to produce many healthy plants or crops",
+    "context": "She called it fertile.",
+    "example": "The soil near the river is so fertile that farmers can grow three crops a year.",
+    "distractors": [
+      "bureaucratic",
+      "chunky",
+      "satisfactory"
+    ],
+    "synset": "oewn-01085028-s",
+    "rev": 1
+  },
+  {
+    "lemma": "adjustable",
+    "pos": "adj",
+    "rank": 8269,
+    "cefr": "B2",
+    "definition": "easy to change slightly to suit different people or needs",
+    "context": "They said it was adjustable.",
+    "example": "The chair is adjustable, so you can raise or lower the seat to suit your height.",
+    "distractors": [
+      "illegitimate",
+      "barbaric",
+      "inherent"
+    ],
+    "synset": "oewn-01031301-s",
+    "rev": 1
+  },
+  {
+    "lemma": "neutron",
+    "pos": "noun",
+    "rank": 8516,
+    "cefr": "C1",
+    "definition": "a tiny part of an atom that has no electric charge",
+    "context": "He remembered the neutron.",
+    "example": "Unlike a proton, which has a positive charge, a neutron has no electric charge at all.",
+    "distractors": [
+      "batsman",
+      "auntie",
+      "metabolite"
+    ],
+    "synset": "oewn-09392431-n",
+    "rev": 1
+  },
+  {
+    "lemma": "auntie",
+    "pos": "noun",
+    "rank": 8542,
+    "cefr": "A2",
+    "definition": "an informal word for the sister of your mother or father",
+    "context": "She told me about the auntie.",
+    "example": "My auntie is three years older than my mum, and they shared a bedroom as children.",
+    "distractors": [
+      "batsman",
+      "robotics",
+      "crease"
+    ],
+    "synset": "oewn-09842904-n",
+    "rev": 1
+  },
+  {
+    "lemma": "satisfactory",
+    "pos": "adj",
+    "rank": 8568,
+    "cefr": "B2",
+    "definition": "good enough for a particular purpose",
+    "context": "I thought it was satisfactory.",
+    "example": "His test results were satisfactory, though not excellent, so he was allowed to move to the next course.",
+    "distractors": [
+      "fertile",
+      "fuzzy",
+      "victorious"
+    ],
+    "synset": "oewn-01128566-s",
+    "rev": 1
+  },
+  {
+    "lemma": "victorious",
+    "pos": "adj",
+    "rank": 8573,
+    "cefr": "B2",
+    "definition": "having won a competition or battle",
+    "context": "They said it was victorious.",
+    "example": "The victorious players lifted the cup while the losing team walked sadly off the field.",
+    "distractors": [
+      "monstrous",
+      "hourly",
+      "monumental"
+    ],
+    "synset": "oewn-02341306-s",
+    "rev": 1
+  },
+  {
+    "lemma": "batsman",
+    "pos": "noun",
+    "rank": 8857,
+    "cefr": "B2",
+    "definition": "the player who is trying to hit the ball in cricket",
+    "context": "They talked about the batsman.",
+    "example": "The batsman hit the ball over the fence and scored six runs for his cricket team.",
+    "distractors": [
+      "neutron",
+      "puck",
+      "crease"
+    ],
+    "synset": "oewn-84741596-n",
+    "rev": 1
+  }
+]

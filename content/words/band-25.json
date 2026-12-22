@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "tableland",
+    "pos": "noun",
+    "rank": 24160,
+    "cefr": "C2",
+    "definition": "a large area of high, flat ground",
+    "context": "She told me about the tableland.",
+    "example": "After a steep climb, we reached the tableland, which stretched flat for miles high above the valleys.",
+    "distractors": [
+      "manse",
+      "yeller",
+      "rubidium"
+    ],
+    "synset": "oewn-09476138-n",
+    "rev": 1
+  },
+  {
+    "lemma": "exploiter",
+    "pos": "noun",
+    "rank": 24208,
+    "cefr": "C1",
+    "definition": "a selfish person who takes advantage of others for their own gain",
+    "context": "She told me about the exploiter.",
+    "example": "The factory owner was an exploiter who grew rich by paying his workers almost nothing.",
+    "distractors": [
+      "minicomputer",
+      "digitizer",
+      "albinism"
+    ],
+    "synset": "oewn-10092334-n",
+    "rev": 1
+  },
+  {
+    "lemma": "unadorned",
+    "pos": "adj",
+    "rank": 24269,
+    "cefr": "C1",
+    "definition": "plain, with nothing added to make it more attractive",
+    "context": "I thought it was unadorned.",
+    "example": "The room was completely unadorned, with bare white walls and no pictures, curtains or rugs.",
+    "distractors": [
+      "neoplastic",
+      "misanthropic",
+      "undignified"
+    ],
+    "synset": "oewn-00060656-a",
+    "rev": 1
+  },
+  {
+    "lemma": "sandbank",
+    "pos": "noun",
+    "rank": 24434,
+    "cefr": "C1",
+    "definition": "a raised, shallow part of a river bed or sea bed where boats get stuck",
+    "context": "She told me about the sandbank.",
+    "example": "The boat got stuck on a sandbank and had to wait for the tide to rise.",
+    "distractors": [
+      "colostrum",
+      "organza",
+      "internee"
+    ],
+    "synset": "oewn-09444677-n",
+    "rev": 1
+  },
+  {
+    "lemma": "otherness",
+    "pos": "noun",
+    "rank": 24520,
+    "cefr": "C2",
+    "definition": "the quality of being different from what is known or familiar",
+    "context": "She told me about the otherness.",
+    "example": "Living abroad, she felt a constant sense of otherness, as her clothes, accent and habits set her apart.",
+    "distractors": [
+      "tableland",
+      "commercialism",
+      "toucan"
+    ],
+    "synset": "oewn-04750006-n",
+    "rev": 1
+  },
+  {
+    "lemma": "untainted",
+    "pos": "adj",
+    "rank": 24541,
+    "cefr": "C1",
+    "definition": "not spoiled or damaged by anything bad",
+    "context": "It seemed untainted to me.",
+    "example": "Her reputation remained untainted by the scandal, since everyone knew she had taken no part in it.",
+    "distractors": [
+      "unadorned",
+      "metaphoric",
+      "undignified"
+    ],
+    "synset": "oewn-00248114-s",
+    "rev": 1
+  },
+  {
+    "lemma": "greedily",
+    "pos": "adv",
+    "rank": 24663,
+    "cefr": "B2",
+    "definition": "in a way that shows you want more than you need",
+    "context": "He did it greedily.",
+    "example": "The boy greedily grabbed the last four cakes before anyone else had eaten even one.",
+    "distractors": [
+      "unconstitutionally",
+      "tactfully",
+      "incomparably"
+    ],
+    "synset": "oewn-00277821-r",
+    "rev": 1
+  },
+  {
+    "lemma": "unconstitutionally",
+    "pos": "adv",
+    "rank": 24706,
+    "cefr": "C2",
+    "definition": "in a way that breaks a country's most basic laws",
+    "context": "They did it unconstitutionally.",
+    "example": "The judges ruled that the state had acted unconstitutionally by denying citizens a right protected by the nation's founding document.",
+    "distractors": [
+      "greedily",
+      "rashly",
+      "tactfully"
+    ],
+    "synset": "oewn-00123157-r",
+    "rev": 1
+  }
+]

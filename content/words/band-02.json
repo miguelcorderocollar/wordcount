@@ -1,0 +1,114 @@
+[
+  {
+    "lemma": "immediately",
+    "pos": "adv",
+    "rank": 1058,
+    "cefr": "A2",
+    "definition": "now or at once, without waiting",
+    "context": "They did it immediately.",
+    "example": "When the fire alarm rang, everyone left the building immediately, without stopping to get their coats.",
+    "distractors": [
+      "slightly",
+      "however",
+      "naturally"
+    ],
+    "synset": "oewn-00049277-r",
+    "rev": 1
+  },
+  {
+    "lemma": "engage",
+    "pos": "verb",
+    "rank": 1351,
+    "cefr": "B2",
+    "definition": "to take part in an activity",
+    "context": "They wanted to engage in it.",
+    "example": "The club helps older people engage in sports, music and other activities with their neighbours.",
+    "distractors": [
+      "punch",
+      "utilize",
+      "comprise"
+    ],
+    "synset": "oewn-02380222-v",
+    "rev": 1
+  },
+  {
+    "lemma": "prince",
+    "pos": "noun",
+    "rank": 1598,
+    "cefr": "A2",
+    "definition": "the son of a king or queen",
+    "context": "He remembered the prince.",
+    "example": "The young prince knew that he would become king after his father.",
+    "distractors": [
+      "assistance",
+      "buck",
+      "core"
+    ],
+    "synset": "oewn-10492384-n",
+    "rev": 1
+  },
+  {
+    "lemma": "core",
+    "pos": "noun",
+    "rank": 1601,
+    "cefr": "B2",
+    "definition": "the central part of an object, such as a fruit",
+    "context": "He remembered the core.",
+    "example": "He ate the whole apple and threw the core, with its seeds, into the bin.",
+    "distractors": [
+      "squad",
+      "diva",
+      "pizza"
+    ],
+    "synset": "oewn-08541787-n",
+    "rev": 1
+  },
+  {
+    "lemma": "slightly",
+    "pos": "adv",
+    "rank": 1630,
+    "cefr": "B1",
+    "definition": "a little, but not very much",
+    "context": "It was slightly more than that.",
+    "example": "My brother is slightly taller than me, but most people don't notice the difference.",
+    "distractors": [
+      "immediately",
+      "however",
+      "naturally"
+    ],
+    "synset": "oewn-00036695-r",
+    "rev": 1
+  },
+  {
+    "lemma": "pool",
+    "pos": "noun",
+    "rank": 1634,
+    "cefr": "A1",
+    "definition": "an area of water made for people to swim in",
+    "context": "I asked about the pool.",
+    "example": "The children jumped into the pool and swam to the other side.",
+    "distractors": [
+      "core",
+      "pleasure",
+      "buffalo"
+    ],
+    "synset": "oewn-03988418-n",
+    "rev": 1
+  },
+  {
+    "lemma": "squad",
+    "pos": "noun",
+    "rank": 1755,
+    "cefr": "B2",
+    "definition": "a group of players from which a sports team is chosen",
+    "context": "She told me about the squad.",
+    "example": "There are 23 players in the squad, but only eleven of them can start the match.",
+    "distractors": [
+      "barrel",
+      "pool",
+      "mall"
+    ],
+    "synset": "oewn-08225481-n",
+    "rev": 1
+  }
+]

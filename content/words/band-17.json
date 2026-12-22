@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "bottomless",
+    "pos": "adj",
+    "rank": 16159,
+    "cefr": "B2",
+    "definition": "so deep that it seems to have no end",
+    "context": "It seemed bottomless to me.",
+    "example": "We dropped a stone into the bottomless pit and never heard it land.",
+    "distractors": [
+      "disobedient",
+      "faceless",
+      "nightmarish"
+    ],
+    "synset": "oewn-00694169-s",
+    "rev": 1
+  },
+  {
+    "lemma": "melatonin",
+    "pos": "noun",
+    "rank": 16175,
+    "cefr": "C1",
+    "definition": "a natural chemical in the body that helps control when you sleep",
+    "context": "They talked about the melatonin.",
+    "example": "As it gets dark, your brain releases more melatonin, and you begin to feel ready for bed.",
+    "distractors": [
+      "showman",
+      "tussle",
+      "splat"
+    ],
+    "synset": "oewn-05418681-n",
+    "rev": 1
+  },
+  {
+    "lemma": "tiptoe",
+    "pos": "verb",
+    "rank": 16243,
+    "cefr": "B2",
+    "definition": "to walk quietly with your heels off the ground",
+    "context": "They had to tiptoe.",
+    "example": "I had to tiptoe past the bedroom so that I would not wake the baby.",
+    "distractors": [
+      "flay",
+      "foretell",
+      "venerate"
+    ],
+    "synset": "oewn-01927976-v",
+    "rev": 1
+  },
+  {
+    "lemma": "disconcerting",
+    "pos": "adj",
+    "rank": 16314,
+    "cefr": "C1",
+    "definition": "making you feel slightly worried, confused and uncomfortable",
+    "context": "I thought it was disconcerting.",
+    "example": "It was disconcerting when the stranger already knew my name and stared at me without smiling.",
+    "distractors": [
+      "nightmarish",
+      "bottomless",
+      "doctrinal"
+    ],
+    "synset": "oewn-01814304-s",
+    "rev": 1
+  },
+  {
+    "lemma": "audiovisual",
+    "pos": "adj",
+    "rank": 16435,
+    "cefr": "B2",
+    "definition": "using both sound and pictures",
+    "context": "She called it audiovisual.",
+    "example": "The museum's audiovisual show uses film, music and recorded voices to tell the city's story.",
+    "distractors": [
+      "drowsy",
+      "apologetic",
+      "disconcerting"
+    ],
+    "synset": "oewn-02659097-a",
+    "rev": 1
+  },
+  {
+    "lemma": "chinook",
+    "pos": "noun",
+    "rank": 16507,
+    "cefr": "C2",
+    "definition": "a warm, dry wind that blows down the east side of the Rocky Mountains",
+    "context": "She told me about the chinook.",
+    "example": "The chinook blew down from the mountains and melted the snow in a few hours.",
+    "distractors": [
+      "flathead",
+      "lyceum",
+      "dystopia"
+    ],
+    "synset": "oewn-11458726-n",
+    "rev": 1
+  },
+  {
+    "lemma": "doctrinal",
+    "pos": "adj",
+    "rank": 16595,
+    "cefr": "C2",
+    "definition": "relating to the official beliefs of a church or similar group",
+    "context": "She called it doctrinal.",
+    "example": "The two churches split after a doctrinal argument about what happens to the soul after death.",
+    "distractors": [
+      "inertial",
+      "ulcerative",
+      "counterintuitive"
+    ],
+    "synset": "oewn-03017733-a",
+    "rev": 1
+  },
+  {
+    "lemma": "inertial",
+    "pos": "adj",
+    "rank": 16909,
+    "cefr": "C2",
+    "definition": "relating to how objects resist any change in their movement",
+    "context": "I thought it was inertial.",
+    "example": "When the bus stopped suddenly, inertial forces kept the passengers moving forward in their seats.",
+    "distractors": [
+      "compositional",
+      "audiovisual",
+      "doctrinal"
+    ],
+    "synset": "oewn-02759529-a",
+    "rev": 1
+  }
+]

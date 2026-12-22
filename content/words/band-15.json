@@ -1,0 +1,130 @@
+[
+  {
+    "lemma": "tenacity",
+    "pos": "noun",
+    "rank": 14041,
+    "cefr": "C1",
+    "definition": "the quality of refusing to give up",
+    "context": "They talked about the tenacity.",
+    "example": "Her tenacity paid off when, after ten failed attempts, she finally passed the pilot's exam.",
+    "distractors": [
+      "purveyor",
+      "mote",
+      "despot"
+    ],
+    "synset": "oewn-04871746-n",
+    "rev": 1
+  },
+  {
+    "lemma": "takedown",
+    "pos": "noun",
+    "rank": 14198,
+    "cefr": "C1",
+    "definition": "a wrestling move that brings a standing opponent to the ground",
+    "context": "I asked about the takedown.",
+    "example": "The wrestler grabbed his opponent's legs and scored points for a takedown when both landed on the mat.",
+    "distractors": [
+      "leprechaun",
+      "flax",
+      "melatonin"
+    ],
+    "synset": "oewn-07486654-n",
+    "rev": 1
+  },
+  {
+    "lemma": "thoroughbred",
+    "pos": "noun",
+    "rank": 14235,
+    "cefr": "C1",
+    "definition": "a horse from a pure family line, usually raised for racing",
+    "context": "I asked about the thoroughbred.",
+    "example": "The young thoroughbred came from a long line of champions and won its first race easily.",
+    "distractors": [
+      "leprechaun",
+      "undertone",
+      "strangulation"
+    ],
+    "synset": "oewn-02385883-n",
+    "rev": 1
+  },
+  {
+    "lemma": "bistro",
+    "pos": "noun",
+    "rank": 14274,
+    "cefr": "B2",
+    "definition": "a small, informal restaurant, often in French style",
+    "context": "I asked about the bistro.",
+    "example": "We had onion soup and a glass of wine at a cozy little bistro near our hotel in Paris.",
+    "distractors": [
+      "despot",
+      "flak",
+      "caw"
+    ],
+    "synset": "oewn-02847452-n",
+    "rev": 1
+  },
+  {
+    "lemma": "expendable",
+    "pos": "adj",
+    "rank": 14480,
+    "cefr": "C1",
+    "definition": "not important enough to be worth keeping or saving",
+    "context": "It seemed expendable to me.",
+    "example": "When the company needed to save money, it decided the small design team was expendable and closed it.",
+    "distractors": [
+      "transcendental",
+      "bottomless",
+      "compositional"
+    ],
+    "synset": "oewn-00935964-a",
+    "rev": 1
+  },
+  {
+    "lemma": "flak",
+    "pos": "noun",
+    "rank": 14648,
+    "cefr": "C1",
+    "definition": "a lot of strong criticism",
+    "context": "He remembered the flak.",
+    "example": "The restaurant took a lot of flak from angry customers after it doubled its prices overnight.",
+    "distractors": [
+      "gam",
+      "caw",
+      "tenacity"
+    ],
+    "synset": "oewn-06724098-n",
+    "rev": 1
+  },
+  {
+    "lemma": "flax",
+    "pos": "noun",
+    "rank": 14869,
+    "cefr": "C1",
+    "definition": "a blue-flowered plant grown for its seeds and for making linen",
+    "context": "They talked about the flax.",
+    "example": "Farmers here grow flax, whose stems give the fibers that are made into linen cloth.",
+    "distractors": [
+      "takedown",
+      "chinook",
+      "showman"
+    ],
+    "synset": "oewn-12507079-n",
+    "rev": 1
+  },
+  {
+    "lemma": "foretell",
+    "pos": "verb",
+    "rank": 14910,
+    "cefr": "C1",
+    "definition": "to say what will happen in the future",
+    "context": "She tried to foretell it.",
+    "example": "In the story, an old woman can foretell the future by looking at the stars.",
+    "distractors": [
+      "flay",
+      "tiptoe",
+      "venerate"
+    ],
+    "synset": "oewn-00919743-v",
+    "rev": 1
+  }
+]
