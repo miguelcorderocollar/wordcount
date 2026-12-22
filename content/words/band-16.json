@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "undefined",
+    "pos": "adj",
+    "rank": 15011,
+    "cefr": "C1",
+    "definition": "not clearly explained or given exact limits",
+    "context": "I thought it was undefined.",
+    "example": "Her role in the project was undefined, so nobody knew which tasks she was supposed to do.",
+    "distractors": [
+      "undiscovered",
+      "recombinant",
+      "chuffed"
+    ],
+    "synset": "oewn-00700834-a",
+    "rev": 2
+  },
+  {
     "lemma": "dandelion",
     "pos": "noun",
     "rank": 15074,
@@ -14,6 +30,22 @@
     ],
     "synset": "oewn-12044645-n",
     "rev": 1
+  },
+  {
+    "lemma": "radiating",
+    "pos": "adj",
+    "rank": 15168,
+    "cefr": "C1",
+    "definition": "spreading out in many directions from a central point",
+    "context": "She called it radiating.",
+    "example": "The old city has a central square with radiating streets that lead out to each of its gates.",
+    "distractors": [
+      "intoxicating",
+      "expectant",
+      "unexplored"
+    ],
+    "synset": "oewn-00615603-s",
+    "rev": 2
   },
   {
     "lemma": "seaport",
@@ -64,6 +96,54 @@
     "rev": 1
   },
   {
+    "lemma": "waveform",
+    "pos": "noun",
+    "rank": 15239,
+    "cefr": "C2",
+    "definition": "the shape of a sound or electrical signal shown on a graph",
+    "context": "I asked about the waveform.",
+    "example": "On the screen, the waveform of her voice rose and fell as she spoke into the microphone.",
+    "distractors": [
+      "wheelbarrow",
+      "methamphetamine",
+      "thrombosis"
+    ],
+    "synset": "oewn-07362264-n",
+    "rev": 2
+  },
+  {
+    "lemma": "fanatical",
+    "pos": "adj",
+    "rank": 15271,
+    "cefr": "C1",
+    "definition": "having far too much enthusiasm for something",
+    "context": "They said it was fanatical.",
+    "example": "He is so fanatical about football that he missed his own sister's wedding to watch a match.",
+    "distractors": [
+      "undiscovered",
+      "emotive",
+      "unexplored"
+    ],
+    "synset": "oewn-01731073-s",
+    "rev": 2
+  },
+  {
+    "lemma": "rune",
+    "pos": "noun",
+    "rank": 15387,
+    "cefr": "C2",
+    "definition": "a letter of an ancient alphabet once used in northern Europe",
+    "context": "He remembered the rune.",
+    "example": "Each rune cut into the old Viking stone stood for a different sound.",
+    "distractors": [
+      "mumps",
+      "zealot",
+      "hajji"
+    ],
+    "synset": "oewn-06853237-n",
+    "rev": 2
+  },
+  {
     "lemma": "experimentally",
     "pos": "adv",
     "rank": 15414,
@@ -96,6 +176,70 @@
     "rev": 1
   },
   {
+    "lemma": "methamphetamine",
+    "pos": "noun",
+    "rank": 15479,
+    "cefr": "C2",
+    "definition": "a strong, very addictive illegal drug that makes people feel more active",
+    "context": "They talked about the methamphetamine.",
+    "example": "The clinic helps people who are addicted to methamphetamine to stop taking the drug and recover.",
+    "distractors": [
+      "keyhole",
+      "anagram",
+      "waveform"
+    ],
+    "synset": "oewn-03759824-n",
+    "rev": 2
+  },
+  {
+    "lemma": "undiscovered",
+    "pos": "adj",
+    "rank": 15591,
+    "cefr": "B2",
+    "definition": "not yet found or known about",
+    "context": "They said it was undiscovered.",
+    "example": "Scientists believe that many undiscovered animals live in the deepest parts of the ocean.",
+    "distractors": [
+      "undefined",
+      "emotive",
+      "intoxicating"
+    ],
+    "synset": "oewn-01380745-s",
+    "rev": 2
+  },
+  {
+    "lemma": "misogynist",
+    "pos": "noun",
+    "rank": 15650,
+    "cefr": "C1",
+    "definition": "a person who hates women or thinks they are worth less",
+    "context": "I asked about the misogynist.",
+    "example": "He was called a misogynist after saying that women were not clever enough to run a company.",
+    "distractors": [
+      "divider",
+      "meringue",
+      "hotshot"
+    ],
+    "synset": "oewn-10342306-n",
+    "rev": 2
+  },
+  {
+    "lemma": "writhe",
+    "pos": "verb",
+    "rank": 15690,
+    "cefr": "C2",
+    "definition": "to twist the body about, often because of great pain",
+    "context": "They began to writhe.",
+    "example": "The player began to writhe on the ground in pain, holding his injured knee.",
+    "distractors": [
+      "extrude",
+      "unbox",
+      "overburden"
+    ],
+    "synset": "oewn-01872363-v",
+    "rev": 2
+  },
+  {
     "lemma": "apologetic",
     "pos": "adj",
     "rank": 15695,
@@ -112,6 +256,70 @@
     "rev": 1
   },
   {
+    "lemma": "divider",
+    "pos": "noun",
+    "rank": 15780,
+    "cefr": "B2",
+    "definition": "a screen or other object that separates one area from another",
+    "context": "He remembered the divider.",
+    "example": "They put a tall wooden divider in the middle of the room so that each child had some privacy.",
+    "distractors": [
+      "hypothermia",
+      "monomer",
+      "snatcher"
+    ],
+    "synset": "oewn-03900076-n",
+    "rev": 2
+  },
+  {
+    "lemma": "hajji",
+    "pos": "noun",
+    "rank": 15832,
+    "cefr": "C2",
+    "definition": "a Muslim who has made the great holy journey of their religion",
+    "context": "They talked about the hajji.",
+    "example": "After returning from Mecca, the old man was proud to be called a hajji by his neighbours.",
+    "distractors": [
+      "shad",
+      "poi",
+      "waveform"
+    ],
+    "synset": "oewn-10175844-n",
+    "rev": 2
+  },
+  {
+    "lemma": "spacy",
+    "pos": "adj",
+    "rank": 15834,
+    "cefr": "C2",
+    "definition": "not thinking clearly or fully aware of what is happening around you",
+    "context": "She called it spacy.",
+    "example": "The medicine made her feel spacy, and she kept forgetting what people had just said to her.",
+    "distractors": [
+      "presumptuous",
+      "radiating",
+      "khaki"
+    ],
+    "synset": "oewn-00612329-s",
+    "rev": 2
+  },
+  {
+    "lemma": "slurry",
+    "pos": "noun",
+    "rank": 15847,
+    "cefr": "C2",
+    "definition": "a thick mixture of a liquid and tiny solid pieces",
+    "context": "He remembered the slurry.",
+    "example": "Mix the clay powder with water until you have a smooth slurry that you can pour.",
+    "distractors": [
+      "milieu",
+      "battlefront",
+      "bevel"
+    ],
+    "synset": "oewn-14615513-n",
+    "rev": 2
+  },
+  {
     "lemma": "faceless",
     "pos": "adj",
     "rank": 15864,
@@ -126,5 +334,37 @@
     ],
     "synset": "oewn-00238075-a",
     "rev": 1
+  },
+  {
+    "lemma": "figuratively",
+    "pos": "adv",
+    "rank": 15867,
+    "cefr": "C1",
+    "definition": "in a way that uses words beyond their basic, exact meaning",
+    "context": "They did it figuratively.",
+    "example": "He was speaking figuratively when he said his head was on fire; he only had a bad headache.",
+    "distractors": [
+      "gratis",
+      "meticulously",
+      "blatantly"
+    ],
+    "synset": "oewn-00341730-r",
+    "rev": 2
+  },
+  {
+    "lemma": "hypothermia",
+    "pos": "noun",
+    "rank": 15872,
+    "cefr": "C1",
+    "definition": "a dangerous condition in which the body becomes far too cold",
+    "context": "He remembered the hypothermia.",
+    "example": "After hours lost in the snow, the climber was treated for hypothermia and slowly warmed up.",
+    "distractors": [
+      "slurry",
+      "faerie",
+      "bodega"
+    ],
+    "synset": "oewn-14067936-n",
+    "rev": 2
   }
 ]

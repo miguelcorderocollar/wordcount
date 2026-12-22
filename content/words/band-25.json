@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "reword",
+    "pos": "verb",
+    "rank": 24068,
+    "cefr": "B2",
+    "definition": "to change how something is said or written while keeping its meaning",
+    "context": "They wanted to reword it.",
+    "example": "The question confused the students, so the teacher had to reword it in simpler language.",
+    "distractors": [
+      "disabuse",
+      "conk",
+      "overstretch"
+    ],
+    "synset": "oewn-00963768-v",
+    "rev": 2
+  },
+  {
     "lemma": "tableland",
     "pos": "noun",
     "rank": 24160,
@@ -14,6 +30,54 @@
     ],
     "synset": "oewn-09476138-n",
     "rev": 1
+  },
+  {
+    "lemma": "conversationalist",
+    "pos": "noun",
+    "rank": 24171,
+    "cefr": "C1",
+    "definition": "a person who is good at talking with others in an interesting way",
+    "context": "I asked about the conversationalist.",
+    "example": "A brilliant conversationalist, he could keep a whole dinner table interested for hours.",
+    "distractors": [
+      "preservationist",
+      "bacteriophage",
+      "echolocation"
+    ],
+    "synset": "oewn-09981478-n",
+    "rev": 2
+  },
+  {
+    "lemma": "redefinition",
+    "pos": "noun",
+    "rank": 24179,
+    "cefr": "C1",
+    "definition": "the act of giving a new meaning to a word or idea",
+    "context": "He remembered the redefinition.",
+    "example": "The scientists' redefinition of the word planet meant that Pluto no longer counted as one.",
+    "distractors": [
+      "diminution",
+      "triplicate",
+      "ardor"
+    ],
+    "synset": "oewn-06758323-n",
+    "rev": 2
+  },
+  {
+    "lemma": "vagus",
+    "pos": "noun",
+    "rank": 24196,
+    "cefr": "C2",
+    "definition": "a long nerve linking the brain to the heart, lungs and stomach",
+    "context": "She told me about the vagus.",
+    "example": "Slow, deep breathing is thought to act on the vagus and help the heart slow down.",
+    "distractors": [
+      "woodsman",
+      "gneiss",
+      "effendi"
+    ],
+    "synset": "oewn-05487728-n",
+    "rev": 2
   },
   {
     "lemma": "exploiter",
@@ -48,6 +112,54 @@
     "rev": 1
   },
   {
+    "lemma": "gneiss",
+    "pos": "noun",
+    "rank": 24280,
+    "cefr": "C2",
+    "definition": "a hard rock with light and dark bands, formed by heat and pressure",
+    "context": "They talked about the gneiss.",
+    "example": "The cliff was made of gneiss, with pale and dark stripes running through the stone.",
+    "distractors": [
+      "vetch",
+      "trilby",
+      "ischium"
+    ],
+    "synset": "oewn-14913422-n",
+    "rev": 2
+  },
+  {
+    "lemma": "intramuscular",
+    "pos": "adj",
+    "rank": 24371,
+    "cefr": "C2",
+    "definition": "inside the body tissue that tightens to produce movement",
+    "context": "She called it intramuscular.",
+    "example": "The nurse gave him an intramuscular injection in the upper arm, pushing the needle deep below the skin.",
+    "distractors": [
+      "patellar",
+      "abstruse",
+      "pitiable"
+    ],
+    "synset": "oewn-02894142-a",
+    "rev": 2
+  },
+  {
+    "lemma": "rambunctious",
+    "pos": "adj",
+    "rank": 24384,
+    "cefr": "C2",
+    "definition": "noisy, full of energy and hard to control",
+    "context": "I thought it was rambunctious.",
+    "example": "The rambunctious children ran around the house shouting until their grandfather took them outside to play.",
+    "distractors": [
+      "sebaceous",
+      "homonymous",
+      "locomotor"
+    ],
+    "synset": "oewn-01670742-s",
+    "rev": 2
+  },
+  {
     "lemma": "sandbank",
     "pos": "noun",
     "rank": 24434,
@@ -62,6 +174,22 @@
     ],
     "synset": "oewn-09444677-n",
     "rev": 1
+  },
+  {
+    "lemma": "diminution",
+    "pos": "noun",
+    "rank": 24489,
+    "cefr": "C2",
+    "definition": "a reduction in the size or importance of something",
+    "context": "I asked about the diminution.",
+    "example": "Moving to a smaller office felt like a diminution of his importance in the company.",
+    "distractors": [
+      "redefinition",
+      "extensor",
+      "triplicate"
+    ],
+    "synset": "oewn-13478551-n",
+    "rev": 2
   },
   {
     "lemma": "otherness",
@@ -96,6 +224,54 @@
     "rev": 1
   },
   {
+    "lemma": "waw",
+    "pos": "noun",
+    "rank": 24542,
+    "cefr": "C2",
+    "definition": "the sixth letter of the Hebrew alphabet",
+    "context": "He remembered the waw.",
+    "example": "In her first Hebrew lesson, she learned to write waw, which comes just after the letter he.",
+    "distractors": [
+      "whippet",
+      "dromedary",
+      "cytology"
+    ],
+    "synset": "oewn-06850301-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bacteriophage",
+    "pos": "noun",
+    "rank": 24547,
+    "cefr": "C2",
+    "definition": "a virus that attacks simple one-celled living things and multiplies inside them",
+    "context": "She told me about the bacteriophage.",
+    "example": "Researchers used a bacteriophage to kill the harmful bacteria without damaging the patient's own cells.",
+    "distractors": [
+      "cytoskeleton",
+      "vagus",
+      "coppice"
+    ],
+    "synset": "oewn-01337503-n",
+    "rev": 2
+  },
+  {
+    "lemma": "whippet",
+    "pos": "noun",
+    "rank": 24620,
+    "cefr": "C2",
+    "definition": "a small, thin dog bred for racing",
+    "context": "He remembered the whippet.",
+    "example": "Her whippet looks like a small greyhound and can outrun every other dog in the park.",
+    "distractors": [
+      "waw",
+      "undine",
+      "misanthrope"
+    ],
+    "synset": "oewn-02093786-n",
+    "rev": 2
+  },
+  {
     "lemma": "greedily",
     "pos": "adv",
     "rank": 24663,
@@ -126,5 +302,53 @@
     ],
     "synset": "oewn-00123157-r",
     "rev": 1
+  },
+  {
+    "lemma": "triplicate",
+    "pos": "noun",
+    "rank": 24718,
+    "cefr": "C2",
+    "definition": "one of three copies that are exactly the same",
+    "context": "He remembered the triplicate.",
+    "example": "The office kept the original form, sent out the duplicate, and gave the triplicate to the customer.",
+    "distractors": [
+      "niceness",
+      "spitter",
+      "peephole"
+    ],
+    "synset": "oewn-04492036-n",
+    "rev": 2
+  },
+  {
+    "lemma": "undersell",
+    "pos": "verb",
+    "rank": 24886,
+    "cefr": "C1",
+    "definition": "to offer goods at a lower price than a competitor",
+    "context": "They tried to undersell him.",
+    "example": "The big supermarket can undersell local shops because it buys its goods in huge amounts.",
+    "distractors": [
+      "reword",
+      "propound",
+      "disabuse"
+    ],
+    "synset": "oewn-02356463-v",
+    "rev": 2
+  },
+  {
+    "lemma": "woodsman",
+    "pos": "noun",
+    "rank": 24893,
+    "cefr": "C1",
+    "definition": "a person who lives in the forest and knows it well",
+    "context": "She told me about the woodsman.",
+    "example": "The old woodsman knew every path in the forest and could find food there in winter.",
+    "distractors": [
+      "otherness",
+      "angiogenesis",
+      "conversationalist"
+    ],
+    "synset": "oewn-10810024-n",
+    "rev": 2
   }
 ]

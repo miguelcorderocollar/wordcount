@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "concerto",
+    "pos": "noun",
+    "rank": 11004,
+    "cefr": "C1",
+    "definition": "a long piece of music for an orchestra and usually one main player",
+    "context": "They talked about the concerto.",
+    "example": "She played the piano concerto beautifully, with the whole orchestra behind her.",
+    "distractors": [
+      "custard",
+      "hajji",
+      "workflow"
+    ],
+    "synset": "oewn-07057021-n",
+    "rev": 2
+  },
+  {
     "lemma": "acidic",
     "pos": "adj",
     "rank": 11085,
@@ -14,6 +30,38 @@
     ],
     "synset": "oewn-02377903-s",
     "rev": 1
+  },
+  {
+    "lemma": "accolade",
+    "pos": "noun",
+    "rank": 11219,
+    "cefr": "C1",
+    "definition": "an award or praise given to someone who is greatly admired",
+    "context": "They talked about the accolade.",
+    "example": "Winning the science prize was the highest accolade of her long career.",
+    "distractors": [
+      "tiara",
+      "monoxide",
+      "wormhole"
+    ],
+    "synset": "oewn-06709228-n",
+    "rev": 2
+  },
+  {
+    "lemma": "fright",
+    "pos": "noun",
+    "rank": 11295,
+    "cefr": "B1",
+    "definition": "a sudden feeling of fear",
+    "context": "They talked about the fright.",
+    "example": "The loud bang gave me such a fright that I dropped my cup.",
+    "distractors": [
+      "stalwart",
+      "genitalia",
+      "cadence"
+    ],
+    "synset": "oewn-07534492-n",
+    "rev": 2
   },
   {
     "lemma": "catheter",
@@ -48,6 +96,38 @@
     "rev": 1
   },
   {
+    "lemma": "connotation",
+    "pos": "noun",
+    "rank": 11335,
+    "cefr": "C1",
+    "definition": "an idea or feeling that a word suggests beyond its basic meaning",
+    "context": "I asked about the connotation.",
+    "example": "The word \"cheap\" often has a negative connotation, because it can suggest poor quality.",
+    "distractors": [
+      "decomposition",
+      "gratification",
+      "arbiter"
+    ],
+    "synset": "oewn-05932198-n",
+    "rev": 2
+  },
+  {
+    "lemma": "toil",
+    "pos": "verb",
+    "rank": 11424,
+    "cefr": "C1",
+    "definition": "to work very hard for a long time",
+    "context": "They had to toil.",
+    "example": "The farmers toil in the fields from sunrise to sunset during the harvest.",
+    "distractors": [
+      "hasten",
+      "sightsee",
+      "writhe"
+    ],
+    "synset": "oewn-02424873-v",
+    "rev": 2
+  },
+  {
     "lemma": "prematurely",
     "pos": "adv",
     "rank": 11493,
@@ -64,6 +144,38 @@
     "rev": 1
   },
   {
+    "lemma": "chevron",
+    "pos": "noun",
+    "rank": 11546,
+    "cefr": "C2",
+    "definition": "a V-shaped mark, often worn on a uniform to show rank",
+    "context": "They talked about the chevron.",
+    "example": "The soldier got another chevron on his sleeve when he moved up to a higher rank.",
+    "distractors": [
+      "metaphysics",
+      "chainsaw",
+      "centimetre"
+    ],
+    "synset": "oewn-07284257-n",
+    "rev": 2
+  },
+  {
+    "lemma": "emanate",
+    "pos": "verb",
+    "rank": 11583,
+    "cefr": "C1",
+    "definition": "to come out from a particular place or source",
+    "context": "We felt it emanate.",
+    "example": "Delicious smells emanate from the bakery every morning and drift down the street.",
+    "distractors": [
+      "toil",
+      "sightsee",
+      "quash"
+    ],
+    "synset": "oewn-00547272-v",
+    "rev": 2
+  },
+  {
     "lemma": "pretext",
     "pos": "noun",
     "rank": 11656,
@@ -78,6 +190,22 @@
     ],
     "synset": "oewn-06772487-n",
     "rev": 1
+  },
+  {
+    "lemma": "extremity",
+    "pos": "noun",
+    "rank": 11765,
+    "cefr": "C1",
+    "definition": "a hand or foot, at the far end of an arm or leg",
+    "context": "They talked about the extremity.",
+    "example": "In very cold weather, each extremity loses heat fast, so wear thick gloves and warm socks.",
+    "distractors": [
+      "dragonfly",
+      "kidnapper",
+      "nacho"
+    ],
+    "synset": "oewn-05574552-n",
+    "rev": 2
   },
   {
     "lemma": "archival",
@@ -112,6 +240,86 @@
     "rev": 1
   },
   {
+    "lemma": "assortment",
+    "pos": "noun",
+    "rank": 11840,
+    "cefr": "B2",
+    "definition": "a group of different kinds of the same thing",
+    "context": "She told me about the assortment.",
+    "example": "The shop sells an assortment of chocolates, some dark, some white and some filled with nuts.",
+    "distractors": [
+      "cantor",
+      "cannibal",
+      "fright"
+    ],
+    "synset": "oewn-08415730-n",
+    "rev": 2
+  },
+  {
+    "lemma": "nacho",
+    "pos": "noun",
+    "rank": 11853,
+    "cefr": "B1",
+    "definition": "a small, crisp corn chip, usually eaten with melted cheese or spicy sauce",
+    "context": "They talked about the nacho.",
+    "example": "He picked up the last nacho and used it to scoop up the melted cheese.",
+    "distractors": [
+      "tort",
+      "chevron",
+      "extremity"
+    ],
+    "synset": "oewn-07728704-n",
+    "rev": 2
+  },
+  {
+    "lemma": "chainsaw",
+    "pos": "noun",
+    "rank": 11863,
+    "cefr": "B2",
+    "definition": "a tool with a motor and fast-moving metal teeth, used to cut trees",
+    "context": "I asked about the chainsaw.",
+    "example": "The worker used a chainsaw to cut the fallen tree into short logs.",
+    "distractors": [
+      "concerto",
+      "chesterfield",
+      "tort"
+    ],
+    "synset": "oewn-03004288-n",
+    "rev": 2
+  },
+  {
+    "lemma": "gratification",
+    "pos": "noun",
+    "rank": 11868,
+    "cefr": "C1",
+    "definition": "the pleasure you feel when you get what you want",
+    "context": "I asked about the gratification.",
+    "example": "She felt deep gratification when her students finally passed the exam they had worked so hard for.",
+    "distractors": [
+      "connotation",
+      "decomposition",
+      "cantor"
+    ],
+    "synset": "oewn-14010164-n",
+    "rev": 2
+  },
+  {
+    "lemma": "decomposition",
+    "pos": "noun",
+    "rank": 11871,
+    "cefr": "C1",
+    "definition": "the natural process by which dead plants and animals slowly break down",
+    "context": "They talked about the decomposition.",
+    "example": "Warm, wet weather speeds up the decomposition of dead leaves, which soon become part of the soil.",
+    "distractors": [
+      "connotation",
+      "visor",
+      "catheter"
+    ],
+    "synset": "oewn-13479192-n",
+    "rev": 2
+  },
+  {
     "lemma": "barbaric",
     "pos": "adj",
     "rank": 11948,
@@ -126,5 +334,37 @@
     ],
     "synset": "oewn-00413865-s",
     "rev": 1
+  },
+  {
+    "lemma": "gastrointestinal",
+    "pos": "adj",
+    "rank": 11960,
+    "cefr": "C1",
+    "definition": "relating to the stomach and bowels",
+    "context": "She called it gastrointestinal.",
+    "example": "He saw a doctor about a gastrointestinal problem that gave him stomach pain after every meal.",
+    "distractors": [
+      "prenatal",
+      "fanatical",
+      "hierarchical"
+    ],
+    "synset": "oewn-02987242-a",
+    "rev": 2
+  },
+  {
+    "lemma": "monoxide",
+    "pos": "noun",
+    "rank": 11971,
+    "cefr": "C1",
+    "definition": "a compound, such as the deadly gas made by engines and faulty heaters",
+    "context": "They talked about the monoxide.",
+    "example": "Carbon monoxide has one oxygen atom in each molecule, while carbon dioxide has two.",
+    "distractors": [
+      "accolade",
+      "rut",
+      "acacia"
+    ],
+    "synset": "oewn-14978740-n",
+    "rev": 2
   }
 ]

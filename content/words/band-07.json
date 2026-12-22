@@ -1,5 +1,85 @@
 [
   {
+    "lemma": "handicap",
+    "pos": "noun",
+    "rank": 6008,
+    "cefr": "B2",
+    "definition": "a difficulty that makes it harder for someone to succeed",
+    "context": "I asked about the handicap.",
+    "example": "Not speaking the local language was a real handicap when she was looking for a job.",
+    "distractors": [
+      "mayo",
+      "cigar",
+      "kilogram"
+    ],
+    "synset": "oewn-05697054-n",
+    "rev": 2
+  },
+  {
+    "lemma": "underway",
+    "pos": "adj",
+    "rank": 6032,
+    "cefr": "B2",
+    "definition": "already started and now happening",
+    "context": "I thought it was underway.",
+    "example": "Work on the new bridge is already underway and should be finished by next summer.",
+    "distractors": [
+      "unsafe",
+      "milky",
+      "frightened"
+    ],
+    "synset": "oewn-00670007-s",
+    "rev": 2
+  },
+  {
+    "lemma": "differential",
+    "pos": "noun",
+    "rank": 6100,
+    "cefr": "C1",
+    "definition": "the gap between two amounts of the same kind, such as two rates of pay",
+    "context": "He remembered the differential.",
+    "example": "The pay differential between new and experienced staff has grown to nearly ten dollars an hour.",
+    "distractors": [
+      "excursion",
+      "appropriation",
+      "archaeologist"
+    ],
+    "synset": "oewn-04756532-n",
+    "rev": 2
+  },
+  {
+    "lemma": "serum",
+    "pos": "noun",
+    "rank": 6171,
+    "cefr": "C1",
+    "definition": "the thin, clear liquid left when the thick part of blood is removed",
+    "context": "He remembered the serum.",
+    "example": "After the blood had clotted, the nurse sent the clear serum above it to the lab for testing.",
+    "distractors": [
+      "hem",
+      "moustache",
+      "spade"
+    ],
+    "synset": "oewn-05410492-n",
+    "rev": 2
+  },
+  {
+    "lemma": "rewrite",
+    "pos": "verb",
+    "rank": 6274,
+    "cefr": "B1",
+    "definition": "to change the words of a text, usually to improve it",
+    "context": "They wanted to rewrite it.",
+    "example": "My teacher asked me to rewrite the last paragraph because the ending was not clear.",
+    "distractors": [
+      "purge",
+      "shrug",
+      "deport"
+    ],
+    "synset": "oewn-00997883-v",
+    "rev": 2
+  },
+  {
     "lemma": "inherent",
     "pos": "adj",
     "rank": 6328,
@@ -16,6 +96,22 @@
     "rev": 1
   },
   {
+    "lemma": "deport",
+    "pos": "verb",
+    "rank": 6396,
+    "cefr": "C1",
+    "definition": "to officially make a foreign person leave a country",
+    "context": "They wanted to deport him.",
+    "example": "The court decided to deport him to his home country because he had entered with a false passport.",
+    "distractors": [
+      "rebind",
+      "equate",
+      "aspire"
+    ],
+    "synset": "oewn-02504961-v",
+    "rev": 2
+  },
+  {
     "lemma": "calcium",
     "pos": "noun",
     "rank": 6401,
@@ -30,6 +126,70 @@
     ],
     "synset": "oewn-14656826-n",
     "rev": 1
+  },
+  {
+    "lemma": "scarf",
+    "pos": "noun",
+    "rank": 6438,
+    "cefr": "A2",
+    "definition": "a long piece of cloth worn around the neck to keep warm",
+    "context": "He remembered the scarf.",
+    "example": "It was freezing outside, so he wrapped a thick wool scarf around his neck.",
+    "distractors": [
+      "piston",
+      "cigar",
+      "hillside"
+    ],
+    "synset": "oewn-04150962-n",
+    "rev": 2
+  },
+  {
+    "lemma": "enjoyment",
+    "pos": "noun",
+    "rank": 6447,
+    "cefr": "B1",
+    "definition": "the pleasure you get from doing something you like",
+    "context": "She told me about the enjoyment.",
+    "example": "He plays the guitar purely for his own enjoyment and never performs for other people.",
+    "distractors": [
+      "vogue",
+      "heater",
+      "phosphate"
+    ],
+    "synset": "oewn-07506848-n",
+    "rev": 2
+  },
+  {
+    "lemma": "hen",
+    "pos": "noun",
+    "rank": 6504,
+    "cefr": "A2",
+    "definition": "an adult female chicken",
+    "context": "He remembered the hen.",
+    "example": "Our brown hen laid an egg this morning, so I had it for breakfast.",
+    "distractors": [
+      "photon",
+      "assertion",
+      "caste"
+    ],
+    "synset": "oewn-01795281-n",
+    "rev": 2
+  },
+  {
+    "lemma": "purge",
+    "pos": "verb",
+    "rank": 6510,
+    "cefr": "C1",
+    "definition": "to force people you do not want out of an organization",
+    "context": "They wanted to purge them.",
+    "example": "The new chairman purged members who disagreed with him, and half of the committee was gone within weeks.",
+    "distractors": [
+      "misplace",
+      "underline",
+      "rewrite"
+    ],
+    "synset": "oewn-02571005-v",
+    "rev": 2
   },
   {
     "lemma": "aboriginal",
@@ -80,6 +240,38 @@
     "rev": 1
   },
   {
+    "lemma": "assertion",
+    "pos": "noun",
+    "rank": 6644,
+    "cefr": "C1",
+    "definition": "a strong statement that something is true",
+    "context": "He remembered the assertion.",
+    "example": "He repeated his assertion that the test was unfair, but he offered no proof.",
+    "distractors": [
+      "fascination",
+      "enjoyment",
+      "fleece"
+    ],
+    "synset": "oewn-06742248-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cigar",
+    "pos": "noun",
+    "rank": 6677,
+    "cefr": "B2",
+    "definition": "a thick roll of dried tobacco leaves that people smoke",
+    "context": "She told me about the cigar.",
+    "example": "My grandfather used to sit on the porch after dinner and smoke a fat brown cigar.",
+    "distractors": [
+      "sultan",
+      "paddy",
+      "handicap"
+    ],
+    "synset": "oewn-03034020-n",
+    "rev": 2
+  },
+  {
     "lemma": "sustainability",
     "pos": "noun",
     "rank": 6792,
@@ -126,5 +318,69 @@
     ],
     "synset": "oewn-03646302-n",
     "rev": 1
+  },
+  {
+    "lemma": "despise",
+    "pos": "verb",
+    "rank": 6948,
+    "cefr": "C1",
+    "definition": "to dislike someone strongly and feel they deserve no respect",
+    "context": "They seemed to despise him.",
+    "example": "She despised her cousin for lying to their grandmother and refused to speak to him again.",
+    "distractors": [
+      "practise",
+      "equate",
+      "misplace"
+    ],
+    "synset": "oewn-01778720-v",
+    "rev": 2
+  },
+  {
+    "lemma": "lifelong",
+    "pos": "adj",
+    "rank": 6960,
+    "cefr": "B2",
+    "definition": "lasting through all of a person's years, until death",
+    "context": "It seemed lifelong to me.",
+    "example": "The two women met at nursery school and became lifelong friends, still talking every day at ninety.",
+    "distractors": [
+      "underway",
+      "emphasized",
+      "accustomed"
+    ],
+    "synset": "oewn-01443033-s",
+    "rev": 2
+  },
+  {
+    "lemma": "remotely",
+    "pos": "adv",
+    "rank": 6964,
+    "cefr": "B2",
+    "definition": "from far away, without being in the same place",
+    "context": "They did it remotely.",
+    "example": "She works remotely from her home in the mountains and visits the city office twice a year.",
+    "distractors": [
+      "strictly",
+      "wisely",
+      "professionally"
+    ],
+    "synset": "oewn-00442738-r",
+    "rev": 2
+  },
+  {
+    "lemma": "shrug",
+    "pos": "verb",
+    "rank": 6977,
+    "cefr": "B2",
+    "definition": "to raise your shoulders to show you do not know or care",
+    "context": "I saw her shrug.",
+    "example": "When I asked him where the keys were, he just shrugged and went back to his book.",
+    "distractors": [
+      "purge",
+      "rewrite",
+      "underline"
+    ],
+    "synset": "oewn-00033948-v",
+    "rev": 2
   }
 ]

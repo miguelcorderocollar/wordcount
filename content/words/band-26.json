@@ -1,5 +1,37 @@
 [
   {
+    "lemma": "beatnik",
+    "pos": "noun",
+    "rank": 25031,
+    "cefr": "C2",
+    "definition": "a young person in the 1950s who rejected ordinary society's dress and behaviour",
+    "context": "He remembered the beatnik.",
+    "example": "In the old film, a beatnik in a black sweater reads strange poetry in a smoky jazz cafe.",
+    "distractors": [
+      "vetch",
+      "biofeedback",
+      "freesia"
+    ],
+    "synset": "oewn-09865257-n",
+    "rev": 2
+  },
+  {
+    "lemma": "propound",
+    "pos": "verb",
+    "rank": 25033,
+    "cefr": "C2",
+    "definition": "to put forward an idea for others to consider",
+    "context": "She wanted to propound it.",
+    "example": "In his first book, the scientist propounded a new theory about how the moon was formed.",
+    "distractors": [
+      "overstretch",
+      "conk",
+      "disabuse"
+    ],
+    "synset": "oewn-00877863-v",
+    "rev": 2
+  },
+  {
     "lemma": "tactfully",
     "pos": "adv",
     "rank": 25112,
@@ -32,6 +64,54 @@
     "rev": 1
   },
   {
+    "lemma": "reunify",
+    "pos": "verb",
+    "rank": 25151,
+    "cefr": "C1",
+    "definition": "to join the separated parts of something, especially a country, together again",
+    "context": "They wanted to reunify it.",
+    "example": "After decades of separation, the leaders of both halves worked together to reunify the country under one government.",
+    "distractors": [
+      "waylay",
+      "innervate",
+      "rededicate"
+    ],
+    "synset": "oewn-02476316-v",
+    "rev": 2
+  },
+  {
+    "lemma": "coppice",
+    "pos": "noun",
+    "rank": 25181,
+    "cefr": "C2",
+    "definition": "a small wood where trees are regularly cut back to grow again",
+    "context": "He remembered the coppice.",
+    "example": "Every few years, the farmer cut the trees in the coppice, and new shoots soon grew from the stumps.",
+    "distractors": [
+      "solarium",
+      "doorframe",
+      "cytoskeleton"
+    ],
+    "synset": "oewn-08454507-n",
+    "rev": 2
+  },
+  {
+    "lemma": "biofeedback",
+    "pos": "noun",
+    "rank": 25198,
+    "cefr": "C2",
+    "definition": "a method of learning to control body functions by watching measurements of them",
+    "context": "They talked about the biofeedback.",
+    "example": "Using biofeedback, she watched her heart rate on a screen and slowly learned to bring it down.",
+    "distractors": [
+      "effendi",
+      "trilby",
+      "dolman"
+    ],
+    "synset": "oewn-05918664-n",
+    "rev": 2
+  },
+  {
     "lemma": "niceness",
     "pos": "noun",
     "rank": 25242,
@@ -46,6 +126,70 @@
     ],
     "synset": "oewn-04786760-n",
     "rev": 1
+  },
+  {
+    "lemma": "trilby",
+    "pos": "noun",
+    "rank": 25271,
+    "cefr": "C2",
+    "definition": "a soft hat with a narrow edge and a fold along the top",
+    "context": "She told me about the trilby.",
+    "example": "He tipped his grey trilby to the neighbours, then pulled its narrow brim down against the rain.",
+    "distractors": [
+      "ischium",
+      "beeper",
+      "rollerblading"
+    ],
+    "synset": "oewn-03330886-n",
+    "rev": 2
+  },
+  {
+    "lemma": "ardor",
+    "pos": "noun",
+    "rank": 25356,
+    "cefr": "C2",
+    "definition": "a very strong and warm feeling of passion",
+    "context": "He remembered the ardor.",
+    "example": "He spoke about music with such ardor that even the bored students began to listen.",
+    "distractors": [
+      "extensor",
+      "cottager",
+      "niceness"
+    ],
+    "synset": "oewn-07496515-n",
+    "rev": 2
+  },
+  {
+    "lemma": "enteric",
+    "pos": "adj",
+    "rank": 25373,
+    "cefr": "C2",
+    "definition": "relating to the long tube that carries food down from the stomach",
+    "context": "She called it enteric.",
+    "example": "Dirty drinking water can spread enteric diseases, which cause stomach pain and diarrhoea.",
+    "distractors": [
+      "mangy",
+      "loamy",
+      "euphemistic"
+    ],
+    "synset": "oewn-02946867-a",
+    "rev": 2
+  },
+  {
+    "lemma": "operatively",
+    "pos": "adv",
+    "rank": 25400,
+    "cefr": "C2",
+    "definition": "in a way that works and has an effect",
+    "context": "It was done operatively.",
+    "example": "The two safety systems are operatively connected, so when one is switched on, the other starts working too.",
+    "distractors": [
+      "axially",
+      "indifferently",
+      "rashly"
+    ],
+    "synset": "oewn-00138072-r",
+    "rev": 2
   },
   {
     "lemma": "rashly",
@@ -64,6 +208,22 @@
     "rev": 1
   },
   {
+    "lemma": "sebaceous",
+    "pos": "adj",
+    "rank": 25413,
+    "cefr": "C2",
+    "definition": "producing or containing the natural oil of the skin",
+    "context": "They said it was sebaceous.",
+    "example": "Sebaceous glands release an oily substance that keeps the skin and hair from becoming too dry.",
+    "distractors": [
+      "efferent",
+      "homonymous",
+      "unalienable"
+    ],
+    "synset": "oewn-00995782-s",
+    "rev": 2
+  },
+  {
     "lemma": "albinism",
     "pos": "noun",
     "rank": 25502,
@@ -78,6 +238,38 @@
     ],
     "synset": "oewn-14175761-n",
     "rev": 1
+  },
+  {
+    "lemma": "domine",
+    "pos": "noun",
+    "rank": 25514,
+    "cefr": "C2",
+    "definition": "a Christian minister, especially one settled in a local church",
+    "context": "They talked about the domine.",
+    "example": "The old domine had led services in the village church for thirty years and knew every family.",
+    "distractors": [
+      "switcheroo",
+      "alcalde",
+      "aioli"
+    ],
+    "synset": "oewn-10044785-n",
+    "rev": 2
+  },
+  {
+    "lemma": "echolocation",
+    "pos": "noun",
+    "rank": 25515,
+    "cefr": "C1",
+    "definition": "the finding of objects by sending out sounds that bounce back",
+    "context": "She told me about the echolocation.",
+    "example": "Bats use echolocation to catch insects in total darkness, listening for their own calls to return.",
+    "distractors": [
+      "preservationist",
+      "receptivity",
+      "digitizer"
+    ],
+    "synset": "oewn-00156617-n",
+    "rev": 2
   },
   {
     "lemma": "glucosamine",
@@ -96,6 +288,54 @@
     "rev": 1
   },
   {
+    "lemma": "solarium",
+    "pos": "noun",
+    "rank": 25624,
+    "cefr": "C2",
+    "definition": "a room with large glass walls that let in plenty of sunlight",
+    "context": "She told me about the solarium.",
+    "example": "Even in winter, the patients liked to sit in the solarium and feel the sun through the glass.",
+    "distractors": [
+      "coppice",
+      "raffia",
+      "beatnik"
+    ],
+    "synset": "oewn-04364012-n",
+    "rev": 2
+  },
+  {
+    "lemma": "overstretch",
+    "pos": "verb",
+    "rank": 25795,
+    "cefr": "C1",
+    "definition": "to damage a muscle by pulling it further than it can safely go",
+    "context": "She didn't want to overstretch it.",
+    "example": "Warm up slowly before you exercise, or you may overstretch a muscle and hurt yourself.",
+    "distractors": [
+      "conk",
+      "disincline",
+      "reunify"
+    ],
+    "synset": "oewn-00071556-v",
+    "rev": 2
+  },
+  {
+    "lemma": "aioli",
+    "pos": "noun",
+    "rank": 25812,
+    "cefr": "C1",
+    "definition": "a thick, cold sauce made with garlic and oil",
+    "context": "She told me about the aioli.",
+    "example": "We dipped our fries in a bowl of aioli and could taste the garlic for hours.",
+    "distractors": [
+      "alcalde",
+      "goldenrod",
+      "domine"
+    ],
+    "synset": "oewn-07850750-n",
+    "rev": 2
+  },
+  {
     "lemma": "waylay",
     "pos": "verb",
     "rank": 25912,
@@ -110,5 +350,37 @@
     ],
     "synset": "oewn-01140630-v",
     "rev": 1
+  },
+  {
+    "lemma": "extensor",
+    "pos": "noun",
+    "rank": 25915,
+    "cefr": "C2",
+    "definition": "a muscle that straightens a part of the body",
+    "context": "They talked about the extensor.",
+    "example": "When you straighten your bent finger, an extensor in your forearm tightens and pulls it back.",
+    "distractors": [
+      "ardor",
+      "presbyter",
+      "beignet"
+    ],
+    "synset": "oewn-05302105-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cytoskeleton",
+    "pos": "noun",
+    "rank": 25966,
+    "cefr": "C2",
+    "definition": "a network of tiny protein threads that gives a cell its shape",
+    "context": "She told me about the cytoskeleton.",
+    "example": "Without its cytoskeleton, the cell would lose its shape, much like a tent without poles.",
+    "distractors": [
+      "raffia",
+      "doorframe",
+      "redfish"
+    ],
+    "synset": "oewn-05441072-n",
+    "rev": 2
   }
 ]

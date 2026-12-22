@@ -16,6 +16,86 @@
     "rev": 1
   },
   {
+    "lemma": "saprophyte",
+    "pos": "noun",
+    "rank": 42051,
+    "cefr": "C2",
+    "definition": "a living thing that feeds on dead plants and animals",
+    "context": "I asked about the saprophyte.",
+    "example": "This mushroom is a saprophyte, getting all its food from the dead leaves on the forest floor.",
+    "distractors": [
+      "ambitiousness",
+      "pignut",
+      "inula"
+    ],
+    "synset": "oewn-13144923-n",
+    "rev": 2
+  },
+  {
+    "lemma": "ambitiousness",
+    "pos": "noun",
+    "rank": 42082,
+    "cefr": "C1",
+    "definition": "the quality of wanting very much to be successful",
+    "context": "I asked about the ambitiousness.",
+    "example": "Her ambitiousness was clear from the start, as she planned to run the company before she was thirty.",
+    "distractors": [
+      "unprofitability",
+      "pilferer",
+      "jackscrew"
+    ],
+    "synset": "oewn-04843499-n",
+    "rev": 2
+  },
+  {
+    "lemma": "calx",
+    "pos": "noun",
+    "rank": 42095,
+    "cefr": "C2",
+    "definition": "the powder left after a metal or mineral has been strongly heated",
+    "context": "He remembered the calx.",
+    "example": "The early chemist heated the metal until only a dull calx remained at the bottom of the dish.",
+    "distractors": [
+      "filaria",
+      "stonecrop",
+      "ninepin"
+    ],
+    "synset": "oewn-14814055-n",
+    "rev": 2
+  },
+  {
+    "lemma": "jackscrew",
+    "pos": "noun",
+    "rank": 42129,
+    "cefr": "C2",
+    "definition": "a device for lifting heavy things, worked by turning a threaded metal rod",
+    "context": "She told me about the jackscrew.",
+    "example": "The builders placed a jackscrew under each corner and slowly turned them to raise the old house.",
+    "distractors": [
+      "scallopini",
+      "squilla",
+      "southernwood"
+    ],
+    "synset": "oewn-03596215-n",
+    "rev": 2
+  },
+  {
+    "lemma": "unweave",
+    "pos": "verb",
+    "rank": 42191,
+    "cefr": "C1",
+    "definition": "to separate the crossed threads of a piece of cloth",
+    "context": "They wanted to unweave it.",
+    "example": "She noticed a mistake in the pattern and had to unweave the last few rows of the rug.",
+    "distractors": [
+      "miscreate",
+      "federalise",
+      "bouse"
+    ],
+    "synset": "oewn-01521954-v",
+    "rev": 2
+  },
+  {
     "lemma": "costate",
     "pos": "adj",
     "rank": 42229,
@@ -30,6 +110,22 @@
     ],
     "synset": "oewn-02028877-s",
     "rev": 1
+  },
+  {
+    "lemma": "devotedness",
+    "pos": "noun",
+    "rank": 42237,
+    "cefr": "C1",
+    "definition": "the quality of being very loving and loyal to someone",
+    "context": "I asked about the devotedness.",
+    "example": "His devotedness to his wife was plain to everyone, for he visited her in hospital every single day.",
+    "distractors": [
+      "unprofitability",
+      "frequentative",
+      "typification"
+    ],
+    "synset": "oewn-07559879-n",
+    "rev": 2
   },
   {
     "lemma": "remorsefully",
@@ -48,6 +144,54 @@
     "rev": 1
   },
   {
+    "lemma": "unanimated",
+    "pos": "adj",
+    "rank": 42323,
+    "cefr": "C1",
+    "definition": "dull and showing no energy or excitement",
+    "context": "I thought it was unanimated.",
+    "example": "The speaker's unanimated voice sent half of the audience to sleep within ten minutes.",
+    "distractors": [
+      "bracteate",
+      "unvented",
+      "uncombed"
+    ],
+    "synset": "oewn-00120219-a",
+    "rev": 2
+  },
+  {
+    "lemma": "whimsicality",
+    "pos": "noun",
+    "rank": 42335,
+    "cefr": "C2",
+    "definition": "the quality of acting on sudden, strange or funny ideas instead of reason",
+    "context": "They talked about the whimsicality.",
+    "example": "With typical whimsicality, he painted his front door with purple spots and named it Gerald.",
+    "distractors": [
+      "cellularity",
+      "prosthodontist",
+      "wolframite"
+    ],
+    "synset": "oewn-04679198-n",
+    "rev": 2
+  },
+  {
+    "lemma": "federalise",
+    "pos": "verb",
+    "rank": 42364,
+    "cefr": "C2",
+    "definition": "to join states under one central government while each keeps some powers",
+    "context": "They wanted to federalise it.",
+    "example": "The plan was to federalise the small states, giving them a shared government but keeping their local laws.",
+    "distractors": [
+      "unweave",
+      "miscreate",
+      "factorize"
+    ],
+    "synset": "oewn-00369847-v",
+    "rev": 2
+  },
+  {
     "lemma": "raillery",
     "pos": "noun",
     "rank": 42406,
@@ -64,6 +208,22 @@
     "rev": 1
   },
   {
+    "lemma": "distrait",
+    "pos": "adj",
+    "rank": 42462,
+    "cefr": "C2",
+    "definition": "not paying attention because you are worried about something else",
+    "context": "She called it distrait.",
+    "example": "He seemed distrait at dinner, worrying about his exam results and missing half of what we said.",
+    "distractors": [
+      "unanimated",
+      "specifiable",
+      "auscultatory"
+    ],
+    "synset": "oewn-00166720-s",
+    "rev": 2
+  },
+  {
     "lemma": "pilferer",
     "pos": "noun",
     "rank": 42507,
@@ -78,6 +238,54 @@
     ],
     "synset": "oewn-10635720-n",
     "rev": 1
+  },
+  {
+    "lemma": "prosthodontist",
+    "pos": "noun",
+    "rank": 42510,
+    "cefr": "C2",
+    "definition": "a dentist who specializes in replacing missing teeth with false ones",
+    "context": "I asked about the prosthodontist.",
+    "example": "After losing two teeth in a fall, he saw a prosthodontist, who fitted him with new ones.",
+    "distractors": [
+      "devotedness",
+      "whimsicality",
+      "righthander"
+    ],
+    "synset": "oewn-10478262-n",
+    "rev": 2
+  },
+  {
+    "lemma": "specifiable",
+    "pos": "adj",
+    "rank": 42649,
+    "cefr": "C2",
+    "definition": "able to be stated in an exact and detailed way",
+    "context": "I thought it was specifiable.",
+    "example": "The job has no specifiable end date, because nobody can say exactly how long the repairs will take.",
+    "distractors": [
+      "unanimated",
+      "costate",
+      "distrait"
+    ],
+    "synset": "oewn-01276143-s",
+    "rev": 2
+  },
+  {
+    "lemma": "miscreate",
+    "pos": "verb",
+    "rank": 42720,
+    "cefr": "C2",
+    "definition": "to make or shape something badly",
+    "context": "They seemed to miscreate it.",
+    "example": "Working in a hurry, the potter managed to miscreate every bowl, and none of them would stand straight.",
+    "distractors": [
+      "unweave",
+      "federalise",
+      "deracinate"
+    ],
+    "synset": "oewn-00703342-v",
+    "rev": 2
   },
   {
     "lemma": "stinkhorn",
@@ -112,6 +320,22 @@
     "rev": 1
   },
   {
+    "lemma": "righthander",
+    "pos": "noun",
+    "rank": 42866,
+    "cefr": "B2",
+    "definition": "a person whose stronger arm, used for writing, is not the left one",
+    "context": "They talked about the righthander.",
+    "example": "As a righthander, she found it almost impossible to write neatly with her left hand.",
+    "distractors": [
+      "dowitcher",
+      "germander",
+      "southernwood"
+    ],
+    "synset": "oewn-10550534-n",
+    "rev": 2
+  },
+  {
     "lemma": "auscultatory",
     "pos": "adj",
     "rank": 42900,
@@ -126,5 +350,37 @@
     ],
     "synset": "oewn-02660919-a",
     "rev": 1
+  },
+  {
+    "lemma": "rubeola",
+    "pos": "noun",
+    "rank": 42979,
+    "cefr": "C2",
+    "definition": "an illness, common in children, that causes fever and red spots and spreads easily",
+    "context": "He remembered the rubeola.",
+    "example": "The child had a fever and red spots, and the doctor said it was rubeola, or measles.",
+    "distractors": [
+      "teliospore",
+      "righthander",
+      "whimsicality"
+    ],
+    "synset": "oewn-14146526-n",
+    "rev": 2
+  },
+  {
+    "lemma": "southernwood",
+    "pos": "noun",
+    "rank": 42991,
+    "cefr": "C2",
+    "definition": "a European bush with thin, strong-smelling leaves, sometimes used in making beer",
+    "context": "They talked about the southernwood.",
+    "example": "She brushed past the southernwood by the gate, and its sharp, lemony smell filled the air.",
+    "distractors": [
+      "jackscrew",
+      "calx",
+      "rubeola"
+    ],
+    "synset": "oewn-11949760-n",
+    "rev": 2
   }
 ]

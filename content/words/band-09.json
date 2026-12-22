@@ -32,6 +32,70 @@
     "rev": 1
   },
   {
+    "lemma": "wisely",
+    "pos": "adv",
+    "rank": 8111,
+    "cefr": "B1",
+    "definition": "in a way that shows good judgement",
+    "context": "They did it wisely.",
+    "example": "She spent her prize money wisely, paying off her debts and saving the rest.",
+    "distractors": [
+      "remotely",
+      "instinctively",
+      "blatantly"
+    ],
+    "synset": "oewn-00202999-r",
+    "rev": 2
+  },
+  {
+    "lemma": "pediatric",
+    "pos": "adj",
+    "rank": 8170,
+    "cefr": "C1",
+    "definition": "connected with the medical care of children",
+    "context": "It seemed pediatric to me.",
+    "example": "The pediatric ward has colourful walls and toys to help young patients feel at home.",
+    "distractors": [
+      "improper",
+      "adjustable",
+      "inventive"
+    ],
+    "synset": "oewn-02904889-a",
+    "rev": 2
+  },
+  {
+    "lemma": "golfer",
+    "pos": "noun",
+    "rank": 8204,
+    "cefr": "B1",
+    "definition": "a person who hits a small ball into holes across a large grass course",
+    "context": "He remembered the golfer.",
+    "example": "The golfer picked a club from her bag and hit the ball straight towards the ninth hole.",
+    "distractors": [
+      "lac",
+      "proton",
+      "kidnapper"
+    ],
+    "synset": "oewn-10156479-n",
+    "rev": 2
+  },
+  {
+    "lemma": "caste",
+    "pos": "noun",
+    "rank": 8214,
+    "cefr": "C1",
+    "definition": "a social class that Hindus are traditionally born into",
+    "context": "They talked about the caste.",
+    "example": "In the village, people once had to marry someone from the same caste as their parents.",
+    "distractors": [
+      "ballroom",
+      "miscarriage",
+      "broccoli"
+    ],
+    "synset": "oewn-08323124-n",
+    "rev": 2
+  },
+  {
     "lemma": "adjustable",
     "pos": "adj",
     "rank": 8269,
@@ -46,6 +110,70 @@
     ],
     "synset": "oewn-01031301-s",
     "rev": 1
+  },
+  {
+    "lemma": "archaeologist",
+    "pos": "noun",
+    "rank": 8348,
+    "cefr": "B2",
+    "definition": "a person who studies ancient people by digging up what they left behind",
+    "context": "They talked about the archaeologist.",
+    "example": "The archaeologist carefully brushed the soil away from a pot buried two thousand years ago.",
+    "distractors": [
+      "shortlist",
+      "pedigree",
+      "paranoia"
+    ],
+    "synset": "oewn-09824229-n",
+    "rev": 2
+  },
+  {
+    "lemma": "excursion",
+    "pos": "noun",
+    "rank": 8351,
+    "cefr": "B1",
+    "definition": "a short trip made for pleasure, often by a group",
+    "context": "They talked about the excursion.",
+    "example": "The hotel arranged a one-day excursion to the island, with lunch on the boat.",
+    "distractors": [
+      "folly",
+      "estimation",
+      "binder"
+    ],
+    "synset": "oewn-00312635-n",
+    "rev": 2
+  },
+  {
+    "lemma": "finch",
+    "pos": "noun",
+    "rank": 8410,
+    "cefr": "C1",
+    "definition": "a small singing bird with a short, thick mouth for breaking seeds",
+    "context": "They talked about the finch.",
+    "example": "A little finch landed on the feeder and cracked open a sunflower seed with its beak.",
+    "distractors": [
+      "hem",
+      "chevron",
+      "spade"
+    ],
+    "synset": "oewn-01532313-n",
+    "rev": 2
+  },
+  {
+    "lemma": "improper",
+    "pos": "adj",
+    "rank": 8478,
+    "cefr": "B2",
+    "definition": "not right or suitable for the situation",
+    "context": "It seemed improper to me.",
+    "example": "The machine broke because of improper use, so the company refused to repair it for free.",
+    "distractors": [
+      "pediatric",
+      "gastrointestinal",
+      "obedient"
+    ],
+    "synset": "oewn-01886613-a",
+    "rev": 2
   },
   {
     "lemma": "neutron",
@@ -64,6 +192,22 @@
     "rev": 1
   },
   {
+    "lemma": "proton",
+    "pos": "noun",
+    "rank": 8530,
+    "cefr": "B2",
+    "definition": "a tiny particle with a positive charge, found in the centre of an atom",
+    "context": "He remembered the proton.",
+    "example": "A hydrogen atom usually has just one proton in its centre and one electron around it.",
+    "distractors": [
+      "chainsaw",
+      "lac",
+      "concerto"
+    ],
+    "synset": "oewn-09422912-n",
+    "rev": 2
+  },
+  {
     "lemma": "auntie",
     "pos": "noun",
     "rank": 8542,
@@ -78,6 +222,22 @@
     ],
     "synset": "oewn-09842904-n",
     "rev": 1
+  },
+  {
+    "lemma": "hangover",
+    "pos": "noun",
+    "rank": 8553,
+    "cefr": "B2",
+    "definition": "a headache and sick feeling the day after drinking too much alcohol",
+    "context": "He remembered the hangover.",
+    "example": "He woke up with a terrible hangover after drinking too much wine at the wedding.",
+    "distractors": [
+      "golfer",
+      "archaeologist",
+      "hillside"
+    ],
+    "synset": "oewn-14470631-n",
+    "rev": 2
   },
   {
     "lemma": "satisfactory",
@@ -112,6 +272,54 @@
     "rev": 1
   },
   {
+    "lemma": "photon",
+    "pos": "noun",
+    "rank": 8655,
+    "cefr": "C1",
+    "definition": "a single particle of light",
+    "context": "He remembered the photon.",
+    "example": "The sensor is so sensitive that it can detect a single photon coming from a distant star.",
+    "distractors": [
+      "fright",
+      "breakup",
+      "hen"
+    ],
+    "synset": "oewn-09414116-n",
+    "rev": 2
+  },
+  {
+    "lemma": "spade",
+    "pos": "noun",
+    "rank": 8749,
+    "cefr": "B1",
+    "definition": "a garden tool with a long handle and flat blade, used for digging",
+    "context": "She told me about the spade.",
+    "example": "He pushed the spade into the soil with his foot and began digging a hole for the tree.",
+    "distractors": [
+      "paranoia",
+      "finch",
+      "nacho"
+    ],
+    "synset": "oewn-04273596-n",
+    "rev": 2
+  },
+  {
+    "lemma": "restroom",
+    "pos": "noun",
+    "rank": 8813,
+    "cefr": "A2",
+    "definition": "a room with toilets in a public building",
+    "context": "He remembered the restroom.",
+    "example": "Excuse me, is there a restroom in this shop where I can wash my hands?",
+    "distractors": [
+      "fleece",
+      "fascination",
+      "photon"
+    ],
+    "synset": "oewn-04025061-n",
+    "rev": 2
+  },
+  {
     "lemma": "batsman",
     "pos": "noun",
     "rank": 8857,
@@ -126,5 +334,53 @@
     ],
     "synset": "oewn-84741596-n",
     "rev": 1
+  },
+  {
+    "lemma": "ballroom",
+    "pos": "noun",
+    "rank": 8920,
+    "cefr": "B2",
+    "definition": "a very large room where formal dances are held",
+    "context": "They talked about the ballroom.",
+    "example": "Hundreds of couples danced under the bright lights of the hotel's ballroom.",
+    "distractors": [
+      "caste",
+      "photon",
+      "phosphate"
+    ],
+    "synset": "oewn-02786347-n",
+    "rev": 2
+  },
+  {
+    "lemma": "rebind",
+    "pos": "verb",
+    "rank": 8932,
+    "cefr": "C2",
+    "definition": "to put a new cover on an old book",
+    "context": "They wanted to rebind it.",
+    "example": "The pages of the old dictionary were falling out, so she paid a craftsman to rebind it.",
+    "distractors": [
+      "underline",
+      "plunder",
+      "sightsee"
+    ],
+    "synset": "oewn-01338689-v",
+    "rev": 2
+  },
+  {
+    "lemma": "tyranny",
+    "pos": "noun",
+    "rank": 8989,
+    "cefr": "C1",
+    "definition": "the cruel and unfair rule of one person with total power",
+    "context": "They talked about the tyranny.",
+    "example": "After years of tyranny, the people finally removed the cruel king and chose their own leaders.",
+    "distractors": [
+      "accolade",
+      "monoxide",
+      "barrage"
+    ],
+    "synset": "oewn-08457622-n",
+    "rev": 2
   }
 ]

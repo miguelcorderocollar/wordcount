@@ -1,5 +1,37 @@
 [
   {
+    "lemma": "flavivirus",
+    "pos": "noun",
+    "rank": 35002,
+    "cefr": "C2",
+    "definition": "any of a group of germs, often insect-spread, including the cause of yellow fever",
+    "context": "She told me about the flavivirus.",
+    "example": "The illness is caused by a flavivirus that passes to people through mosquito bites.",
+    "distractors": [
+      "kalmia",
+      "origanum",
+      "coquetry"
+    ],
+    "synset": "oewn-01335436-n",
+    "rev": 2
+  },
+  {
+    "lemma": "camarilla",
+    "pos": "noun",
+    "rank": 35043,
+    "cefr": "C2",
+    "definition": "a small secret group of advisers who plot to gain power",
+    "context": "I asked about the camarilla.",
+    "example": "The young king made few decisions himself, as a camarilla of scheming advisers controlled him from behind the scenes.",
+    "distractors": [
+      "eyeshade",
+      "ninepin",
+      "melasma"
+    ],
+    "synset": "oewn-08258719-n",
+    "rev": 2
+  },
+  {
     "lemma": "nasopharynx",
     "pos": "noun",
     "rank": 35089,
@@ -14,6 +46,22 @@
     ],
     "synset": "oewn-05536487-n",
     "rev": 1
+  },
+  {
+    "lemma": "opaline",
+    "pos": "adj",
+    "rank": 35095,
+    "cefr": "C2",
+    "definition": "cloudy white with soft, shifting rainbow colours",
+    "context": "I thought it was opaline.",
+    "example": "The inside of the shell had an opaline shine, with pink and green moving across the white.",
+    "distractors": [
+      "overfull",
+      "chelonian",
+      "profitless"
+    ],
+    "synset": "oewn-00282886-s",
+    "rev": 2
   },
   {
     "lemma": "polyatomic",
@@ -48,6 +96,22 @@
     "rev": 1
   },
   {
+    "lemma": "rorqual",
+    "pos": "noun",
+    "rank": 35291,
+    "cefr": "C2",
+    "definition": "a large whale with long folds in the skin of its throat",
+    "context": "They talked about the rorqual.",
+    "example": "The throat of a rorqual stretches like a balloon as the whale takes in a huge mouthful of water.",
+    "distractors": [
+      "lyssavirus",
+      "mudskipper",
+      "bordelaise"
+    ],
+    "synset": "oewn-02066991-n",
+    "rev": 2
+  },
+  {
     "lemma": "anamnesis",
     "pos": "noun",
     "rank": 35318,
@@ -62,6 +126,38 @@
     ],
     "synset": "oewn-06527288-n",
     "rev": 1
+  },
+  {
+    "lemma": "disfranchisement",
+    "pos": "noun",
+    "rank": 35338,
+    "cefr": "C2",
+    "definition": "the act of taking away someone's right to vote",
+    "context": "He remembered the disfranchisement.",
+    "example": "The new residency rule led to the disfranchisement of thousands of citizens, who could no longer vote.",
+    "distractors": [
+      "phlebitis",
+      "underlayment",
+      "druidism"
+    ],
+    "synset": "oewn-01024766-n",
+    "rev": 2
+  },
+  {
+    "lemma": "poinciana",
+    "pos": "noun",
+    "rank": 35378,
+    "cefr": "C2",
+    "definition": "a tropical tree or shrub with bright red or orange flowers",
+    "context": "She told me about the poinciana.",
+    "example": "Every summer the poinciana beside the beach house was covered in flaming red flowers.",
+    "distractors": [
+      "densitometry",
+      "groundfish",
+      "bomblet"
+    ],
+    "synset": "oewn-12510320-n",
+    "rev": 2
   },
   {
     "lemma": "impetuosity",
@@ -80,6 +176,22 @@
     "rev": 1
   },
   {
+    "lemma": "caecal",
+    "pos": "adj",
+    "rank": 35570,
+    "cefr": "C2",
+    "definition": "relating to the pouch where the large bowel begins",
+    "context": "They said it was caecal.",
+    "example": "The scan showed a caecal swelling close to the point where the small intestine joins the large one.",
+    "distractors": [
+      "diametrical",
+      "denticulate",
+      "chelonian"
+    ],
+    "synset": "oewn-02695479-a",
+    "rev": 2
+  },
+  {
     "lemma": "backslider",
     "pos": "noun",
     "rank": 35580,
@@ -94,6 +206,22 @@
     ],
     "synset": "oewn-10530832-n",
     "rev": 1
+  },
+  {
+    "lemma": "coastland",
+    "pos": "noun",
+    "rank": 35581,
+    "cefr": "B2",
+    "definition": "the area along the edge of the sea",
+    "context": "I asked about the coastland.",
+    "example": "The flat coastland is often flooded when storms push the sea over the beaches.",
+    "distractors": [
+      "splitsville",
+      "gourde",
+      "lamasery"
+    ],
+    "synset": "oewn-09271305-n",
+    "rev": 2
   },
   {
     "lemma": "coxcomb",
@@ -112,6 +240,54 @@
     "rev": 1
   },
   {
+    "lemma": "describable",
+    "pos": "adj",
+    "rank": 35603,
+    "cefr": "B2",
+    "definition": "able to be put into words",
+    "context": "She called it describable.",
+    "example": "The taste was strange and hardly describable, so I told him to try it himself.",
+    "distractors": [
+      "profitless",
+      "digressive",
+      "opaline"
+    ],
+    "synset": "oewn-00946806-s",
+    "rev": 2
+  },
+  {
+    "lemma": "digressive",
+    "pos": "adj",
+    "rank": 35607,
+    "cefr": "C2",
+    "definition": "often wandering away from the main subject",
+    "context": "It seemed digressive to me.",
+    "example": "His digressive lecture on bridges included long stories about his holidays and his favourite soup.",
+    "distractors": [
+      "overfull",
+      "caecal",
+      "polyatomic"
+    ],
+    "synset": "oewn-00771957-s",
+    "rev": 2
+  },
+  {
+    "lemma": "druidism",
+    "pos": "noun",
+    "rank": 35609,
+    "cefr": "C2",
+    "definition": "the religion of the priests of the ancient Celts",
+    "context": "She told me about the druidism.",
+    "example": "Little is known for certain about druidism, because the Celtic priests did not write down their beliefs.",
+    "distractors": [
+      "indivisibility",
+      "sectionalism",
+      "philistinism"
+    ],
+    "synset": "oewn-06234593-n",
+    "rev": 2
+  },
+  {
     "lemma": "estriol",
     "pos": "noun",
     "rank": 35615,
@@ -126,5 +302,69 @@
     ],
     "synset": "oewn-14774801-n",
     "rev": 1
+  },
+  {
+    "lemma": "phlebitis",
+    "pos": "noun",
+    "rank": 35655,
+    "cefr": "C2",
+    "definition": "a painful swelling of a vein, usually in the leg",
+    "context": "I asked about the phlebitis.",
+    "example": "After weeks in bed she developed phlebitis, and the vein in her leg became red and sore.",
+    "distractors": [
+      "camarilla",
+      "bootblack",
+      "coastland"
+    ],
+    "synset": "oewn-14376295-n",
+    "rev": 2
+  },
+  {
+    "lemma": "secateurs",
+    "pos": "noun",
+    "rank": 35664,
+    "cefr": "C1",
+    "definition": "a strong hand tool with two short blades for cutting plant stems",
+    "context": "They talked about the secateurs.",
+    "example": "He used a pair of secateurs to cut the dead stems off the rose bush.",
+    "distractors": [
+      "bomblet",
+      "acromion",
+      "poinciana"
+    ],
+    "synset": "oewn-04170591-n",
+    "rev": 2
+  },
+  {
+    "lemma": "lightless",
+    "pos": "adj",
+    "rank": 35766,
+    "cefr": "C1",
+    "definition": "completely dark",
+    "context": "She called it lightless.",
+    "example": "They felt their way along the walls of the lightless cave after their torches had failed.",
+    "distractors": [
+      "weensy",
+      "describable",
+      "pulmonic"
+    ],
+    "synset": "oewn-00276851-s",
+    "rev": 2
+  },
+  {
+    "lemma": "acromion",
+    "pos": "noun",
+    "rank": 35858,
+    "cefr": "C2",
+    "definition": "the point of bone at the outer end of the shoulder blade",
+    "context": "They talked about the acromion.",
+    "example": "The doctor pressed on the acromion, the hard bump at the top of her shoulder, to find the sore spot.",
+    "distractors": [
+      "greenshank",
+      "needlecraft",
+      "groundfish"
+    ],
+    "synset": "oewn-05287864-n",
+    "rev": 2
   }
 ]

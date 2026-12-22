@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "verdant",
+    "pos": "adj",
+    "rank": 20008,
+    "cefr": "C2",
+    "definition": "covered with fresh green plants or grass",
+    "context": "I thought it was verdant.",
+    "example": "After weeks of rain, the dry brown hills had turned into verdant fields full of flowers.",
+    "distractors": [
+      "flippant",
+      "rabbinical",
+      "anarchic"
+    ],
+    "synset": "oewn-00016685-s",
+    "rev": 2
+  },
+  {
     "lemma": "underling",
     "pos": "noun",
     "rank": 20039,
@@ -16,6 +32,22 @@
     "rev": 1
   },
   {
+    "lemma": "aberrant",
+    "pos": "adj",
+    "rank": 20090,
+    "cefr": "C2",
+    "definition": "different from what is normal or acceptable, usually in a worrying way",
+    "context": "It seemed aberrant to me.",
+    "example": "His aberrant behaviour worried his friends, because he had always been so calm and polite before.",
+    "distractors": [
+      "ectopic",
+      "disobedient",
+      "matey"
+    ],
+    "synset": "oewn-01600704-s",
+    "rev": 2
+  },
+  {
     "lemma": "counterintuitive",
     "pos": "adj",
     "rank": 20115,
@@ -30,6 +62,54 @@
     ],
     "synset": "oewn-01951521-s",
     "rev": 1
+  },
+  {
+    "lemma": "ribosome",
+    "pos": "noun",
+    "rank": 20206,
+    "cefr": "C2",
+    "definition": "a tiny part of a living cell that makes proteins",
+    "context": "I asked about the ribosome.",
+    "example": "Each ribosome reads the instructions carried by RNA and uses them to build a protein for the cell.",
+    "distractors": [
+      "fishnet",
+      "pickaxe",
+      "woodsman"
+    ],
+    "synset": "oewn-05453970-n",
+    "rev": 2
+  },
+  {
+    "lemma": "carjack",
+    "pos": "verb",
+    "rank": 20258,
+    "cefr": "C1",
+    "definition": "to steal a vehicle by using force or threats against its driver",
+    "context": "They tried to carjack him.",
+    "example": "Two men tried to carjack her at a red light, but she locked the doors and drove away.",
+    "distractors": [
+      "unroll",
+      "surveil",
+      "reword"
+    ],
+    "synset": "oewn-01475047-v",
+    "rev": 2
+  },
+  {
+    "lemma": "adjuvant",
+    "pos": "noun",
+    "rank": 20265,
+    "cefr": "C2",
+    "definition": "a substance added to a medicine or vaccine to make it work better",
+    "context": "She told me about the adjuvant.",
+    "example": "The vaccine contains an adjuvant that helps the body produce a stronger response to the virus.",
+    "distractors": [
+      "anticoagulant",
+      "hypnotist",
+      "mycelium"
+    ],
+    "synset": "oewn-02683801-n",
+    "rev": 2
   },
   {
     "lemma": "fearlessly",
@@ -64,6 +144,22 @@
     "rev": 1
   },
   {
+    "lemma": "plover",
+    "pos": "noun",
+    "rank": 20411,
+    "cefr": "C2",
+    "definition": "a small bird with a short bill and long wings, often seen on shores",
+    "context": "They talked about the plover.",
+    "example": "We watched a plover run across the wet sand, stopping now and then to pick up a worm.",
+    "distractors": [
+      "irresponsibility",
+      "looper",
+      "committal"
+    ],
+    "synset": "oewn-02025995-n",
+    "rev": 2
+  },
+  {
     "lemma": "disobedient",
     "pos": "adj",
     "rank": 20444,
@@ -78,6 +174,38 @@
     ],
     "synset": "oewn-01618017-a",
     "rev": 1
+  },
+  {
+    "lemma": "unroll",
+    "pos": "verb",
+    "rank": 20503,
+    "cefr": "B2",
+    "definition": "to open something that was wound into a tube so it lies flat",
+    "context": "They wanted to unroll it.",
+    "example": "He had to unroll the carpet and put heavy books on the corners to keep it flat.",
+    "distractors": [
+      "carjack",
+      "innervate",
+      "undersell"
+    ],
+    "synset": "oewn-01526442-v",
+    "rev": 2
+  },
+  {
+    "lemma": "overstay",
+    "pos": "verb",
+    "rank": 20552,
+    "cefr": "C1",
+    "definition": "to remain somewhere longer than is allowed or wanted",
+    "context": "They didn't want to overstay.",
+    "example": "Visitors who overstay their visas may have to pay a fine when they leave the country.",
+    "distractors": [
+      "propound",
+      "overstretch",
+      "carjack"
+    ],
+    "synset": "oewn-02643550-v",
+    "rev": 2
   },
   {
     "lemma": "lyceum",
@@ -96,6 +224,118 @@
     "rev": 1
   },
   {
+    "lemma": "tsarist",
+    "pos": "adj",
+    "rank": 20569,
+    "cefr": "C1",
+    "definition": "connected with the emperors who ruled Russia before 1917",
+    "context": "She called it tsarist.",
+    "example": "The palace was built in tsarist Russia, long before the last emperor lost his throne.",
+    "distractors": [
+      "smokeless",
+      "physiologic",
+      "rabbinical"
+    ],
+    "synset": "oewn-02720779-a",
+    "rev": 2
+  },
+  {
+    "lemma": "fishnet",
+    "pos": "noun",
+    "rank": 20579,
+    "cefr": "C1",
+    "definition": "an open material with diamond-shaped holes, often used for stockings",
+    "context": "She told me about the fishnet.",
+    "example": "The dancers wore short black skirts and stockings made of fishnet, with their skin showing through the holes.",
+    "distractors": [
+      "largesse",
+      "ribosome",
+      "tallow"
+    ],
+    "synset": "oewn-03357474-n",
+    "rev": 2
+  },
+  {
+    "lemma": "ectopic",
+    "pos": "adj",
+    "rank": 20606,
+    "cefr": "C2",
+    "definition": "in medicine, found or happening in the wrong place in the body",
+    "context": "I thought it was ectopic.",
+    "example": "In an ectopic pregnancy, the egg starts to grow outside the womb, which can be very dangerous.",
+    "distractors": [
+      "philosophic",
+      "aberrant",
+      "matey"
+    ],
+    "synset": "oewn-02727885-a",
+    "rev": 2
+  },
+  {
+    "lemma": "lustrous",
+    "pos": "adj",
+    "rank": 20627,
+    "cefr": "C1",
+    "definition": "shining in a soft and attractive way",
+    "context": "They said it was lustrous.",
+    "example": "She brushed her long, lustrous hair until it shone in the light of the lamp.",
+    "distractors": [
+      "striate",
+      "rambunctious",
+      "verdant"
+    ],
+    "synset": "oewn-01817522-s",
+    "rev": 2
+  },
+  {
+    "lemma": "snatcher",
+    "pos": "noun",
+    "rank": 20728,
+    "cefr": "B2",
+    "definition": "a thief who grabs something from a person and runs away",
+    "context": "They talked about the snatcher.",
+    "example": "The snatcher pulled the bag from her shoulder and disappeared into the crowd before she could shout.",
+    "distractors": [
+      "kindergartner",
+      "stargazer",
+      "plover"
+    ],
+    "synset": "oewn-10635445-n",
+    "rev": 2
+  },
+  {
+    "lemma": "irresponsibility",
+    "pos": "noun",
+    "rank": 20773,
+    "cefr": "C1",
+    "definition": "the quality of being careless about your duties or the results of your actions",
+    "context": "He remembered the irresponsibility.",
+    "example": "Leaving a small child alone near the pool was an act of shocking irresponsibility.",
+    "distractors": [
+      "committal",
+      "snatcher",
+      "speciation"
+    ],
+    "synset": "oewn-04678103-n",
+    "rev": 2
+  },
+  {
+    "lemma": "committal",
+    "pos": "noun",
+    "rank": 20886,
+    "cefr": "C2",
+    "definition": "the official act of sending someone to a prison or mental hospital",
+    "context": "She told me about the committal.",
+    "example": "Two doctors had to examine the patient before the judge could order his committal to a mental hospital.",
+    "distractors": [
+      "anticoagulant",
+      "speciation",
+      "firebrand"
+    ],
+    "synset": "oewn-01168182-n",
+    "rev": 2
+  },
+  {
     "lemma": "ulcerative",
     "pos": "adj",
     "rank": 20940,
@@ -110,6 +350,22 @@
     ],
     "synset": "oewn-03154304-a",
     "rev": 1
+  },
+  {
+    "lemma": "keystroke",
+    "pos": "noun",
+    "rank": 20979,
+    "cefr": "C1",
+    "definition": "a single press of a button when typing",
+    "context": "They talked about the keystroke.",
+    "example": "The program saves your work after every keystroke, so you never lose a single letter you type.",
+    "distractors": [
+      "cluck",
+      "angiogenesis",
+      "sty"
+    ],
+    "synset": "oewn-00350346-n",
+    "rev": 2
   },
   {
     "lemma": "smatter",

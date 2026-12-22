@@ -16,6 +16,22 @@
     "rev": 1
   },
   {
+    "lemma": "custodial",
+    "pos": "adj",
+    "rank": 14149,
+    "cefr": "C2",
+    "definition": "connected with guarding or taking care of someone or something",
+    "context": "It seemed custodial to me.",
+    "example": "The museum has a custodial role, keeping these old paintings safe for future visitors.",
+    "distractors": [
+      "sacrificial",
+      "holographic",
+      "dismal"
+    ],
+    "synset": "oewn-01894116-s",
+    "rev": 2
+  },
+  {
     "lemma": "takedown",
     "pos": "noun",
     "rank": 14198,
@@ -64,6 +80,102 @@
     "rev": 1
   },
   {
+    "lemma": "genitalia",
+    "pos": "noun",
+    "rank": 14293,
+    "cefr": "C2",
+    "definition": "the outer sex organs of a person or animal",
+    "context": "She told me about the genitalia.",
+    "example": "The vet looked at the kitten's genitalia to find out whether it was male or female.",
+    "distractors": [
+      "zig",
+      "milieu",
+      "physiotherapy"
+    ],
+    "synset": "oewn-05521732-n",
+    "rev": 2
+  },
+  {
+    "lemma": "zig",
+    "pos": "noun",
+    "rank": 14396,
+    "cefr": "C2",
+    "definition": "a sudden sharp turn in one direction",
+    "context": "They talked about the zig.",
+    "example": "With a quick zig to the left, the rabbit escaped from the dog chasing it.",
+    "distractors": [
+      "hysterectomy",
+      "stalwart",
+      "candor"
+    ],
+    "synset": "oewn-13910012-n",
+    "rev": 2
+  },
+  {
+    "lemma": "metaphysics",
+    "pos": "noun",
+    "rank": 14440,
+    "cefr": "C2",
+    "definition": "the part of philosophy that studies what exists and what reality is",
+    "context": "She told me about the metaphysics.",
+    "example": "In her metaphysics class, the students discussed whether time is real and what it means to exist.",
+    "distractors": [
+      "keyhole",
+      "hyperbole",
+      "poi"
+    ],
+    "synset": "oewn-06172369-n",
+    "rev": 2
+  },
+  {
+    "lemma": "meticulously",
+    "pos": "adv",
+    "rank": 14441,
+    "cefr": "C1",
+    "definition": "with great care and attention to every small detail",
+    "context": "They did it meticulously.",
+    "example": "She meticulously checked every number in the report twice, so not a single mistake was left.",
+    "distractors": [
+      "instinctively",
+      "comically",
+      "figuratively"
+    ],
+    "synset": "oewn-00195747-r",
+    "rev": 2
+  },
+  {
+    "lemma": "sacrificial",
+    "pos": "adj",
+    "rank": 14455,
+    "cefr": "C2",
+    "definition": "given or used as an offering to a god",
+    "context": "They said it was sacrificial.",
+    "example": "The priests placed sacrificial gifts of grain and fruit before the statue to please their god.",
+    "distractors": [
+      "fanatical",
+      "undefined",
+      "healthful"
+    ],
+    "synset": "oewn-03124939-a",
+    "rev": 2
+  },
+  {
+    "lemma": "visor",
+    "pos": "noun",
+    "rank": 14478,
+    "cefr": "C1",
+    "definition": "the part of a helmet that can be lowered over the face",
+    "context": "They talked about the visor.",
+    "example": "The motorcyclist lifted the visor of his helmet so that she could see his face.",
+    "distractors": [
+      "agitator",
+      "arbiter",
+      "thoroughbred"
+    ],
+    "synset": "oewn-04546173-n",
+    "rev": 2
+  },
+  {
     "lemma": "expendable",
     "pos": "adj",
     "rank": 14480,
@@ -78,6 +190,38 @@
     ],
     "synset": "oewn-00935964-a",
     "rev": 1
+  },
+  {
+    "lemma": "arbiter",
+    "pos": "noun",
+    "rank": 14496,
+    "cefr": "C2",
+    "definition": "a person with the power to make the final decision in a dispute",
+    "context": "I asked about the arbiter.",
+    "example": "When the two companies could not agree, they asked a retired judge to act as arbiter.",
+    "distractors": [
+      "adjuster",
+      "homemaker",
+      "metaphysics"
+    ],
+    "synset": "oewn-09822852-n",
+    "rev": 2
+  },
+  {
+    "lemma": "ukulele",
+    "pos": "noun",
+    "rank": 14530,
+    "cefr": "B2",
+    "definition": "a musical instrument like a small guitar with four strings",
+    "context": "She told me about the ukulele.",
+    "example": "He learned to play the ukulele first because its four strings were easier for his small hands.",
+    "distractors": [
+      "hotshot",
+      "acacia",
+      "hajji"
+    ],
+    "synset": "oewn-04513584-n",
+    "rev": 2
   },
   {
     "lemma": "flak",
@@ -96,6 +240,70 @@
     "rev": 1
   },
   {
+    "lemma": "tiara",
+    "pos": "noun",
+    "rank": 14732,
+    "cefr": "C1",
+    "definition": "a piece of jewellery like a small crown, worn by women",
+    "context": "They talked about the tiara.",
+    "example": "The bride wore a long white dress and a silver tiara that sparkled in her hair.",
+    "distractors": [
+      "methamphetamine",
+      "wormhole",
+      "waveform"
+    ],
+    "synset": "oewn-04439337-n",
+    "rev": 2
+  },
+  {
+    "lemma": "stalwart",
+    "pos": "noun",
+    "rank": 14768,
+    "cefr": "C2",
+    "definition": "a loyal supporter who can always be depended on",
+    "context": "He remembered the stalwart.",
+    "example": "Maria is a stalwart of the village theatre and has helped with every show for thirty years.",
+    "distractors": [
+      "zig",
+      "physiotherapy",
+      "faerie"
+    ],
+    "synset": "oewn-10295092-n",
+    "rev": 2
+  },
+  {
+    "lemma": "underwriter",
+    "pos": "noun",
+    "rank": 14822,
+    "cefr": "C2",
+    "definition": "a person who judges risks and approves insurance for a company",
+    "context": "They talked about the underwriter.",
+    "example": "The underwriter studied the age and condition of the ship before agreeing to insure it.",
+    "distractors": [
+      "misogynist",
+      "looter",
+      "monomer"
+    ],
+    "synset": "oewn-10229332-n",
+    "rev": 2
+  },
+  {
+    "lemma": "acacia",
+    "pos": "noun",
+    "rank": 14828,
+    "cefr": "C2",
+    "definition": "a tree or bush of warm countries, often with sharp thorns",
+    "context": "I asked about the acacia.",
+    "example": "A giraffe stretched its long neck to eat leaves from between the thorns of an acacia.",
+    "distractors": [
+      "tiara",
+      "meringue",
+      "bevel"
+    ],
+    "synset": "oewn-11776561-n",
+    "rev": 2
+  },
+  {
     "lemma": "flax",
     "pos": "noun",
     "rank": 14869,
@@ -112,6 +320,22 @@
     "rev": 1
   },
   {
+    "lemma": "holographic",
+    "pos": "adj",
+    "rank": 14871,
+    "cefr": "C1",
+    "definition": "using laser light to make a picture that looks solid",
+    "context": "She called it holographic.",
+    "example": "Visitors walked around the holographic image of the ship, which seemed to float in the air.",
+    "distractors": [
+      "anorexic",
+      "custodial",
+      "spacy"
+    ],
+    "synset": "oewn-03012936-a",
+    "rev": 2
+  },
+  {
     "lemma": "foretell",
     "pos": "verb",
     "rank": 14910,
@@ -126,5 +350,21 @@
     ],
     "synset": "oewn-00919743-v",
     "rev": 1
+  },
+  {
+    "lemma": "wormhole",
+    "pos": "noun",
+    "rank": 14922,
+    "cefr": "C2",
+    "definition": "an imagined tunnel linking two distant places in space and time",
+    "context": "I asked about the wormhole.",
+    "example": "In the film, the crew flies through a wormhole and comes out in a distant galaxy seconds later.",
+    "distractors": [
+      "zealot",
+      "grimace",
+      "rune"
+    ],
+    "synset": "oewn-09504166-n",
+    "rev": 2
   }
 ]

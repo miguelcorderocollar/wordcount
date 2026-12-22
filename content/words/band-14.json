@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "custard",
+    "pos": "noun",
+    "rank": 13031,
+    "cefr": "B2",
+    "definition": "a sweet yellow sauce or dessert made with milk and eggs",
+    "context": "They talked about the custard.",
+    "example": "Grandma poured warm custard, made with fresh milk and eggs, over the apple pie.",
+    "distractors": [
+      "grimace",
+      "bevel",
+      "shad"
+    ],
+    "synset": "oewn-07634613-n",
+    "rev": 2
+  },
+  {
     "lemma": "fob",
     "pos": "noun",
     "rank": 13096,
@@ -14,6 +30,22 @@
     ],
     "synset": "oewn-03379824-n",
     "rev": 1
+  },
+  {
+    "lemma": "cadence",
+    "pos": "noun",
+    "rank": 13107,
+    "cefr": "C2",
+    "definition": "a regular pattern of beats in sound or movement",
+    "context": "I asked about the cadence.",
+    "example": "The steady cadence of the soldiers' marching feet could be heard from far away.",
+    "distractors": [
+      "sardine",
+      "slurry",
+      "genitalia"
+    ],
+    "synset": "oewn-04999057-n",
+    "rev": 2
   },
   {
     "lemma": "reagent",
@@ -32,6 +64,86 @@
     "rev": 1
   },
   {
+    "lemma": "footer",
+    "pos": "noun",
+    "rank": 13255,
+    "cefr": "B2",
+    "definition": "a line of text that appears at the bottom of a page",
+    "context": "She told me about the footer.",
+    "example": "The page number and the date are printed in the footer, just below the main text.",
+    "distractors": [
+      "monomer",
+      "divider",
+      "underwriter"
+    ],
+    "synset": "oewn-06776955-n",
+    "rev": 2
+  },
+  {
+    "lemma": "prenatal",
+    "pos": "adj",
+    "rank": 13347,
+    "cefr": "C1",
+    "definition": "happening or existing before a baby is born",
+    "context": "I thought it was prenatal.",
+    "example": "During her pregnancy she went to regular prenatal checks to make sure the baby was growing well.",
+    "distractors": [
+      "fanatical",
+      "recombinant",
+      "obedient"
+    ],
+    "synset": "oewn-00130175-a",
+    "rev": 2
+  },
+  {
+    "lemma": "transcribed",
+    "pos": "adj",
+    "rank": 13352,
+    "cefr": "C1",
+    "definition": "put into written form from speech or a recording",
+    "context": "It seemed transcribed to me.",
+    "example": "The transcribed interviews filled over two hundred pages, because every spoken word had been typed out.",
+    "distractors": [
+      "undefined",
+      "undiscovered",
+      "asymmetric"
+    ],
+    "synset": "oewn-01426060-s",
+    "rev": 2
+  },
+  {
+    "lemma": "sightsee",
+    "pos": "verb",
+    "rank": 13402,
+    "cefr": "B1",
+    "definition": "to visit famous or interesting places as a tourist",
+    "context": "They wanted to sightsee.",
+    "example": "We had one free day in Rome to sightsee, so we visited the old temples and churches.",
+    "distractors": [
+      "writhe",
+      "extrude",
+      "embattle"
+    ],
+    "synset": "oewn-01847846-v",
+    "rev": 2
+  },
+  {
+    "lemma": "dragonfly",
+    "pos": "noun",
+    "rank": 13416,
+    "cefr": "B2",
+    "definition": "an insect with a long thin body and four clear wings, often near water",
+    "context": "She told me about the dragonfly.",
+    "example": "A blue dragonfly flew low over the pond, its four clear wings shining in the sun.",
+    "distractors": [
+      "divider",
+      "footer",
+      "visor"
+    ],
+    "synset": "oewn-02271095-n",
+    "rev": 2
+  },
+  {
     "lemma": "conductivity",
     "pos": "noun",
     "rank": 13420,
@@ -46,6 +158,22 @@
     ],
     "synset": "oewn-11533251-n",
     "rev": 1
+  },
+  {
+    "lemma": "cantor",
+    "pos": "noun",
+    "rank": 13443,
+    "cefr": "C2",
+    "definition": "a person who sings and leads prayers in a synagogue",
+    "context": "They talked about the cantor.",
+    "example": "The cantor had a beautiful voice, and everyone in the synagogue listened as he sang the prayers.",
+    "distractors": [
+      "agitator",
+      "underwriter",
+      "visor"
+    ],
+    "synset": "oewn-09911316-n",
+    "rev": 2
   },
   {
     "lemma": "khaki",
@@ -80,6 +208,38 @@
     "rev": 1
   },
   {
+    "lemma": "unifying",
+    "pos": "adj",
+    "rank": 13499,
+    "cefr": "C1",
+    "definition": "bringing different people or parts together into a whole",
+    "context": "They said it was unifying.",
+    "example": "Music was a unifying force in the school, bringing together students who had never spoken to each other.",
+    "distractors": [
+      "radiating",
+      "intoxicating",
+      "prenatal"
+    ],
+    "synset": "oewn-00335750-s",
+    "rev": 2
+  },
+  {
+    "lemma": "asymmetric",
+    "pos": "adj",
+    "rank": 13585,
+    "cefr": "C1",
+    "definition": "having two sides that do not match in shape or size",
+    "context": "She called it asymmetric.",
+    "example": "Her new haircut is asymmetric, with one side reaching her shoulder and the other ending above her ear.",
+    "distractors": [
+      "holographic",
+      "spacy",
+      "radiating"
+    ],
+    "synset": "oewn-02382167-a",
+    "rev": 2
+  },
+  {
     "lemma": "touchy",
     "pos": "adj",
     "rank": 13627,
@@ -110,6 +270,102 @@
     ],
     "synset": "oewn-00373173-s",
     "rev": 1
+  },
+  {
+    "lemma": "debatable",
+    "pos": "adj",
+    "rank": 13727,
+    "cefr": "C1",
+    "definition": "not certain, because people can have different opinions about it",
+    "context": "It seemed debatable to me.",
+    "example": "Whether the new design is better than the old one is debatable, as many customers still prefer the original.",
+    "distractors": [
+      "transcribed",
+      "unifying",
+      "expendable"
+    ],
+    "synset": "oewn-01923165-s",
+    "rev": 2
+  },
+  {
+    "lemma": "centimetre",
+    "pos": "noun",
+    "rank": 13829,
+    "cefr": "A2",
+    "definition": "a small unit of length, a little less than half an inch",
+    "context": "I asked about the centimetre.",
+    "example": "The insect was only one centimetre long, about the width of my little finger.",
+    "distractors": [
+      "zealot",
+      "chesterfield",
+      "poi"
+    ],
+    "synset": "oewn-13680636-n",
+    "rev": 2
+  },
+  {
+    "lemma": "deluge",
+    "pos": "noun",
+    "rank": 13838,
+    "cefr": "C1",
+    "definition": "a sudden, very heavy fall of rain",
+    "context": "I asked about the deluge.",
+    "example": "The deluge lasted only an hour, but it left the streets deep under water.",
+    "distractors": [
+      "stalwart",
+      "genitalia",
+      "ukulele"
+    ],
+    "synset": "oewn-11522520-n",
+    "rev": 2
+  },
+  {
+    "lemma": "quash",
+    "pos": "verb",
+    "rank": 13917,
+    "cefr": "C2",
+    "definition": "to officially say that a legal decision is no longer valid",
+    "context": "They wanted to quash it.",
+    "example": "The higher court decided to quash the ruling because the first judge had made a serious mistake.",
+    "distractors": [
+      "writhe",
+      "sightsee",
+      "monopolize"
+    ],
+    "synset": "oewn-02483482-v",
+    "rev": 2
+  },
+  {
+    "lemma": "chesterfield",
+    "pos": "noun",
+    "rank": 13928,
+    "cefr": "C2",
+    "definition": "a large padded sofa with arms as high as its back",
+    "context": "I asked about the chesterfield.",
+    "example": "Two guests sat on the old leather chesterfield, resting their elbows on its high, rounded arms.",
+    "distractors": [
+      "rune",
+      "hypothermia",
+      "custard"
+    ],
+    "synset": "oewn-03018803-n",
+    "rev": 2
+  },
+  {
+    "lemma": "sardine",
+    "pos": "noun",
+    "rank": 13943,
+    "cefr": "B1",
+    "definition": "a small sea fish that is often sold in tins",
+    "context": "They talked about the sardine.",
+    "example": "He opened the tin, took out a sardine and ate it on a piece of toast.",
+    "distractors": [
+      "cadence",
+      "milieu",
+      "ukulele"
+    ],
+    "synset": "oewn-02535233-n",
+    "rev": 2
   },
   {
     "lemma": "immunization",

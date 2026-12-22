@@ -1,5 +1,53 @@
 [
   {
+    "lemma": "intoxicating",
+    "pos": "adj",
+    "rank": 16041,
+    "cefr": "C1",
+    "definition": "able to make a person drunk",
+    "context": "She called it intoxicating.",
+    "example": "The fruit juice becomes intoxicating after a few weeks, when its sugar has turned into alcohol.",
+    "distractors": [
+      "disconcerting",
+      "lustrous",
+      "audiovisual"
+    ],
+    "synset": "oewn-01162626-s",
+    "rev": 2
+  },
+  {
+    "lemma": "candor",
+    "pos": "noun",
+    "rank": 16126,
+    "cefr": "C1",
+    "definition": "the quality of speaking openly and honestly",
+    "context": "I asked about the candor.",
+    "example": "She spoke with candor about her mistakes, and everyone respected her for telling the truth.",
+    "distractors": [
+      "consternation",
+      "throe",
+      "purveyor"
+    ],
+    "synset": "oewn-04878915-n",
+    "rev": 2
+  },
+  {
+    "lemma": "milieu",
+    "pos": "noun",
+    "rank": 16154,
+    "cefr": "C2",
+    "definition": "the social setting in which a person lives or works",
+    "context": "I asked about the milieu.",
+    "example": "She grew up in an artistic milieu, surrounded by painters, writers and musicians who visited her parents.",
+    "distractors": [
+      "mumps",
+      "promontory",
+      "yeshiva"
+    ],
+    "synset": "oewn-14537546-n",
+    "rev": 2
+  },
+  {
     "lemma": "bottomless",
     "pos": "adj",
     "rank": 16159,
@@ -30,6 +78,22 @@
     ],
     "synset": "oewn-05418681-n",
     "rev": 1
+  },
+  {
+    "lemma": "recombinant",
+    "pos": "adj",
+    "rank": 16236,
+    "cefr": "C2",
+    "definition": "made by joining genetic material from different sources",
+    "context": "I thought it was recombinant.",
+    "example": "The laboratory uses recombinant DNA, made from human and bacterial genes, to produce insulin.",
+    "distractors": [
+      "expectant",
+      "tsarist",
+      "inhospitable"
+    ],
+    "synset": "oewn-02798564-a",
+    "rev": 2
   },
   {
     "lemma": "tiptoe",
@@ -64,6 +128,70 @@
     "rev": 1
   },
   {
+    "lemma": "expectant",
+    "pos": "adj",
+    "rank": 16317,
+    "cefr": "C1",
+    "definition": "hopeful and excited because something is about to happen",
+    "context": "I thought it was expectant.",
+    "example": "An expectant crowd waited outside the theatre, hoping to see the actors arrive.",
+    "distractors": [
+      "recombinant",
+      "voluptuous",
+      "verdant"
+    ],
+    "synset": "oewn-01231670-s",
+    "rev": 2
+  },
+  {
+    "lemma": "bevel",
+    "pos": "noun",
+    "rank": 16368,
+    "cefr": "C2",
+    "definition": "a sloping edge cut on a piece of wood or glass",
+    "context": "He remembered the bevel.",
+    "example": "The mirror has a bevel all the way round, so its sloping edges catch the light.",
+    "distractors": [
+      "grimace",
+      "gonorrhea",
+      "hyperbole"
+    ],
+    "synset": "oewn-02836781-n",
+    "rev": 2
+  },
+  {
+    "lemma": "agitator",
+    "pos": "noun",
+    "rank": 16406,
+    "cefr": "C1",
+    "definition": "a person who stirs up others to protest or cause trouble",
+    "context": "They talked about the agitator.",
+    "example": "The factory owner blamed a single agitator for persuading the workers to stop work.",
+    "distractors": [
+      "candor",
+      "thrombosis",
+      "fluorine"
+    ],
+    "synset": "oewn-09798224-n",
+    "rev": 2
+  },
+  {
+    "lemma": "hyperbole",
+    "pos": "noun",
+    "rank": 16425,
+    "cefr": "C1",
+    "definition": "the use of extreme statements that are not meant to be taken as exact fact",
+    "context": "She told me about the hyperbole.",
+    "example": "Saying that you have told him a million times is hyperbole, not a real count.",
+    "distractors": [
+      "poncho",
+      "vestry",
+      "homemaker"
+    ],
+    "synset": "oewn-07121187-n",
+    "rev": 2
+  },
+  {
     "lemma": "audiovisual",
     "pos": "adj",
     "rank": 16435,
@@ -78,6 +206,38 @@
     ],
     "synset": "oewn-02659097-a",
     "rev": 1
+  },
+  {
+    "lemma": "gratis",
+    "pos": "adv",
+    "rank": 16455,
+    "cefr": "C1",
+    "definition": "without any payment being asked",
+    "context": "They did it gratis.",
+    "example": "The hotel was sorry about the noise, so it gave us breakfast gratis.",
+    "distractors": [
+      "unbeknownst",
+      "optimally",
+      "experimentally"
+    ],
+    "synset": "oewn-00259685-r",
+    "rev": 2
+  },
+  {
+    "lemma": "grimace",
+    "pos": "noun",
+    "rank": 16500,
+    "cefr": "C1",
+    "definition": "a twisted look on the face that shows pain or disgust",
+    "context": "She told me about the grimace.",
+    "example": "He swallowed the bitter medicine with a grimace and quickly reached for some water.",
+    "distractors": [
+      "molybdenum",
+      "wheelbarrow",
+      "meringue"
+    ],
+    "synset": "oewn-06890628-n",
+    "rev": 2
   },
   {
     "lemma": "chinook",
@@ -96,6 +256,38 @@
     "rev": 1
   },
   {
+    "lemma": "zealot",
+    "pos": "noun",
+    "rank": 16531,
+    "cefr": "C1",
+    "definition": "a person whose beliefs are so strong that they become extreme",
+    "context": "They talked about the zealot.",
+    "example": "He was a zealot about exercise and criticized anyone who missed a single day of training.",
+    "distractors": [
+      "fishnet",
+      "shad",
+      "anagram"
+    ],
+    "synset": "oewn-10421831-n",
+    "rev": 2
+  },
+  {
+    "lemma": "denominate",
+    "pos": "verb",
+    "rank": 16534,
+    "cefr": "C2",
+    "definition": "to give a particular name to something",
+    "context": "They wanted to denominate it.",
+    "example": "The scientists chose to denominate the new substance after the town where it was found.",
+    "distractors": [
+      "embattle",
+      "energise",
+      "monopolize"
+    ],
+    "synset": "oewn-01032165-v",
+    "rev": 2
+  },
+  {
     "lemma": "doctrinal",
     "pos": "adj",
     "rank": 16595,
@@ -110,6 +302,38 @@
     ],
     "synset": "oewn-03017733-a",
     "rev": 1
+  },
+  {
+    "lemma": "monomer",
+    "pos": "noun",
+    "rank": 16760,
+    "cefr": "C2",
+    "definition": "a small molecule that can join with others to form long chains",
+    "context": "He remembered the monomer.",
+    "example": "To make this plastic, each monomer is linked to the next until a very long chain is formed.",
+    "distractors": [
+      "looter",
+      "ouster",
+      "adjuster"
+    ],
+    "synset": "oewn-14707124-n",
+    "rev": 2
+  },
+  {
+    "lemma": "poi",
+    "pos": "noun",
+    "rank": 16827,
+    "cefr": "C2",
+    "definition": "a soft Hawaiian food made from the crushed root of a plant",
+    "context": "She told me about the poi.",
+    "example": "At the feast in Hawaii, we ate roast pork with a bowl of sticky purple poi.",
+    "distractors": [
+      "rapporteur",
+      "bodega",
+      "sweatshop"
+    ],
+    "synset": "oewn-07890507-n",
+    "rev": 2
   },
   {
     "lemma": "inertial",

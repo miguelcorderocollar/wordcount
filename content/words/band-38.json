@@ -1,5 +1,133 @@
 [
   {
+    "lemma": "thalamocortical",
+    "pos": "adj",
+    "rank": 37009,
+    "cefr": "C2",
+    "definition": "linking the brain's outer layer with a signal centre deep inside it",
+    "context": "I thought it was thalamocortical.",
+    "example": "Thalamocortical pathways carry signals from deep inside the brain to its outer layer.",
+    "distractors": [
+      "adaxial",
+      "nonracial",
+      "uncombed"
+    ],
+    "synset": "oewn-02994388-a",
+    "rev": 2
+  },
+  {
+    "lemma": "loiterer",
+    "pos": "noun",
+    "rank": 37029,
+    "cefr": "C1",
+    "definition": "a person who hangs around a place with no clear purpose",
+    "context": "They talked about the loiterer.",
+    "example": "The guard asked the loiterer by the station entrance to move on, since he was not waiting for a train.",
+    "distractors": [
+      "playgoer",
+      "mudskipper",
+      "densitometry"
+    ],
+    "synset": "oewn-10289929-n",
+    "rev": 2
+  },
+  {
+    "lemma": "deceivingly",
+    "pos": "adv",
+    "rank": 37058,
+    "cefr": "C1",
+    "definition": "in a way that gives a false idea",
+    "context": "It was done deceivingly.",
+    "example": "The lake looks deceivingly shallow, but it is more than thirty metres deep in the middle.",
+    "distractors": [
+      "tautly",
+      "patrilineally",
+      "limitedly"
+    ],
+    "synset": "oewn-00082498-r",
+    "rev": 2
+  },
+  {
+    "lemma": "densitometry",
+    "pos": "noun",
+    "rank": 37059,
+    "cefr": "C2",
+    "definition": "the process of measuring how much light a substance lets through",
+    "context": "They talked about the densitometry.",
+    "example": "The laboratory used densitometry to measure how dark each part of the photographic film was.",
+    "distractors": [
+      "inula",
+      "needlecraft",
+      "filaria"
+    ],
+    "synset": "oewn-01003950-n",
+    "rev": 2
+  },
+  {
+    "lemma": "overfull",
+    "pos": "adj",
+    "rank": 37098,
+    "cefr": "C1",
+    "definition": "containing more than there is proper room for",
+    "context": "I thought it was overfull.",
+    "example": "The overfull suitcase burst open at the airport, and clothes spilled all over the floor.",
+    "distractors": [
+      "bracteate",
+      "chelonian",
+      "contrasty"
+    ],
+    "synset": "oewn-01088855-s",
+    "rev": 2
+  },
+  {
+    "lemma": "tangram",
+    "pos": "noun",
+    "rank": 37113,
+    "cefr": "C1",
+    "definition": "a Chinese puzzle with seven flat pieces that are arranged to make shapes",
+    "context": "I asked about the tangram.",
+    "example": "The children moved the seven pieces of the tangram around until they formed the shape of a cat.",
+    "distractors": [
+      "switchman",
+      "motoneuron",
+      "nomogram"
+    ],
+    "synset": "oewn-04395661-n",
+    "rev": 2
+  },
+  {
+    "lemma": "tautly",
+    "pos": "adv",
+    "rank": 37114,
+    "cefr": "C2",
+    "definition": "in a tightly stretched way",
+    "context": "It was done tautly.",
+    "example": "The rope was pulled so tautly between the two trees that it hardly moved when he stood on it.",
+    "distractors": [
+      "deceivingly",
+      "patrilineally",
+      "limitedly"
+    ],
+    "synset": "oewn-00476787-r",
+    "rev": 2
+  },
+  {
+    "lemma": "mudskipper",
+    "pos": "noun",
+    "rank": 37139,
+    "cefr": "C2",
+    "definition": "a small tropical fish that can breathe and move about on land",
+    "context": "She told me about the mudskipper.",
+    "example": "At low tide we watched a mudskipper pull itself across the wet shore on its strong front fins.",
+    "distractors": [
+      "loiterer",
+      "eyeshade",
+      "almandine"
+    ],
+    "synset": "oewn-02622180-n",
+    "rev": 2
+  },
+  {
     "lemma": "cyprinid",
     "pos": "noun",
     "rank": 37148,
@@ -14,6 +142,22 @@
     ],
     "synset": "oewn-01441762-n",
     "rev": 1
+  },
+  {
+    "lemma": "gourde",
+    "pos": "noun",
+    "rank": 37206,
+    "cefr": "C2",
+    "definition": "the basic unit of money used in Haiti",
+    "context": "They talked about the gourde.",
+    "example": "When she landed in Haiti, she changed her dollars and learned how much a gourde was worth.",
+    "distractors": [
+      "splitsville",
+      "tautness",
+      "noontide"
+    ],
+    "synset": "oewn-13701378-n",
+    "rev": 2
   },
   {
     "lemma": "murkiness",
@@ -64,6 +208,22 @@
     "rev": 1
   },
   {
+    "lemma": "underlayment",
+    "pos": "noun",
+    "rank": 37402,
+    "cefr": "C2",
+    "definition": "a sheet of soft or flat material placed beneath a carpet or other floor covering",
+    "context": "They talked about the underlayment.",
+    "example": "The workers put down a soft underlayment before fitting the carpet, to make the floor warmer and quieter.",
+    "distractors": [
+      "medfly",
+      "bordelaise",
+      "archosaur"
+    ],
+    "synset": "oewn-02971078-n",
+    "rev": 2
+  },
+  {
     "lemma": "contrasty",
     "pos": "adj",
     "rank": 37447,
@@ -94,6 +254,102 @@
     ],
     "synset": "oewn-00366712-r",
     "rev": 1
+  },
+  {
+    "lemma": "greenshank",
+    "pos": "noun",
+    "rank": 37589,
+    "cefr": "C2",
+    "definition": "a large grey and white wading bird with long legs the colour of olives",
+    "context": "She told me about the greenshank.",
+    "example": "A greenshank walked through the shallow water on its long legs, looking for small fish.",
+    "distractors": [
+      "origanum",
+      "paronychia",
+      "modiolus"
+    ],
+    "synset": "oewn-02030551-n",
+    "rev": 2
+  },
+  {
+    "lemma": "philistinism",
+    "pos": "noun",
+    "rank": 37742,
+    "cefr": "C2",
+    "definition": "an attitude of caring about money and possessions but not art or culture",
+    "context": "They talked about the philistinism.",
+    "example": "The painter complained of the town's philistinism when it sold its only gallery to build a shopping centre.",
+    "distractors": [
+      "sectionalism",
+      "vanadate",
+      "expectoration"
+    ],
+    "synset": "oewn-14062792-n",
+    "rev": 2
+  },
+  {
+    "lemma": "unploughed",
+    "pos": "adj",
+    "rank": 37777,
+    "cefr": "C1",
+    "definition": "not yet turned over by a farmer to prepare for planting",
+    "context": "She called it unploughed.",
+    "example": "Wild flowers and long grass covered the unploughed field, while the farmer planted wheat in the others.",
+    "distractors": [
+      "uncombed",
+      "allegoric",
+      "unvented"
+    ],
+    "synset": "oewn-01838944-a",
+    "rev": 2
+  },
+  {
+    "lemma": "bouse",
+    "pos": "verb",
+    "rank": 37803,
+    "cefr": "C2",
+    "definition": "to pull or lift something heavy using ropes that run over wheels",
+    "context": "They tried to bouse it.",
+    "example": "The sailors had to bouse the heavy barrel up onto the deck with ropes and pulleys.",
+    "distractors": [
+      "expostulate",
+      "federalise",
+      "aquaplane"
+    ],
+    "synset": "oewn-01457724-v",
+    "rev": 2
+  },
+  {
+    "lemma": "splitsville",
+    "pos": "noun",
+    "rank": 37873,
+    "cefr": "C2",
+    "definition": "the end of a marriage or romantic relationship",
+    "context": "He remembered the splitsville.",
+    "example": "After months of arguments, it was splitsville for the couple, and he moved out of their flat.",
+    "distractors": [
+      "gourde",
+      "mydriasis",
+      "dishrag"
+    ],
+    "synset": "oewn-00216401-n",
+    "rev": 2
+  },
+  {
+    "lemma": "eyeshade",
+    "pos": "noun",
+    "rank": 37895,
+    "cefr": "C2",
+    "definition": "a stiff curved piece worn on the forehead to block bright light",
+    "context": "I asked about the eyeshade.",
+    "example": "The old accountant wore a green eyeshade to protect himself from the bright lamp above his desk.",
+    "distractors": [
+      "stonecrop",
+      "ninepin",
+      "rissole"
+    ],
+    "synset": "oewn-02841963-n",
+    "rev": 2
   },
   {
     "lemma": "backwoodsman",

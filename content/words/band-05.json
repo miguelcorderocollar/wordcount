@@ -1,5 +1,37 @@
 [
   {
+    "lemma": "grandmother",
+    "pos": "noun",
+    "rank": 4094,
+    "cefr": "A1",
+    "definition": "the mother of one of your parents",
+    "context": "They talked about the grandmother.",
+    "example": "My grandmother often tells me funny stories about my father when he was a boy.",
+    "distractors": [
+      "instructor",
+      "assertion",
+      "enjoyment"
+    ],
+    "synset": "oewn-10162267-n",
+    "rev": 2
+  },
+  {
+    "lemma": "strictly",
+    "pos": "adv",
+    "rank": 4145,
+    "cefr": "B2",
+    "definition": "in a way that allows no breaking of the rules",
+    "context": "They did it strictly.",
+    "example": "The no-phones rule is strictly enforced, and anyone who breaks it must leave the room.",
+    "distractors": [
+      "remotely",
+      "wisely",
+      "actually"
+    ],
+    "synset": "oewn-00471219-r",
+    "rev": 2
+  },
+  {
     "lemma": "buffalo",
     "pos": "noun",
     "rank": 4152,
@@ -16,6 +48,22 @@
     "rev": 1
   },
   {
+    "lemma": "leap",
+    "pos": "verb",
+    "rank": 4159,
+    "cefr": "B2",
+    "definition": "to jump high or a long way",
+    "context": "I saw her leap.",
+    "example": "The cat can leap from the floor to the top of the cupboard.",
+    "distractors": [
+      "refresh",
+      "flourish",
+      "embed"
+    ],
+    "synset": "oewn-01967949-v",
+    "rev": 2
+  },
+  {
     "lemma": "instructor",
     "pos": "noun",
     "rank": 4182,
@@ -30,6 +78,118 @@
     ],
     "synset": "oewn-10713754-n",
     "rev": 1
+  },
+  {
+    "lemma": "cardinal",
+    "pos": "noun",
+    "rank": 4239,
+    "cefr": "C1",
+    "definition": "a high-ranking Catholic priest who helps to choose the pope",
+    "context": "He remembered the cardinal.",
+    "example": "The cardinal, dressed in red, travelled to Rome to help choose the next pope.",
+    "distractors": [
+      "differential",
+      "interference",
+      "moustache"
+    ],
+    "synset": "oewn-09913595-n",
+    "rev": 2
+  },
+  {
+    "lemma": "mere",
+    "pos": "adj",
+    "rank": 4265,
+    "cefr": "B2",
+    "definition": "no more than, used to show how small something is",
+    "context": "I thought it was mere.",
+    "example": "The repair took a mere five minutes, although we had expected to wait all day.",
+    "distractors": [
+      "absurd",
+      "lifelong",
+      "auburn"
+    ],
+    "synset": "oewn-01103400-s",
+    "rev": 2
+  },
+  {
+    "lemma": "nominee",
+    "pos": "noun",
+    "rank": 4278,
+    "cefr": "C1",
+    "definition": "a person officially suggested for a job or prize",
+    "context": "They talked about the nominee.",
+    "example": "Each nominee for the prize was invited to the ceremony, but only one could win.",
+    "distractors": [
+      "ounce",
+      "grandmother",
+      "ballroom"
+    ],
+    "synset": "oewn-09909143-n",
+    "rev": 2
+  },
+  {
+    "lemma": "refresh",
+    "pos": "verb",
+    "rank": 4340,
+    "cefr": "B2",
+    "definition": "to make someone feel less tired or hot",
+    "context": "It seemed to refresh them.",
+    "example": "A cold shower will refresh you after a long walk in the heat.",
+    "distractors": [
+      "misunderstand",
+      "deport",
+      "shrug"
+    ],
+    "synset": "oewn-00164252-v",
+    "rev": 2
+  },
+  {
+    "lemma": "cemetery",
+    "pos": "noun",
+    "rank": 4382,
+    "cefr": "B2",
+    "definition": "a piece of land where dead people are buried",
+    "context": "He remembered the cemetery.",
+    "example": "Every spring the family visits the cemetery to put flowers on their grandfather's grave.",
+    "distractors": [
+      "outlook",
+      "ounce",
+      "nominee"
+    ],
+    "synset": "oewn-08538806-n",
+    "rev": 2
+  },
+  {
+    "lemma": "entertaining",
+    "pos": "adj",
+    "rank": 4420,
+    "cefr": "B1",
+    "definition": "fun and interesting to watch, read or listen to",
+    "context": "They said it was entertaining.",
+    "example": "The film was so entertaining that the children never once looked away from the screen.",
+    "distractors": [
+      "intensive",
+      "misleading",
+      "lifelong"
+    ],
+    "synset": "oewn-01347192-s",
+    "rev": 2
+  },
+  {
+    "lemma": "supervisor",
+    "pos": "noun",
+    "rank": 4475,
+    "cefr": "B2",
+    "definition": "a person whose job is to check and direct other people's work",
+    "context": "He remembered the supervisor.",
+    "example": "If you have a problem with a task, ask your supervisor before you continue.",
+    "distractors": [
+      "tailor",
+      "tractor",
+      "mineral"
+    ],
+    "synset": "oewn-10696316-n",
+    "rev": 2
   },
   {
     "lemma": "tin",
@@ -80,6 +240,22 @@
     "rev": 1
   },
   {
+    "lemma": "decoration",
+    "pos": "noun",
+    "rank": 4545,
+    "cefr": "B1",
+    "definition": "an object added to a thing or place to make it look prettier",
+    "context": "I asked about the decoration.",
+    "example": "The only decoration in the plain white room was a vase of dried flowers.",
+    "distractors": [
+      "appropriation",
+      "fraction",
+      "differential"
+    ],
+    "synset": "oewn-03174056-n",
+    "rev": 2
+  },
+  {
     "lemma": "rapper",
     "pos": "noun",
     "rank": 4547,
@@ -94,5 +270,117 @@
     ],
     "synset": "oewn-10527075-n",
     "rev": 1
+  },
+  {
+    "lemma": "outlook",
+    "pos": "noun",
+    "rank": 4611,
+    "cefr": "B2",
+    "definition": "a person's general way of thinking about life",
+    "context": "I asked about the outlook.",
+    "example": "Living abroad changed her outlook and made her more open to new ideas.",
+    "distractors": [
+      "cemetery",
+      "brace",
+      "vogue"
+    ],
+    "synset": "oewn-06205574-n",
+    "rev": 2
+  },
+  {
+    "lemma": "roller",
+    "pos": "noun",
+    "rank": 4678,
+    "cefr": "B2",
+    "definition": "a tube-shaped tool or machine part that turns around and around",
+    "context": "He remembered the roller.",
+    "example": "He painted the whole wall in ten minutes by using a roller instead of a brush.",
+    "distractors": [
+      "rover",
+      "tailor",
+      "serum"
+    ],
+    "synset": "oewn-04108591-n",
+    "rev": 2
+  },
+  {
+    "lemma": "intensive",
+    "pos": "adj",
+    "rank": 4742,
+    "cefr": "B2",
+    "definition": "involving a lot of work in a short time",
+    "context": "They said it was intensive.",
+    "example": "After an intensive two-week course, with lessons all day, he could hold a simple conversation in Spanish.",
+    "distractors": [
+      "automotive",
+      "entertaining",
+      "mere"
+    ],
+    "synset": "oewn-01516027-s",
+    "rev": 2
+  },
+  {
+    "lemma": "fraction",
+    "pos": "noun",
+    "rank": 4814,
+    "cefr": "B2",
+    "definition": "a number that shows part of a whole, such as one half",
+    "context": "I asked about the fraction.",
+    "example": "The teacher cut a cake into four pieces to explain the fraction three quarters.",
+    "distractors": [
+      "decoration",
+      "griffin",
+      "piston"
+    ],
+    "synset": "oewn-13754218-n",
+    "rev": 2
+  },
+  {
+    "lemma": "brace",
+    "pos": "noun",
+    "rank": 4937,
+    "cefr": "C1",
+    "definition": "a device that supports something and keeps it steady",
+    "context": "I asked about the brace.",
+    "example": "He wore a brace on his knee for a month to keep it steady after the accident.",
+    "distractors": [
+      "outlook",
+      "statute",
+      "mayo"
+    ],
+    "synset": "oewn-02890450-n",
+    "rev": 2
+  },
+  {
+    "lemma": "misunderstand",
+    "pos": "verb",
+    "rank": 4963,
+    "cefr": "B1",
+    "definition": "to get the wrong idea about what someone means",
+    "context": "They might misunderstand him.",
+    "example": "Speak clearly so that nobody can misunderstand your instructions and do the wrong thing.",
+    "distractors": [
+      "aspire",
+      "purge",
+      "rewrite"
+    ],
+    "synset": "oewn-00621541-v",
+    "rev": 2
+  },
+  {
+    "lemma": "liquor",
+    "pos": "noun",
+    "rank": 4966,
+    "cefr": "B2",
+    "definition": "a strong drink such as whisky that can make people drunk",
+    "context": "I asked about the liquor.",
+    "example": "The restaurant serves beer and wine, but it has no licence to sell liquor such as vodka.",
+    "distractors": [
+      "cardinal",
+      "decor",
+      "roller"
+    ],
+    "synset": "oewn-07917827-n",
+    "rev": 2
   }
 ]

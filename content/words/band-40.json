@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "expectoration",
+    "pos": "noun",
+    "rank": 39067,
+    "cefr": "C2",
+    "definition": "the act of coughing up and spitting out liquid from the lungs",
+    "context": "He remembered the expectoration.",
+    "example": "The syrup loosens mucus in the chest and makes expectoration easier for patients with a bad cough.",
+    "distractors": [
+      "typification",
+      "confutation",
+      "prosthodontist"
+    ],
+    "synset": "oewn-13499137-n",
+    "rev": 2
+  },
+  {
     "lemma": "sketchily",
     "pos": "adv",
     "rank": 39115,
@@ -14,6 +30,38 @@
     ],
     "synset": "oewn-00457913-r",
     "rev": 1
+  },
+  {
+    "lemma": "unfashionably",
+    "pos": "adv",
+    "rank": 39127,
+    "cefr": "C1",
+    "definition": "in a way that does not follow the popular style of the time",
+    "context": "They did it unfashionably.",
+    "example": "He dressed unfashionably, in wide brown trousers that nobody else had worn for thirty years.",
+    "distractors": [
+      "disbelievingly",
+      "patrilineally",
+      "sensuously"
+    ],
+    "synset": "oewn-00339240-r",
+    "rev": 2
+  },
+  {
+    "lemma": "unvented",
+    "pos": "adj",
+    "rank": 39132,
+    "cefr": "C2",
+    "definition": "having no opening to let air, gas or steam escape",
+    "context": "It seemed unvented to me.",
+    "example": "The unvented bathroom stayed damp for hours because the steam had nowhere to go.",
+    "distractors": [
+      "petaloid",
+      "allegoric",
+      "diametrical"
+    ],
+    "synset": "oewn-02520042-s",
+    "rev": 2
   },
   {
     "lemma": "deracinate",
@@ -32,6 +80,38 @@
     "rev": 1
   },
   {
+    "lemma": "disinterestedness",
+    "pos": "noun",
+    "rank": 39263,
+    "cefr": "C2",
+    "definition": "the quality of judging fairly, without thinking of any gain for yourself",
+    "context": "She told me about the disinterestedness.",
+    "example": "Both sides trusted the judge's disinterestedness, since she had nothing to gain from either result.",
+    "distractors": [
+      "medfly",
+      "cellularity",
+      "squilla"
+    ],
+    "synset": "oewn-06212642-n",
+    "rev": 2
+  },
+  {
+    "lemma": "stonecrop",
+    "pos": "noun",
+    "rank": 39329,
+    "cefr": "C2",
+    "definition": "a low plant with thick, juicy leaves that often grows on rocks",
+    "context": "I asked about the stonecrop.",
+    "example": "Yellow stonecrop covered the old wall, storing water in its fleshy leaves through the dry summer.",
+    "distractors": [
+      "motoneuron",
+      "nomogram",
+      "scallopini"
+    ],
+    "synset": "oewn-12806649-n",
+    "rev": 2
+  },
+  {
     "lemma": "tertian",
     "pos": "adj",
     "rank": 39333,
@@ -48,6 +128,38 @@
     "rev": 1
   },
   {
+    "lemma": "uncombed",
+    "pos": "adj",
+    "rank": 39340,
+    "cefr": "B2",
+    "definition": "of hair, left messy and not made smooth or neat",
+    "context": "She called it uncombed.",
+    "example": "He had overslept and arrived at the office with uncombed hair and odd socks.",
+    "distractors": [
+      "unvented",
+      "stormproof",
+      "decollete"
+    ],
+    "synset": "oewn-02437994-a",
+    "rev": 2
+  },
+  {
+    "lemma": "diametrical",
+    "pos": "adj",
+    "rank": 39375,
+    "cefr": "C2",
+    "definition": "as different or opposed as two things can be",
+    "context": "She called it diametrical.",
+    "example": "The two brothers are in diametrical opposition: whatever one supports, the other completely rejects.",
+    "distractors": [
+      "uncombed",
+      "specifiable",
+      "nonracial"
+    ],
+    "synset": "oewn-02073716-s",
+    "rev": 2
+  },
+  {
     "lemma": "chatterer",
     "pos": "noun",
     "rank": 39497,
@@ -62,6 +174,38 @@
     ],
     "synset": "oewn-09931028-n",
     "rev": 1
+  },
+  {
+    "lemma": "dishrag",
+    "pos": "noun",
+    "rank": 39509,
+    "cefr": "C1",
+    "definition": "a cloth used for washing plates and pans",
+    "context": "She told me about the dishrag.",
+    "example": "He wiped the greasy plates with an old dishrag and left them to dry.",
+    "distractors": [
+      "airmanship",
+      "praenomen",
+      "mydriasis"
+    ],
+    "synset": "oewn-03212464-n",
+    "rev": 2
+  },
+  {
+    "lemma": "rissole",
+    "pos": "noun",
+    "rank": 39551,
+    "cefr": "C2",
+    "definition": "a small fried ball or flat cake of chopped meat or fish",
+    "context": "She told me about the rissole.",
+    "example": "She mixed the leftover lamb with herbs, rolled each rissole in breadcrumbs and fried it.",
+    "distractors": [
+      "noontide",
+      "inula",
+      "rubeola"
+    ],
+    "synset": "oewn-07882253-n",
+    "rev": 2
   },
   {
     "lemma": "wolframite",
@@ -96,6 +240,70 @@
     "rev": 1
   },
   {
+    "lemma": "vanadate",
+    "pos": "noun",
+    "rank": 39719,
+    "cefr": "C2",
+    "definition": "a chemical salt containing oxygen and a hard grey metal used to strengthen steel",
+    "context": "She told me about the vanadate.",
+    "example": "The chemist added a vanadate to the solution and recorded how the metal salt reacted.",
+    "distractors": [
+      "stonecrop",
+      "disinterestedness",
+      "frequentative"
+    ],
+    "synset": "oewn-15111378-n",
+    "rev": 2
+  },
+  {
+    "lemma": "antithetic",
+    "pos": "adj",
+    "rank": 39728,
+    "cefr": "C2",
+    "definition": "completely opposite in nature or purpose",
+    "context": "They said it was antithetic.",
+    "example": "Their antithetic characters, one loud and bold, the other quiet and careful, somehow worked well together.",
+    "distractors": [
+      "profitless",
+      "casuistic",
+      "unanimated"
+    ],
+    "synset": "oewn-02072808-s",
+    "rev": 2
+  },
+  {
+    "lemma": "motoneuron",
+    "pos": "noun",
+    "rank": 39791,
+    "cefr": "C2",
+    "definition": "a nerve cell that carries signals from the spine to the muscles",
+    "context": "They talked about the motoneuron.",
+    "example": "When a motoneuron fires, it sends a signal that makes the muscle fibres contract.",
+    "distractors": [
+      "ninepin",
+      "jackscrew",
+      "filaria"
+    ],
+    "synset": "oewn-05474348-n",
+    "rev": 2
+  },
+  {
+    "lemma": "noontide",
+    "pos": "noun",
+    "rank": 39797,
+    "cefr": "C2",
+    "definition": "the middle of the day, in old or poetic language",
+    "context": "I asked about the noontide.",
+    "example": "At noontide the shepherds rested under the trees, hiding from the high, hot sun.",
+    "distractors": [
+      "saprophyte",
+      "prolificacy",
+      "pignut"
+    ],
+    "synset": "oewn-15190537-n",
+    "rev": 2
+  },
+  {
     "lemma": "cathexis",
     "pos": "noun",
     "rank": 39866,
@@ -110,6 +318,54 @@
     ],
     "synset": "oewn-09208509-n",
     "rev": 1
+  },
+  {
+    "lemma": "cellularity",
+    "pos": "noun",
+    "rank": 39868,
+    "cefr": "C2",
+    "definition": "the state of being made up of the tiny basic units of life",
+    "context": "He remembered the cellularity.",
+    "example": "The microscope revealed the cellularity of plants, showing that they are built from countless tiny living units.",
+    "distractors": [
+      "whimsicality",
+      "righthander",
+      "typification"
+    ],
+    "synset": "oewn-14084944-n",
+    "rev": 2
+  },
+  {
+    "lemma": "medfly",
+    "pos": "noun",
+    "rank": 39912,
+    "cefr": "C2",
+    "definition": "a small insect that ruins oranges by laying its eggs inside them",
+    "context": "He remembered the medfly.",
+    "example": "Farmers set traps in the orange groves to stop the medfly from destroying their fruit.",
+    "distractors": [
+      "motoneuron",
+      "chatterer",
+      "disinterestedness"
+    ],
+    "synset": "oewn-02199837-n",
+    "rev": 2
+  },
+  {
+    "lemma": "ninepin",
+    "pos": "noun",
+    "rank": 39921,
+    "cefr": "C2",
+    "definition": "one of the wooden targets knocked down in an old bowling game",
+    "context": "I asked about the ninepin.",
+    "example": "The ball rolled slowly down the lane and knocked over the last ninepin.",
+    "distractors": [
+      "switchman",
+      "modiolus",
+      "archosaur"
+    ],
+    "synset": "oewn-03830811-n",
+    "rev": 2
   },
   {
     "lemma": "airmanship",

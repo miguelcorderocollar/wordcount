@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "magnetise",
+    "pos": "verb",
+    "rank": 33005,
+    "cefr": "C1",
+    "definition": "to give a piece of metal the power to attract iron",
+    "context": "They wanted to magnetise it.",
+    "example": "You can magnetise a needle by rubbing it with a magnet, and then it will pick up pins.",
+    "distractors": [
+      "aquaplane",
+      "bouse",
+      "universalize"
+    ],
+    "synset": "oewn-00400694-v",
+    "rev": 2
+  },
+  {
     "lemma": "unacquainted",
     "pos": "adj",
     "rank": 33045,
@@ -32,6 +48,22 @@
     "rev": 1
   },
   {
+    "lemma": "efflorescence",
+    "pos": "noun",
+    "rank": 33138,
+    "cefr": "C2",
+    "definition": "a layer of powder that forms on a surface, often from salts",
+    "context": "He remembered the efflorescence.",
+    "example": "The white efflorescence on the brick wall was salt left behind as the damp dried out.",
+    "distractors": [
+      "dapsone",
+      "secateurs",
+      "vaquita"
+    ],
+    "synset": "oewn-11430641-n",
+    "rev": 2
+  },
+  {
     "lemma": "forcefulness",
     "pos": "noun",
     "rank": 33144,
@@ -48,6 +80,54 @@
     "rev": 1
   },
   {
+    "lemma": "vaporous",
+    "pos": "adj",
+    "rank": 33198,
+    "cefr": "C1",
+    "definition": "like a mist or gas",
+    "context": "I thought it was vaporous.",
+    "example": "A vaporous cloud rose from the hot spring and drifted away between the trees.",
+    "distractors": [
+      "digressive",
+      "pulmonic",
+      "lightless"
+    ],
+    "synset": "oewn-02271247-s",
+    "rev": 2
+  },
+  {
+    "lemma": "lorikeet",
+    "pos": "noun",
+    "rank": 33214,
+    "cefr": "C1",
+    "definition": "a small, colourful parrot from Australia and nearby islands",
+    "context": "He remembered the lorikeet.",
+    "example": "A bright green and red lorikeet landed on our balcony in Sydney and drank from a flower.",
+    "distractors": [
+      "equipage",
+      "filariasis",
+      "bronchospasm"
+    ],
+    "synset": "oewn-01823187-n",
+    "rev": 2
+  },
+  {
+    "lemma": "macer",
+    "pos": "noun",
+    "rank": 33308,
+    "cefr": "C2",
+    "definition": "an official, especially in a Scottish court, who carries a decorated metal rod",
+    "context": "I asked about the macer.",
+    "example": "Everyone in the Edinburgh courtroom stood up as the macer carried in the decorated rod ahead of the judge.",
+    "distractors": [
+      "glassblower",
+      "monarchism",
+      "ammeter"
+    ],
+    "synset": "oewn-10298153-n",
+    "rev": 2
+  },
+  {
     "lemma": "recessional",
     "pos": "noun",
     "rank": 33329,
@@ -62,6 +142,54 @@
     ],
     "synset": "oewn-07050978-n",
     "rev": 1
+  },
+  {
+    "lemma": "antiarrhythmic",
+    "pos": "noun",
+    "rank": 33367,
+    "cefr": "C2",
+    "definition": "a drug that helps the heart beat regularly",
+    "context": "They talked about the antiarrhythmic.",
+    "example": "Her heartbeat was irregular, so the doctor prescribed an antiarrhythmic to steady it.",
+    "distractors": [
+      "druidism",
+      "disfranchisement",
+      "entailment"
+    ],
+    "synset": "oewn-02718852-n",
+    "rev": 2
+  },
+  {
+    "lemma": "entailment",
+    "pos": "noun",
+    "rank": 33435,
+    "cefr": "C2",
+    "definition": "a statement that must be true if another statement is true",
+    "context": "He remembered the entailment.",
+    "example": "\"Someone broke the window\" is an entailment of \"Tom broke the window\".",
+    "distractors": [
+      "rorqual",
+      "disfranchisement",
+      "underlayment"
+    ],
+    "synset": "oewn-05788882-n",
+    "rev": 2
+  },
+  {
+    "lemma": "filariasis",
+    "pos": "noun",
+    "rank": 33441,
+    "cefr": "C2",
+    "definition": "a tropical disease caused by thin worms living inside the body",
+    "context": "He remembered the filariasis.",
+    "example": "Mosquitoes can spread filariasis, which sometimes makes a person's legs swell badly.",
+    "distractors": [
+      "bomblet",
+      "swage",
+      "groundfish"
+    ],
+    "synset": "oewn-14391437-n",
+    "rev": 2
   },
   {
     "lemma": "skywards",
@@ -96,6 +224,38 @@
     "rev": 1
   },
   {
+    "lemma": "gristmill",
+    "pos": "noun",
+    "rank": 33524,
+    "cefr": "C1",
+    "definition": "a building where grain is ground into flour",
+    "context": "I asked about the gristmill.",
+    "example": "Farmers brought their wheat to the old gristmill by the river and took home bags of flour.",
+    "distractors": [
+      "gourde",
+      "splitsville",
+      "antiarrhythmic"
+    ],
+    "synset": "oewn-03465831-n",
+    "rev": 2
+  },
+  {
+    "lemma": "monarchism",
+    "pos": "noun",
+    "rank": 33616,
+    "cefr": "C1",
+    "definition": "the belief that a country should be ruled by a king or queen",
+    "context": "They talked about the monarchism.",
+    "example": "His monarchism was well known, and he often argued that the country needed a king again.",
+    "distractors": [
+      "philistinism",
+      "farsightedness",
+      "flavivirus"
+    ],
+    "synset": "oewn-06229245-n",
+    "rev": 2
+  },
+  {
     "lemma": "reface",
     "pos": "verb",
     "rank": 33703,
@@ -126,5 +286,101 @@
     ],
     "synset": "oewn-02777507-n",
     "rev": 1
+  },
+  {
+    "lemma": "isentropic",
+    "pos": "adj",
+    "rank": 33769,
+    "cefr": "C2",
+    "definition": "happening without any change in the amount of disorder in a system",
+    "context": "I thought it was isentropic.",
+    "example": "Engineers often treat the flow through a perfect turbine as isentropic, so its entropy stays the same.",
+    "distractors": [
+      "demagogic",
+      "bifocal",
+      "thalamocortical"
+    ],
+    "synset": "oewn-02762661-a",
+    "rev": 2
+  },
+  {
+    "lemma": "unschooled",
+    "pos": "adj",
+    "rank": 33808,
+    "cefr": "C1",
+    "definition": "having had little or no formal education",
+    "context": "I thought it was unschooled.",
+    "example": "Although she was unschooled, she taught herself to read and later ran a successful business.",
+    "distractors": [
+      "vaporous",
+      "opaline",
+      "pinstriped"
+    ],
+    "synset": "oewn-00835235-s",
+    "rev": 2
+  },
+  {
+    "lemma": "glassblower",
+    "pos": "noun",
+    "rank": 33817,
+    "cefr": "B2",
+    "definition": "a person who shapes hot, melted material into bottles by breathing through a tube",
+    "context": "He remembered the glassblower.",
+    "example": "The glassblower blew gently through a long pipe, and a vase slowly took shape at the end.",
+    "distractors": [
+      "monarchism",
+      "macer",
+      "phimosis"
+    ],
+    "synset": "oewn-10151555-n",
+    "rev": 2
+  },
+  {
+    "lemma": "basileus",
+    "pos": "noun",
+    "rank": 33854,
+    "cefr": "C2",
+    "definition": "a ruler of the Byzantine Empire",
+    "context": "I asked about the basileus.",
+    "example": "The basileus ruled the Byzantine Empire from his palace in Constantinople.",
+    "distractors": [
+      "coastland",
+      "filthiness",
+      "largeness"
+    ],
+    "synset": "oewn-09861253-n",
+    "rev": 2
+  },
+  {
+    "lemma": "obtusely",
+    "pos": "adv",
+    "rank": 33910,
+    "cefr": "C2",
+    "definition": "in a way that shows you are slow to understand",
+    "context": "She did it obtusely.",
+    "example": "He obtusely kept talking about his holiday, not noticing that everyone wanted to leave.",
+    "distractors": [
+      "primitively",
+      "primly",
+      "imperially"
+    ],
+    "synset": "oewn-00324708-r",
+    "rev": 2
+  },
+  {
+    "lemma": "primitively",
+    "pos": "adv",
+    "rank": 33920,
+    "cefr": "C1",
+    "definition": "in a very simple way, without modern tools or comforts",
+    "context": "They did it primitively.",
+    "example": "They lived primitively in the forest, cooking over a fire and sleeping under branches.",
+    "distractors": [
+      "obtusely",
+      "sensuously",
+      "skywards"
+    ],
+    "synset": "oewn-00433705-r",
+    "rev": 2
   }
 ]

@@ -1,5 +1,69 @@
 [
   {
+    "lemma": "dowitcher",
+    "pos": "noun",
+    "rank": 41173,
+    "cefr": "C2",
+    "definition": "a bird with long legs and a long bill that feeds in shallow water",
+    "context": "I asked about the dowitcher.",
+    "example": "A dowitcher walked through the shallow water, pushing its long beak into the mud for food.",
+    "distractors": [
+      "righthander",
+      "scallopini",
+      "southernwood"
+    ],
+    "synset": "oewn-02035695-n",
+    "rev": 2
+  },
+  {
+    "lemma": "inula",
+    "pos": "noun",
+    "rank": 41198,
+    "cefr": "C2",
+    "definition": "a garden or wild plant with yellow flowers like large daisies",
+    "context": "I asked about the inula.",
+    "example": "The inula at the back of the garden opens its yellow, daisy-like flowers in late summer.",
+    "distractors": [
+      "praenomen",
+      "saprophyte",
+      "prolificacy"
+    ],
+    "synset": "oewn-12005011-n",
+    "rev": 2
+  },
+  {
+    "lemma": "squilla",
+    "pos": "noun",
+    "rank": 41238,
+    "cefr": "C2",
+    "definition": "a sea animal like a shrimp that catches food with folding front claws",
+    "context": "I asked about the squilla.",
+    "example": "The squilla hid in its hole in the sand, then shot out its claws to catch a small fish.",
+    "distractors": [
+      "dowitcher",
+      "filaria",
+      "switchman"
+    ],
+    "synset": "oewn-01993157-n",
+    "rev": 2
+  },
+  {
+    "lemma": "filaria",
+    "pos": "noun",
+    "rank": 41301,
+    "cefr": "C2",
+    "definition": "a thin worm that lives in the blood of animals and people",
+    "context": "He remembered the filaria.",
+    "example": "The doctor found a filaria in the blood sample, probably passed on by a mosquito bite.",
+    "distractors": [
+      "calx",
+      "whimsicality",
+      "jackscrew"
+    ],
+    "synset": "oewn-01936119-n",
+    "rev": 2
+  },
+  {
     "lemma": "grandiosely",
     "pos": "adv",
     "rank": 41308,
@@ -30,6 +94,38 @@
     ],
     "synset": "oewn-13710552-n",
     "rev": 1
+  },
+  {
+    "lemma": "typification",
+    "pos": "noun",
+    "rank": 41381,
+    "cefr": "C2",
+    "definition": "a perfect example that shows what a whole group is like",
+    "context": "He remembered the typification.",
+    "example": "With its white fence and rose garden, the house was the typification of an English country cottage.",
+    "distractors": [
+      "roundedness",
+      "devotedness",
+      "confutation"
+    ],
+    "synset": "oewn-05773898-n",
+    "rev": 2
+  },
+  {
+    "lemma": "roundedness",
+    "pos": "noun",
+    "rank": 41462,
+    "cefr": "C1",
+    "definition": "the quality of having a smooth, curved shape without sharp corners",
+    "context": "She told me about the roundedness.",
+    "example": "The roundedness of the stones shows that the river has been wearing them smooth for centuries.",
+    "distractors": [
+      "typification",
+      "warrener",
+      "tautness"
+    ],
+    "synset": "oewn-05077622-n",
+    "rev": 2
   },
   {
     "lemma": "schottische",
@@ -112,6 +208,118 @@
     "rev": 1
   },
   {
+    "lemma": "frequentative",
+    "pos": "noun",
+    "rank": 41635,
+    "cefr": "C2",
+    "definition": "a verb form showing that an action happens again and again",
+    "context": "I asked about the frequentative.",
+    "example": "The verb \"sparkle\" began as a frequentative of \"spark\", expressing the idea of giving off sparks repeatedly.",
+    "distractors": [
+      "prosthodontist",
+      "squilla",
+      "calx"
+    ],
+    "synset": "oewn-06484712-n",
+    "rev": 2
+  },
+  {
+    "lemma": "pignut",
+    "pos": "noun",
+    "rank": 41674,
+    "cefr": "C2",
+    "definition": "a tall American tree with bitter seeds inside hard shells",
+    "context": "She told me about the pignut.",
+    "example": "The hickory behind the cabin is a pignut, so its nuts are too bitter to enjoy.",
+    "distractors": [
+      "frequentative",
+      "ectotherm",
+      "almandine"
+    ],
+    "synset": "oewn-12341144-n",
+    "rev": 2
+  },
+  {
+    "lemma": "prolificacy",
+    "pos": "noun",
+    "rank": 41680,
+    "cefr": "C2",
+    "definition": "the quality of producing a very large amount of something",
+    "context": "He remembered the prolificacy.",
+    "example": "The writer was famous for her prolificacy, publishing three or four novels every year.",
+    "distractors": [
+      "markka",
+      "lamasery",
+      "peperomia"
+    ],
+    "synset": "oewn-05154833-n",
+    "rev": 2
+  },
+  {
+    "lemma": "stormproof",
+    "pos": "adj",
+    "rank": 41819,
+    "cefr": "C1",
+    "definition": "strong enough not to be damaged by very bad weather",
+    "context": "They said it was stormproof.",
+    "example": "They fitted stormproof windows to the beach house, and not one broke during the winter gales.",
+    "distractors": [
+      "decollete",
+      "distrait",
+      "unhewn"
+    ],
+    "synset": "oewn-01892238-s",
+    "rev": 2
+  },
+  {
+    "lemma": "casuistic",
+    "pos": "adj",
+    "rank": 41865,
+    "cefr": "C2",
+    "definition": "using general moral rules to decide what is right in particular cases",
+    "context": "It seemed casuistic to me.",
+    "example": "His casuistic approach took a general rule about honesty and applied it carefully to each difficult case.",
+    "distractors": [
+      "allegoric",
+      "distrait",
+      "stormproof"
+    ],
+    "synset": "oewn-03064865-a",
+    "rev": 2
+  },
+  {
+    "lemma": "limitedly",
+    "pos": "adv",
+    "rank": 41903,
+    "cefr": "C2",
+    "definition": "only to a small degree and no further",
+    "context": "They did it limitedly.",
+    "example": "The new medicine is only limitedly available, so just a few hospitals can offer it.",
+    "distractors": [
+      "disbelievingly",
+      "patrilineally",
+      "remorsefully"
+    ],
+    "synset": "oewn-00131535-r",
+    "rev": 2
+  },
+  {
+    "lemma": "scallopini",
+    "pos": "noun",
+    "rank": 41933,
+    "cefr": "C2",
+    "definition": "a dish of thin, flat pieces of meat covered in flour and fried",
+    "context": "I asked about the scallopini.",
+    "example": "For dinner he made veal scallopini, beating the meat thin before he floured and fried it.",
+    "distractors": [
+      "dowitcher",
+      "righthander",
+      "rubeola"
+    ],
+    "synset": "oewn-07892257-n",
+    "rev": 2
+  },
+  {
     "lemma": "teliospore",
     "pos": "noun",
     "rank": 41947,
@@ -126,5 +334,53 @@
     ],
     "synset": "oewn-11570089-n",
     "rev": 1
+  },
+  {
+    "lemma": "unprofitability",
+    "pos": "noun",
+    "rank": 41960,
+    "cefr": "C1",
+    "definition": "the state of not making any money from business",
+    "context": "They talked about the unprofitability.",
+    "example": "The company closed the factory because of its unprofitability, after it had lost money for five years.",
+    "distractors": [
+      "roundedness",
+      "ambitiousness",
+      "whimsicality"
+    ],
+    "synset": "oewn-05173060-n",
+    "rev": 2
+  },
+  {
+    "lemma": "decollete",
+    "pos": "adj",
+    "rank": 41995,
+    "cefr": "C2",
+    "definition": "cut low at the front to show the neck and shoulders",
+    "context": "She called it decollete.",
+    "example": "She wore a decollete evening gown, with a pearl necklace resting on her bare skin.",
+    "distractors": [
+      "stormproof",
+      "casuistic",
+      "petaloid"
+    ],
+    "synset": "oewn-01211882-s",
+    "rev": 2
+  },
+  {
+    "lemma": "disbelievingly",
+    "pos": "adv",
+    "rank": 41999,
+    "cefr": "C1",
+    "definition": "in a way that shows you think something cannot be true",
+    "context": "She did it disbelievingly.",
+    "example": "He stared disbelievingly at the winning ticket and checked the numbers three more times.",
+    "distractors": [
+      "grandiosely",
+      "limitedly",
+      "unfashionably"
+    ],
+    "synset": "oewn-00297679-r",
+    "rev": 2
   }
 ]

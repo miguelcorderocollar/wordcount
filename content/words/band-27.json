@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "preservationist",
+    "pos": "noun",
+    "rank": 26032,
+    "cefr": "C1",
+    "definition": "a person who works to protect historic buildings or natural areas",
+    "context": "I asked about the preservationist.",
+    "example": "A local preservationist persuaded the city to repair the old theatre instead of knocking it down.",
+    "distractors": [
+      "mixologist",
+      "agriculturist",
+      "eisteddfod"
+    ],
+    "synset": "oewn-10486325-n",
+    "rev": 2
+  },
+  {
     "lemma": "supernatant",
     "pos": "noun",
     "rank": 26075,
@@ -14,6 +30,38 @@
     ],
     "synset": "oewn-09474233-n",
     "rev": 1
+  },
+  {
+    "lemma": "conk",
+    "pos": "verb",
+    "rank": 26101,
+    "cefr": "C2",
+    "definition": "to hit someone hard on the head",
+    "context": "I saw him conk her.",
+    "example": "A coconut fell from the tree and nearly conked him on the head as he slept.",
+    "distractors": [
+      "disincline",
+      "overstretch",
+      "propound"
+    ],
+    "synset": "oewn-01404025-v",
+    "rev": 2
+  },
+  {
+    "lemma": "dolman",
+    "pos": "noun",
+    "rank": 26246,
+    "cefr": "C2",
+    "definition": "a short, highly decorated jacket once worn by certain cavalry soldiers",
+    "context": "I asked about the dolman.",
+    "example": "The museum displays a hussar's dolman, a short blue jacket covered in rows of gold braid.",
+    "distractors": [
+      "ramekin",
+      "ghrelin",
+      "beignet"
+    ],
+    "synset": "oewn-03224669-n",
+    "rev": 2
   },
   {
     "lemma": "disincline",
@@ -48,6 +96,22 @@
     "rev": 1
   },
   {
+    "lemma": "peephole",
+    "pos": "noun",
+    "rank": 26485,
+    "cefr": "C1",
+    "definition": "a small opening in a door for looking through",
+    "context": "He remembered the peephole.",
+    "example": "When the bell rang, she looked through the peephole to see who was standing outside.",
+    "distractors": [
+      "topcoat",
+      "junco",
+      "activewear"
+    ],
+    "synset": "oewn-03911327-n",
+    "rev": 2
+  },
+  {
     "lemma": "bookbinding",
     "pos": "noun",
     "rank": 26492,
@@ -62,6 +126,54 @@
     ],
     "synset": "oewn-00608489-n",
     "rev": 1
+  },
+  {
+    "lemma": "presbyter",
+    "pos": "noun",
+    "rank": 26495,
+    "cefr": "C2",
+    "definition": "an elder or minister in some Christian churches",
+    "context": "He remembered the presbyter.",
+    "example": "Each presbyter helped to guide the congregation and met with the other elders to make church decisions.",
+    "distractors": [
+      "ruiner",
+      "ganger",
+      "cottager"
+    ],
+    "synset": "oewn-10485397-n",
+    "rev": 2
+  },
+  {
+    "lemma": "misanthrope",
+    "pos": "noun",
+    "rank": 26501,
+    "cefr": "C2",
+    "definition": "a person who dislikes people in general",
+    "context": "She told me about the misanthrope.",
+    "example": "The old misanthrope lived alone on the hill and avoided everyone because he thought all people were selfish.",
+    "distractors": [
+      "preemie",
+      "ringlet",
+      "cytology"
+    ],
+    "synset": "oewn-10341540-n",
+    "rev": 2
+  },
+  {
+    "lemma": "axially",
+    "pos": "adv",
+    "rank": 26529,
+    "cefr": "C2",
+    "definition": "along or around the central line of an object",
+    "context": "It was done axially.",
+    "example": "The rod can move axially, sliding back and forth along its length, but it cannot move sideways.",
+    "distractors": [
+      "indifferently",
+      "frontally",
+      "operatively"
+    ],
+    "synset": "oewn-00077086-r",
+    "rev": 2
   },
   {
     "lemma": "neoplastic",
@@ -80,6 +192,38 @@
     "rev": 1
   },
   {
+    "lemma": "goldenrod",
+    "pos": "noun",
+    "rank": 26632,
+    "cefr": "C2",
+    "definition": "a tall wild plant with clusters of small yellow flowers",
+    "context": "They talked about the goldenrod.",
+    "example": "By late summer, the field was bright yellow with goldenrod, and bees moved from flower to flower.",
+    "distractors": [
+      "switcheroo",
+      "peephole",
+      "alcalde"
+    ],
+    "synset": "oewn-12036428-n",
+    "rev": 2
+  },
+  {
+    "lemma": "undine",
+    "pos": "noun",
+    "rank": 26656,
+    "cefr": "C2",
+    "definition": "a female spirit that lives in water",
+    "context": "I asked about the undine.",
+    "example": "In the old tale, an undine rises from the lake and falls in love with a fisherman.",
+    "distractors": [
+      "misanthrope",
+      "preemie",
+      "dromedary"
+    ],
+    "synset": "oewn-09564457-n",
+    "rev": 2
+  },
+  {
     "lemma": "browbeat",
     "pos": "verb",
     "rank": 26764,
@@ -94,6 +238,118 @@
     ],
     "synset": "oewn-01037071-v",
     "rev": 1
+  },
+  {
+    "lemma": "ischium",
+    "pos": "noun",
+    "rank": 26776,
+    "cefr": "C2",
+    "definition": "the lowest of the three bones that form each side of the hips",
+    "context": "I asked about the ischium.",
+    "example": "When you sit on a hard chair, much of your weight rests on the ischium on each side.",
+    "distractors": [
+      "ology",
+      "lory",
+      "naturopathy"
+    ],
+    "synset": "oewn-05282965-n",
+    "rev": 2
+  },
+  {
+    "lemma": "beeper",
+    "pos": "noun",
+    "rank": 26780,
+    "cefr": "B2",
+    "definition": "a small device that makes sounds when someone is trying to contact you",
+    "context": "He remembered the beeper.",
+    "example": "Before mobile phones, the doctor carried a beeper so the hospital could reach her at any time.",
+    "distractors": [
+      "pinscher",
+      "armorer",
+      "minicomputer"
+    ],
+    "synset": "oewn-02826266-n",
+    "rev": 2
+  },
+  {
+    "lemma": "armorer",
+    "pos": "noun",
+    "rank": 26786,
+    "cefr": "C2",
+    "definition": "a person who makes or repairs weapons and protective metal suits",
+    "context": "He remembered the armorer.",
+    "example": "The knight took his damaged helmet to the armorer, who hammered the metal back into shape.",
+    "distractors": [
+      "spitter",
+      "beeper",
+      "animist"
+    ],
+    "synset": "oewn-09828372-n",
+    "rev": 2
+  },
+  {
+    "lemma": "efferent",
+    "pos": "adj",
+    "rank": 26899,
+    "cefr": "C2",
+    "definition": "carrying nerve signals away from the brain and spinal cord",
+    "context": "She called it efferent.",
+    "example": "Efferent nerves carry orders from the brain to the muscles, telling them when to move.",
+    "distractors": [
+      "alliterative",
+      "locomotor",
+      "unbleached"
+    ],
+    "synset": "oewn-00334885-a",
+    "rev": 2
+  },
+  {
+    "lemma": "effendi",
+    "pos": "noun",
+    "rank": 26970,
+    "cefr": "C2",
+    "definition": "a title of respect once used in Turkey for officials and educated men",
+    "context": "She told me about the effendi.",
+    "example": "In the Ottoman story, the servant bows to the official and says, \"Your coffee is ready, effendi.\"",
+    "distractors": [
+      "redfish",
+      "phagocyte",
+      "ischium"
+    ],
+    "synset": "oewn-09755222-n",
+    "rev": 2
+  },
+  {
+    "lemma": "eisteddfod",
+    "pos": "noun",
+    "rank": 26971,
+    "cefr": "C2",
+    "definition": "a Welsh festival with competitions in music, poetry and other arts",
+    "context": "He remembered the eisteddfod.",
+    "example": "Her choir travelled to Wales to sing at the eisteddfod and won second prize in the competition.",
+    "distractors": [
+      "catenary",
+      "goldenrod",
+      "ramekin"
+    ],
+    "synset": "oewn-00518287-n",
+    "rev": 2
+  },
+  {
+    "lemma": "homonymous",
+    "pos": "adj",
+    "rank": 26981,
+    "cefr": "C2",
+    "definition": "having the same spelling or sound but a different meaning",
+    "context": "It seemed homonymous to me.",
+    "example": "The \"bank\" of a river and the \"bank\" that keeps your money are homonymous words.",
+    "distractors": [
+      "unbleached",
+      "maintainable",
+      "efferent"
+    ],
+    "synset": "oewn-02751904-a",
+    "rev": 2
   },
   {
     "lemma": "incomparably",

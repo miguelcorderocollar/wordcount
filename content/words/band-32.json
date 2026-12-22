@@ -16,6 +16,38 @@
     "rev": 1
   },
   {
+    "lemma": "conjointly",
+    "pos": "adv",
+    "rank": 31112,
+    "cefr": "C2",
+    "definition": "together with another person or thing",
+    "context": "They did it conjointly.",
+    "example": "The two universities run the course conjointly, sharing both the teaching and the costs.",
+    "distractors": [
+      "frontally",
+      "fortissimo",
+      "obtusely"
+    ],
+    "synset": "oewn-00117989-r",
+    "rev": 2
+  },
+  {
+    "lemma": "dotage",
+    "pos": "noun",
+    "rank": 31116,
+    "cefr": "C2",
+    "definition": "the time in old age when the mind becomes weak",
+    "context": "She told me about the dotage.",
+    "example": "In his dotage, my grandfather often forgot our names and told the same story again and again.",
+    "distractors": [
+      "lorikeet",
+      "siskin",
+      "burthen"
+    ],
+    "synset": "oewn-15179150-n",
+    "rev": 2
+  },
+  {
     "lemma": "gigahertz",
     "pos": "noun",
     "rank": 31127,
@@ -32,6 +64,22 @@
     "rev": 1
   },
   {
+    "lemma": "illegitimately",
+    "pos": "adv",
+    "rank": 31134,
+    "cefr": "C2",
+    "definition": "in a way that rules or customs do not allow",
+    "context": "It was done illegitimately.",
+    "example": "The company had obtained the data illegitimately, without asking the customers for permission.",
+    "distractors": [
+      "primitively",
+      "abjectly",
+      "biochemically"
+    ],
+    "synset": "oewn-00364794-r",
+    "rev": 2
+  },
+  {
     "lemma": "specialness",
     "pos": "noun",
     "rank": 31159,
@@ -46,6 +94,22 @@
     ],
     "synset": "oewn-04771180-n",
     "rev": 1
+  },
+  {
+    "lemma": "universalize",
+    "pos": "verb",
+    "rank": 31217,
+    "cefr": "C2",
+    "definition": "to make something apply to all people or cases",
+    "context": "They wanted to universalize it.",
+    "example": "The country worked to universalize basic education, so that every child could go to school.",
+    "distractors": [
+      "aquaplane",
+      "magnetise",
+      "mollycoddle"
+    ],
+    "synset": "oewn-01024749-v",
+    "rev": 2
   },
   {
     "lemma": "fortissimo",
@@ -80,6 +144,70 @@
     "rev": 1
   },
   {
+    "lemma": "inkblot",
+    "pos": "noun",
+    "rank": 31368,
+    "cefr": "C1",
+    "definition": "a mark made when liquid from a pen is spilled",
+    "context": "They talked about the inkblot.",
+    "example": "His old pen leaked and left a large inkblot in the middle of the letter.",
+    "distractors": [
+      "bronchospasm",
+      "potsherd",
+      "hryvnia"
+    ],
+    "synset": "oewn-04702450-n",
+    "rev": 2
+  },
+  {
+    "lemma": "burthen",
+    "pos": "noun",
+    "rank": 31382,
+    "cefr": "C2",
+    "definition": "a heavy load that is hard to carry",
+    "context": "He remembered the burthen.",
+    "example": "In the old poem, a tired traveller lays down his heavy burthen and rests beside the road.",
+    "distractors": [
+      "gristmill",
+      "equipage",
+      "potsherd"
+    ],
+    "synset": "oewn-02927407-n",
+    "rev": 2
+  },
+  {
+    "lemma": "unflagging",
+    "pos": "adj",
+    "rank": 31447,
+    "cefr": "C2",
+    "definition": "continuing with the same energy and never getting tired",
+    "context": "They said it was unflagging.",
+    "example": "Thanks to her unflagging energy, the project kept moving forward through ten long years.",
+    "distractors": [
+      "caecal",
+      "representable",
+      "unreasoning"
+    ],
+    "synset": "oewn-00586322-s",
+    "rev": 2
+  },
+  {
+    "lemma": "unimpaired",
+    "pos": "adj",
+    "rank": 31448,
+    "cefr": "C2",
+    "definition": "not damaged or made weaker in any way",
+    "context": "I thought it was unimpaired.",
+    "example": "Although she was ninety, her memory was unimpaired and she could name all her old classmates.",
+    "distractors": [
+      "unschooled",
+      "pinstriped",
+      "leprous"
+    ],
+    "synset": "oewn-01278505-a",
+    "rev": 2
+  },
+  {
     "lemma": "synchronizer",
     "pos": "noun",
     "rank": 31489,
@@ -94,6 +222,54 @@
     ],
     "synset": "oewn-04383013-n",
     "rev": 1
+  },
+  {
+    "lemma": "cigarillo",
+    "pos": "noun",
+    "rank": 31504,
+    "cefr": "C2",
+    "definition": "a short, thin roll of tobacco wrapped in tobacco leaf for smoking",
+    "context": "I asked about the cigarillo.",
+    "example": "He lit a thin cigarillo, which was wrapped in brown tobacco leaf instead of white paper.",
+    "distractors": [
+      "dapsone",
+      "nudibranch",
+      "efflorescence"
+    ],
+    "synset": "oewn-03035291-n",
+    "rev": 2
+  },
+  {
+    "lemma": "siskin",
+    "pos": "noun",
+    "rank": 31509,
+    "cefr": "C2",
+    "definition": "a small yellow and black European bird that eats seeds",
+    "context": "She told me about the siskin.",
+    "example": "A yellow and black siskin used its sharp little beak to pull seeds from the cone.",
+    "distractors": [
+      "polytetrafluoroethylene",
+      "orison",
+      "filariasis"
+    ],
+    "synset": "oewn-01534153-n",
+    "rev": 2
+  },
+  {
+    "lemma": "farrago",
+    "pos": "noun",
+    "rank": 31557,
+    "cefr": "C2",
+    "definition": "a confused mixture of very different things",
+    "context": "She told me about the farrago.",
+    "example": "His report was a farrago of facts, guesses, old jokes and stories that had nothing in common.",
+    "distractors": [
+      "cosmogony",
+      "basileus",
+      "icosahedron"
+    ],
+    "synset": "oewn-08416934-n",
+    "rev": 2
   },
   {
     "lemma": "mollycoddle",
@@ -112,6 +288,70 @@
     "rev": 1
   },
   {
+    "lemma": "nudibranch",
+    "pos": "noun",
+    "rank": 31649,
+    "cefr": "C2",
+    "definition": "a soft sea animal with no shell and often bright colours",
+    "context": "He remembered the nudibranch.",
+    "example": "The diver photographed a bright blue nudibranch, a sea slug without a shell, crawling over the rock.",
+    "distractors": [
+      "camarilla",
+      "auscultation",
+      "phlebitis"
+    ],
+    "synset": "oewn-01953372-n",
+    "rev": 2
+  },
+  {
+    "lemma": "abjectly",
+    "pos": "adv",
+    "rank": 31671,
+    "cefr": "C2",
+    "definition": "in a way that shows no hope or pride",
+    "context": "They did it abjectly.",
+    "example": "He apologized abjectly, with his head down, and begged them to give him one last chance.",
+    "distractors": [
+      "primitively",
+      "conjointly",
+      "illegitimately"
+    ],
+    "synset": "oewn-00265770-r",
+    "rev": 2
+  },
+  {
+    "lemma": "hilar",
+    "pos": "adj",
+    "rank": 31700,
+    "cefr": "C2",
+    "definition": "near the place where blood vessels and nerves enter an organ",
+    "context": "It seemed hilar to me.",
+    "example": "The X-ray showed swelling in the hilar area, where the blood vessels enter the lung.",
+    "distractors": [
+      "looseleaf",
+      "microcrystalline",
+      "unflagging"
+    ],
+    "synset": "oewn-02959136-a",
+    "rev": 2
+  },
+  {
+    "lemma": "meningeal",
+    "pos": "adj",
+    "rank": 31712,
+    "cefr": "C2",
+    "definition": "relating to the thin layers that cover the brain and spinal cord",
+    "context": "I thought it was meningeal.",
+    "example": "The scan showed meningeal swelling, which meant that the layers around the brain were infected.",
+    "distractors": [
+      "bifocal",
+      "demagogic",
+      "microcrystalline"
+    ],
+    "synset": "oewn-02772023-a",
+    "rev": 2
+  },
+  {
     "lemma": "respecter",
     "pos": "noun",
     "rank": 31777,
@@ -126,5 +366,21 @@
     ],
     "synset": "oewn-10543816-n",
     "rev": 1
+  },
+  {
+    "lemma": "leprous",
+    "pos": "adj",
+    "rank": 31871,
+    "cefr": "C2",
+    "definition": "having a serious disease that damages the skin and nerves",
+    "context": "I thought it was leprous.",
+    "example": "In the old story, a leprous man with damaged skin is cared for by a kind doctor.",
+    "distractors": [
+      "vaporous",
+      "symbolical",
+      "unreasoning"
+    ],
+    "synset": "oewn-02840596-a",
+    "rev": 2
   }
 ]

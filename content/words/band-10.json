@@ -16,6 +16,38 @@
     "rev": 1
   },
   {
+    "lemma": "underline",
+    "pos": "verb",
+    "rank": 9147,
+    "cefr": "A2",
+    "definition": "to draw a mark below words to make them stand out",
+    "context": "They wanted to underline it.",
+    "example": "Please underline the most important words in each paragraph with a red pen.",
+    "distractors": [
+      "misplace",
+      "toil",
+      "plunder"
+    ],
+    "synset": "oewn-01006280-v",
+    "rev": 2
+  },
+  {
+    "lemma": "estimation",
+    "pos": "noun",
+    "rank": 9149,
+    "cefr": "B2",
+    "definition": "a rough judgement of the size, amount or value of something",
+    "context": "She told me about the estimation.",
+    "example": "By her estimation, the repairs would take about three weeks, but she had not measured everything yet.",
+    "distractors": [
+      "connotation",
+      "decomposition",
+      "extremity"
+    ],
+    "synset": "oewn-05811387-n",
+    "rev": 2
+  },
+  {
     "lemma": "utilise",
     "pos": "verb",
     "rank": 9159,
@@ -30,6 +62,38 @@
     ],
     "synset": "oewn-01161188-v",
     "rev": 1
+  },
+  {
+    "lemma": "broccoli",
+    "pos": "noun",
+    "rank": 9311,
+    "cefr": "A2",
+    "definition": "a green vegetable with thick stems and heads shaped like tiny trees",
+    "context": "They talked about the broccoli.",
+    "example": "He steamed some broccoli and served the green pieces with fish and rice.",
+    "distractors": [
+      "hillside",
+      "hem",
+      "pedigree"
+    ],
+    "synset": "oewn-07730735-n",
+    "rev": 2
+  },
+  {
+    "lemma": "milky",
+    "pos": "adj",
+    "rank": 9325,
+    "cefr": "B2",
+    "definition": "white and cloudy, not clear",
+    "context": "It seemed milky to me.",
+    "example": "When you add water to the drink, the clear liquid turns milky and you cannot see through it.",
+    "distractors": [
+      "monumental",
+      "gastrointestinal",
+      "unconditional"
+    ],
+    "synset": "oewn-00436098-s",
+    "rev": 2
   },
   {
     "lemma": "monumental",
@@ -80,6 +144,54 @@
     "rev": 1
   },
   {
+    "lemma": "unconditional",
+    "pos": "adj",
+    "rank": 9455,
+    "cefr": "B2",
+    "definition": "given fully, without any limits or demands in return",
+    "context": "She called it unconditional.",
+    "example": "Parents often feel unconditional love for their children, whatever mistakes they make.",
+    "distractors": [
+      "glacial",
+      "directional",
+      "dismal"
+    ],
+    "synset": "oewn-00558935-a",
+    "rev": 2
+  },
+  {
+    "lemma": "fascination",
+    "pos": "noun",
+    "rank": 9462,
+    "cefr": "B2",
+    "definition": "the state of being extremely interested in something",
+    "context": "I asked about the fascination.",
+    "example": "Her fascination with the stars began when her father gave her a telescope.",
+    "distractors": [
+      "gratification",
+      "estimation",
+      "phosphate"
+    ],
+    "synset": "oewn-14431303-n",
+    "rev": 2
+  },
+  {
+    "lemma": "outage",
+    "pos": "noun",
+    "rank": 9501,
+    "cefr": "C1",
+    "definition": "a period when a service such as electricity is not working",
+    "context": "I asked about the outage.",
+    "example": "The storm caused a power outage, and we had to cook dinner by candlelight.",
+    "distractors": [
+      "monoxide",
+      "accolade",
+      "valet"
+    ],
+    "synset": "oewn-07436459-n",
+    "rev": 2
+  },
+  {
     "lemma": "superpower",
     "pos": "noun",
     "rank": 9510,
@@ -94,6 +206,54 @@
     ],
     "synset": "oewn-08194510-n",
     "rev": 1
+  },
+  {
+    "lemma": "folly",
+    "pos": "noun",
+    "rank": 9603,
+    "cefr": "C1",
+    "definition": "a lack of good sense that leads to stupid actions",
+    "context": "She told me about the folly.",
+    "example": "It would be folly to climb the mountain in this storm without a guide or warm clothes.",
+    "distractors": [
+      "gratification",
+      "voicemail",
+      "assortment"
+    ],
+    "synset": "oewn-04898528-n",
+    "rev": 2
+  },
+  {
+    "lemma": "hillside",
+    "pos": "noun",
+    "rank": 9625,
+    "cefr": "B1",
+    "definition": "the sloping ground between the top and bottom of a small mountain",
+    "context": "They talked about the hillside.",
+    "example": "Sheep were eating grass on the steep hillside above the village.",
+    "distractors": [
+      "workflow",
+      "broccoli",
+      "rut"
+    ],
+    "synset": "oewn-09326434-n",
+    "rev": 2
+  },
+  {
+    "lemma": "phosphate",
+    "pos": "noun",
+    "rank": 9628,
+    "cefr": "C1",
+    "definition": "a chemical salt often used to help plants grow",
+    "context": "She told me about the phosphate.",
+    "example": "The farmer added phosphate to the poor soil so that his crops would grow better.",
+    "distractors": [
+      "kilogram",
+      "cannibal",
+      "connotation"
+    ],
+    "synset": "oewn-15006824-n",
+    "rev": 2
   },
   {
     "lemma": "discord",
@@ -126,5 +286,85 @@
     ],
     "synset": "oewn-00325210-n",
     "rev": 1
+  },
+  {
+    "lemma": "hem",
+    "pos": "noun",
+    "rank": 9799,
+    "cefr": "C1",
+    "definition": "the bottom edge of a piece of clothing, folded over and sewn",
+    "context": "He remembered the hem.",
+    "example": "Her dress was too long, and she kept stepping on the hem as she walked.",
+    "distractors": [
+      "lube",
+      "chevron",
+      "outage"
+    ],
+    "synset": "oewn-03518771-n",
+    "rev": 2
+  },
+  {
+    "lemma": "fleece",
+    "pos": "noun",
+    "rank": 9855,
+    "cefr": "C1",
+    "definition": "the thick coat of wool on a sheep",
+    "context": "She told me about the fleece.",
+    "example": "The farmer cut off the sheep's thick fleece in one piece and sold the wool.",
+    "distractors": [
+      "cadence",
+      "fascination",
+      "miscarriage"
+    ],
+    "synset": "oewn-15129319-n",
+    "rev": 2
+  },
+  {
+    "lemma": "kilogram",
+    "pos": "noun",
+    "rank": 9914,
+    "cefr": "A2",
+    "definition": "a metric unit of weight, equal to about 2.2 pounds",
+    "context": "They talked about the kilogram.",
+    "example": "The recipe needs one kilogram of potatoes, which is about six large ones.",
+    "distractors": [
+      "sardine",
+      "discord",
+      "folly"
+    ],
+    "synset": "oewn-13746692-n",
+    "rev": 2
+  },
+  {
+    "lemma": "binder",
+    "pos": "noun",
+    "rank": 9939,
+    "cefr": "B1",
+    "definition": "a hard cover that holds loose sheets of paper together",
+    "context": "They talked about the binder.",
+    "example": "She keeps all her class notes in a blue binder, with a separate section for each subject.",
+    "distractors": [
+      "superpower",
+      "understatement",
+      "heresy"
+    ],
+    "synset": "oewn-02843474-n",
+    "rev": 2
+  },
+  {
+    "lemma": "misplace",
+    "pos": "verb",
+    "rank": 9948,
+    "cefr": "B2",
+    "definition": "to put something somewhere and then be unable to find it",
+    "context": "They might misplace it.",
+    "example": "I often misplace my glasses and then spend half the morning looking for them.",
+    "distractors": [
+      "underline",
+      "plunder",
+      "quash"
+    ],
+    "synset": "oewn-01505740-v",
+    "rev": 2
   }
 ]

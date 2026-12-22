@@ -1,5 +1,53 @@
 [
   {
+    "lemma": "patellar",
+    "pos": "adj",
+    "rank": 28097,
+    "cefr": "C2",
+    "definition": "connected with the bone at the front of the knee",
+    "context": "She called it patellar.",
+    "example": "The runner had patellar pain at the front of her knee whenever she climbed stairs.",
+    "distractors": [
+      "interrogatory",
+      "abstruse",
+      "leprous"
+    ],
+    "synset": "oewn-02872161-a",
+    "rev": 2
+  },
+  {
+    "lemma": "ringlet",
+    "pos": "noun",
+    "rank": 28170,
+    "cefr": "C1",
+    "definition": "a long curl of hair that hangs down",
+    "context": "She told me about the ringlet.",
+    "example": "A single ringlet of dark hair had come loose and hung beside her cheek.",
+    "distractors": [
+      "potsherd",
+      "elision",
+      "riyal"
+    ],
+    "synset": "oewn-89143529-n",
+    "rev": 2
+  },
+  {
+    "lemma": "rededicate",
+    "pos": "verb",
+    "rank": 28198,
+    "cefr": "C2",
+    "definition": "to give a building or monument back its special purpose in a ceremony",
+    "context": "They wanted to rededicate it.",
+    "example": "After the repairs, the town held a ceremony to rededicate the old chapel.",
+    "distractors": [
+      "universalize",
+      "magnetise",
+      "outmanoeuvre"
+    ],
+    "synset": "oewn-00889671-v",
+    "rev": 2
+  },
+  {
     "lemma": "outfall",
     "pos": "noun",
     "rank": 28200,
@@ -14,6 +62,38 @@
     ],
     "synset": "oewn-03865128-n",
     "rev": 1
+  },
+  {
+    "lemma": "indifferently",
+    "pos": "adv",
+    "rank": 28249,
+    "cefr": "C1",
+    "definition": "in a way that shows no interest or concern",
+    "context": "They did it indifferently.",
+    "example": "He shrugged indifferently when she told him the good news, and went back to his phone.",
+    "distractors": [
+      "biochemically",
+      "illegitimately",
+      "abjectly"
+    ],
+    "synset": "oewn-00374152-r",
+    "rev": 2
+  },
+  {
+    "lemma": "rudderless",
+    "pos": "adj",
+    "rank": 28272,
+    "cefr": "C2",
+    "definition": "having no clear direction or leader",
+    "context": "They said it was rudderless.",
+    "example": "After the manager left, the team felt rudderless and nobody knew what to do next.",
+    "distractors": [
+      "dispirited",
+      "premenstrual",
+      "disunited"
+    ],
+    "synset": "oewn-01917033-s",
+    "rev": 2
   },
   {
     "lemma": "blunderbuss",
@@ -32,6 +112,70 @@
     "rev": 1
   },
   {
+    "lemma": "mangy",
+    "pos": "adj",
+    "rank": 28412,
+    "cefr": "C1",
+    "definition": "dirty and in poor condition, with hair or fur missing in places",
+    "context": "They said it was mangy.",
+    "example": "A mangy old cat with patches of missing fur slept behind the restaurant.",
+    "distractors": [
+      "abstruse",
+      "meningeal",
+      "hilar"
+    ],
+    "synset": "oewn-02592707-s",
+    "rev": 2
+  },
+  {
+    "lemma": "rollerblading",
+    "pos": "noun",
+    "rank": 28443,
+    "cefr": "B1",
+    "definition": "the activity of moving on boots with a single line of wheels underneath",
+    "context": "He remembered the rollerblading.",
+    "example": "We went rollerblading in the park, and I fell twice before I learned how to stop.",
+    "distractors": [
+      "terrine",
+      "vetch",
+      "hyponatremia"
+    ],
+    "synset": "oewn-00449857-n",
+    "rev": 2
+  },
+  {
+    "lemma": "raffia",
+    "pos": "noun",
+    "rank": 28482,
+    "cefr": "C2",
+    "definition": "a material from palm leaves, used for making baskets, hats and mats",
+    "context": "I asked about the raffia.",
+    "example": "She learned to make baskets and hats from raffia during her stay on the island.",
+    "distractors": [
+      "cigarillo",
+      "doorframe",
+      "phagocyte"
+    ],
+    "synset": "oewn-12616066-n",
+    "rev": 2
+  },
+  {
+    "lemma": "abstruse",
+    "pos": "adj",
+    "rank": 28525,
+    "cefr": "C2",
+    "definition": "very difficult to understand because it is so deep or complicated",
+    "context": "She called it abstruse.",
+    "example": "The book was full of abstruse theories that even the professor found hard to explain.",
+    "distractors": [
+      "hilar",
+      "mangy",
+      "patellar"
+    ],
+    "synset": "oewn-00902519-s",
+    "rev": 2
+  },
+  {
     "lemma": "contemptuously",
     "pos": "adv",
     "rank": 28543,
@@ -46,6 +190,54 @@
     ],
     "synset": "oewn-00080884-r",
     "rev": 1
+  },
+  {
+    "lemma": "unbleached",
+    "pos": "adj",
+    "rank": 28598,
+    "cefr": "C1",
+    "definition": "left in its natural colour, not made white with chemicals",
+    "context": "It seemed unbleached to me.",
+    "example": "The bag was made of unbleached cotton, so it had a soft cream colour.",
+    "distractors": [
+      "unimpaired",
+      "unflagging",
+      "pinstriped"
+    ],
+    "synset": "oewn-01575574-s",
+    "rev": 2
+  },
+  {
+    "lemma": "animist",
+    "pos": "noun",
+    "rank": 28610,
+    "cefr": "C2",
+    "definition": "a person who believes that plants, objects and natural things have spirits",
+    "context": "I asked about the animist.",
+    "example": "As an animist, he believed that every river, tree and stone had its own spirit.",
+    "distractors": [
+      "insurrectionist",
+      "raffia",
+      "doorframe"
+    ],
+    "synset": "oewn-09814109-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cottager",
+    "pos": "noun",
+    "rank": 28618,
+    "cefr": "C1",
+    "definition": "a person who lives in a small country house",
+    "context": "She told me about the cottager.",
+    "example": "Each cottager in the village kept a few chickens and grew vegetables behind the house.",
+    "distractors": [
+      "ruiner",
+      "receptivity",
+      "spitter"
+    ],
+    "synset": "oewn-09988079-n",
+    "rev": 2
   },
   {
     "lemma": "terrine",
@@ -112,6 +304,22 @@
     "rev": 1
   },
   {
+    "lemma": "receptivity",
+    "pos": "noun",
+    "rank": 28878,
+    "cefr": "C1",
+    "definition": "the quality of being willing to listen to new ideas",
+    "context": "I asked about the receptivity.",
+    "example": "The teacher was pleased by the students' receptivity to her new way of teaching maths.",
+    "distractors": [
+      "phial",
+      "rulership",
+      "nullity"
+    ],
+    "synset": "oewn-04652377-n",
+    "rev": 2
+  },
+  {
     "lemma": "yeller",
     "pos": "noun",
     "rank": 28912,
@@ -126,5 +334,53 @@
     ],
     "synset": "oewn-10553540-n",
     "rev": 1
+  },
+  {
+    "lemma": "doorframe",
+    "pos": "noun",
+    "rank": 28913,
+    "cefr": "B2",
+    "definition": "the fixed wooden or metal border around the entrance to a room",
+    "context": "They talked about the doorframe.",
+    "example": "He was so tall that he hit his head on the doorframe as he entered the room.",
+    "distractors": [
+      "raffia",
+      "lory",
+      "alehouse"
+    ],
+    "synset": "oewn-03227425-n",
+    "rev": 2
+  },
+  {
+    "lemma": "switcheroo",
+    "pos": "noun",
+    "rank": 28919,
+    "cefr": "C2",
+    "definition": "a surprising or clever exchange of one thing for another",
+    "context": "He remembered the switcheroo.",
+    "example": "The magician pulled a quick switcheroo, and the coin in my hand was suddenly a button.",
+    "distractors": [
+      "owlet",
+      "beignet",
+      "dotage"
+    ],
+    "synset": "oewn-00197251-n",
+    "rev": 2
+  },
+  {
+    "lemma": "beignet",
+    "pos": "noun",
+    "rank": 28930,
+    "cefr": "C2",
+    "definition": "a piece of sweet fried dough covered with powdered sugar",
+    "context": "They talked about the beignet.",
+    "example": "She bit into the hot beignet and got powdered sugar all over her shirt.",
+    "distractors": [
+      "siskin",
+      "switcheroo",
+      "inkblot"
+    ],
+    "synset": "oewn-07655325-n",
+    "rev": 2
   }
 ]

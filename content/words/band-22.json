@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "anticoagulant",
+    "pos": "noun",
+    "rank": 21020,
+    "cefr": "C2",
+    "definition": "a drug that keeps blood thin so that it flows freely",
+    "context": "She told me about the anticoagulant.",
+    "example": "The doctor gave him an anticoagulant after the operation to stop dangerous clots from forming in his blood.",
+    "distractors": [
+      "fistfight",
+      "clef",
+      "biotin"
+    ],
+    "synset": "oewn-02721170-n",
+    "rev": 2
+  },
+  {
     "lemma": "capacitive",
     "pos": "adj",
     "rank": 21051,
@@ -14,6 +30,118 @@
     ],
     "synset": "oewn-02688738-a",
     "rev": 1
+  },
+  {
+    "lemma": "midline",
+    "pos": "noun",
+    "rank": 21090,
+    "cefr": "C2",
+    "definition": "the imaginary division between the left and right sides of the body",
+    "context": "I asked about the midline.",
+    "example": "The nose and the navel both lie on the midline of the body.",
+    "distractors": [
+      "coppice",
+      "fistfight",
+      "mycelium"
+    ],
+    "synset": "oewn-13884289-n",
+    "rev": 2
+  },
+  {
+    "lemma": "naira",
+    "pos": "noun",
+    "rank": 21095,
+    "cefr": "C2",
+    "definition": "the basic unit of money in Nigeria",
+    "context": "They talked about the naira.",
+    "example": "At the market in Lagos, she paid two thousand naira for a bag of fruit.",
+    "distractors": [
+      "whippet",
+      "waw",
+      "cluck"
+    ],
+    "synset": "oewn-13711178-n",
+    "rev": 2
+  },
+  {
+    "lemma": "smokeless",
+    "pos": "adj",
+    "rank": 21106,
+    "cefr": "B2",
+    "definition": "producing little or no grey cloud when burned",
+    "context": "They said it was smokeless.",
+    "example": "The city only allows smokeless fuel in home fires, so the winter air is much cleaner now.",
+    "distractors": [
+      "canonized",
+      "intramuscular",
+      "flippant"
+    ],
+    "synset": "oewn-02242230-a",
+    "rev": 2
+  },
+  {
+    "lemma": "speciation",
+    "pos": "noun",
+    "rank": 21108,
+    "cefr": "C2",
+    "definition": "the process by which new kinds of animals or plants develop over time",
+    "context": "I asked about the speciation.",
+    "example": "When a river divides a group of animals for thousands of years, speciation may produce two different kinds.",
+    "distractors": [
+      "diminution",
+      "hypnotist",
+      "anticoagulant"
+    ],
+    "synset": "oewn-13581282-n",
+    "rev": 2
+  },
+  {
+    "lemma": "hydride",
+    "pos": "noun",
+    "rank": 21163,
+    "cefr": "C2",
+    "definition": "a compound formed when the lightest gas joins with another element, often a metal",
+    "context": "I asked about the hydride.",
+    "example": "When the metal takes in hydrogen gas, it forms a hydride that can store the gas safely.",
+    "distractors": [
+      "largesse",
+      "thimble",
+      "tallow"
+    ],
+    "synset": "oewn-14934899-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cluck",
+    "pos": "noun",
+    "rank": 21194,
+    "cefr": "B2",
+    "definition": "the short, low sound that a hen makes",
+    "context": "They talked about the cluck.",
+    "example": "The hen gave a soft cluck, and all her chicks came running to her across the yard.",
+    "distractors": [
+      "boozer",
+      "waw",
+      "naira"
+    ],
+    "synset": "oewn-07395700-n",
+    "rev": 2
+  },
+  {
+    "lemma": "calcite",
+    "pos": "noun",
+    "rank": 21222,
+    "cefr": "C2",
+    "definition": "a common mineral that is the main part of limestone, chalk and marble",
+    "context": "I asked about the calcite.",
+    "example": "The walls of the limestone cave were covered with white crystals of calcite that shone in our lights.",
+    "distractors": [
+      "lobotomy",
+      "bacteriophage",
+      "gneiss"
+    ],
+    "synset": "oewn-14959889-n",
+    "rev": 2
   },
   {
     "lemma": "finality",
@@ -32,6 +160,22 @@
     "rev": 1
   },
   {
+    "lemma": "boozer",
+    "pos": "noun",
+    "rank": 21348,
+    "cefr": "C1",
+    "definition": "a person who often drinks too much alcohol",
+    "context": "He remembered the boozer.",
+    "example": "His uncle was a boozer who spent every evening and most of his wages at the bar.",
+    "distractors": [
+      "welter",
+      "rectification",
+      "stargazer"
+    ],
+    "synset": "oewn-09801608-n",
+    "rev": 2
+  },
+  {
     "lemma": "implacable",
     "pos": "adj",
     "rank": 21382,
@@ -46,6 +190,70 @@
     ],
     "synset": "oewn-01789689-a",
     "rev": 1
+  },
+  {
+    "lemma": "thimble",
+    "pos": "noun",
+    "rank": 21477,
+    "cefr": "C1",
+    "definition": "a small hard cap that protects your finger when you sew",
+    "context": "She told me about the thimble.",
+    "example": "My grandmother always wore a thimble so the needle wouldn't hurt her finger while she was sewing.",
+    "distractors": [
+      "hydride",
+      "parsonage",
+      "raglan"
+    ],
+    "synset": "oewn-04430980-n",
+    "rev": 2
+  },
+  {
+    "lemma": "firebrand",
+    "pos": "noun",
+    "rank": 21620,
+    "cefr": "C2",
+    "definition": "a person with strong views who stirs others up to cause trouble",
+    "context": "He remembered the firebrand.",
+    "example": "The young firebrand gave angry speeches and urged the workers to walk out at once.",
+    "distractors": [
+      "solarium",
+      "cephalopod",
+      "pickaxe"
+    ],
+    "synset": "oewn-10228847-n",
+    "rev": 2
+  },
+  {
+    "lemma": "acoustical",
+    "pos": "adj",
+    "rank": 21644,
+    "cefr": "C1",
+    "definition": "relating to sound and the way it travels",
+    "context": "They said it was acoustical.",
+    "example": "The hall's acoustical design lets people in the back row hear every note clearly.",
+    "distractors": [
+      "rabbinical",
+      "physiologic",
+      "inoffensive"
+    ],
+    "synset": "oewn-02879771-a",
+    "rev": 2
+  },
+  {
+    "lemma": "flippant",
+    "pos": "adj",
+    "rank": 21671,
+    "cefr": "C1",
+    "definition": "not showing enough respect about something important",
+    "context": "I thought it was flippant.",
+    "example": "Her flippant joke about his illness upset everyone who was worried about him.",
+    "distractors": [
+      "anarchic",
+      "mortifying",
+      "smokeless"
+    ],
+    "synset": "oewn-02128570-s",
+    "rev": 2
   },
   {
     "lemma": "looper",
@@ -80,6 +288,38 @@
     "rev": 1
   },
   {
+    "lemma": "matey",
+    "pos": "adj",
+    "rank": 21768,
+    "cefr": "C1",
+    "definition": "friendly in a relaxed way, as if you know someone well",
+    "context": "It seemed matey to me.",
+    "example": "The new manager tried to be matey with everyone, telling jokes and using their first names.",
+    "distractors": [
+      "philosophic",
+      "unearthly",
+      "intramuscular"
+    ],
+    "synset": "oewn-01079212-s",
+    "rev": 2
+  },
+  {
+    "lemma": "raglan",
+    "pos": "noun",
+    "rank": 21833,
+    "cefr": "C2",
+    "definition": "a coat or sweater whose sleeves reach the neck without shoulder seams",
+    "context": "She told me about the raglan.",
+    "example": "She chose a raglan because its sleeves run right up to the collar and leave her shoulders free.",
+    "distractors": [
+      "midline",
+      "firebrand",
+      "vagus"
+    ],
+    "synset": "oewn-04053370-n",
+    "rev": 2
+  },
+  {
     "lemma": "castigate",
     "pos": "verb",
     "rank": 21885,
@@ -94,5 +334,53 @@
     ],
     "synset": "oewn-00825981-v",
     "rev": 1
+  },
+  {
+    "lemma": "parsonage",
+    "pos": "noun",
+    "rank": 21895,
+    "cefr": "C2",
+    "definition": "a house that a church provides for its priest or minister",
+    "context": "She told me about the parsonage.",
+    "example": "The new minister and his family moved into the old parsonage next to the church.",
+    "distractors": [
+      "angiogenesis",
+      "woodsman",
+      "cytoskeleton"
+    ],
+    "synset": "oewn-03898254-n",
+    "rev": 2
+  },
+  {
+    "lemma": "hypnotist",
+    "pos": "noun",
+    "rank": 21910,
+    "cefr": "B2",
+    "definition": "a person who puts people into a sleep-like state and guides their thoughts",
+    "context": "She told me about the hypnotist.",
+    "example": "The hypnotist told the man to close his eyes and relax, and soon he was following every instruction.",
+    "distractors": [
+      "conversationalist",
+      "calcite",
+      "irresponsibility"
+    ],
+    "synset": "oewn-10214880-n",
+    "rev": 2
+  },
+  {
+    "lemma": "credibly",
+    "pos": "adv",
+    "rank": 21958,
+    "cefr": "C1",
+    "definition": "in a way that people can believe or trust",
+    "context": "They did it credibly.",
+    "example": "She spoke so credibly about the accident that nobody in the room doubted her story.",
+    "distractors": [
+      "amusingly",
+      "precariously",
+      "fearlessly"
+    ],
+    "synset": "oewn-00297385-r",
+    "rev": 2
   }
 ]

@@ -1,5 +1,37 @@
 [
   {
+    "lemma": "microcrystalline",
+    "pos": "adj",
+    "rank": 32033,
+    "cefr": "C2",
+    "definition": "made of regular solid grains too small to see with the naked eye",
+    "context": "She called it microcrystalline.",
+    "example": "The rock looks smooth because it is microcrystalline, and its grains only show up under a microscope.",
+    "distractors": [
+      "demagogic",
+      "hilar",
+      "looseleaf"
+    ],
+    "synset": "oewn-00270107-s",
+    "rev": 2
+  },
+  {
+    "lemma": "polytetrafluoroethylene",
+    "pos": "noun",
+    "rank": 32045,
+    "cefr": "C2",
+    "definition": "a tough plastic used to stop food sticking to pans",
+    "context": "She told me about the polytetrafluoroethylene.",
+    "example": "The pan is coated with polytetrafluoroethylene, so eggs slide off it without sticking.",
+    "distractors": [
+      "orison",
+      "anchorite",
+      "parvo"
+    ],
+    "synset": "oewn-14620578-n",
+    "rev": 2
+  },
+  {
     "lemma": "masculinize",
     "pos": "verb",
     "rank": 32116,
@@ -14,6 +46,150 @@
     ],
     "synset": "oewn-00567972-v",
     "rev": 1
+  },
+  {
+    "lemma": "chlorpyrifos",
+    "pos": "noun",
+    "rank": 32141,
+    "cefr": "C2",
+    "definition": "a chemical used on crops to kill insects by attacking their nerves",
+    "context": "He remembered the chlorpyrifos.",
+    "example": "The farmer stopped spraying chlorpyrifos on his fruit trees and found a safer way to control insects.",
+    "distractors": [
+      "diffidence",
+      "auscultation",
+      "splenectomy"
+    ],
+    "synset": "oewn-14834636-n",
+    "rev": 2
+  },
+  {
+    "lemma": "streambed",
+    "pos": "noun",
+    "rank": 32258,
+    "cefr": "B2",
+    "definition": "the ground over which a small river flows",
+    "context": "I asked about the streambed.",
+    "example": "In summer the water dries up, and you can walk along the rocky streambed.",
+    "distractors": [
+      "filthiness",
+      "antiarrhythmic",
+      "forcefulness"
+    ],
+    "synset": "oewn-09471839-n",
+    "rev": 2
+  },
+  {
+    "lemma": "parvo",
+    "pos": "noun",
+    "rank": 32311,
+    "cefr": "C1",
+    "definition": "a virus that spreads easily and makes dogs, especially puppies, very ill",
+    "context": "She told me about the parvo.",
+    "example": "The vet gave the puppy an injection to protect it against parvo.",
+    "distractors": [
+      "chlorpyrifos",
+      "phimosis",
+      "melasma"
+    ],
+    "synset": "oewn-01343824-n",
+    "rev": 2
+  },
+  {
+    "lemma": "potsherd",
+    "pos": "noun",
+    "rank": 32362,
+    "cefr": "C2",
+    "definition": "a broken piece of an old clay container",
+    "context": "I asked about the potsherd.",
+    "example": "The students found a painted potsherd that had once been part of an ancient bowl.",
+    "distractors": [
+      "hryvnia",
+      "lorikeet",
+      "icepick"
+    ],
+    "synset": "oewn-03998794-n",
+    "rev": 2
+  },
+  {
+    "lemma": "hryvnia",
+    "pos": "noun",
+    "rank": 32403,
+    "cefr": "C1",
+    "definition": "the main unit of money used in Ukraine",
+    "context": "He remembered the hryvnia.",
+    "example": "She changed her euros into hryvnia before taking the train to Kyiv.",
+    "distractors": [
+      "gristmill",
+      "farrago",
+      "punnet"
+    ],
+    "synset": "oewn-13725256-n",
+    "rev": 2
+  },
+  {
+    "lemma": "icosahedron",
+    "pos": "noun",
+    "rank": 32451,
+    "cefr": "C2",
+    "definition": "a solid shape with twenty flat faces",
+    "context": "They talked about the icosahedron.",
+    "example": "The die used in this game is an icosahedron, with a number from one to twenty on each face.",
+    "distractors": [
+      "cosmogony",
+      "basileus",
+      "coastland"
+    ],
+    "synset": "oewn-13938916-n",
+    "rev": 2
+  },
+  {
+    "lemma": "paratroops",
+    "pos": "noun",
+    "rank": 32468,
+    "cefr": "C2",
+    "definition": "the soldiers who are trained to jump from planes",
+    "context": "He remembered the paratroops.",
+    "example": "The paratroops jumped from the plane one by one and floated down to the field.",
+    "distractors": [
+      "bronchospasm",
+      "streambed",
+      "equipage"
+    ],
+    "synset": "oewn-08407331-n",
+    "rev": 2
+  },
+  {
+    "lemma": "pinstriped",
+    "pos": "adj",
+    "rank": 32471,
+    "cefr": "C1",
+    "definition": "having a pattern of very thin, evenly spaced lines",
+    "context": "I thought it was pinstriped.",
+    "example": "The banker wore a dark blue pinstriped suit with narrow white lines.",
+    "distractors": [
+      "opaline",
+      "unschooled",
+      "caecal"
+    ],
+    "synset": "oewn-01794382-s",
+    "rev": 2
+  },
+  {
+    "lemma": "rigatoni",
+    "pos": "noun",
+    "rank": 32482,
+    "cefr": "B2",
+    "definition": "a pasta shaped like short, wide tubes with lines along the outside",
+    "context": "They talked about the rigatoni.",
+    "example": "The thick tomato sauce filled the tubes of rigatoni on her plate.",
+    "distractors": [
+      "parvo",
+      "efflorescence",
+      "ctenophore"
+    ],
+    "synset": "oewn-07716093-n",
+    "rev": 2
   },
   {
     "lemma": "orison",
@@ -64,6 +240,70 @@
     "rev": 1
   },
   {
+    "lemma": "auscultation",
+    "pos": "noun",
+    "rank": 32697,
+    "cefr": "C2",
+    "definition": "the act of listening to sounds inside the body to find illness",
+    "context": "She told me about the auscultation.",
+    "example": "During auscultation, the doctor placed the stethoscope on his chest and heard an unusual sound in his heart.",
+    "distractors": [
+      "monarchism",
+      "squeamishness",
+      "macer"
+    ],
+    "synset": "oewn-00878220-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cosmogony",
+    "pos": "noun",
+    "rank": 32707,
+    "cefr": "C2",
+    "definition": "the study of how the universe began",
+    "context": "They talked about the cosmogony.",
+    "example": "Her book on cosmogony compares scientific ideas and ancient stories about how the universe began.",
+    "distractors": [
+      "largeness",
+      "icosahedron",
+      "hryvnia"
+    ],
+    "synset": "oewn-06107802-n",
+    "rev": 2
+  },
+  {
+    "lemma": "demagogic",
+    "pos": "adj",
+    "rank": 32711,
+    "cefr": "C2",
+    "definition": "winning support by stirring up people's feelings instead of using reason",
+    "context": "It seemed demagogic to me.",
+    "example": "His demagogic speech offered no facts, only simple slogans meant to make the crowd angry and afraid.",
+    "distractors": [
+      "isentropic",
+      "symbolical",
+      "pulmonic"
+    ],
+    "synset": "oewn-03072187-a",
+    "rev": 2
+  },
+  {
+    "lemma": "symbolical",
+    "pos": "adj",
+    "rank": 32775,
+    "cefr": "C2",
+    "definition": "standing for an idea rather than having only its plain meaning",
+    "context": "I thought it was symbolical.",
+    "example": "The white bird in the painting is symbolical, because it stands for peace.",
+    "distractors": [
+      "bifocal",
+      "meningeal",
+      "isentropic"
+    ],
+    "synset": "oewn-01989251-s",
+    "rev": 2
+  },
+  {
     "lemma": "advisedly",
     "pos": "adv",
     "rank": 32832,
@@ -94,6 +334,22 @@
     ],
     "synset": "oewn-07538525-n",
     "rev": 1
+  },
+  {
+    "lemma": "representable",
+    "pos": "adj",
+    "rank": 32902,
+    "cefr": "C2",
+    "definition": "able to be shown by signs, numbers or pictures",
+    "context": "I thought it was representable.",
+    "example": "Every whole number is representable as a series of ones and zeros.",
+    "distractors": [
+      "unsurpassable",
+      "voidable",
+      "insurable"
+    ],
+    "synset": "oewn-00946890-s",
+    "rev": 2
   },
   {
     "lemma": "splenectomy",

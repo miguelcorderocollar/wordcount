@@ -1,5 +1,85 @@
 [
   {
+    "lemma": "farsightedness",
+    "pos": "noun",
+    "rank": 36021,
+    "cefr": "B2",
+    "definition": "an eye condition that makes near things harder to see than distant ones",
+    "context": "I asked about the farsightedness.",
+    "example": "Because of his farsightedness, he can read distant road signs but needs glasses to read a book.",
+    "distractors": [
+      "disinterestedness",
+      "spitefulness",
+      "cellularity"
+    ],
+    "synset": "oewn-14577603-n",
+    "rev": 2
+  },
+  {
+    "lemma": "icepick",
+    "pos": "noun",
+    "rank": 36033,
+    "cefr": "C1",
+    "definition": "a sharp pointed tool for breaking up frozen blocks",
+    "context": "She told me about the icepick.",
+    "example": "The barman used an icepick to break the large frozen block into pieces for the drinks.",
+    "distractors": [
+      "dishrag",
+      "noontide",
+      "lamasery"
+    ],
+    "synset": "oewn-03563187-n",
+    "rev": 2
+  },
+  {
+    "lemma": "looseleaf",
+    "pos": "adj",
+    "rank": 36042,
+    "cefr": "C1",
+    "definition": "having pages that can easily be taken out and put back",
+    "context": "It seemed looseleaf to me.",
+    "example": "She keeps her recipes in a looseleaf binder so that she can add new pages or change their order.",
+    "distractors": [
+      "petaloid",
+      "unploughed",
+      "unvented"
+    ],
+    "synset": "oewn-00258445-s",
+    "rev": 2
+  },
+  {
+    "lemma": "primly",
+    "pos": "adv",
+    "rank": 36062,
+    "cefr": "C2",
+    "definition": "in a very proper way, as if easily shocked",
+    "context": "She did it primly.",
+    "example": "She sat primly on the edge of the chair and said that such jokes were not suitable at dinner.",
+    "distractors": [
+      "deceivingly",
+      "imperially",
+      "tautly"
+    ],
+    "synset": "oewn-00433542-r",
+    "rev": 2
+  },
+  {
+    "lemma": "swage",
+    "pos": "noun",
+    "rank": 36239,
+    "cefr": "C2",
+    "definition": "a tool used for shaping metal by hammering or pressing",
+    "context": "They talked about the swage.",
+    "example": "The blacksmith laid the hot bar in the swage and hammered it until it was perfectly round.",
+    "distractors": [
+      "peperomia",
+      "washerman",
+      "praenomen"
+    ],
+    "synset": "oewn-04522739-n",
+    "rev": 2
+  },
+  {
     "lemma": "decomposable",
     "pos": "adj",
     "rank": 36265,
@@ -16,6 +96,22 @@
     "rev": 1
   },
   {
+    "lemma": "kalmia",
+    "pos": "noun",
+    "rank": 36287,
+    "cefr": "C2",
+    "definition": "an American shrub with shiny leaves and clusters of pink or white cup-shaped flowers",
+    "context": "They talked about the kalmia.",
+    "example": "The kalmia by the gate keeps its shiny leaves all winter and has clusters of pink flowers in early summer.",
+    "distractors": [
+      "origanum",
+      "flavivirus",
+      "phimosis"
+    ],
+    "synset": "oewn-12258003-n",
+    "rev": 2
+  },
+  {
     "lemma": "urokinase",
     "pos": "noun",
     "rank": 36332,
@@ -30,6 +126,54 @@
     ],
     "synset": "oewn-15008625-n",
     "rev": 1
+  },
+  {
+    "lemma": "vaquita",
+    "pos": "noun",
+    "rank": 36333,
+    "cefr": "C2",
+    "definition": "a very small, endangered sea animal like a dolphin, found only near Mexico",
+    "context": "I asked about the vaquita.",
+    "example": "The vaquita is close to dying out, because these small porpoises often get trapped in fishing nets in Mexican waters.",
+    "distractors": [
+      "tangram",
+      "coquetry",
+      "lyssavirus"
+    ],
+    "synset": "oewn-02073428-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bomblet",
+    "pos": "noun",
+    "rank": 36377,
+    "cefr": "C2",
+    "definition": "a small explosive released with many others from one larger weapon",
+    "context": "He remembered the bomblet.",
+    "example": "The clearance team found an unexploded bomblet in the field and closed the road until it was removed.",
+    "distractors": [
+      "needlecraft",
+      "rissole",
+      "ectotherm"
+    ],
+    "synset": "oewn-02871580-n",
+    "rev": 2
+  },
+  {
+    "lemma": "melasma",
+    "pos": "noun",
+    "rank": 36424,
+    "cefr": "C2",
+    "definition": "a skin condition causing brown patches on the face, often during pregnancy",
+    "context": "I asked about the melasma.",
+    "example": "During her pregnancy she developed melasma, and brown patches appeared on her cheeks and forehead.",
+    "distractors": [
+      "stonecrop",
+      "eparchy",
+      "spitefulness"
+    ],
+    "synset": "oewn-14326172-n",
+    "rev": 2
   },
   {
     "lemma": "bashfully",
@@ -80,6 +224,22 @@
     "rev": 1
   },
   {
+    "lemma": "sensuously",
+    "pos": "adv",
+    "rank": 36737,
+    "cefr": "C2",
+    "definition": "in a way that gives pleasure through touch, taste, sound or sight",
+    "context": "It was done sensuously.",
+    "example": "The silk slid sensuously over her skin, so soft and cool that she closed her eyes.",
+    "distractors": [
+      "primly",
+      "unfashionably",
+      "imperially"
+    ],
+    "synset": "oewn-00451059-r",
+    "rev": 2
+  },
+  {
     "lemma": "univalent",
     "pos": "adj",
     "rank": 36761,
@@ -94,6 +254,86 @@
     ],
     "synset": "oewn-01550389-a",
     "rev": 1
+  },
+  {
+    "lemma": "groundfish",
+    "pos": "noun",
+    "rank": 36826,
+    "cefr": "C2",
+    "definition": "any sea creature caught near the bottom, such as cod",
+    "context": "He remembered the groundfish.",
+    "example": "The boats drag their nets along the seabed to catch cod, haddock and other groundfish.",
+    "distractors": [
+      "paronychia",
+      "motoneuron",
+      "bootblack"
+    ],
+    "synset": "oewn-02515986-n",
+    "rev": 2
+  },
+  {
+    "lemma": "imperially",
+    "pos": "adv",
+    "rank": 36836,
+    "cefr": "C2",
+    "definition": "in a grand and commanding way, like a powerful ruler",
+    "context": "She did it imperially.",
+    "example": "She waved her hand imperially, and the waiters hurried to bring her a better chair.",
+    "distractors": [
+      "sensuously",
+      "deceivingly",
+      "primly"
+    ],
+    "synset": "oewn-00143799-r",
+    "rev": 2
+  },
+  {
+    "lemma": "lyssavirus",
+    "pos": "noun",
+    "rank": 36846,
+    "cefr": "C2",
+    "definition": "any of a group of germs causing a deadly brain disease spread by bites",
+    "context": "He remembered the lyssavirus.",
+    "example": "Anyone bitten by a bat should see a doctor quickly, as it may carry a lyssavirus such as rabies.",
+    "distractors": [
+      "vaquita",
+      "tangram",
+      "greenshank"
+    ],
+    "synset": "oewn-01343426-n",
+    "rev": 2
+  },
+  {
+    "lemma": "weensy",
+    "pos": "adj",
+    "rank": 36900,
+    "cefr": "C1",
+    "definition": "extremely small",
+    "context": "I thought it was weensy.",
+    "example": "Could I have just a weensy slice of cake, since I have already eaten two big ones?",
+    "distractors": [
+      "lightless",
+      "looseleaf",
+      "contrasty"
+    ],
+    "synset": "oewn-01395585-s",
+    "rev": 2
+  },
+  {
+    "lemma": "coquetry",
+    "pos": "noun",
+    "rank": 36939,
+    "cefr": "C2",
+    "definition": "the act of behaving in a teasing way to attract someone's romantic interest",
+    "context": "He remembered the coquetry.",
+    "example": "With playful coquetry, she smiled at him over her fan and then quickly looked away.",
+    "distractors": [
+      "greenshank",
+      "kalmia",
+      "paronychia"
+    ],
+    "synset": "oewn-00513533-n",
+    "rev": 2
   },
   {
     "lemma": "exosphere",
@@ -126,5 +366,21 @@
     ],
     "synset": "oewn-07951528-n",
     "rev": 1
+  },
+  {
+    "lemma": "indivisibility",
+    "pos": "noun",
+    "rank": 36969,
+    "cefr": "C2",
+    "definition": "the quality of being impossible to separate into parts",
+    "context": "He remembered the indivisibility.",
+    "example": "Early thinkers believed in the indivisibility of the atom, but scientists later managed to split it.",
+    "distractors": [
+      "icepick",
+      "swage",
+      "loiterer"
+    ],
+    "synset": "oewn-92417426-n",
+    "rev": 2
   }
 ]

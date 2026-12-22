@@ -16,6 +16,166 @@
     "rev": 1
   },
   {
+    "lemma": "poncho",
+    "pos": "noun",
+    "rank": 17003,
+    "cefr": "B2",
+    "definition": "a loose piece of clothing like a blanket with an opening for the head",
+    "context": "They talked about the poncho.",
+    "example": "She pulled a warm wool poncho over her head and went out into the cold.",
+    "distractors": [
+      "gonorrhea",
+      "vestry",
+      "thrombosis"
+    ],
+    "synset": "oewn-03987232-n",
+    "rev": 2
+  },
+  {
+    "lemma": "looter",
+    "pos": "noun",
+    "rank": 17022,
+    "cefr": "B2",
+    "definition": "a person who steals from shops or houses during a riot or disaster",
+    "context": "I asked about the looter.",
+    "example": "After the flood, a looter was caught carrying televisions out of an empty shop.",
+    "distractors": [
+      "ouster",
+      "homemaker",
+      "molybdenum"
+    ],
+    "synset": "oewn-10462744-n",
+    "rev": 2
+  },
+  {
+    "lemma": "monopolize",
+    "pos": "verb",
+    "rank": 17163,
+    "cefr": "C1",
+    "definition": "to take complete control of something so that others get no share",
+    "context": "They wanted to monopolize it.",
+    "example": "Please don't monopolize the computer all evening, because your sister needs to use it too.",
+    "distractors": [
+      "carjack",
+      "unroll",
+      "overstay"
+    ],
+    "synset": "oewn-02447411-v",
+    "rev": 2
+  },
+  {
+    "lemma": "homemaker",
+    "pos": "noun",
+    "rank": 17173,
+    "cefr": "B2",
+    "definition": "a person who looks after the house and family instead of having a paid job",
+    "context": "She told me about the homemaker.",
+    "example": "After years as a homemaker raising three children, she went back to work in an office.",
+    "distractors": [
+      "adjuster",
+      "looter",
+      "plover"
+    ],
+    "synset": "oewn-10209395-n",
+    "rev": 2
+  },
+  {
+    "lemma": "emotive",
+    "pos": "adj",
+    "rank": 17357,
+    "cefr": "C1",
+    "definition": "causing people to have strong feelings",
+    "context": "It seemed emotive to me.",
+    "example": "Closing the village school is an emotive issue, and many parents cried at the meeting.",
+    "distractors": [
+      "inoffensive",
+      "unexplored",
+      "reductive"
+    ],
+    "synset": "oewn-00857434-s",
+    "rev": 2
+  },
+  {
+    "lemma": "unexplored",
+    "pos": "adj",
+    "rank": 17394,
+    "cefr": "B2",
+    "definition": "still waiting to be visited or studied for the first time",
+    "context": "It seemed unexplored to me.",
+    "example": "Much of the deep ocean is still unexplored, so scientists often find new animals there.",
+    "distractors": [
+      "chuffed",
+      "reductive",
+      "healthful"
+    ],
+    "synset": "oewn-01380745-s",
+    "rev": 2
+  },
+  {
+    "lemma": "faerie",
+    "pos": "noun",
+    "rank": 17457,
+    "cefr": "C1",
+    "definition": "a small imaginary creature that looks human and has magic powers",
+    "context": "He remembered the faerie.",
+    "example": "In the old story, a faerie with silver wings grants the girl three wishes.",
+    "distractors": [
+      "keyhole",
+      "promontory",
+      "physiotherapy"
+    ],
+    "synset": "oewn-09563541-n",
+    "rev": 2
+  },
+  {
+    "lemma": "physiotherapy",
+    "pos": "noun",
+    "rank": 17533,
+    "cefr": "B2",
+    "definition": "the treatment of injuries with exercise, massage and heat",
+    "context": "He remembered the physiotherapy.",
+    "example": "After breaking her leg, she needed months of physiotherapy before she could walk normally again.",
+    "distractors": [
+      "keystroke",
+      "hysterectomy",
+      "battlefront"
+    ],
+    "synset": "oewn-00701253-n",
+    "rev": 2
+  },
+  {
+    "lemma": "meringue",
+    "pos": "noun",
+    "rank": 17551,
+    "cefr": "C1",
+    "definition": "a light, sweet food made from beaten egg whites and sugar",
+    "context": "He remembered the meringue.",
+    "example": "She covered the lemon pie with meringue and baked it until the top turned golden.",
+    "distractors": [
+      "faerie",
+      "ribosome",
+      "hotshot"
+    ],
+    "synset": "oewn-07636749-n",
+    "rev": 2
+  },
+  {
+    "lemma": "presumptuous",
+    "pos": "adj",
+    "rank": 17570,
+    "cefr": "C1",
+    "definition": "too confident, in a way that shows a lack of respect for others",
+    "context": "She called it presumptuous.",
+    "example": "It was presumptuous of him to invite himself to stay for the whole week.",
+    "distractors": [
+      "postoperative",
+      "anorexic",
+      "aberrant"
+    ],
+    "synset": "oewn-00207288-s",
+    "rev": 2
+  },
+  {
     "lemma": "gam",
     "pos": "noun",
     "rank": 17585,
@@ -46,6 +206,22 @@
     ],
     "synset": "oewn-01334411-s",
     "rev": 1
+  },
+  {
+    "lemma": "thrombosis",
+    "pos": "noun",
+    "rank": 17677,
+    "cefr": "C1",
+    "definition": "a medical condition in which blood forms a solid lump inside a blood vessel",
+    "context": "They talked about the thrombosis.",
+    "example": "Sitting still on a long flight can raise the risk of thrombosis in the legs.",
+    "distractors": [
+      "rapporteur",
+      "gonorrhea",
+      "poncho"
+    ],
+    "synset": "oewn-14125557-n",
+    "rev": 2
   },
   {
     "lemma": "caw",
@@ -96,6 +272,54 @@
     "rev": 1
   },
   {
+    "lemma": "keyhole",
+    "pos": "noun",
+    "rank": 17723,
+    "cefr": "B2",
+    "definition": "the small opening in a door lock that people can look through",
+    "context": "He remembered the keyhole.",
+    "example": "He bent down and looked through the keyhole to see who was in the room.",
+    "distractors": [
+      "sweatshop",
+      "midline",
+      "raglan"
+    ],
+    "synset": "oewn-03619991-n",
+    "rev": 2
+  },
+  {
+    "lemma": "adjuster",
+    "pos": "noun",
+    "rank": 17743,
+    "cefr": "C1",
+    "definition": "a person who decides how much an insurance company should pay for a claim",
+    "context": "They talked about the adjuster.",
+    "example": "The insurance company sent an adjuster to look at the damaged roof and work out the payment.",
+    "distractors": [
+      "thrombosis",
+      "plover",
+      "homemaker"
+    ],
+    "synset": "oewn-09789352-n",
+    "rev": 2
+  },
+  {
+    "lemma": "shad",
+    "pos": "noun",
+    "rank": 17779,
+    "cefr": "C2",
+    "definition": "a sea fish that swims up rivers to lay its eggs",
+    "context": "He remembered the shad.",
+    "example": "Every spring, shad leave the ocean and swim up the river to lay their eggs.",
+    "distractors": [
+      "parsonage",
+      "thimble",
+      "hydride"
+    ],
+    "synset": "oewn-02533052-n",
+    "rev": 2
+  },
+  {
     "lemma": "leprechaun",
     "pos": "noun",
     "rank": 17868,
@@ -110,6 +334,22 @@
     ],
     "synset": "oewn-09564545-n",
     "rev": 1
+  },
+  {
+    "lemma": "hotshot",
+    "pos": "noun",
+    "rank": 17899,
+    "cefr": "C1",
+    "definition": "a person who is extremely skilled and successful at something",
+    "context": "They talked about the hotshot.",
+    "example": "The firm hired a young hotshot who had won every sales prize at her last company.",
+    "distractors": [
+      "mumps",
+      "throe",
+      "meringue"
+    ],
+    "synset": "oewn-09781932-n",
+    "rev": 2
   },
   {
     "lemma": "purveyor",

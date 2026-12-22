@@ -16,6 +16,38 @@
     "rev": 1
   },
   {
+    "lemma": "bronchospasm",
+    "pos": "noun",
+    "rank": 34126,
+    "cefr": "C2",
+    "definition": "a sudden tightening of the airways in the lungs",
+    "context": "They talked about the bronchospasm.",
+    "example": "Cold air can cause a bronchospasm in people with asthma, making it hard for them to breathe.",
+    "distractors": [
+      "phlebitis",
+      "camarilla",
+      "poinciana"
+    ],
+    "synset": "oewn-00227378-n",
+    "rev": 2
+  },
+  {
+    "lemma": "aquaplane",
+    "pos": "verb",
+    "rank": 34349,
+    "cefr": "C1",
+    "definition": "to slide out of control on a wet road",
+    "context": "It started to aquaplane.",
+    "example": "The car began to aquaplane on the flooded motorway, and the driver could not steer.",
+    "distractors": [
+      "bouse",
+      "magnetise",
+      "unweave"
+    ],
+    "synset": "oewn-01960371-v",
+    "rev": 2
+  },
+  {
     "lemma": "grandnephew",
     "pos": "noun",
     "rank": 34354,
@@ -30,6 +62,54 @@
     ],
     "synset": "oewn-10165522-n",
     "rev": 1
+  },
+  {
+    "lemma": "ammeter",
+    "pos": "noun",
+    "rank": 34363,
+    "cefr": "C1",
+    "definition": "an instrument that measures the strength of an electric current",
+    "context": "I asked about the ammeter.",
+    "example": "The students connected an ammeter to the circuit to see how much current was flowing.",
+    "distractors": [
+      "loiterer",
+      "mudskipper",
+      "playgoer"
+    ],
+    "synset": "oewn-02705848-n",
+    "rev": 2
+  },
+  {
+    "lemma": "largeness",
+    "pos": "noun",
+    "rank": 34408,
+    "cefr": "B2",
+    "definition": "the quality of being big in size",
+    "context": "He remembered the largeness.",
+    "example": "The largeness of the hall surprised us, as the building looked small from outside.",
+    "distractors": [
+      "filthiness",
+      "tautness",
+      "druidism"
+    ],
+    "synset": "oewn-05111246-n",
+    "rev": 2
+  },
+  {
+    "lemma": "phimosis",
+    "pos": "noun",
+    "rank": 34430,
+    "cefr": "C2",
+    "definition": "a condition where the skin over the penis tip is too tight to pull back",
+    "context": "She told me about the phimosis.",
+    "example": "The doctor explained that phimosis, a tight foreskin, is normal in babies and usually goes away as a boy grows.",
+    "distractors": [
+      "flavivirus",
+      "kalmia",
+      "lyssavirus"
+    ],
+    "synset": "oewn-14533185-n",
+    "rev": 2
   },
   {
     "lemma": "prepuce",
@@ -48,6 +128,134 @@
     "rev": 1
   },
   {
+    "lemma": "squeamishness",
+    "pos": "noun",
+    "rank": 34457,
+    "cefr": "C1",
+    "definition": "the quality of being easily upset by unpleasant things such as blood",
+    "context": "I asked about the squeamishness.",
+    "example": "His squeamishness about blood meant that he could never become a surgeon.",
+    "distractors": [
+      "eyeshade",
+      "rorqual",
+      "farsightedness"
+    ],
+    "synset": "oewn-04904329-n",
+    "rev": 2
+  },
+  {
+    "lemma": "wellpoint",
+    "pos": "noun",
+    "rank": 34470,
+    "cefr": "C2",
+    "definition": "a tube with holes, driven into the ground to draw out water",
+    "context": "He remembered the wellpoint.",
+    "example": "The builders used a wellpoint to remove water from the wet ground before they started digging.",
+    "distractors": [
+      "melasma",
+      "secateurs",
+      "eparchy"
+    ],
+    "synset": "oewn-04580415-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bifocal",
+    "pos": "adj",
+    "rank": 34522,
+    "cefr": "C1",
+    "definition": "having one part for seeing near things and another for distant things",
+    "context": "I thought it was bifocal.",
+    "example": "With her bifocal glasses, she can read the menu and also see the sign across the street.",
+    "distractors": [
+      "adaxial",
+      "unsurpassable",
+      "thalamocortical"
+    ],
+    "synset": "oewn-00331294-s",
+    "rev": 2
+  },
+  {
+    "lemma": "ctenophore",
+    "pos": "noun",
+    "rank": 34538,
+    "cefr": "C2",
+    "definition": "a clear, soft sea animal that swims using eight rows of tiny hairs",
+    "context": "I asked about the ctenophore.",
+    "example": "The ctenophore looked like a jellyfish, but it moved by beating the rows of tiny hairs on its body.",
+    "distractors": [
+      "dapsone",
+      "tangram",
+      "coquetry"
+    ],
+    "synset": "oewn-01921385-n",
+    "rev": 2
+  },
+  {
+    "lemma": "filthiness",
+    "pos": "noun",
+    "rank": 34550,
+    "cefr": "B2",
+    "definition": "the state of being extremely dirty",
+    "context": "I asked about the filthiness.",
+    "example": "The filthiness of the kitchen shocked us, with old food and grease covering every surface.",
+    "distractors": [
+      "largeness",
+      "squeamishness",
+      "basileus"
+    ],
+    "synset": "oewn-14519345-n",
+    "rev": 2
+  },
+  {
+    "lemma": "equipage",
+    "pos": "noun",
+    "rank": 34665,
+    "cefr": "C2",
+    "definition": "a carriage pulled by horses, often with its servants",
+    "context": "He remembered the equipage.",
+    "example": "The duke arrived in a splendid equipage drawn by four white horses.",
+    "distractors": [
+      "indivisibility",
+      "punnet",
+      "icepick"
+    ],
+    "synset": "oewn-02971932-n",
+    "rev": 2
+  },
+  {
+    "lemma": "unreasoning",
+    "pos": "adj",
+    "rank": 34730,
+    "cefr": "C1",
+    "definition": "not guided by logic, facts or clear thinking",
+    "context": "They said it was unreasoning.",
+    "example": "She felt an unreasoning fear of the dark, though she knew the house was perfectly safe.",
+    "distractors": [
+      "digressive",
+      "overfull",
+      "describable"
+    ],
+    "synset": "oewn-01933053-s",
+    "rev": 2
+  },
+  {
+    "lemma": "punnet",
+    "pos": "noun",
+    "rank": 34738,
+    "cefr": "C1",
+    "definition": "a small, light container in which soft fruit is sold",
+    "context": "They talked about the punnet.",
+    "example": "She bought a punnet of strawberries at the market and ate them all on the way home.",
+    "distractors": [
+      "densitometry",
+      "swage",
+      "peperomia"
+    ],
+    "synset": "oewn-04031256-n",
+    "rev": 2
+  },
+  {
     "lemma": "incontrovertibly",
     "pos": "adv",
     "rank": 34807,
@@ -64,6 +272,38 @@
     "rev": 1
   },
   {
+    "lemma": "pulmonic",
+    "pos": "adj",
+    "rank": 34843,
+    "cefr": "C2",
+    "definition": "relating to the lungs",
+    "context": "I thought it was pulmonic.",
+    "example": "Most speech sounds are pulmonic, which means they are made with air pushed out of the lungs.",
+    "distractors": [
+      "weensy",
+      "lightless",
+      "antithetic"
+    ],
+    "synset": "oewn-02946452-a",
+    "rev": 2
+  },
+  {
+    "lemma": "unsurpassable",
+    "pos": "adj",
+    "rank": 34869,
+    "cefr": "C1",
+    "definition": "so good or great that nothing could ever be better",
+    "context": "It seemed unsurpassable to me.",
+    "example": "The view from the top of the mountain was unsurpassable, and no other place we visited came close.",
+    "distractors": [
+      "unploughed",
+      "decomposable",
+      "unreasoning"
+    ],
+    "synset": "oewn-00231079-s",
+    "rev": 2
+  },
+  {
     "lemma": "anachronistically",
     "pos": "adv",
     "rank": 34902,
@@ -78,6 +318,22 @@
     ],
     "synset": "oewn-00229728-r",
     "rev": 1
+  },
+  {
+    "lemma": "dapsone",
+    "pos": "noun",
+    "rank": 34922,
+    "cefr": "C2",
+    "definition": "a drug used against a serious disease that damages the skin and nerves",
+    "context": "They talked about the dapsone.",
+    "example": "The patient took dapsone for many months as part of his treatment for leprosy.",
+    "distractors": [
+      "acromion",
+      "vaquita",
+      "ctenophore"
+    ],
+    "synset": "oewn-03166837-n",
+    "rev": 2
   },
   {
     "lemma": "lexicographical",

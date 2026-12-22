@@ -1,5 +1,53 @@
 [
   {
+    "lemma": "fortune",
+    "pos": "noun",
+    "rank": 3006,
+    "cefr": "B1",
+    "definition": "a very large amount of money",
+    "context": "She told me about the fortune.",
+    "example": "She made a fortune selling her company and never had to work again.",
+    "distractors": [
+      "biology",
+      "hen",
+      "tier"
+    ],
+    "synset": "oewn-13392111-n",
+    "rev": 2
+  },
+  {
+    "lemma": "destination",
+    "pos": "noun",
+    "rank": 3007,
+    "cefr": "B1",
+    "definition": "the place that someone or something is going to",
+    "context": "She told me about the destination.",
+    "example": "After ten hours on the road, we finally reached our destination and unpacked the car.",
+    "distractors": [
+      "limitation",
+      "illustration",
+      "evaluation"
+    ],
+    "synset": "oewn-08585406-n",
+    "rev": 2
+  },
+  {
+    "lemma": "intellectual",
+    "pos": "adj",
+    "rank": 3086,
+    "cefr": "B2",
+    "definition": "connected with a person's ability to think and understand ideas",
+    "context": "She called it intellectual.",
+    "example": "Chess is an intellectual challenge, because players must think many moves ahead.",
+    "distractors": [
+      "entertaining",
+      "absurd",
+      "transparent"
+    ],
+    "synset": "oewn-01784888-s",
+    "rev": 2
+  },
+  {
     "lemma": "barrel",
     "pos": "noun",
     "rank": 3158,
@@ -32,6 +80,22 @@
     "rev": 1
   },
   {
+    "lemma": "lifestyle",
+    "pos": "noun",
+    "rank": 3229,
+    "cefr": "B1",
+    "definition": "the way in which a person or group chooses to live",
+    "context": "He remembered the lifestyle.",
+    "example": "She changed to a healthier lifestyle, with more exercise, better food and plenty of sleep.",
+    "distractors": [
+      "liquor",
+      "statue",
+      "griffin"
+    ],
+    "synset": "oewn-04937809-n",
+    "rev": 2
+  },
+  {
     "lemma": "unlikely",
     "pos": "adj",
     "rank": 3333,
@@ -48,6 +112,54 @@
     "rev": 1
   },
   {
+    "lemma": "armor",
+    "pos": "noun",
+    "rank": 3446,
+    "cefr": "B2",
+    "definition": "the metal covering that soldiers once wore to protect their bodies",
+    "context": "I asked about the armor.",
+    "example": "The knight's armor was so heavy that he needed help to get on his horse.",
+    "distractors": [
+      "liquor",
+      "tractor",
+      "supervisor"
+    ],
+    "synset": "oewn-02742673-n",
+    "rev": 2
+  },
+  {
+    "lemma": "mineral",
+    "pos": "noun",
+    "rank": 3467,
+    "cefr": "B1",
+    "definition": "a natural solid substance found in the ground, such as salt or gold",
+    "context": "He remembered the mineral.",
+    "example": "Salt is a mineral that people have dug out of the ground for thousands of years.",
+    "distractors": [
+      "cardinal",
+      "fraction",
+      "roller"
+    ],
+    "synset": "oewn-14686753-n",
+    "rev": 2
+  },
+  {
+    "lemma": "chili",
+    "pos": "noun",
+    "rank": 3472,
+    "cefr": "B1",
+    "definition": "a small, thin vegetable that gives food a very hot taste",
+    "context": "He remembered the chili.",
+    "example": "I added one red chili to the soup, and it made my mouth burn.",
+    "distractors": [
+      "barrel",
+      "lifestyle",
+      "scarf"
+    ],
+    "synset": "oewn-07737201-n",
+    "rev": 2
+  },
+  {
     "lemma": "phenomenon",
     "pos": "noun",
     "rank": 3493,
@@ -62,6 +174,38 @@
     ],
     "synset": "oewn-00034512-n",
     "rev": 1
+  },
+  {
+    "lemma": "behave",
+    "pos": "verb",
+    "rank": 3507,
+    "cefr": "A2",
+    "definition": "to act in a particular way",
+    "context": "They behave like that.",
+    "example": "He is usually calm, but he started to behave strangely when I mentioned the letter.",
+    "distractors": [
+      "flourish",
+      "leap",
+      "hurry"
+    ],
+    "synset": "oewn-00010428-v",
+    "rev": 2
+  },
+  {
+    "lemma": "evaluation",
+    "pos": "noun",
+    "rank": 3509,
+    "cefr": "B2",
+    "definition": "the process of judging how good or useful something is",
+    "context": "I asked about the evaluation.",
+    "example": "After a careful evaluation of all three designs, the team chose the cheapest one.",
+    "distractors": [
+      "destination",
+      "armor",
+      "decoration"
+    ],
+    "synset": "oewn-00876484-n",
+    "rev": 2
   },
   {
     "lemma": "utilize",
@@ -96,6 +240,22 @@
     "rev": 1
   },
   {
+    "lemma": "tier",
+    "pos": "noun",
+    "rank": 3642,
+    "cefr": "C1",
+    "definition": "one of several levels placed one above another",
+    "context": "He remembered the tier.",
+    "example": "The wedding cake was so tall that the top tier nearly touched the lamp.",
+    "distractors": [
+      "cemetery",
+      "nominee",
+      "brace"
+    ],
+    "synset": "oewn-04441039-n",
+    "rev": 2
+  },
+  {
     "lemma": "diva",
     "pos": "noun",
     "rank": 3745,
@@ -110,6 +270,102 @@
     ],
     "synset": "oewn-10491317-n",
     "rev": 1
+  },
+  {
+    "lemma": "statue",
+    "pos": "noun",
+    "rank": 3762,
+    "cefr": "A2",
+    "definition": "a large figure of a person or animal made of stone or metal",
+    "context": "He remembered the statue.",
+    "example": "In the middle of the square stands a stone statue of a lion.",
+    "distractors": [
+      "nun",
+      "decoration",
+      "supervisor"
+    ],
+    "synset": "oewn-04313985-n",
+    "rev": 2
+  },
+  {
+    "lemma": "biology",
+    "pos": "noun",
+    "rank": 3782,
+    "cefr": "A2",
+    "definition": "the scientific study of living things",
+    "context": "She told me about the biology.",
+    "example": "In biology we learned how plants use sunlight to make their own food.",
+    "distractors": [
+      "statute",
+      "vessel",
+      "fortune"
+    ],
+    "synset": "oewn-06047178-n",
+    "rev": 2
+  },
+  {
+    "lemma": "limitation",
+    "pos": "noun",
+    "rank": 3823,
+    "cefr": "B2",
+    "definition": "a weakness that reduces what something can do",
+    "context": "I asked about the limitation.",
+    "example": "The main limitation of this phone is its battery, which lasts only three hours.",
+    "distractors": [
+      "destination",
+      "illustration",
+      "evaluation"
+    ],
+    "synset": "oewn-05854882-n",
+    "rev": 2
+  },
+  {
+    "lemma": "hurry",
+    "pos": "verb",
+    "rank": 3880,
+    "cefr": "A2",
+    "definition": "to do something more quickly because there is little time",
+    "context": "They had to hurry.",
+    "example": "We need to hurry, because the last train leaves in five minutes.",
+    "distractors": [
+      "behave",
+      "misunderstand",
+      "deport"
+    ],
+    "synset": "oewn-00460453-v",
+    "rev": 2
+  },
+  {
+    "lemma": "illustration",
+    "pos": "noun",
+    "rank": 3934,
+    "cefr": "B1",
+    "definition": "a picture in a book that goes with the text",
+    "context": "She told me about the illustration.",
+    "example": "Each page of the children's book has a colourful illustration of what happens in the story.",
+    "distractors": [
+      "fraction",
+      "rover",
+      "limitation"
+    ],
+    "synset": "oewn-03566525-n",
+    "rev": 2
+  },
+  {
+    "lemma": "suburb",
+    "pos": "noun",
+    "rank": 3948,
+    "cefr": "B1",
+    "definition": "an area of homes near the edge of a city",
+    "context": "She told me about the suburb.",
+    "example": "They live in a quiet suburb and take the train to the city centre every morning.",
+    "distractors": [
+      "handicap",
+      "cigar",
+      "interference"
+    ],
+    "synset": "oewn-08571977-n",
+    "rev": 2
   },
   {
     "lemma": "emerging",

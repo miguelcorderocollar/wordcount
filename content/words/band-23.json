@@ -32,6 +32,38 @@
     "rev": 1
   },
   {
+    "lemma": "rectification",
+    "pos": "noun",
+    "rank": 22058,
+    "cefr": "C2",
+    "definition": "the act of correcting something that is wrong",
+    "context": "She told me about the rectification.",
+    "example": "The bank apologised for the error and promised its rectification by the end of the week.",
+    "distractors": [
+      "redefinition",
+      "diminution",
+      "sty"
+    ],
+    "synset": "oewn-00259697-n",
+    "rev": 2
+  },
+  {
+    "lemma": "inoffensive",
+    "pos": "adj",
+    "rank": 22161,
+    "cefr": "C1",
+    "definition": "unlikely to upset or annoy anyone",
+    "context": "I thought it was inoffensive.",
+    "example": "He chose a quiet, inoffensive song that nobody at the party could complain about.",
+    "distractors": [
+      "striate",
+      "anarchic",
+      "canonized"
+    ],
+    "synset": "oewn-01632738-a",
+    "rev": 2
+  },
+  {
     "lemma": "meiosis",
     "pos": "noun",
     "rank": 22171,
@@ -46,6 +78,70 @@
     ],
     "synset": "oewn-13533928-n",
     "rev": 1
+  },
+  {
+    "lemma": "anarchic",
+    "pos": "adj",
+    "rank": 22285,
+    "cefr": "C1",
+    "definition": "without any order, rules or control",
+    "context": "They said it was anarchic.",
+    "example": "With no teacher in the room, the class became anarchic, and paper planes flew everywhere.",
+    "distractors": [
+      "striate",
+      "inoffensive",
+      "physiologic"
+    ],
+    "synset": "oewn-00602836-s",
+    "rev": 2
+  },
+  {
+    "lemma": "surveil",
+    "pos": "verb",
+    "rank": 22370,
+    "cefr": "C2",
+    "definition": "to watch a person or place closely, often in secret",
+    "context": "They wanted to surveil it.",
+    "example": "Detectives used hidden cameras to surveil the warehouse day and night.",
+    "distractors": [
+      "undersell",
+      "reword",
+      "instantiate"
+    ],
+    "synset": "oewn-02203116-v",
+    "rev": 2
+  },
+  {
+    "lemma": "pickaxe",
+    "pos": "noun",
+    "rank": 22409,
+    "cefr": "B2",
+    "definition": "a heavy tool with a pointed metal head for breaking hard ground",
+    "context": "I asked about the pickaxe.",
+    "example": "He swung the pickaxe again and again to break up the rocky soil.",
+    "distractors": [
+      "biotin",
+      "gneiss",
+      "rapeseed"
+    ],
+    "synset": "oewn-03935440-n",
+    "rev": 2
+  },
+  {
+    "lemma": "mycelium",
+    "pos": "noun",
+    "rank": 22412,
+    "cefr": "C2",
+    "definition": "the mass of fine threads that forms the main body of a fungus",
+    "context": "He remembered the mycelium.",
+    "example": "Mushrooms appear above the ground, while the mycelium spreads its fine white threads through the soil below.",
+    "distractors": [
+      "cephalopod",
+      "fistfight",
+      "conversationalist"
+    ],
+    "synset": "oewn-13043469-n",
+    "rev": 2
   },
   {
     "lemma": "delicatessen",
@@ -80,6 +176,54 @@
     "rev": 1
   },
   {
+    "lemma": "precariously",
+    "pos": "adv",
+    "rank": 22466,
+    "cefr": "C1",
+    "definition": "in a way that is not secure and could easily fail",
+    "context": "It was done precariously.",
+    "example": "The vase stood precariously on the edge of the shelf, ready to fall at any moment.",
+    "distractors": [
+      "irresponsibly",
+      "reflexively",
+      "amusingly"
+    ],
+    "synset": "oewn-00430990-r",
+    "rev": 2
+  },
+  {
+    "lemma": "rabbinical",
+    "pos": "adj",
+    "rank": 22469,
+    "cefr": "C2",
+    "definition": "relating to Jewish religious teachers and their work",
+    "context": "It seemed rabbinical to me.",
+    "example": "After years of rabbinical study, he began leading services at a small synagogue.",
+    "distractors": [
+      "acoustical",
+      "sebaceous",
+      "rambunctious"
+    ],
+    "synset": "oewn-02942078-a",
+    "rev": 2
+  },
+  {
+    "lemma": "biotin",
+    "pos": "noun",
+    "rank": 22574,
+    "cefr": "C2",
+    "definition": "a B vitamin found in foods such as liver and eggs",
+    "context": "He remembered the biotin.",
+    "example": "Egg yolks are a good source of biotin, a vitamin the body needs in small amounts.",
+    "distractors": [
+      "eisteddfod",
+      "vagus",
+      "kindergartner"
+    ],
+    "synset": "oewn-15117217-n",
+    "rev": 2
+  },
+  {
     "lemma": "godliness",
     "pos": "noun",
     "rank": 22599,
@@ -94,6 +238,70 @@
     ],
     "synset": "oewn-04834734-n",
     "rev": 1
+  },
+  {
+    "lemma": "lobotomy",
+    "pos": "noun",
+    "rank": 22700,
+    "cefr": "C2",
+    "definition": "a brain operation, now rarely done, that cuts nerves in the front part",
+    "context": "They talked about the lobotomy.",
+    "example": "Doctors once treated mental illness with a lobotomy, which often changed the patient's personality forever.",
+    "distractors": [
+      "clef",
+      "trilby",
+      "biofeedback"
+    ],
+    "synset": "oewn-00685381-n",
+    "rev": 2
+  },
+  {
+    "lemma": "canonized",
+    "pos": "adj",
+    "rank": 22721,
+    "cefr": "C2",
+    "definition": "officially declared to be a saint by the church",
+    "context": "She called it canonized.",
+    "example": "The chapel is named after a canonized nun who spent her life caring for the sick.",
+    "distractors": [
+      "mortifying",
+      "unearthly",
+      "sebaceous"
+    ],
+    "synset": "oewn-00180490-s",
+    "rev": 2
+  },
+  {
+    "lemma": "sty",
+    "pos": "noun",
+    "rank": 22822,
+    "cefr": "C1",
+    "definition": "a small enclosed place where pigs are kept",
+    "context": "She told me about the sty.",
+    "example": "The farmer cleaned out the sty and gave the pigs fresh straw to lie on.",
+    "distractors": [
+      "redefinition",
+      "aioli",
+      "undine"
+    ],
+    "synset": "oewn-04353506-n",
+    "rev": 2
+  },
+  {
+    "lemma": "clef",
+    "pos": "noun",
+    "rank": 22861,
+    "cefr": "C1",
+    "definition": "a sign at the start of written music showing the pitch of notes",
+    "context": "She told me about the clef.",
+    "example": "The piano teacher drew a clef at the beginning of the staff before adding any notes.",
+    "distractors": [
+      "bacteriophage",
+      "ischium",
+      "effendi"
+    ],
+    "synset": "oewn-06875612-n",
+    "rev": 2
   },
   {
     "lemma": "irresponsibly",
@@ -126,5 +334,37 @@
     ],
     "synset": "oewn-00297963-a",
     "rev": 1
+  },
+  {
+    "lemma": "striate",
+    "pos": "adj",
+    "rank": 22957,
+    "cefr": "C2",
+    "definition": "marked with thin parallel lines",
+    "context": "She called it striate.",
+    "example": "The striate surface of the shell has dozens of fine grooves running side by side.",
+    "distractors": [
+      "anarchic",
+      "mortifying",
+      "inoffensive"
+    ],
+    "synset": "oewn-03148523-a",
+    "rev": 2
+  },
+  {
+    "lemma": "fistfight",
+    "pos": "noun",
+    "rank": 22991,
+    "cefr": "B2",
+    "definition": "a violent struggle in which people punch each other with bare hands",
+    "context": "She told me about the fistfight.",
+    "example": "The argument over the parking space turned into a fistfight, and both men got black eyes.",
+    "distractors": [
+      "beatnik",
+      "domine",
+      "lobotomy"
+    ],
+    "synset": "oewn-01176316-n",
+    "rev": 2
   }
 ]

@@ -1,5 +1,101 @@
 [
   {
+    "lemma": "transparent",
+    "pos": "adj",
+    "rank": 5097,
+    "cefr": "B2",
+    "definition": "so clear that you can see what is on the other side",
+    "context": "They said it was transparent.",
+    "example": "The box has a transparent lid, so you can see the biscuits inside without opening it.",
+    "distractors": [
+      "aboriginal",
+      "inherent",
+      "auburn"
+    ],
+    "synset": "oewn-00433489-s",
+    "rev": 2
+  },
+  {
+    "lemma": "interference",
+    "pos": "noun",
+    "rank": 5172,
+    "cefr": "B2",
+    "definition": "the act of getting in the way of something and disturbing it",
+    "context": "They talked about the interference.",
+    "example": "She wanted to finish the project by herself, without any interference from her older brothers.",
+    "distractors": [
+      "griffin",
+      "nun",
+      "scarf"
+    ],
+    "synset": "oewn-01075919-n",
+    "rev": 2
+  },
+  {
+    "lemma": "statute",
+    "pos": "noun",
+    "rank": 5176,
+    "cefr": "C1",
+    "definition": "a written law passed by a parliament",
+    "context": "She told me about the statute.",
+    "example": "Under a statute passed last year, all new houses must have smoke alarms.",
+    "distractors": [
+      "goodwill",
+      "handicap",
+      "restroom"
+    ],
+    "synset": "oewn-06576378-n",
+    "rev": 2
+  },
+  {
+    "lemma": "embed",
+    "pos": "verb",
+    "rank": 5198,
+    "cefr": "C1",
+    "definition": "to fix something firmly and deeply inside something else",
+    "context": "They wanted to embed it.",
+    "example": "The builders embedded small coloured stones in the wet concrete to make a pattern on the path.",
+    "distractors": [
+      "practise",
+      "despise",
+      "shrug"
+    ],
+    "synset": "oewn-01531609-v",
+    "rev": 2
+  },
+  {
+    "lemma": "ounce",
+    "pos": "noun",
+    "rank": 5213,
+    "cefr": "B1",
+    "definition": "a small unit of weight equal to about 28 grams",
+    "context": "She told me about the ounce.",
+    "example": "The recipe needs only one ounce of butter, which is about two spoonfuls.",
+    "distractors": [
+      "goodwill",
+      "sultan",
+      "paddy"
+    ],
+    "synset": "oewn-13742027-n",
+    "rev": 2
+  },
+  {
+    "lemma": "tailor",
+    "pos": "noun",
+    "rank": 5273,
+    "cefr": "B1",
+    "definition": "a person whose job is making and repairing clothes, especially men's suits",
+    "context": "He remembered the tailor.",
+    "example": "The tailor measured his arms and shoulders before cutting the cloth for the suit.",
+    "distractors": [
+      "nun",
+      "tractor",
+      "supervisor"
+    ],
+    "synset": "oewn-10709060-n",
+    "rev": 2
+  },
+  {
     "lemma": "reef",
     "pos": "noun",
     "rank": 5386,
@@ -48,6 +144,22 @@
     "rev": 1
   },
   {
+    "lemma": "absurd",
+    "pos": "adj",
+    "rank": 5472,
+    "cefr": "B2",
+    "definition": "so far from good sense that it seems silly",
+    "context": "They said it was absurd.",
+    "example": "It was absurd to wear a thick winter coat on the hottest day of the year.",
+    "distractors": [
+      "accustomed",
+      "lifelong",
+      "unsafe"
+    ],
+    "synset": "oewn-01433985-s",
+    "rev": 2
+  },
+  {
     "lemma": "hedge",
     "pos": "noun",
     "rank": 5566,
@@ -62,6 +174,70 @@
     ],
     "synset": "oewn-03516319-n",
     "rev": 1
+  },
+  {
+    "lemma": "rover",
+    "pos": "noun",
+    "rank": 5591,
+    "cefr": "C2",
+    "definition": "a person who keeps travelling and never settles in one place",
+    "context": "He remembered the rover.",
+    "example": "My uncle was a rover who never stayed in any town for longer than a few months.",
+    "distractors": [
+      "heater",
+      "hangover",
+      "golfer"
+    ],
+    "synset": "oewn-10785347-n",
+    "rev": 2
+  },
+  {
+    "lemma": "automotive",
+    "pos": "adj",
+    "rank": 5601,
+    "cefr": "C1",
+    "definition": "connected with cars and the business of making them",
+    "context": "She called it automotive.",
+    "example": "He works in the automotive industry, designing brakes and engines for new cars.",
+    "distractors": [
+      "intensive",
+      "absurd",
+      "transparent"
+    ],
+    "synset": "oewn-02938249-a",
+    "rev": 2
+  },
+  {
+    "lemma": "practise",
+    "pos": "verb",
+    "rank": 5657,
+    "cefr": "A1",
+    "definition": "to do something again and again to get better at it",
+    "context": "They wanted to practise it.",
+    "example": "She practises the piano for an hour every evening because she wants to play in the school concert.",
+    "distractors": [
+      "despise",
+      "rewrite",
+      "purge"
+    ],
+    "synset": "oewn-00607488-v",
+    "rev": 2
+  },
+  {
+    "lemma": "griffin",
+    "pos": "noun",
+    "rank": 5658,
+    "cefr": "C2",
+    "definition": "an animal in old stories that is part eagle and part lion",
+    "context": "They talked about the griffin.",
+    "example": "In the old story, a griffin spread its eagle wings and guarded the gold with its lion's claws.",
+    "distractors": [
+      "scarf",
+      "spade",
+      "tyranny"
+    ],
+    "synset": "oewn-09519093-n",
+    "rev": 2
   },
   {
     "lemma": "debris",
@@ -96,6 +272,38 @@
     "rev": 1
   },
   {
+    "lemma": "flourish",
+    "pos": "verb",
+    "rank": 5715,
+    "cefr": "C1",
+    "definition": "to grow or develop very well",
+    "context": "I saw it flourish.",
+    "example": "Tomatoes flourish in this part of the garden because it gets sun all day long.",
+    "distractors": [
+      "aspire",
+      "equate",
+      "behave"
+    ],
+    "synset": "oewn-00311168-v",
+    "rev": 2
+  },
+  {
+    "lemma": "tractor",
+    "pos": "noun",
+    "rank": 5769,
+    "cefr": "A2",
+    "definition": "a strong farm vehicle with big wheels, used for pulling heavy equipment",
+    "context": "He remembered the tractor.",
+    "example": "The farmer hitched the plough to his tractor and drove slowly across the muddy field.",
+    "distractors": [
+      "tailor",
+      "finch",
+      "decor"
+    ],
+    "synset": "oewn-04472736-n",
+    "rev": 2
+  },
+  {
     "lemma": "blossom",
     "pos": "noun",
     "rank": 5806,
@@ -112,6 +320,38 @@
     "rev": 1
   },
   {
+    "lemma": "misleading",
+    "pos": "adj",
+    "rank": 5815,
+    "cefr": "B2",
+    "definition": "giving people a wrong idea about something",
+    "context": "I thought it was misleading.",
+    "example": "The advert was misleading because it made the tiny hotel room look twice its real size.",
+    "distractors": [
+      "automotive",
+      "emphasized",
+      "improper"
+    ],
+    "synset": "oewn-01226942-s",
+    "rev": 2
+  },
+  {
+    "lemma": "aspire",
+    "pos": "verb",
+    "rank": 5828,
+    "cefr": "C1",
+    "definition": "to have a strong wish to achieve something important",
+    "context": "They aspire to it.",
+    "example": "Many young players aspire to join the national team, and they train hard every day.",
+    "distractors": [
+      "practise",
+      "rebind",
+      "embed"
+    ],
+    "synset": "oewn-00707283-v",
+    "rev": 2
+  },
+  {
     "lemma": "unfold",
     "pos": "verb",
     "rank": 5859,
@@ -126,5 +366,21 @@
     ],
     "synset": "oewn-01582662-v",
     "rev": 1
+  },
+  {
+    "lemma": "nun",
+    "pos": "noun",
+    "rank": 5991,
+    "cefr": "B2",
+    "definition": "a woman who belongs to a religious community and promises never to marry",
+    "context": "I asked about the nun.",
+    "example": "The nun has lived and prayed with the other sisters in the convent for forty years.",
+    "distractors": [
+      "serum",
+      "interference",
+      "proton"
+    ],
+    "synset": "oewn-10387708-n",
+    "rev": 2
   }
 ]

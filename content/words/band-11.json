@@ -1,5 +1,69 @@
 [
   {
+    "lemma": "shortlist",
+    "pos": "noun",
+    "rank": 10030,
+    "cefr": "B2",
+    "definition": "a small group of the best candidates, from which the winner is picked",
+    "context": "They talked about the shortlist.",
+    "example": "Eighty people applied for the job, but only four made the shortlist and were interviewed.",
+    "distractors": [
+      "humanist",
+      "understatement",
+      "extremity"
+    ],
+    "synset": "oewn-06507616-n",
+    "rev": 2
+  },
+  {
+    "lemma": "plunder",
+    "pos": "verb",
+    "rank": 10042,
+    "cefr": "C1",
+    "definition": "to steal things from a place by force, especially during a war",
+    "context": "They wanted to plunder it.",
+    "example": "The pirates came ashore to plunder the village, and they carried away everything of value.",
+    "distractors": [
+      "emanate",
+      "quash",
+      "hasten"
+    ],
+    "synset": "oewn-02349564-v",
+    "rev": 2
+  },
+  {
+    "lemma": "barrage",
+    "pos": "noun",
+    "rank": 10049,
+    "cefr": "C1",
+    "definition": "a large number of questions or complaints that come very quickly",
+    "context": "I asked about the barrage.",
+    "example": "After the announcement, the manager faced a barrage of questions and hardly had time to answer.",
+    "distractors": [
+      "chesterfield",
+      "heresy",
+      "custard"
+    ],
+    "synset": "oewn-07097633-n",
+    "rev": 2
+  },
+  {
+    "lemma": "miscarriage",
+    "pos": "noun",
+    "rank": 10054,
+    "cefr": "B2",
+    "definition": "the natural loss of a baby early in pregnancy",
+    "context": "They talked about the miscarriage.",
+    "example": "After her miscarriage, the doctor told her that she could still have a healthy baby later.",
+    "distractors": [
+      "assortment",
+      "deluge",
+      "ukulele"
+    ],
+    "synset": "oewn-00231342-n",
+    "rev": 2
+  },
+  {
     "lemma": "illegitimate",
     "pos": "adj",
     "rank": 10106,
@@ -14,6 +78,22 @@
     ],
     "synset": "oewn-01410437-a",
     "rev": 1
+  },
+  {
+    "lemma": "paranoia",
+    "pos": "noun",
+    "rank": 10171,
+    "cefr": "C1",
+    "definition": "a mental condition that makes someone falsely believe others want to harm them",
+    "context": "They talked about the paranoia.",
+    "example": "His paranoia grew so strong that he believed all his neighbours were secretly plotting against him.",
+    "distractors": [
+      "shortlist",
+      "lac",
+      "centimetre"
+    ],
+    "synset": "oewn-14421794-n",
+    "rev": 2
   },
   {
     "lemma": "monstrous",
@@ -32,6 +112,22 @@
     "rev": 1
   },
   {
+    "lemma": "heresy",
+    "pos": "noun",
+    "rank": 10347,
+    "cefr": "C1",
+    "definition": "a belief that goes against the official teachings of a religion",
+    "context": "He remembered the heresy.",
+    "example": "The church said his new teaching was heresy because it went against its oldest beliefs.",
+    "distractors": [
+      "barrage",
+      "concerto",
+      "nacho"
+    ],
+    "synset": "oewn-05989297-n",
+    "rev": 2
+  },
+  {
     "lemma": "bureaucratic",
     "pos": "adj",
     "rank": 10423,
@@ -46,6 +142,22 @@
     ],
     "synset": "oewn-03063024-a",
     "rev": 1
+  },
+  {
+    "lemma": "lac",
+    "pos": "noun",
+    "rank": 10449,
+    "cefr": "C2",
+    "definition": "a sticky substance made by certain insects, used to give wood a shiny surface",
+    "context": "He remembered the lac.",
+    "example": "Workers scrape the lac that the insects leave on branches and use it to make varnish.",
+    "distractors": [
+      "chainsaw",
+      "tort",
+      "pedigree"
+    ],
+    "synset": "oewn-14725304-n",
+    "rev": 2
   },
   {
     "lemma": "anthropologist",
@@ -64,6 +176,54 @@
     "rev": 1
   },
   {
+    "lemma": "voicemail",
+    "pos": "noun",
+    "rank": 10496,
+    "cefr": "B1",
+    "definition": "a system that records spoken messages from callers when nobody answers",
+    "context": "He remembered the voicemail.",
+    "example": "She did not pick up, so I left a message on her voicemail asking her to call back.",
+    "distractors": [
+      "lube",
+      "valet",
+      "workflow"
+    ],
+    "synset": "oewn-06283265-n",
+    "rev": 2
+  },
+  {
+    "lemma": "pedigree",
+    "pos": "noun",
+    "rank": 10514,
+    "cefr": "C1",
+    "definition": "the recorded family history of an animal, showing its parents and earlier relatives",
+    "context": "They talked about the pedigree.",
+    "example": "The breeder showed us the puppy's pedigree, which listed its ancestors for five generations.",
+    "distractors": [
+      "meatball",
+      "paranoia",
+      "citadel"
+    ],
+    "synset": "oewn-04931084-n",
+    "rev": 2
+  },
+  {
+    "lemma": "glacial",
+    "pos": "adj",
+    "rank": 10532,
+    "cefr": "C1",
+    "definition": "connected with or made by huge, slow-moving masses of ice",
+    "context": "They said it was glacial.",
+    "example": "The deep valley was formed by glacial ice that slowly cut through the rock.",
+    "distractors": [
+      "hierarchical",
+      "analogous",
+      "directional"
+    ],
+    "synset": "oewn-02746751-a",
+    "rev": 2
+  },
+  {
     "lemma": "visibly",
     "pos": "adv",
     "rank": 10561,
@@ -78,6 +238,22 @@
     ],
     "synset": "oewn-00384120-r",
     "rev": 1
+  },
+  {
+    "lemma": "directional",
+    "pos": "adj",
+    "rank": 10613,
+    "cefr": "C1",
+    "definition": "showing or relating to which way something points or moves",
+    "context": "They said it was directional.",
+    "example": "Follow the directional signs, and the arrows will lead you from the station to the museum.",
+    "distractors": [
+      "dismal",
+      "glacial",
+      "custodial"
+    ],
+    "synset": "oewn-02724710-a",
+    "rev": 2
   },
   {
     "lemma": "subside",
@@ -112,6 +288,22 @@
     "rev": 1
   },
   {
+    "lemma": "understatement",
+    "pos": "noun",
+    "rank": 10824,
+    "cefr": "C1",
+    "definition": "a comment that makes something seem less important or serious than it is",
+    "context": "I asked about the understatement.",
+    "example": "Saying the mountain is quite tall is an understatement, because it is the highest in the world.",
+    "distractors": [
+      "footer",
+      "shortlist",
+      "humanist"
+    ],
+    "synset": "oewn-06771774-n",
+    "rev": 2
+  },
+  {
     "lemma": "citadel",
     "pos": "noun",
     "rank": 10859,
@@ -126,5 +318,21 @@
     ],
     "synset": "oewn-02809273-n",
     "rev": 1
+  },
+  {
+    "lemma": "analogous",
+    "pos": "adj",
+    "rank": 10863,
+    "cefr": "C1",
+    "definition": "similar in some ways to another thing, so the two can be compared",
+    "context": "They said it was analogous.",
+    "example": "The heart is analogous to a pump, because both push liquid through a system of tubes.",
+    "distractors": [
+      "monstrous",
+      "asymmetric",
+      "forceful"
+    ],
+    "synset": "oewn-02079377-s",
+    "rev": 2
   }
 ]

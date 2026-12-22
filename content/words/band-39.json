@@ -16,6 +16,22 @@
     "rev": 1
   },
   {
+    "lemma": "spitefulness",
+    "pos": "noun",
+    "rank": 38121,
+    "cefr": "C1",
+    "definition": "the quality of wanting to hurt or annoy people in small, mean ways",
+    "context": "He remembered the spitefulness.",
+    "example": "Out of pure spitefulness, he hid his sister's homework just before she left for school.",
+    "distractors": [
+      "sectionalism",
+      "farsightedness",
+      "dowitcher"
+    ],
+    "synset": "oewn-04849746-n",
+    "rev": 2
+  },
+  {
     "lemma": "expostulate",
     "pos": "verb",
     "rank": 38153,
@@ -30,6 +46,22 @@
     ],
     "synset": "oewn-00775330-v",
     "rev": 1
+  },
+  {
+    "lemma": "adaxial",
+    "pos": "adj",
+    "rank": 38163,
+    "cefr": "C2",
+    "definition": "on the side facing the central stem or line of a living thing",
+    "context": "She called it adaxial.",
+    "example": "The adaxial surface of the leaf, which faces the stem, is usually the upper one.",
+    "distractors": [
+      "thalamocortical",
+      "casuistic",
+      "nonracial"
+    ],
+    "synset": "oewn-00002527-a",
+    "rev": 2
   },
   {
     "lemma": "antiquark",
@@ -64,6 +96,22 @@
     "rev": 1
   },
   {
+    "lemma": "chelonian",
+    "pos": "adj",
+    "rank": 38285,
+    "cefr": "C2",
+    "definition": "relating to turtles and similar animals with hard shells",
+    "context": "She called it chelonian.",
+    "example": "The vet specialises in chelonian health and treats dozens of pet tortoises every spring.",
+    "distractors": [
+      "stormproof",
+      "denticulate",
+      "distrait"
+    ],
+    "synset": "oewn-02703208-a",
+    "rev": 2
+  },
+  {
     "lemma": "analyzable",
     "pos": "adj",
     "rank": 38304,
@@ -80,6 +128,118 @@
     "rev": 1
   },
   {
+    "lemma": "origanum",
+    "pos": "noun",
+    "rank": 38367,
+    "cefr": "C2",
+    "definition": "any of a group of sweet-smelling herbs often used in Italian and Greek cooking",
+    "context": "He remembered the origanum.",
+    "example": "She grew origanum by the kitchen door and added its fragrant leaves to soups and sauces.",
+    "distractors": [
+      "switchman",
+      "southernwood",
+      "nomogram"
+    ],
+    "synset": "oewn-12873840-n",
+    "rev": 2
+  },
+  {
+    "lemma": "peperomia",
+    "pos": "noun",
+    "rank": 38374,
+    "cefr": "C2",
+    "definition": "a small plant kept indoors for its thick, attractive leaves",
+    "context": "She told me about the peperomia.",
+    "example": "The peperomia on her desk needs little water because it stores plenty in its thick leaves.",
+    "distractors": [
+      "mydriasis",
+      "washerman",
+      "praenomen"
+    ],
+    "synset": "oewn-13171671-n",
+    "rev": 2
+  },
+  {
+    "lemma": "sectionalism",
+    "pos": "noun",
+    "rank": 38390,
+    "cefr": "C2",
+    "definition": "an excessive loyalty to one's own region or group over the whole",
+    "context": "She told me about the sectionalism.",
+    "example": "Sectionalism held the company back, as each department protected its own budget and ignored the others.",
+    "distractors": [
+      "cellularity",
+      "philistinism",
+      "medfly"
+    ],
+    "synset": "oewn-06212164-n",
+    "rev": 2
+  },
+  {
+    "lemma": "lamasery",
+    "pos": "noun",
+    "rank": 38464,
+    "cefr": "C2",
+    "definition": "a place where Tibetan Buddhist monks live and pray together",
+    "context": "I asked about the lamasery.",
+    "example": "High in the mountains, the travellers were welcomed by the monks of an ancient lamasery.",
+    "distractors": [
+      "peperomia",
+      "ectotherm",
+      "almandine"
+    ],
+    "synset": "oewn-03640323-n",
+    "rev": 2
+  },
+  {
+    "lemma": "needlecraft",
+    "pos": "noun",
+    "rank": 38475,
+    "cefr": "C1",
+    "definition": "the skill or activity of sewing and decorating cloth with thread",
+    "context": "I asked about the needlecraft.",
+    "example": "Her grandmother taught her needlecraft, and soon she was making her own embroidered cushions.",
+    "distractors": [
+      "bootblack",
+      "modiolus",
+      "archosaur"
+    ],
+    "synset": "oewn-00911768-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bootblack",
+    "pos": "noun",
+    "rank": 38552,
+    "cefr": "C2",
+    "definition": "a person who cleans and polishes people's shoes for money",
+    "context": "They talked about the bootblack.",
+    "example": "The bootblack outside the station polished the shoes of businessmen on their way to work.",
+    "distractors": [
+      "lamasery",
+      "rissole",
+      "guerdon"
+    ],
+    "synset": "oewn-09886223-n",
+    "rev": 2
+  },
+  {
+    "lemma": "bordelaise",
+    "pos": "noun",
+    "rank": 38553,
+    "cefr": "C2",
+    "definition": "a brown French sauce made with red wine and bone marrow",
+    "context": "He remembered the bordelaise.",
+    "example": "The chef poured a rich bordelaise, dark with red wine, over the grilled steak.",
+    "distractors": [
+      "needlecraft",
+      "spitefulness",
+      "playgoer"
+    ],
+    "synset": "oewn-07851799-n",
+    "rev": 2
+  },
+  {
     "lemma": "sensualist",
     "pos": "noun",
     "rank": 38629,
@@ -94,6 +254,22 @@
     ],
     "synset": "oewn-09652434-n",
     "rev": 1
+  },
+  {
+    "lemma": "eparchy",
+    "pos": "noun",
+    "rank": 38690,
+    "cefr": "C2",
+    "definition": "an area under the care of a bishop in an Eastern church",
+    "context": "They talked about the eparchy.",
+    "example": "The new bishop visited every Orthodox parish in his eparchy during his first year.",
+    "distractors": [
+      "expectoration",
+      "pignut",
+      "calx"
+    ],
+    "synset": "oewn-08568871-n",
+    "rev": 2
   },
   {
     "lemma": "guerdon",
@@ -126,5 +302,85 @@
     ],
     "synset": "oewn-09887676-n",
     "rev": 1
+  },
+  {
+    "lemma": "denticulate",
+    "pos": "adj",
+    "rank": 38821,
+    "cefr": "C2",
+    "definition": "having an edge with very small teeth, like some leaves",
+    "context": "It seemed denticulate to me.",
+    "example": "You can recognise the plant by its denticulate leaves, whose edges look like a tiny saw.",
+    "distractors": [
+      "bracteate",
+      "diametrical",
+      "decollete"
+    ],
+    "synset": "oewn-02254477-s",
+    "rev": 2
+  },
+  {
+    "lemma": "playgoer",
+    "pos": "noun",
+    "rank": 38872,
+    "cefr": "C1",
+    "definition": "a person who often watches shows at the theatre",
+    "context": "He remembered the playgoer.",
+    "example": "A keen playgoer, she sees something new at the local theatre almost every week.",
+    "distractors": [
+      "bordelaise",
+      "electrometer",
+      "indivisibility"
+    ],
+    "synset": "oewn-10460291-n",
+    "rev": 2
+  },
+  {
+    "lemma": "tautness",
+    "pos": "noun",
+    "rank": 38889,
+    "cefr": "C2",
+    "definition": "the state of being pulled or stretched tight",
+    "context": "I asked about the tautness.",
+    "example": "He checked the tautness of the rope to make sure the tent would not sag overnight.",
+    "distractors": [
+      "insidiousness",
+      "roundedness",
+      "disinterestedness"
+    ],
+    "synset": "oewn-14567937-n",
+    "rev": 2
+  },
+  {
+    "lemma": "paronychia",
+    "pos": "noun",
+    "rank": 38981,
+    "cefr": "C2",
+    "definition": "an infection of the skin around a nail on a finger or toe",
+    "context": "She told me about the paronychia.",
+    "example": "The skin beside his thumbnail was red and swollen, and the doctor said it was paronychia.",
+    "distractors": [
+      "scallopini",
+      "squilla",
+      "eparchy"
+    ],
+    "synset": "oewn-14202276-n",
+    "rev": 2
+  },
+  {
+    "lemma": "profitless",
+    "pos": "adj",
+    "rank": 38994,
+    "cefr": "C1",
+    "definition": "bringing no money, benefit or useful result",
+    "context": "She called it profitless.",
+    "example": "After three profitless years, the owners decided to close the shop and try something else.",
+    "distractors": [
+      "antithetic",
+      "unanimated",
+      "denticulate"
+    ],
+    "synset": "oewn-02023509-s",
+    "rev": 2
   }
 ]

@@ -1,5 +1,85 @@
 [
   {
+    "lemma": "frightened",
+    "pos": "adj",
+    "rank": 7037,
+    "cefr": "A2",
+    "definition": "feeling fear",
+    "context": "She called it frightened.",
+    "example": "The frightened child hid under the bed when she heard the loud thunder.",
+    "distractors": [
+      "unsafe",
+      "hourly",
+      "improper"
+    ],
+    "synset": "oewn-00080219-s",
+    "rev": 2
+  },
+  {
+    "lemma": "mayo",
+    "pos": "noun",
+    "rank": 7163,
+    "cefr": "B2",
+    "definition": "a thick, cold, pale sauce made from eggs and oil",
+    "context": "He remembered the mayo.",
+    "example": "I spread some mayo on the bread before adding the chicken and lettuce.",
+    "distractors": [
+      "voicemail",
+      "excursion",
+      "barrage"
+    ],
+    "synset": "oewn-07850483-n",
+    "rev": 2
+  },
+  {
+    "lemma": "auburn",
+    "pos": "adj",
+    "rank": 7185,
+    "cefr": "C1",
+    "definition": "brown with some red in it, like some people's hair",
+    "context": "It seemed auburn to me.",
+    "example": "Her long auburn hair looked almost red in the evening sun.",
+    "distractors": [
+      "unconditional",
+      "glacial",
+      "directional"
+    ],
+    "synset": "oewn-00370893-s",
+    "rev": 2
+  },
+  {
+    "lemma": "vogue",
+    "pos": "noun",
+    "rank": 7265,
+    "cefr": "C1",
+    "definition": "the fashion that is popular at a particular time",
+    "context": "He remembered the vogue.",
+    "example": "Large round glasses were the vogue that year, and every shop window was full of them.",
+    "distractors": [
+      "goodwill",
+      "restroom",
+      "kilogram"
+    ],
+    "synset": "oewn-05758160-n",
+    "rev": 2
+  },
+  {
+    "lemma": "piston",
+    "pos": "noun",
+    "rank": 7275,
+    "cefr": "C1",
+    "definition": "a solid engine part that moves up and down inside a tube",
+    "context": "I asked about the piston.",
+    "example": "Burning fuel pushes the piston down inside the cylinder, and this movement turns the wheels of the car.",
+    "distractors": [
+      "broccoli",
+      "outage",
+      "finch"
+    ],
+    "synset": "oewn-03955226-n",
+    "rev": 2
+  },
+  {
     "lemma": "clipper",
     "pos": "noun",
     "rank": 7285,
@@ -14,6 +94,22 @@
     ],
     "synset": "oewn-03048919-n",
     "rev": 1
+  },
+  {
+    "lemma": "emphasized",
+    "pos": "adj",
+    "rank": 7288,
+    "cefr": "B2",
+    "definition": "given extra force so that people notice it",
+    "context": "I thought it was emphasized.",
+    "example": "Read the sentence aloud and say the emphasized word more loudly than the others.",
+    "distractors": [
+      "accustomed",
+      "unconditional",
+      "frightened"
+    ],
+    "synset": "oewn-02327443-s",
+    "rev": 2
   },
   {
     "lemma": "hourly",
@@ -48,6 +144,22 @@
     "rev": 1
   },
   {
+    "lemma": "heater",
+    "pos": "noun",
+    "rank": 7355,
+    "cefr": "B1",
+    "definition": "a machine used to make a room or water warm",
+    "context": "He remembered the heater.",
+    "example": "The bedroom was so cold that we switched on the electric heater before going to bed.",
+    "distractors": [
+      "binder",
+      "folly",
+      "caste"
+    ],
+    "synset": "oewn-03513245-n",
+    "rev": 2
+  },
+  {
     "lemma": "breakup",
     "pos": "noun",
     "rank": 7475,
@@ -62,6 +174,86 @@
     ],
     "synset": "oewn-00216181-n",
     "rev": 1
+  },
+  {
+    "lemma": "paddy",
+    "pos": "noun",
+    "rank": 7573,
+    "cefr": "C1",
+    "definition": "a field covered with shallow water where rice is grown",
+    "context": "She told me about the paddy.",
+    "example": "The farmers stood in the flooded paddy, planting young rice in long, straight rows.",
+    "distractors": [
+      "sultan",
+      "moustache",
+      "miscarriage"
+    ],
+    "synset": "oewn-08631804-n",
+    "rev": 2
+  },
+  {
+    "lemma": "appropriation",
+    "pos": "noun",
+    "rank": 7581,
+    "cefr": "C2",
+    "definition": "the act of taking something for your own use, often without permission",
+    "context": "He remembered the appropriation.",
+    "example": "The artist complained about the company's appropriation of her designs, which it had printed on shirts without asking.",
+    "distractors": [
+      "estimation",
+      "decomposition",
+      "hangover"
+    ],
+    "synset": "oewn-00084795-n",
+    "rev": 2
+  },
+  {
+    "lemma": "goodwill",
+    "pos": "noun",
+    "rank": 7637,
+    "cefr": "C1",
+    "definition": "a kind and friendly feeling towards other people",
+    "context": "They talked about the goodwill.",
+    "example": "As a gesture of goodwill, our new neighbours brought us a cake on the day we moved in.",
+    "distractors": [
+      "vogue",
+      "fleece",
+      "restroom"
+    ],
+    "synset": "oewn-04647713-n",
+    "rev": 2
+  },
+  {
+    "lemma": "unsafe",
+    "pos": "adj",
+    "rank": 7650,
+    "cefr": "B1",
+    "definition": "likely to cause people harm",
+    "context": "It seemed unsafe to me.",
+    "example": "The old bridge is unsafe, so the council has closed it until it can be repaired.",
+    "distractors": [
+      "pediatric",
+      "milky",
+      "underway"
+    ],
+    "synset": "oewn-02066198-a",
+    "rev": 2
+  },
+  {
+    "lemma": "sultan",
+    "pos": "noun",
+    "rank": 7659,
+    "cefr": "C1",
+    "definition": "the ruler of a Muslim country, especially in the past",
+    "context": "I asked about the sultan.",
+    "example": "The sultan ruled his lands from a grand palace beside the sea, as his father had done.",
+    "distractors": [
+      "mayo",
+      "ballroom",
+      "paddy"
+    ],
+    "synset": "oewn-10693754-n",
+    "rev": 2
   },
   {
     "lemma": "fuzzy",
@@ -96,6 +288,38 @@
     "rev": 1
   },
   {
+    "lemma": "moustache",
+    "pos": "noun",
+    "rank": 7730,
+    "cefr": "B1",
+    "definition": "a line of hair that a man grows above his mouth",
+    "context": "They talked about the moustache.",
+    "example": "He shaved off his beard but kept the thick moustache on his upper lip.",
+    "distractors": [
+      "tyranny",
+      "heresy",
+      "outage"
+    ],
+    "synset": "oewn-05269684-n",
+    "rev": 2
+  },
+  {
+    "lemma": "decor",
+    "pos": "noun",
+    "rank": 7792,
+    "cefr": "B2",
+    "definition": "the style of the furniture, colours and objects in a room",
+    "context": "He remembered the decor.",
+    "example": "The restaurant has simple decor, with white walls, wooden tables and a few green plants.",
+    "distractors": [
+      "superpower",
+      "piston",
+      "tyranny"
+    ],
+    "synset": "oewn-03584524-n",
+    "rev": 2
+  },
+  {
     "lemma": "climax",
     "pos": "noun",
     "rank": 7799,
@@ -110,6 +334,38 @@
     ],
     "synset": "oewn-07431643-n",
     "rev": 1
+  },
+  {
+    "lemma": "equate",
+    "pos": "verb",
+    "rank": 7820,
+    "cefr": "C1",
+    "definition": "to think of two things as being the same",
+    "context": "They wanted to equate them.",
+    "example": "Many people equate money with happiness, but some of the richest people I know are miserable.",
+    "distractors": [
+      "emanate",
+      "toil",
+      "rebind"
+    ],
+    "synset": "oewn-00655291-v",
+    "rev": 2
+  },
+  {
+    "lemma": "accustomed",
+    "pos": "adj",
+    "rank": 7912,
+    "cefr": "B2",
+    "definition": "familiar with something because you have experienced it often",
+    "context": "I thought it was accustomed.",
+    "example": "After ten years in Norway, she was accustomed to long, dark winters and hardly noticed them.",
+    "distractors": [
+      "emphasized",
+      "frightened",
+      "pediatric"
+    ],
+    "synset": "oewn-00491482-s",
+    "rev": 2
   },
   {
     "lemma": "electrode",

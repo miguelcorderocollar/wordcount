@@ -16,6 +16,70 @@
     "rev": 1
   },
   {
+    "lemma": "jump",
+    "pos": "noun",
+    "rank": 1098,
+    "cefr": "A2",
+    "definition": "an act of pushing yourself off the ground with your legs",
+    "context": "He remembered the jump.",
+    "example": "With one big jump, the boy got over the stream without wetting his shoes.",
+    "distractors": [
+      "chili",
+      "lifestyle",
+      "cream"
+    ],
+    "synset": "oewn-00120388-n",
+    "rev": 2
+  },
+  {
+    "lemma": "library",
+    "pos": "noun",
+    "rank": 1161,
+    "cefr": "A1",
+    "definition": "a building where people can borrow books",
+    "context": "They talked about the library.",
+    "example": "I borrowed three books from the library and must return them by Friday.",
+    "distractors": [
+      "outcome",
+      "mate",
+      "interview"
+    ],
+    "synset": "oewn-03666369-n",
+    "rev": 2
+  },
+  {
+    "lemma": "overall",
+    "pos": "adj",
+    "rank": 1237,
+    "cefr": "B2",
+    "definition": "including everything, not just some parts",
+    "context": "She called it overall.",
+    "example": "The overall cost of the trip, with food, hotels and flights, was lower than expected.",
+    "distractors": [
+      "removed",
+      "stable",
+      "alert"
+    ],
+    "synset": "oewn-01587354-s",
+    "rev": 2
+  },
+  {
+    "lemma": "airport",
+    "pos": "noun",
+    "rank": 1263,
+    "cefr": "A1",
+    "definition": "a place where passengers get on and off planes",
+    "context": "He remembered the airport.",
+    "example": "We arrived at the airport two hours before our flight to Rome.",
+    "distractors": [
+      "lifetime",
+      "proposal",
+      "mate"
+    ],
+    "synset": "oewn-02695091-n",
+    "rev": 2
+  },
+  {
     "lemma": "engage",
     "pos": "verb",
     "rank": 1351,
@@ -30,6 +94,70 @@
     ],
     "synset": "oewn-02380222-v",
     "rev": 1
+  },
+  {
+    "lemma": "inspire",
+    "pos": "verb",
+    "rank": 1441,
+    "cefr": "B2",
+    "definition": "to give someone the idea or desire to create something",
+    "context": "It could inspire them.",
+    "example": "The beauty of the mountains can inspire artists to paint wonderful pictures.",
+    "distractors": [
+      "adopt",
+      "talk",
+      "retain"
+    ],
+    "synset": "oewn-01650224-v",
+    "rev": 2
+  },
+  {
+    "lemma": "removed",
+    "pos": "adj",
+    "rank": 1527,
+    "cefr": "C1",
+    "definition": "far away from something and having little connection with it",
+    "context": "It seemed removed to me.",
+    "example": "His quiet life on the farm was far removed from the busy city he grew up in.",
+    "distractors": [
+      "liberal",
+      "neither",
+      "nervous"
+    ],
+    "synset": "oewn-00445092-s",
+    "rev": 2
+  },
+  {
+    "lemma": "liberal",
+    "pos": "adj",
+    "rank": 1566,
+    "cefr": "B2",
+    "definition": "willing to accept ideas and behaviour different from your own",
+    "context": "It seemed liberal to me.",
+    "example": "Her liberal parents let her choose her own clothes, friends and beliefs.",
+    "distractors": [
+      "intellectual",
+      "removed",
+      "neither"
+    ],
+    "synset": "oewn-00577581-a",
+    "rev": 2
+  },
+  {
+    "lemma": "neither",
+    "pos": "adj",
+    "rank": 1575,
+    "cefr": "B1",
+    "definition": "not one and not the other of two",
+    "context": "It seemed neither to me.",
+    "example": "Neither shoe fits me, because both of them are far too small.",
+    "distractors": [
+      "liberal",
+      "nervous",
+      "fantastic"
+    ],
+    "synset": "oewn-00526784-s",
+    "rev": 2
   },
   {
     "lemma": "prince",
@@ -96,6 +224,38 @@
     "rev": 1
   },
   {
+    "lemma": "adopt",
+    "pos": "verb",
+    "rank": 1640,
+    "cefr": "B2",
+    "definition": "to become the parent of another person's child by law",
+    "context": "They wanted to adopt her.",
+    "example": "The couple decided to adopt a little boy whose parents had died.",
+    "distractors": [
+      "hurry",
+      "inspire",
+      "pant"
+    ],
+    "synset": "oewn-00414120-v",
+    "rev": 2
+  },
+  {
+    "lemma": "fantastic",
+    "pos": "adj",
+    "rank": 1734,
+    "cefr": "A2",
+    "definition": "extremely good",
+    "context": "They said it was fantastic.",
+    "example": "We had a fantastic holiday, with perfect weather and delicious food every day.",
+    "distractors": [
+      "involved",
+      "invisible",
+      "overall"
+    ],
+    "synset": "oewn-01681111-s",
+    "rev": 2
+  },
+  {
     "lemma": "squad",
     "pos": "noun",
     "rank": 1755,
@@ -110,5 +270,101 @@
     ],
     "synset": "oewn-08225481-n",
     "rev": 1
+  },
+  {
+    "lemma": "improvement",
+    "pos": "noun",
+    "rank": 1774,
+    "cefr": "B1",
+    "definition": "a change that makes something better",
+    "context": "They talked about the improvement.",
+    "example": "His spelling has shown great improvement since he started practising every day.",
+    "distractors": [
+      "vessel",
+      "fortune",
+      "biology"
+    ],
+    "synset": "oewn-07371988-n",
+    "rev": 2
+  },
+  {
+    "lemma": "mate",
+    "pos": "noun",
+    "rank": 1782,
+    "cefr": "B2",
+    "definition": "the partner with which an animal has babies",
+    "context": "I asked about the mate.",
+    "example": "The male bird sings loudly in spring to attract a mate.",
+    "distractors": [
+      "tier",
+      "airport",
+      "suburb"
+    ],
+    "synset": "oewn-10319970-n",
+    "rev": 2
+  },
+  {
+    "lemma": "reader",
+    "pos": "noun",
+    "rank": 1831,
+    "cefr": "A2",
+    "definition": "a person who enjoys books and spends time with them",
+    "context": "They talked about the reader.",
+    "example": "My daughter is a keen reader who finishes two or three novels every week.",
+    "distractors": [
+      "singer",
+      "theater",
+      "proposal"
+    ],
+    "synset": "oewn-10528303-n",
+    "rev": 2
+  },
+  {
+    "lemma": "proposal",
+    "pos": "noun",
+    "rank": 1905,
+    "cefr": "B2",
+    "definition": "a plan that is offered for others to consider",
+    "context": "They talked about the proposal.",
+    "example": "The council will vote next week on a proposal to build a new park.",
+    "distractors": [
+      "reader",
+      "statistic",
+      "plastic"
+    ],
+    "synset": "oewn-07176845-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cream",
+    "pos": "noun",
+    "rank": 1936,
+    "cefr": "A2",
+    "definition": "the thick part of milk that contains the most fat",
+    "context": "She told me about the cream.",
+    "example": "She poured some cream over the strawberries to make them taste richer.",
+    "distractors": [
+      "jump",
+      "efficiency",
+      "lifetime"
+    ],
+    "synset": "oewn-07863174-n",
+    "rev": 2
+  },
+  {
+    "lemma": "slowly",
+    "pos": "adv",
+    "rank": 1997,
+    "cefr": "A1",
+    "definition": "not fast",
+    "context": "They did it slowly.",
+    "example": "The old man walked slowly up the hill, stopping often to rest.",
+    "distractors": [
+      "actually",
+      "slightly",
+      "immediately"
+    ],
+    "synset": "oewn-00162829-r",
+    "rev": 2
   }
 ]

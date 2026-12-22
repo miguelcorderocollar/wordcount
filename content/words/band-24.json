@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "angiogenesis",
+    "pos": "noun",
+    "rank": 23023,
+    "cefr": "C2",
+    "definition": "the growth of new blood vessels in the body",
+    "context": "I asked about the angiogenesis.",
+    "example": "Tumours need a blood supply, so some cancer drugs work by blocking angiogenesis.",
+    "distractors": [
+      "extensor",
+      "whippet",
+      "topcoat"
+    ],
+    "synset": "oewn-13453165-n",
+    "rev": 2
+  },
+  {
     "lemma": "undignified",
     "pos": "adj",
     "rank": 23220,
@@ -32,6 +48,38 @@
     "rev": 1
   },
   {
+    "lemma": "welter",
+    "pos": "noun",
+    "rank": 23261,
+    "cefr": "C2",
+    "definition": "a large and confusing number of things",
+    "context": "I asked about the welter.",
+    "example": "Lost in a welter of forms, emails and phone calls, she forgot what she had been trying to do.",
+    "distractors": [
+      "presbyter",
+      "ardor",
+      "misanthrope"
+    ],
+    "synset": "oewn-14524151-n",
+    "rev": 2
+  },
+  {
+    "lemma": "kindergartner",
+    "pos": "noun",
+    "rank": 23285,
+    "cefr": "B2",
+    "definition": "a child of about five in the class before first grade",
+    "context": "She told me about the kindergartner.",
+    "example": "The kindergartner proudly showed her parents the first letters she had learned to write at school.",
+    "distractors": [
+      "stargazer",
+      "welter",
+      "armorer"
+    ],
+    "synset": "oewn-10485626-n",
+    "rev": 2
+  },
+  {
     "lemma": "manse",
     "pos": "noun",
     "rank": 23300,
@@ -46,6 +94,38 @@
     ],
     "synset": "oewn-03724474-n",
     "rev": 1
+  },
+  {
+    "lemma": "reflexively",
+    "pos": "adv",
+    "rank": 23360,
+    "cefr": "C1",
+    "definition": "immediately and automatically, without thinking",
+    "context": "She did it reflexively.",
+    "example": "When the ball flew towards his face, he reflexively raised his hands to block it.",
+    "distractors": [
+      "amusingly",
+      "precariously",
+      "operatively"
+    ],
+    "synset": "oewn-00193383-r",
+    "rev": 2
+  },
+  {
+    "lemma": "innervate",
+    "pos": "verb",
+    "rank": 23391,
+    "cefr": "C2",
+    "definition": "to supply a body part with fibres that carry feeling and movement signals",
+    "context": "They seemed to innervate it.",
+    "example": "Several nerves innervate the hand, allowing it to feel touch and make precise movements.",
+    "distractors": [
+      "reunify",
+      "rededicate",
+      "instantiate"
+    ],
+    "synset": "oewn-02231488-v",
+    "rev": 2
   },
   {
     "lemma": "toucan",
@@ -80,6 +160,22 @@
     "rev": 1
   },
   {
+    "lemma": "stargazer",
+    "pos": "noun",
+    "rank": 23583,
+    "cefr": "C1",
+    "definition": "a person who watches the night sky, often as a hobby",
+    "context": "They talked about the stargazer.",
+    "example": "On clear nights the keen stargazer took her telescope up the hill to look at the planets.",
+    "distractors": [
+      "armorer",
+      "kindergartner",
+      "beeper"
+    ],
+    "synset": "oewn-09837748-n",
+    "rev": 2
+  },
+  {
     "lemma": "topside",
     "pos": "noun",
     "rank": 23584,
@@ -94,6 +190,118 @@
     ],
     "synset": "oewn-04463106-n",
     "rev": 1
+  },
+  {
+    "lemma": "instantiate",
+    "pos": "verb",
+    "rank": 23599,
+    "cefr": "C2",
+    "definition": "to represent a general idea by a particular example",
+    "context": "They wanted to instantiate it.",
+    "example": "The two stories instantiate the same theme, each showing a different person who learns to forgive.",
+    "distractors": [
+      "innervate",
+      "propound",
+      "undersell"
+    ],
+    "synset": "oewn-02160229-v",
+    "rev": 2
+  },
+  {
+    "lemma": "amusingly",
+    "pos": "adv",
+    "rank": 23611,
+    "cefr": "B2",
+    "definition": "in a way that makes people smile and laugh",
+    "context": "They did it amusingly.",
+    "example": "She amusingly described her terrible holiday, and soon the whole table was laughing.",
+    "distractors": [
+      "operatively",
+      "reflexively",
+      "axially"
+    ],
+    "synset": "oewn-00094727-r",
+    "rev": 2
+  },
+  {
+    "lemma": "rapeseed",
+    "pos": "noun",
+    "rank": 23676,
+    "cefr": "C1",
+    "definition": "the tiny grains of a yellow-flowered plant, crushed to make cooking oil",
+    "context": "She told me about the rapeseed.",
+    "example": "The farm presses its own rapeseed to make a golden oil for cooking.",
+    "distractors": [
+      "trilby",
+      "triplicate",
+      "echolocation"
+    ],
+    "synset": "oewn-11900364-n",
+    "rev": 2
+  },
+  {
+    "lemma": "largesse",
+    "pos": "noun",
+    "rank": 23728,
+    "cefr": "C2",
+    "definition": "the generous giving of money and gifts, especially by someone rich",
+    "context": "He remembered the largesse.",
+    "example": "Thanks to the largesse of a wealthy former student, the school built a new library.",
+    "distractors": [
+      "dolman",
+      "tallow",
+      "goldenrod"
+    ],
+    "synset": "oewn-04839947-n",
+    "rev": 2
+  },
+  {
+    "lemma": "mortifying",
+    "pos": "adj",
+    "rank": 23813,
+    "cefr": "C1",
+    "definition": "making you feel extremely embarrassed",
+    "context": "She called it mortifying.",
+    "example": "It was mortifying to realise that I had called my new boss by the wrong name all day.",
+    "distractors": [
+      "dispirited",
+      "unfeasible",
+      "girlish"
+    ],
+    "synset": "oewn-01808452-s",
+    "rev": 2
+  },
+  {
+    "lemma": "tallow",
+    "pos": "noun",
+    "rank": 23873,
+    "cefr": "C2",
+    "definition": "a hard animal fat used to make candles and soap",
+    "context": "He remembered the tallow.",
+    "example": "Before electric light, many families burned cheap candles made from tallow instead of wax.",
+    "distractors": [
+      "peephole",
+      "largesse",
+      "domine"
+    ],
+    "synset": "oewn-15087035-n",
+    "rev": 2
+  },
+  {
+    "lemma": "cephalopod",
+    "pos": "noun",
+    "rank": 23887,
+    "cefr": "C2",
+    "definition": "a sea animal with a large head and long arms around its mouth",
+    "context": "She told me about the cephalopod.",
+    "example": "The squid is a cephalopod that can shoot out dark ink to escape its enemies.",
+    "distractors": [
+      "biofeedback",
+      "beatnik",
+      "solarium"
+    ],
+    "synset": "oewn-01970956-n",
+    "rev": 2
   },
   {
     "lemma": "titration",
@@ -126,5 +334,53 @@
     ],
     "synset": "oewn-01092370-n",
     "rev": 1
+  },
+  {
+    "lemma": "philosophic",
+    "pos": "adj",
+    "rank": 23971,
+    "cefr": "C1",
+    "definition": "relating to the study of ideas about life, truth and knowledge",
+    "context": "She called it philosophic.",
+    "example": "The book explores philosophic questions, such as whether we can ever know anything for certain.",
+    "distractors": [
+      "enteric",
+      "efferent",
+      "homonymous"
+    ],
+    "synset": "oewn-02869320-a",
+    "rev": 2
+  },
+  {
+    "lemma": "physiologic",
+    "pos": "adj",
+    "rank": 23973,
+    "cefr": "C2",
+    "definition": "relating to how a living body normally works",
+    "context": "She called it physiologic.",
+    "example": "A faster heartbeat during exercise is a normal physiologic response, not a sign of disease.",
+    "distractors": [
+      "enteric",
+      "philosophic",
+      "rambunctious"
+    ],
+    "synset": "oewn-01784103-s",
+    "rev": 2
+  },
+  {
+    "lemma": "unearthly",
+    "pos": "adj",
+    "rank": 23993,
+    "cefr": "C1",
+    "definition": "strange and mysterious in a way that does not seem natural",
+    "context": "I thought it was unearthly.",
+    "example": "An unearthly glow filled the empty house, though there was no lamp or moon to explain it.",
+    "distractors": [
+      "alliterative",
+      "intramuscular",
+      "maintainable"
+    ],
+    "synset": "oewn-01579817-s",
+    "rev": 2
   }
 ]

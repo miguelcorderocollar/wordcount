@@ -1,5 +1,53 @@
 [
   {
+    "lemma": "team",
+    "pos": "noun",
+    "rank": 133,
+    "cefr": "A1",
+    "definition": "a group of people who play or work together",
+    "context": "They talked about the team.",
+    "example": "Our team won the football match because everyone passed the ball well.",
+    "distractors": [
+      "break",
+      "interview",
+      "example"
+    ],
+    "synset": "oewn-08225481-n",
+    "rev": 2
+  },
+  {
+    "lemma": "talk",
+    "pos": "verb",
+    "rank": 141,
+    "cefr": "A1",
+    "definition": "to say things to someone and listen to their answers",
+    "context": "They wanted to talk.",
+    "example": "My sister and I talk on the phone every evening about our day.",
+    "distractors": [
+      "move",
+      "inspire",
+      "adopt"
+    ],
+    "synset": "oewn-00964479-v",
+    "rev": 2
+  },
+  {
+    "lemma": "move",
+    "pos": "verb",
+    "rank": 169,
+    "cefr": "A1",
+    "definition": "to go from one place or position to another",
+    "context": "They wanted to move.",
+    "example": "Please move to the other side of the room so everyone can see the screen.",
+    "distractors": [
+      "talk",
+      "pant",
+      "exclude"
+    ],
+    "synset": "oewn-01839438-v",
+    "rev": 2
+  },
+  {
     "lemma": "care",
     "pos": "noun",
     "rank": 205,
@@ -14,6 +62,38 @@
     ],
     "synset": "oewn-00656128-n",
     "rev": 1
+  },
+  {
+    "lemma": "close",
+    "pos": "adj",
+    "rank": 206,
+    "cefr": "A1",
+    "definition": "only a short distance away",
+    "context": "They said it was close.",
+    "example": "The shop is so close to our house that we can walk there in two minutes.",
+    "distractors": [
+      "involved",
+      "stable",
+      "overall"
+    ],
+    "synset": "oewn-00448955-a",
+    "rev": 2
+  },
+  {
+    "lemma": "break",
+    "pos": "noun",
+    "rank": 232,
+    "cefr": "A2",
+    "definition": "a short time when you stop working and rest",
+    "context": "He remembered the break.",
+    "example": "After two hours of study, we took a break and had some coffee.",
+    "distractors": [
+      "word",
+      "shadow",
+      "cream"
+    ],
+    "synset": "oewn-01064921-n",
+    "rev": 2
   },
   {
     "lemma": "however",
@@ -32,6 +112,22 @@
     "rev": 1
   },
   {
+    "lemma": "word",
+    "pos": "noun",
+    "rank": 243,
+    "cefr": "A1",
+    "definition": "a single unit of language that has a meaning",
+    "context": "They talked about the word.",
+    "example": "She looked up the word in a dictionary because she did not know its meaning.",
+    "distractors": [
+      "risk",
+      "airport",
+      "team"
+    ],
+    "synset": "oewn-06297048-n",
+    "rev": 2
+  },
+  {
     "lemma": "everything",
     "pos": "noun",
     "rank": 263,
@@ -46,6 +142,54 @@
     ],
     "synset": "oewn-90004801-n",
     "rev": 1
+  },
+  {
+    "lemma": "actually",
+    "pos": "adv",
+    "rank": 291,
+    "cefr": "A2",
+    "definition": "in fact, though people may think something different",
+    "context": "They actually did it.",
+    "example": "He looks about thirty, but he is actually nearly fifty years old.",
+    "distractors": [
+      "slowly",
+      "strictly",
+      "naturally"
+    ],
+    "synset": "oewn-00150568-r",
+    "rev": 2
+  },
+  {
+    "lemma": "south",
+    "pos": "noun",
+    "rank": 389,
+    "cefr": "A2",
+    "definition": "the direction on your right when you face the rising sun",
+    "context": "He remembered the south.",
+    "example": "In autumn, many birds fly from the cold north to the warmer south.",
+    "distractors": [
+      "example",
+      "mate",
+      "science"
+    ],
+    "synset": "oewn-13858098-n",
+    "rev": 2
+  },
+  {
+    "lemma": "example",
+    "pos": "noun",
+    "rank": 428,
+    "cefr": "A1",
+    "definition": "one thing that shows what others of its kind are like",
+    "context": "He remembered the example.",
+    "example": "The teacher said that a lemon is a good example of a sour fruit.",
+    "distractors": [
+      "south",
+      "language",
+      "jump"
+    ],
+    "synset": "oewn-05828980-n",
+    "rev": 2
   },
   {
     "lemma": "position",
@@ -64,6 +208,22 @@
     "rev": 1
   },
   {
+    "lemma": "similar",
+    "pos": "adj",
+    "rank": 619,
+    "cefr": "A2",
+    "definition": "almost the same, but not exactly",
+    "context": "She called it similar.",
+    "example": "The two coats look similar, but one is slightly longer than the other.",
+    "distractors": [
+      "overall",
+      "alert",
+      "involved"
+    ],
+    "synset": "oewn-02078824-a",
+    "rev": 2
+  },
+  {
     "lemma": "science",
     "pos": "noun",
     "rank": 648,
@@ -80,6 +240,38 @@
     "rev": 1
   },
   {
+    "lemma": "language",
+    "pos": "noun",
+    "rank": 662,
+    "cefr": "A1",
+    "definition": "a system of words that the people of a country or area use",
+    "context": "He remembered the language.",
+    "example": "She speaks French at home, but English is the language she uses at work.",
+    "distractors": [
+      "south",
+      "handle",
+      "fort"
+    ],
+    "synset": "oewn-06293304-n",
+    "rev": 2
+  },
+  {
+    "lemma": "risk",
+    "pos": "noun",
+    "rank": 715,
+    "cefr": "B1",
+    "definition": "the possibility that something bad will happen",
+    "context": "She told me about the risk.",
+    "example": "If you leave your bike unlocked, there is a risk that somebody will steal it.",
+    "distractors": [
+      "peace",
+      "word",
+      "team"
+    ],
+    "synset": "oewn-14565454-n",
+    "rev": 2
+  },
+  {
     "lemma": "coach",
     "pos": "noun",
     "rank": 760,
@@ -94,6 +286,38 @@
     ],
     "synset": "oewn-09951098-n",
     "rev": 1
+  },
+  {
+    "lemma": "involved",
+    "pos": "adj",
+    "rank": 811,
+    "cefr": "B1",
+    "definition": "taking part in something",
+    "context": "They said it was involved.",
+    "example": "Many parents are involved in the school and help at its events.",
+    "distractors": [
+      "similar",
+      "close",
+      "overall"
+    ],
+    "synset": "oewn-01518910-a",
+    "rev": 2
+  },
+  {
+    "lemma": "speed",
+    "pos": "noun",
+    "rank": 869,
+    "cefr": "A2",
+    "definition": "the rate at which something moves",
+    "context": "She told me about the speed.",
+    "example": "The train travels at a speed of 200 kilometres an hour.",
+    "distractors": [
+      "improvement",
+      "peace",
+      "library"
+    ],
+    "synset": "oewn-15307914-n",
+    "rev": 2
   },
   {
     "lemma": "option",
@@ -126,5 +350,37 @@
     ],
     "synset": "oewn-03491080-n",
     "rev": 1
+  },
+  {
+    "lemma": "interview",
+    "pos": "noun",
+    "rank": 940,
+    "cefr": "A2",
+    "definition": "a meeting where someone is asked questions about themselves",
+    "context": "She told me about the interview.",
+    "example": "In her interview for the job, she was asked about her past work.",
+    "distractors": [
+      "break",
+      "outcome",
+      "efficiency"
+    ],
+    "synset": "oewn-07210735-n",
+    "rev": 2
+  },
+  {
+    "lemma": "peace",
+    "pos": "noun",
+    "rank": 974,
+    "cefr": "B1",
+    "definition": "a time or situation without war",
+    "context": "They talked about the peace.",
+    "example": "After ten years of war, the two countries finally lived in peace.",
+    "distractors": [
+      "speed",
+      "risk",
+      "library"
+    ],
+    "synset": "oewn-13993683-n",
+    "rev": 2
   }
 ]

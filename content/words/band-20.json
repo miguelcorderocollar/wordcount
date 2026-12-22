@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "vestry",
+    "pos": "noun",
+    "rank": 19003,
+    "cefr": "C2",
+    "definition": "a room in a church where priests' robes and holy objects are kept",
+    "context": "They talked about the vestry.",
+    "example": "The priest went into the vestry to put on his robes before the service began.",
+    "distractors": [
+      "clef",
+      "molybdenum",
+      "fishnet"
+    ],
+    "synset": "oewn-04539799-n",
+    "rev": 2
+  },
+  {
     "lemma": "innkeeper",
     "pos": "noun",
     "rank": 19007,
@@ -48,6 +64,22 @@
     "rev": 1
   },
   {
+    "lemma": "sweatshop",
+    "pos": "noun",
+    "rank": 19063,
+    "cefr": "C1",
+    "definition": "a factory where people work long hours in bad conditions for little money",
+    "context": "They talked about the sweatshop.",
+    "example": "The shirts were made in a sweatshop where people worked fourteen hours a day for very low pay.",
+    "distractors": [
+      "cephalopod",
+      "adjuvant",
+      "midline"
+    ],
+    "synset": "oewn-04377687-n",
+    "rev": 2
+  },
+  {
     "lemma": "appropriateness",
     "pos": "noun",
     "rank": 19083,
@@ -62,6 +94,38 @@
     ],
     "synset": "oewn-04723223-n",
     "rev": 1
+  },
+  {
+    "lemma": "inhospitable",
+    "pos": "adj",
+    "rank": 19118,
+    "cefr": "C1",
+    "definition": "difficult to live or stay in because of harsh conditions",
+    "context": "She called it inhospitable.",
+    "example": "Few plants can survive in this inhospitable desert, where it is burning hot and almost never rains.",
+    "distractors": [
+      "voluptuous",
+      "canonized",
+      "ectopic"
+    ],
+    "synset": "oewn-01245363-a",
+    "rev": 2
+  },
+  {
+    "lemma": "yeshiva",
+    "pos": "noun",
+    "rank": 19193,
+    "cefr": "C2",
+    "definition": "a school where Jewish students study religious texts",
+    "context": "They talked about the yeshiva.",
+    "example": "He spent three years at a yeshiva in Jerusalem, studying the Talmud every day with his teachers.",
+    "distractors": [
+      "promontory",
+      "keystroke",
+      "naira"
+    ],
+    "synset": "oewn-08294953-n",
+    "rev": 2
   },
   {
     "lemma": "coot",
@@ -96,6 +160,150 @@
     "rev": 1
   },
   {
+    "lemma": "reductive",
+    "pos": "adj",
+    "rank": 19280,
+    "cefr": "C2",
+    "definition": "explaining something complicated in a way that is too simple",
+    "context": "She called it reductive.",
+    "example": "It is reductive to say that he failed only because he was lazy, as there were many other causes.",
+    "distractors": [
+      "inhospitable",
+      "postoperative",
+      "unearthly"
+    ],
+    "synset": "oewn-00050666-s",
+    "rev": 2
+  },
+  {
+    "lemma": "promontory",
+    "pos": "noun",
+    "rank": 19334,
+    "cefr": "C2",
+    "definition": "a high piece of land that sticks out into the sea",
+    "context": "They talked about the promontory.",
+    "example": "The lighthouse stands at the end of a rocky promontory, with the sea on three sides.",
+    "distractors": [
+      "parsonage",
+      "thimble",
+      "hydride"
+    ],
+    "synset": "oewn-09422467-n",
+    "rev": 2
+  },
+  {
+    "lemma": "molybdenum",
+    "pos": "noun",
+    "rank": 19399,
+    "cefr": "C2",
+    "definition": "a silver-grey metal added to steel to make it harder and stronger",
+    "context": "She told me about the molybdenum.",
+    "example": "The engineers added a little molybdenum to the steel so that it would stay strong at high temperatures.",
+    "distractors": [
+      "raglan",
+      "hypnotist",
+      "vestry"
+    ],
+    "synset": "oewn-14669839-n",
+    "rev": 2
+  },
+  {
+    "lemma": "voluptuous",
+    "pos": "adj",
+    "rank": 19570,
+    "cefr": "C1",
+    "definition": "having a full, attractive female body with large curves",
+    "context": "They said it was voluptuous.",
+    "example": "The painter was known for his portraits of voluptuous women with round hips and soft arms.",
+    "distractors": [
+      "acoustical",
+      "flippant",
+      "tsarist"
+    ],
+    "synset": "oewn-02146404-s",
+    "rev": 2
+  },
+  {
+    "lemma": "energise",
+    "pos": "verb",
+    "rank": 19621,
+    "cefr": "B2",
+    "definition": "to make someone feel more active and lively",
+    "context": "It seemed to energise them.",
+    "example": "A short walk in the fresh air can energise you when you feel tired after lunch.",
+    "distractors": [
+      "embattle",
+      "instantiate",
+      "overburden"
+    ],
+    "synset": "oewn-00022679-v",
+    "rev": 2
+  },
+  {
+    "lemma": "overburden",
+    "pos": "verb",
+    "rank": 19640,
+    "cefr": "C1",
+    "definition": "to give someone more work or duties than they can manage",
+    "context": "They didn't want to overburden her.",
+    "example": "The school tries not to overburden new teachers, so they have fewer classes in their first year.",
+    "distractors": [
+      "unbox",
+      "surveil",
+      "carjack"
+    ],
+    "synset": "oewn-00752848-v",
+    "rev": 2
+  },
+  {
+    "lemma": "unbox",
+    "pos": "verb",
+    "rank": 19654,
+    "cefr": "B2",
+    "definition": "to take a new product out of its packaging",
+    "context": "They wanted to unbox it.",
+    "example": "She couldn't wait to unbox her new laptop and turn it on for the first time.",
+    "distractors": [
+      "overburden",
+      "overstay",
+      "unroll"
+    ],
+    "synset": "oewn-01488019-v",
+    "rev": 2
+  },
+  {
+    "lemma": "ouster",
+    "pos": "noun",
+    "rank": 19700,
+    "cefr": "C2",
+    "definition": "the act of forcing someone out of a job or position of power",
+    "context": "I asked about the ouster.",
+    "example": "After his sudden ouster as head of the company, the board began looking for a new leader.",
+    "distractors": [
+      "speciation",
+      "snatcher",
+      "fluorine"
+    ],
+    "synset": "oewn-00209646-n",
+    "rev": 2
+  },
+  {
+    "lemma": "postoperative",
+    "pos": "adj",
+    "rank": 19703,
+    "cefr": "C1",
+    "definition": "connected with a patient's recovery once surgery is finished",
+    "context": "They said it was postoperative.",
+    "example": "Good postoperative care helped him recover quickly, and he left the hospital two days after his surgery.",
+    "distractors": [
+      "aberrant",
+      "reductive",
+      "presumptuous"
+    ],
+    "synset": "oewn-01173204-s",
+    "rev": 2
+  },
+  {
     "lemma": "flathead",
     "pos": "noun",
     "rank": 19740,
@@ -110,6 +318,38 @@
     ],
     "synset": "oewn-02652176-n",
     "rev": 1
+  },
+  {
+    "lemma": "chuffed",
+    "pos": "adj",
+    "rank": 19962,
+    "cefr": "C1",
+    "definition": "very pleased about something, in informal British English",
+    "context": "She called it chuffed.",
+    "example": "I was really chuffed when my boss praised my work in front of the whole team.",
+    "distractors": [
+      "verdant",
+      "acoustical",
+      "lustrous"
+    ],
+    "synset": "oewn-01810867-s",
+    "rev": 2
+  },
+  {
+    "lemma": "fluorine",
+    "pos": "noun",
+    "rank": 19971,
+    "cefr": "C1",
+    "definition": "a pale yellow, poisonous gas that is the lightest of its chemical family",
+    "context": "She told me about the fluorine.",
+    "example": "Because fluorine reacts with almost everything it touches, the gas must be stored in special containers.",
+    "distractors": [
+      "lobotomy",
+      "pickaxe",
+      "calcite"
+    ],
+    "synset": "oewn-14661685-n",
+    "rev": 2
   },
   {
     "lemma": "nightmarish",
