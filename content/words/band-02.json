@@ -8,9 +8,9 @@
     "context": "They tried to imagine it.",
     "example": "Close your eyes and imagine a quiet beach with warm sand and blue water.",
     "distractors": [
-      "deserve",
-      "rend",
-      "inspire"
+      "inspire",
+      "formulate",
+      "distinguish"
     ],
     "synset": "oewn-01639939-v",
     "rev": 3
@@ -24,9 +24,9 @@
     "context": "They did it immediately.",
     "example": "When the fire alarm rang, everyone left the building immediately, without stopping to get their coats.",
     "distractors": [
-      "slightly",
-      "however",
-      "naturally"
+      "recently",
+      "slowly",
+      "closely"
     ],
     "synset": "oewn-00049277-r",
     "rev": 1
@@ -40,9 +40,9 @@
     "context": "He remembered the jump.",
     "example": "With one big jump, the boy got over the stream without wetting his shoes.",
     "distractors": [
-      "chili",
-      "lifestyle",
-      "cream"
+      "stretch",
+      "break",
+      "innings"
     ],
     "synset": "oewn-00120388-n",
     "rev": 2
@@ -56,9 +56,9 @@
     "context": "She told me about the investment.",
     "example": "Buying the old house was a good investment, because its value doubled in ten years.",
     "distractors": [
-      "excitement",
-      "shoulder",
-      "canal"
+      "dividend",
+      "fortune",
+      "turnover"
     ],
     "synset": "oewn-13354252-n",
     "rev": 3
@@ -72,9 +72,9 @@
     "context": "They talked about the library.",
     "example": "I borrowed three books from the library and must return them by Friday.",
     "distractors": [
-      "outcome",
-      "mate",
-      "interview"
+      "theater",
+      "university",
+      "mall"
     ],
     "synset": "oewn-03666369-n",
     "rev": 2
@@ -88,9 +88,9 @@
     "context": "They said it was active.",
     "example": "My grandmother is very active and still swims and rides her bike every week.",
     "distractors": [
-      "remarkable",
-      "abstract",
-      "dimensional"
+      "alert",
+      "playful",
+      "intensive"
     ],
     "synset": "oewn-00032087-a",
     "rev": 3
@@ -104,9 +104,9 @@
     "context": "They had to struggle with it.",
     "example": "Many new students struggle with the language at first, but it gets easier.",
     "distractors": [
-      "march",
-      "depart",
-      "imagine"
+      "aspire",
+      "practise",
+      "hurry"
     ],
     "synset": "oewn-02412468-v",
     "rev": 3
@@ -120,9 +120,9 @@
     "context": "They seemed to assume it.",
     "example": "I saw her coat by the door, so I assume she is still here.",
     "distractors": [
-      "obtain",
-      "relax",
-      "reveal"
+      "equate",
+      "misunderstand",
+      "agree"
     ],
     "synset": "oewn-00633898-v",
     "rev": 3
@@ -136,9 +136,9 @@
     "context": "She called it overall.",
     "example": "The overall cost of the trip, with food, hotels and flights, was lower than expected.",
     "distractors": [
-      "removed",
-      "stable",
-      "alert"
+      "ultimate",
+      "selected",
+      "various"
     ],
     "synset": "oewn-01587354-s",
     "rev": 2
@@ -152,9 +152,9 @@
     "context": "They seemed to deserve it.",
     "example": "You have worked hard all year, so you deserve a long holiday.",
     "distractors": [
-      "struggle",
-      "distinguish",
-      "depart"
+      "obtain",
+      "aspire",
+      "retain"
     ],
     "synset": "oewn-02652462-v",
     "rev": 3
@@ -168,9 +168,9 @@
     "context": "He remembered the airport.",
     "example": "We arrived at the airport two hours before our flight to Rome.",
     "distractors": [
-      "lifetime",
-      "proposal",
-      "mate"
+      "port",
+      "canal",
+      "mall"
     ],
     "synset": "oewn-02695091-n",
     "rev": 2
@@ -184,9 +184,9 @@
     "context": "He remembered the port.",
     "example": "The ship waited outside the port until there was space to unload its goods.",
     "distractors": [
-      "shoulder",
-      "household",
-      "rugby"
+      "canal",
+      "vessel",
+      "airport"
     ],
     "synset": "oewn-08651532-n",
     "rev": 3
@@ -200,9 +200,9 @@
     "context": "He remembered the tire.",
     "example": "We stopped at the side of the road because the car had a flat tire.",
     "distractors": [
-      "entrepreneur",
-      "pig",
-      "scenario"
+      "roller",
+      "puck",
+      "piston"
     ],
     "synset": "oewn-04447883-n",
     "rev": 3
@@ -216,9 +216,9 @@
     "context": "They wanted to engage in it.",
     "example": "The club helps older people engage in sports, music and other activities with their neighbours.",
     "distractors": [
-      "punch",
-      "utilize",
-      "comprise"
+      "boycott",
+      "practise",
+      "behave"
     ],
     "synset": "oewn-02380222-v",
     "rev": 1
@@ -232,9 +232,9 @@
     "context": "It could inspire them.",
     "example": "The beauty of the mountains can inspire artists to paint wonderful pictures.",
     "distractors": [
-      "adopt",
-      "talk",
-      "retain"
+      "aspire",
+      "refresh",
+      "imagine"
     ],
     "synset": "oewn-01650224-v",
     "rev": 2
@@ -248,9 +248,9 @@
     "context": "They wanted to obtain it.",
     "example": "You must obtain permission from the owner before you take photos inside the building.",
     "distractors": [
-      "assume",
-      "rend",
-      "engage"
+      "retain",
+      "deserve",
+      "utilize"
     ],
     "synset": "oewn-02242867-v",
     "rev": 3
@@ -264,9 +264,9 @@
     "context": "It seemed removed to me.",
     "example": "His quiet life on the farm was far removed from the busy city he grew up in.",
     "distractors": [
-      "liberal",
-      "neither",
-      "nervous"
+      "involved",
+      "selected",
+      "invisible"
     ],
     "synset": "oewn-00445092-s",
     "rev": 2
@@ -281,8 +281,8 @@
     "example": "Her liberal parents let her choose her own clothes, friends and beliefs.",
     "distractors": [
       "intellectual",
-      "removed",
-      "neither"
+      "confident",
+      "adjustable"
     ],
     "synset": "oewn-00577581-a",
     "rev": 2
@@ -296,9 +296,9 @@
     "context": "It seemed neither to me.",
     "example": "Neither shoe fits me, because both of them are far too small.",
     "distractors": [
-      "liberal",
-      "nervous",
-      "fantastic"
+      "various",
+      "mere",
+      "selected"
     ],
     "synset": "oewn-00526784-s",
     "rev": 2
@@ -312,9 +312,9 @@
     "context": "He remembered the magic.",
     "example": "In the story, the old woman uses magic to turn a frog into a prince.",
     "distractors": [
-      "ethic",
-      "kid",
-      "architect"
+      "mythology",
+      "phenomenon",
+      "fascination"
     ],
     "synset": "oewn-05976844-n",
     "rev": 3
@@ -328,9 +328,9 @@
     "context": "He remembered the prince.",
     "example": "The young prince knew that he would become king after his father.",
     "distractors": [
-      "assistance",
-      "buck",
-      "core"
+      "sultan",
+      "mayor",
+      "cardinal"
     ],
     "synset": "oewn-10492384-n",
     "rev": 1
@@ -344,9 +344,9 @@
     "context": "He remembered the core.",
     "example": "He ate the whole apple and threw the core, with its seeds, into the bin.",
     "distractors": [
-      "squad",
-      "diva",
-      "pizza"
+      "segment",
+      "flank",
+      "position"
     ],
     "synset": "oewn-08541787-n",
     "rev": 1
@@ -360,9 +360,9 @@
     "context": "It was slightly more than that.",
     "example": "My brother is slightly taller than me, but most people don't notice the difference.",
     "distractors": [
-      "immediately",
-      "however",
-      "naturally"
+      "slowly",
+      "evenly",
+      "closely"
     ],
     "synset": "oewn-00036695-r",
     "rev": 1
@@ -376,9 +376,9 @@
     "context": "I asked about the pool.",
     "example": "The children jumped into the pool and swam to the other side.",
     "distractors": [
-      "core",
-      "pleasure",
-      "buffalo"
+      "canal",
+      "paddy",
+      "ditch"
     ],
     "synset": "oewn-03988418-n",
     "rev": 1
@@ -392,9 +392,9 @@
     "context": "They wanted to adopt her.",
     "example": "The couple decided to adopt a little boy whose parents had died.",
     "distractors": [
-      "hurry",
-      "inspire",
-      "pant"
+      "entrust",
+      "legalize",
+      "engage"
     ],
     "synset": "oewn-00414120-v",
     "rev": 2
@@ -408,9 +408,9 @@
     "context": "They said it was fantastic.",
     "example": "We had a fantastic holiday, with perfect weather and delicious food every day.",
     "distractors": [
-      "involved",
-      "invisible",
-      "overall"
+      "entertaining",
+      "prestigious",
+      "funky"
     ],
     "synset": "oewn-01681111-s",
     "rev": 2
@@ -424,9 +424,9 @@
     "context": "She told me about the squad.",
     "example": "There are 23 players in the squad, but only eleven of them can start the match.",
     "distractors": [
-      "barrel",
-      "pool",
-      "mall"
+      "regiment",
+      "constituency",
+      "household"
     ],
     "synset": "oewn-08225481-n",
     "rev": 1
@@ -440,9 +440,9 @@
     "context": "They talked about the improvement.",
     "example": "His spelling has shown great improvement since he started practising every day.",
     "distractors": [
-      "vessel",
-      "fortune",
-      "biology"
+      "outcome",
+      "evaluation",
+      "breakdown"
     ],
     "synset": "oewn-07371988-n",
     "rev": 2
@@ -456,9 +456,9 @@
     "context": "I asked about the mate.",
     "example": "The male bird sings loudly in spring to attract a mate.",
     "distractors": [
-      "tier",
-      "airport",
-      "suburb"
+      "hen",
+      "defender",
+      "auntie"
     ],
     "synset": "oewn-10319970-n",
     "rev": 2
@@ -472,9 +472,9 @@
     "context": "It seemed selected to me.",
     "example": "Only a few selected students were invited to meet the famous scientist.",
     "distractors": [
-      "ultimate",
-      "confident",
-      "fantastic"
+      "involved",
+      "unveiled",
+      "removed"
     ],
     "synset": "oewn-02130856-a",
     "rev": 3
@@ -488,9 +488,9 @@
     "context": "I asked about the shoulder.",
     "example": "He carried the heavy bag on his left shoulder all the way home.",
     "distractors": [
-      "rugby",
-      "investment",
-      "reporter"
+      "flank",
+      "moustache",
+      "nipple"
     ],
     "synset": "oewn-05556473-n",
     "rev": 3
@@ -504,9 +504,9 @@
     "context": "They talked about the reader.",
     "example": "My daughter is a keen reader who finishes two or three novels every week.",
     "distractors": [
-      "singer",
-      "theater",
-      "proposal"
+      "reporter",
+      "contributor",
+      "singer"
     ],
     "synset": "oewn-10528303-n",
     "rev": 2
@@ -520,9 +520,9 @@
     "context": "They talked about the proposal.",
     "example": "The council will vote next week on a proposal to build a new park.",
     "distractors": [
-      "reader",
-      "statistic",
-      "plastic"
+      "scenario",
+      "assertion",
+      "statute"
     ],
     "synset": "oewn-07176845-n",
     "rev": 2
@@ -536,9 +536,9 @@
     "context": "They talked about the crown.",
     "example": "The queen wore a heavy gold crown covered with jewels during the ceremony.",
     "distractors": [
-      "stretch",
-      "economics",
-      "poll"
+      "armor",
+      "scarf",
+      "statue"
     ],
     "synset": "oewn-03143320-n",
     "rev": 3
@@ -552,9 +552,9 @@
     "context": "He remembered the mayor.",
     "example": "The mayor promised to build two new schools and repair the city's roads.",
     "distractors": [
-      "magic",
-      "segment",
-      "suffering"
+      "cardinal",
+      "supervisor",
+      "tribune"
     ],
     "synset": "oewn-10323481-n",
     "rev": 3
@@ -568,9 +568,9 @@
     "context": "She told me about the cream.",
     "example": "She poured some cream over the strawberries to make them taste richer.",
     "distractors": [
-      "jump",
-      "efficiency",
-      "lifetime"
+      "syrup",
+      "mayo",
+      "calcium"
     ],
     "synset": "oewn-07863174-n",
     "rev": 2
@@ -584,9 +584,9 @@
     "context": "He remembered the stretch.",
     "example": "After sitting at her desk for hours, she stood up and had a good stretch.",
     "distractors": [
-      "mayor",
-      "economics",
-      "kid"
+      "jump",
+      "break",
+      "ascent"
     ],
     "synset": "oewn-00629932-n",
     "rev": 3
@@ -600,9 +600,9 @@
     "context": "I asked about the poll.",
     "example": "In a recent poll, most people said they would like more parks in the city.",
     "distractors": [
-      "tire",
-      "crown",
-      "port"
+      "interview",
+      "statistic",
+      "inquiry"
     ],
     "synset": "oewn-05809006-n",
     "rev": 3
@@ -616,9 +616,9 @@
     "context": "I asked about the household.",
     "example": "Everyone in the household helps with the cooking, even the youngest child.",
     "distractors": [
-      "resistance",
-      "landscape",
-      "inquiry"
+      "constituency",
+      "suburb",
+      "caste"
     ],
     "synset": "oewn-08094856-n",
     "rev": 3
@@ -632,9 +632,9 @@
     "context": "They did it slowly.",
     "example": "The old man walked slowly up the hill, stopping often to rest.",
     "distractors": [
-      "actually",
-      "slightly",
-      "immediately"
+      "evenly",
+      "closely",
+      "slightly"
     ],
     "synset": "oewn-00162829-r",
     "rev": 2

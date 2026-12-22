@@ -8,9 +8,9 @@
     "context": "They talked about the bodega.",
     "example": "She ran down to the bodega on the corner to buy milk and a sandwich.",
     "distractors": [
-      "wheelbarrow",
-      "committal",
-      "biotin"
+      "bistro",
+      "sweatshop",
+      "eatery"
     ],
     "synset": "oewn-02864626-n",
     "rev": 2
@@ -24,9 +24,9 @@
     "context": "She told me about the showman.",
     "example": "A born showman, the magician kept the crowd laughing and gasping until the very last trick.",
     "distractors": [
-      "coot",
-      "tussle",
-      "underling"
+      "conversationalist",
+      "hypnotist",
+      "cantor"
     ],
     "synset": "oewn-86969303-n",
     "rev": 1
@@ -40,9 +40,9 @@
     "context": "They talked about the mote.",
     "example": "In the beam of sunlight, he could see every mote of dust floating in the air.",
     "distractors": [
-      "honoree",
-      "splat",
-      "tussle"
+      "blob",
+      "dram",
+      "spangle"
     ],
     "synset": "oewn-14609699-n",
     "rev": 1
@@ -56,9 +56,9 @@
     "context": "I asked about the gonorrhea.",
     "example": "The doctor explained that gonorrhea is caused by bacteria and can usually be treated with antibiotics.",
     "distractors": [
-      "rapporteur",
-      "calcite",
-      "adjuvant"
+      "mumps",
+      "thrombosis",
+      "albinism"
     ],
     "synset": "oewn-14157025-n",
     "rev": 2
@@ -72,9 +72,9 @@
     "context": "She called it drowsy.",
     "example": "The warm room and the soft music made me so drowsy that I could hardly keep my eyes open.",
     "distractors": [
-      "implacable",
-      "girlish",
-      "nightmarish"
+      "spacy",
+      "sedentary",
+      "homesick"
     ],
     "synset": "oewn-00189924-s",
     "rev": 1
@@ -88,9 +88,9 @@
     "context": "He remembered the auger.",
     "example": "He used an auger to drill holes in the ground for the fence posts.",
     "distractors": [
-      "chowder",
-      "miler",
-      "reenactment"
+      "lathe",
+      "pickaxe",
+      "chainsaw"
     ],
     "synset": "oewn-02761495-n",
     "rev": 3
@@ -104,9 +104,9 @@
     "context": "I asked about the rapporteur.",
     "example": "The committee chose her as rapporteur, so she studied the problem and presented her findings to them.",
     "distractors": [
-      "anagram",
-      "fluorine",
-      "irresponsibility"
+      "arbiter",
+      "adjuster",
+      "conversationalist"
     ],
     "synset": "oewn-10527158-n",
     "rev": 2
@@ -120,9 +120,9 @@
     "context": "They talked about the consternation.",
     "example": "To the consternation of the passengers, the captain announced that one engine had stopped working.",
     "distractors": [
-      "throe",
-      "rectification",
-      "cluck"
+      "aversion",
+      "ardor",
+      "smugness"
     ],
     "synset": "oewn-07535012-n",
     "rev": 2
@@ -136,9 +136,9 @@
     "context": "They talked about the mumps.",
     "example": "When he had mumps, his cheeks were so swollen that he could hardly eat.",
     "distractors": [
-      "yeshiva",
-      "ribosome",
-      "battlefront"
+      "gonorrhea",
+      "thrombosis",
+      "albinism"
     ],
     "synset": "oewn-14161660-n",
     "rev": 2
@@ -152,9 +152,9 @@
     "context": "They tried to disclaim it.",
     "example": "The hotel disclaimed all responsibility for items stolen from the guests' rooms.",
     "distractors": [
-      "scrounge",
-      "convulse",
-      "evangelize"
+      "contravene",
+      "expunge",
+      "denominate"
     ],
     "synset": "oewn-00759420-v",
     "rev": 3
@@ -168,9 +168,9 @@
     "context": "She told me about the hysterectomy.",
     "example": "After her hysterectomy, she could no longer become pregnant, but her pain was finally gone.",
     "distractors": [
-      "battlefront",
-      "boozer",
-      "cluck"
+      "lobotomy",
+      "facelift",
+      "gynecology"
     ],
     "synset": "oewn-00678417-n",
     "rev": 2
@@ -184,9 +184,9 @@
     "context": "I asked about the denunciation.",
     "example": "The mayor's angry denunciation of the factory for poisoning the river was printed in every newspaper.",
     "distractors": [
-      "finality",
-      "strangulation",
-      "innkeeper"
+      "rejoinder",
+      "hyperbole",
+      "heresy"
     ],
     "synset": "oewn-07247648-n",
     "rev": 1
@@ -200,9 +200,9 @@
     "context": "They wanted to extrude it.",
     "example": "The machine is used to extrude soft plastic through a small hole to make long tubes.",
     "distractors": [
-      "overburden",
-      "unbox",
-      "overstay"
+      "unroll",
+      "affix",
+      "disassemble"
     ],
     "synset": "oewn-01679675-v",
     "rev": 2
@@ -216,9 +216,9 @@
     "context": "She told me about the wristwatch.",
     "example": "He looked at his wristwatch and saw that the train was already ten minutes late.",
     "distractors": [
-      "dateline",
-      "lawman",
-      "wheelbase"
+      "fob",
+      "tiara",
+      "beeper"
     ],
     "synset": "oewn-04615227-n",
     "rev": 3
@@ -232,9 +232,9 @@
     "context": "I asked about the honoree.",
     "example": "Each honoree walked onto the stage to receive a medal for their work with sick children.",
     "distractors": [
-      "showman",
-      "delicatessen",
-      "appropriateness"
+      "stalwart",
+      "mahatma",
+      "rapporteur"
     ],
     "synset": "oewn-10203376-n",
     "rev": 1
@@ -248,9 +248,9 @@
     "context": "She told me about the throe.",
     "example": "With each throe of pain, she held the nurse's hand tightly and tried to breathe slowly.",
     "distractors": [
-      "consternation",
-      "naira",
-      "hysterectomy"
+      "grimace",
+      "fright",
+      "blain"
     ],
     "synset": "oewn-14348081-n",
     "rev": 2
@@ -264,9 +264,9 @@
     "context": "It seemed healthful to me.",
     "example": "They swapped fried snacks for more healthful foods such as fruit, nuts and vegetables.",
     "distractors": [
-      "voluptuous",
-      "smokeless",
-      "inhospitable"
+      "starchy",
+      "untainted",
+      "physiologic"
     ],
     "synset": "oewn-01168307-a",
     "rev": 2
@@ -280,9 +280,9 @@
     "context": "I asked about the anagram.",
     "example": "The word \"listen\" is an anagram of \"silent\" because both use exactly the same letters.",
     "distractors": [
-      "sweatshop",
-      "vestry",
-      "mycelium"
+      "abridgment",
+      "orthography",
+      "hyperbole"
     ],
     "synset": "oewn-06298291-n",
     "rev": 2
@@ -296,9 +296,9 @@
     "context": "I asked about the chowder.",
     "example": "On cold evenings, the restaurant by the harbour serves hot clam chowder with fresh bread.",
     "distractors": [
-      "preschooler",
-      "sandpiper",
-      "auger"
+      "miso",
+      "roux",
+      "aioli"
     ],
     "synset": "oewn-07603012-n",
     "rev": 3
@@ -312,9 +312,9 @@
     "context": "It seemed to tantalize them.",
     "example": "The smell of fresh bread tantalized the hungry children as they waited outside the closed bakery.",
     "distractors": [
-      "empathize",
-      "pucker",
-      "evangelize"
+      "browbeat",
+      "castigate",
+      "overburden"
     ],
     "synset": "oewn-00852181-v",
     "rev": 3
@@ -328,9 +328,9 @@
     "context": "They talked about the acetone.",
     "example": "She dipped some cotton in acetone and wiped the red polish off her nails.",
     "distractors": [
-      "broomstick",
-      "plaything",
-      "skeet"
+      "lac",
+      "lube",
+      "supernatant"
     ],
     "synset": "oewn-14624684-n",
     "rev": 3
@@ -344,9 +344,9 @@
     "context": "She told me about the eyeglasses.",
     "example": "Grandpa cannot read the newspaper without his eyeglasses, and he is always losing them.",
     "distractors": [
-      "miso",
-      "swordfish",
-      "anthracite"
+      "visor",
+      "viewfinder",
+      "wristwatch"
     ],
     "synset": "oewn-04279164-n",
     "rev": 3
@@ -360,8 +360,8 @@
     "context": "She called it recyclable.",
     "example": "Glass bottles are recyclable, so please put them in the green bin and not in the rubbish.",
     "distractors": [
-      "unexplainable",
-      "healthful",
+      "returnable",
+      "expendable",
       "heritable"
     ],
     "synset": "oewn-02506224-s",
@@ -376,9 +376,9 @@
     "context": "She told me about the reenactment.",
     "example": "Hundreds of people in old uniforms took part in a reenactment of the famous battle.",
     "distractors": [
-      "merriment",
-      "mechanization",
-      "disfigurement"
+      "playback",
+      "unveiling",
+      "eisteddfod"
     ],
     "synset": "oewn-00552950-n",
     "rev": 3
@@ -392,9 +392,9 @@
     "context": "She told me about the splat.",
     "example": "The tomato slipped out of my hand and hit the kitchen floor with a splat.",
     "distractors": [
-      "guppy",
-      "coot",
-      "strangulation"
+      "cluck",
+      "caw",
+      "cadence"
     ],
     "synset": "oewn-07409903-n",
     "rev": 1
@@ -408,9 +408,9 @@
     "context": "They wanted to embattle them.",
     "example": "The king ordered his generals to embattle the troops before the enemy crossed the river.",
     "distractors": [
-      "energise",
-      "extrude",
-      "denominate"
+      "waylay",
+      "plunder",
+      "browbeat"
     ],
     "synset": "oewn-01762024-v",
     "rev": 2
@@ -424,9 +424,9 @@
     "context": "It was done optimally.",
     "example": "Plants grow optimally when they get the right amount of light, water and warmth.",
     "distractors": [
-      "fearlessly",
-      "experimentally",
-      "irresponsibly"
+      "meticulously",
+      "inefficiently",
+      "credibly"
     ],
     "synset": "oewn-00416070-r",
     "rev": 1
@@ -440,9 +440,9 @@
     "context": "She told me about the preschooler.",
     "example": "The museum has a play area where preschoolers can paint while their older brothers and sisters take a tour.",
     "distractors": [
-      "grabber",
-      "gunnery",
-      "zoologist"
+      "waif",
+      "scamp",
+      "weekender"
     ],
     "synset": "oewn-10485626-n",
     "rev": 3
@@ -456,9 +456,9 @@
     "context": "I asked about the wheelbarrow.",
     "example": "He filled the wheelbarrow with soil and pushed it to the other end of the garden.",
     "distractors": [
-      "firebrand",
-      "bodega",
-      "fistfight"
+      "ard",
+      "pickaxe",
+      "streetcar"
     ],
     "synset": "oewn-02800454-n",
     "rev": 2
@@ -472,9 +472,9 @@
     "context": "It seemed anorexic to me.",
     "example": "The clinic helps anorexic patients to eat normally again and return to a safe weight.",
     "distractors": [
-      "ectopic",
-      "postoperative",
-      "matey"
+      "infertile",
+      "rheumatoid",
+      "drowsy"
     ],
     "synset": "oewn-00992003-s",
     "rev": 2
@@ -488,9 +488,9 @@
     "context": "I thought it was tatty.",
     "example": "He refused to throw away his tatty old slippers, even though they were full of holes.",
     "distractors": [
-      "ajar",
-      "drowsy",
-      "riparian"
+      "burry",
+      "raspy",
+      "drenched"
     ],
     "synset": "oewn-02593481-s",
     "rev": 3
@@ -504,9 +504,9 @@
     "context": "He remembered the archway.",
     "example": "We walked through a stone archway into a quiet garden behind the church.",
     "distractors": [
-      "tactician",
-      "houseboat",
-      "orthography"
+      "keyhole",
+      "vestry",
+      "divider"
     ],
     "synset": "oewn-02737222-n",
     "rev": 3
@@ -520,9 +520,9 @@
     "context": "She told me about the battlefront.",
     "example": "Trucks carried food and medicine to the soldiers at the battlefront.",
     "distractors": [
-      "yeshiva",
-      "keystroke",
-      "sty"
+      "citadel",
+      "prefecture",
+      "seaport"
     ],
     "synset": "oewn-08591221-n",
     "rev": 2
@@ -536,9 +536,9 @@
     "context": "They did it comically.",
     "example": "The clown's shoes were comically large, and the children laughed every time he fell over them.",
     "distractors": [
-      "unbeknownst",
-      "credibly",
-      "optimally"
+      "foolishly",
+      "extravagantly",
+      "instinctively"
     ],
     "synset": "oewn-00081725-r",
     "rev": 2
@@ -552,9 +552,9 @@
     "context": "I asked about the miso.",
     "example": "She stirred a spoonful of miso into the hot water to make a simple soup.",
     "distractors": [
-      "eyeglasses",
-      "bung",
-      "tupelo"
+      "aioli",
+      "poi",
+      "roux"
     ],
     "synset": "oewn-07873146-n",
     "rev": 3
@@ -568,9 +568,9 @@
     "context": "It was done unbeknownst to them.",
     "example": "Unbeknownst to Maria, her friends had planned a surprise party and were hiding in the kitchen.",
     "distractors": [
-      "comically",
-      "gratis",
-      "fearlessly"
+      "blatantly",
+      "instinctively",
+      "posthumously"
     ],
     "synset": "oewn-00486260-r",
     "rev": 2
@@ -584,9 +584,9 @@
     "context": "I thought it was voracious.",
     "example": "Caterpillars are voracious eaters and can strip a plant of its leaves in a few days.",
     "distractors": [
-      "bulbous",
-      "curative",
-      "lustrous"
+      "rambunctious",
+      "drowsy",
+      "pungent"
     ],
     "synset": "oewn-00010745-s",
     "rev": 3
@@ -600,9 +600,9 @@
     "context": "He remembered the strangulation.",
     "example": "Keep long window cords away from babies, because a cord around the neck can cause strangulation.",
     "distractors": [
-      "denunciation",
-      "destabilization",
-      "thrasher"
+      "tussle",
+      "lobotomy",
+      "hypothermia"
     ],
     "synset": "oewn-00226653-n",
     "rev": 1

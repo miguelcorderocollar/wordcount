@@ -8,9 +8,9 @@
     "context": "It was done chaotically.",
     "example": "Papers were piled chaotically on every chair, and nobody could find the document they needed.",
     "distractors": [
-      "fortissimo",
-      "sociologically",
-      "anachronistically"
+      "inefficiently",
+      "convulsively",
+      "rashly"
     ],
     "synset": "oewn-00285172-r",
     "rev": 1
@@ -24,9 +24,9 @@
     "context": "They did it conjointly.",
     "example": "The two universities run the course conjointly, sharing both the teaching and the costs.",
     "distractors": [
-      "frontally",
-      "fortissimo",
-      "obtusely"
+      "operatively",
+      "obligatorily",
+      "reflexively"
     ],
     "synset": "oewn-00117989-r",
     "rev": 2
@@ -40,9 +40,9 @@
     "context": "She told me about the dotage.",
     "example": "In his dotage, my grandfather often forgot our names and told the same story again and again.",
     "distractors": [
-      "lorikeet",
-      "siskin",
-      "burthen"
+      "noontide",
+      "diminution",
+      "farsightedness"
     ],
     "synset": "oewn-15179150-n",
     "rev": 2
@@ -56,9 +56,9 @@
     "context": "I asked about the gigahertz.",
     "example": "The computer's processor runs at three gigahertz, which means it completes three billion cycles every second.",
     "distractors": [
-      "splenectomy",
-      "diffidence",
-      "nasopharynx"
+      "farad",
+      "milliwatt",
+      "kiloton"
     ],
     "synset": "oewn-15303677-n",
     "rev": 1
@@ -72,9 +72,9 @@
     "context": "It was done illegitimately.",
     "example": "The company had obtained the data illegitimately, without asking the customers for permission.",
     "distractors": [
-      "primitively",
-      "abjectly",
-      "biochemically"
+      "spuriously",
+      "autocratically",
+      "unworthily"
     ],
     "synset": "oewn-00364794-r",
     "rev": 2
@@ -88,9 +88,9 @@
     "context": "They talked about the specialness.",
     "example": "Eating the cake only on birthdays added to its specialness, because we never had it at any other time.",
     "distractors": [
-      "farad",
-      "recessional",
-      "matchlock"
+      "niceness",
+      "smugness",
+      "forcefulness"
     ],
     "synset": "oewn-04771180-n",
     "rev": 1
@@ -104,9 +104,9 @@
     "context": "I thought it was uncorroborated.",
     "example": "The report was based on one uncorroborated story, so the editor refused to print it.",
     "distractors": [
-      "barehanded",
-      "unimpaired",
-      "burbling"
+      "insupportable",
+      "voidable",
+      "unfeasible"
     ],
     "synset": "oewn-02362155-s",
     "rev": 3
@@ -120,9 +120,9 @@
     "context": "I asked about the reinforcer.",
     "example": "For most dogs, food is a strong reinforcer, so they quickly learn to sit for a biscuit.",
     "distractors": [
-      "pinscher",
-      "gigahertz",
-      "villainess"
+      "improver",
+      "biofeedback",
+      "entailment"
     ],
     "synset": "oewn-05836876-n",
     "rev": 3
@@ -136,9 +136,9 @@
     "context": "They wanted to universalize it.",
     "example": "The country worked to universalize basic education, so that every child could go to school.",
     "distractors": [
-      "aquaplane",
-      "magnetise",
-      "mollycoddle"
+      "instantiate",
+      "reunify",
+      "propound"
     ],
     "synset": "oewn-01024749-v",
     "rev": 2
@@ -152,9 +152,9 @@
     "context": "She told me about the balderdash.",
     "example": "He claimed that his cat could speak French, which was complete balderdash.",
     "distractors": [
-      "milliwatt",
-      "limonite",
-      "dustpan"
+      "ribaldry",
+      "rejoinder",
+      "frippery"
     ],
     "synset": "oewn-06620496-n",
     "rev": 3
@@ -168,9 +168,9 @@
     "context": "She told me about the chemotaxis.",
     "example": "By chemotaxis, white blood cells follow chemical signals and reach the place of an infection.",
     "distractors": [
-      "crudity",
-      "neoclassicism",
-      "landside"
+      "angiogenesis",
+      "reuptake",
+      "saccade"
     ],
     "synset": "oewn-00864537-n",
     "rev": 3
@@ -184,9 +184,9 @@
     "context": "They did it fortissimo.",
     "example": "The whole orchestra played the final bars fortissimo, and the sound shook the windows of the hall.",
     "distractors": [
-      "skywards",
-      "chaotically",
-      "entertainingly"
+      "noiselessly",
+      "convulsively",
+      "soberly"
     ],
     "synset": "oewn-00345869-r",
     "rev": 1
@@ -200,9 +200,9 @@
     "context": "It was done sociologically.",
     "example": "Looked at sociologically, the rise in people living alone shows how family life and communities have changed.",
     "distractors": [
+      "biochemically",
       "anachronistically",
-      "incontrovertibly",
-      "advisedly"
+      "macroscopically"
     ],
     "synset": "oewn-00463045-r",
     "rev": 1
@@ -216,9 +216,9 @@
     "context": "They talked about the inkblot.",
     "example": "His old pen leaked and left a large inkblot in the middle of the letter.",
     "distractors": [
-      "bronchospasm",
-      "potsherd",
-      "hryvnia"
+      "handbill",
+      "blain",
+      "efflorescence"
     ],
     "synset": "oewn-04702450-n",
     "rev": 2
@@ -232,9 +232,9 @@
     "context": "He remembered the burthen.",
     "example": "In the old poem, a tired traveller lays down his heavy burthen and rests beside the road.",
     "distractors": [
-      "gristmill",
       "equipage",
-      "potsherd"
+      "flotsam",
+      "whetstone"
     ],
     "synset": "oewn-02927407-n",
     "rev": 2
@@ -248,9 +248,9 @@
     "context": "I asked about the diorite.",
     "example": "The ancient statue was carved from diorite, a grey rock so hard that it has barely worn.",
     "distractors": [
-      "vulcanization",
-      "gatepost",
-      "industrialism"
+      "gneiss",
+      "limonite",
+      "kyanite"
     ],
     "synset": "oewn-14956692-n",
     "rev": 3
@@ -264,9 +264,9 @@
     "context": "She called it tubercular.",
     "example": "In the past, tubercular patients were sent to the mountains to rest and breathe clean air.",
     "distractors": [
-      "piebald",
-      "impolitic",
-      "transposable"
+      "leprous",
+      "gangrenous",
+      "neoplastic"
     ],
     "synset": "oewn-02557624-s",
     "rev": 3
@@ -280,9 +280,9 @@
     "context": "They said it was unflagging.",
     "example": "Thanks to her unflagging energy, the project kept moving forward through ten long years.",
     "distractors": [
-      "caecal",
-      "representable",
-      "unreasoning"
+      "unsurpassable",
+      "dispirited",
+      "rambunctious"
     ],
     "synset": "oewn-00586322-s",
     "rev": 2
@@ -296,9 +296,9 @@
     "context": "I thought it was unimpaired.",
     "example": "Although she was ninety, her memory was unimpaired and she could name all her old classmates.",
     "distractors": [
-      "unschooled",
-      "pinstriped",
-      "leprous"
+      "unflagging",
+      "maintainable",
+      "unadorned"
     ],
     "synset": "oewn-01278505-a",
     "rev": 2
@@ -312,9 +312,9 @@
     "context": "They talked about the synchronizer.",
     "example": "The pilot used the synchronizer to make both propellers turn at exactly the same speed.",
     "distractors": [
-      "backslider",
-      "respecter",
-      "estriol"
+      "splicer",
+      "interrupter",
+      "digitizer"
     ],
     "synset": "oewn-04383013-n",
     "rev": 1
@@ -328,9 +328,9 @@
     "context": "They tried to suborn him.",
     "example": "The company was accused of trying to suborn a witness by offering him money to lie.",
     "distractors": [
-      "putrefy",
-      "sparge",
-      "housebreak"
+      "finagle",
+      "browbeat",
+      "disabuse"
     ],
     "synset": "oewn-02587361-v",
     "rev": 3
@@ -344,9 +344,9 @@
     "context": "I asked about the cigarillo.",
     "example": "He lit a thin cigarillo, which was wrapped in brown tobacco leaf instead of white paper.",
     "distractors": [
-      "dapsone",
-      "nudibranch",
-      "efflorescence"
+      "chaw",
+      "hyson",
+      "beignet"
     ],
     "synset": "oewn-03035291-n",
     "rev": 2
@@ -360,9 +360,9 @@
     "context": "She told me about the siskin.",
     "example": "A yellow and black siskin used its sharp little beak to pull seeds from the cone.",
     "distractors": [
-      "polytetrafluoroethylene",
-      "orison",
-      "filariasis"
+      "crossbill",
+      "lory",
+      "lorikeet"
     ],
     "synset": "oewn-01534153-n",
     "rev": 2
@@ -376,9 +376,9 @@
     "context": "She told me about the farrago.",
     "example": "His report was a farrago of facts, guesses, old jokes and stories that had nothing in common.",
     "distractors": [
-      "cosmogony",
-      "basileus",
-      "icosahedron"
+      "camarilla",
+      "argosy",
+      "balderdash"
     ],
     "synset": "oewn-08416934-n",
     "rev": 2
@@ -392,9 +392,9 @@
     "context": "They used to mollycoddle him.",
     "example": "His parents mollycoddle him so much that, at twenty, he has never cooked a meal or washed a shirt.",
     "distractors": [
-      "masculinize",
-      "reface",
-      "disinter"
+      "dandify",
+      "browbeat",
+      "housebreak"
     ],
     "synset": "oewn-02576182-v",
     "rev": 1
@@ -408,9 +408,9 @@
     "context": "I thought it was transposable.",
     "example": "The two middle sections are transposable, so you can play either one first.",
     "distractors": [
-      "insupportable",
-      "surficial",
-      "piebald"
+      "decomposable",
+      "representable",
+      "returnable"
     ],
     "synset": "oewn-00921314-s",
     "rev": 3
@@ -424,9 +424,9 @@
     "context": "I asked about the villainess.",
     "example": "The villainess of the film steals the crown and locks her sister in a tower.",
     "distractors": [
-      "forcefulness",
-      "orthogonality",
-      "industrialism"
+      "undine",
+      "peeress",
+      "chambermaid"
     ],
     "synset": "oewn-10773585-n",
     "rev": 3
@@ -440,9 +440,9 @@
     "context": "He remembered the nudibranch.",
     "example": "The diver photographed a bright blue nudibranch, a sea slug without a shell, crawling over the rock.",
     "distractors": [
-      "camarilla",
-      "auscultation",
-      "phlebitis"
+      "elasmobranch",
+      "bryozoan",
+      "hydroid"
     ],
     "synset": "oewn-01953372-n",
     "rev": 2
@@ -456,9 +456,9 @@
     "context": "They did it abjectly.",
     "example": "He apologized abjectly, with his head down, and begged them to give him one last chance.",
     "distractors": [
-      "primitively",
-      "conjointly",
-      "illegitimately"
+      "bashfully",
+      "contemptuously",
+      "unrepentantly"
     ],
     "synset": "oewn-00265770-r",
     "rev": 2
@@ -472,9 +472,9 @@
     "context": "It seemed hilar to me.",
     "example": "The X-ray showed swelling in the hilar area, where the blood vessels enter the lung.",
     "distractors": [
-      "looseleaf",
-      "microcrystalline",
-      "unflagging"
+      "patellar",
+      "enteric",
+      "efferent"
     ],
     "synset": "oewn-02959136-a",
     "rev": 2
@@ -488,9 +488,9 @@
     "context": "She told me about the kyanite.",
     "example": "The long blue crystals in the rock were kyanite, a mineral used to make heat-proof materials.",
     "distractors": [
-      "somite",
-      "chlorpyrifos",
-      "rigatoni"
+      "limonite",
+      "wolframite",
+      "rubidium"
     ],
     "synset": "oewn-14703745-n",
     "rev": 3
@@ -504,9 +504,9 @@
     "context": "I thought it was meningeal.",
     "example": "The scan showed meningeal swelling, which meant that the layers around the brain were infected.",
     "distractors": [
-      "bifocal",
-      "demagogic",
-      "microcrystalline"
+      "thalamocortical",
+      "genitourinary",
+      "enteric"
     ],
     "synset": "oewn-02772023-a",
     "rev": 2
@@ -520,9 +520,9 @@
     "context": "It seemed piebald to me.",
     "example": "She rode a piebald pony whose black and white patches made it easy to spot.",
     "distractors": [
-      "tubercular",
-      "gangrenous",
-      "genitourinary"
+      "mangy",
+      "pinstriped",
+      "opaline"
     ],
     "synset": "oewn-00400039-s",
     "rev": 3
@@ -536,9 +536,9 @@
     "context": "They talked about the respecter.",
     "example": "She was a great respecter of privacy and never asked her guests personal questions.",
     "distractors": [
-      "backslider",
-      "synchronizer",
-      "groundling"
+      "pledger",
+      "eulogist",
+      "intercessor"
     ],
     "synset": "oewn-10543816-n",
     "rev": 1
@@ -552,9 +552,9 @@
     "context": "It began to palpitate.",
     "example": "His heart began to palpitate as he waited for his name to be called.",
     "distractors": [
-      "demyelinate",
-      "channelize",
-      "homogenise"
+      "vacillate",
+      "strangulate",
+      "innervate"
     ],
     "synset": "oewn-01883921-v",
     "rev": 3
@@ -568,9 +568,9 @@
     "context": "They did it crossways.",
     "example": "The sofa was too long to fit crossways, so we put it along the wall.",
     "distractors": [
-      "macroscopically",
-      "obligatorily",
-      "sociologically"
+      "axially",
+      "frontally",
+      "skywards"
     ],
     "synset": "oewn-00274275-r",
     "rev": 3
@@ -584,9 +584,9 @@
     "context": "I asked about the dustpan.",
     "example": "He swept the broken glass into a dustpan and emptied it into the bin.",
     "distractors": [
-      "diorite",
-      "elemi",
-      "pompon"
+      "bedpan",
+      "dishrag",
+      "punnet"
     ],
     "synset": "oewn-03263712-n",
     "rev": 3
@@ -600,9 +600,9 @@
     "context": "I thought it was leprous.",
     "example": "In the old story, a leprous man with damaged skin is cared for by a kind doctor.",
     "distractors": [
-      "vaporous",
-      "symbolical",
-      "unreasoning"
+      "tubercular",
+      "gangrenous",
+      "mangy"
     ],
     "synset": "oewn-02840596-a",
     "rev": 2
@@ -616,9 +616,9 @@
     "context": "It started to strangulate it.",
     "example": "The surgeon acted quickly because the twisted tissue could strangulate the bowel and stop its blood supply.",
     "distractors": [
+      "overstretch",
       "demyelinate",
-      "deoxygenate",
-      "homogenise"
+      "conk"
     ],
     "synset": "oewn-01391307-v",
     "rev": 3
@@ -632,9 +632,9 @@
     "context": "They talked about the exacta.",
     "example": "She won the exacta by naming the first and second horses in the correct order.",
     "distractors": [
-      "profiterole",
-      "placket",
-      "handgrip"
+      "pachinko",
+      "tangram",
+      "switcheroo"
     ],
     "synset": "oewn-00508036-n",
     "rev": 3

@@ -34,7 +34,10 @@ meaning. They alternate in blocks of 12. Four options plus "I don't know".
 - Words are drawn **at random** within a band. A word is dropped only when it
   can't be tested fairly; the reasons are in `content/words/rejected.tsv`.
 - The three wrong options are other bank words with the same part of speech,
-  at most 8 bands away.
+  at most 8 bands away. They are chosen by meaning to be near misses: another
+  job for a job, another disease for a disease. Separate checkers remove any that
+  could also be right. Some words still have weaker ones, because the bank has
+  nothing close.
 - Nouns and adjectives get a fixed neutral sentence; verbs and adverbs get one
   that only shows the grammar.
 

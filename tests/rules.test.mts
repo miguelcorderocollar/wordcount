@@ -10,7 +10,7 @@ const list = parseWordList(
     ].map(([r, l, p]) => `${r}\t${l}\t${Math.ceil(Number(r) / 1000)}\t3\t${p}\ttest\t\t`).join("\n"),
 );
 const word = (lemma: string, rank: number, definition: string, distractors: string[]) => ({
-  lemma, pos: "adj", rank, cefr: "C1", definition, distractors, synset: "oewn-01234567-a", rev: 1,
+  lemma, pos: "adj", rank, cefr: "C1", definition, distractors, synset: `oewn-0000${rank}-a`, rev: 1,
   context: neutralContext(lemma, "adj")!, example: `The ${lemma} one was easy to notice there.`,
 });
 const four = () => [
@@ -37,6 +37,12 @@ test("hard words are found through regular endings", () => {
 });
 
 test("a good bank passes", () => assert.deepEqual(checkBank(four(), list).errors, []));
+
+test("a wrong option can't share the word's meaning", () => {
+  const words = four();
+  words[1].synset = words[0].synset;
+  assert.ok(checkBank(words, list).errors.includes("meticulous: distractor brazen means the same"));
+});
 
 test("bad items are reported", () => {
   const bank = four();

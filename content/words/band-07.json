@@ -8,9 +8,9 @@
     "context": "I asked about the handicap.",
     "example": "Not speaking the local language was a real handicap when she was looking for a job.",
     "distractors": [
-      "mayo",
-      "cigar",
-      "kilogram"
+      "downfall",
+      "reluctance",
+      "breakdown"
     ],
     "synset": "oewn-05697054-n",
     "rev": 2
@@ -24,9 +24,9 @@
     "context": "I thought it was underway.",
     "example": "Work on the new bridge is already underway and should be finished by next summer.",
     "distractors": [
-      "unsafe",
-      "milky",
-      "frightened"
+      "emerging",
+      "unveiled",
+      "foreseeable"
     ],
     "synset": "oewn-00670007-s",
     "rev": 2
@@ -40,9 +40,9 @@
     "context": "He remembered the differential.",
     "example": "The pay differential between new and experienced staff has grown to nearly ten dollars an hour.",
     "distractors": [
-      "excursion",
-      "appropriation",
-      "archaeologist"
+      "wavelength",
+      "estimation",
+      "turnover"
     ],
     "synset": "oewn-04756532-n",
     "rev": 2
@@ -56,9 +56,9 @@
     "context": "I thought it was prestigious.",
     "example": "She won a place at one of the most prestigious music schools in the world.",
     "distractors": [
-      "timely",
-      "sane",
-      "unveiled"
+      "victorious",
+      "adept",
+      "hierarchical"
     ],
     "synset": "oewn-01990022-s",
     "rev": 3
@@ -72,9 +72,9 @@
     "context": "They said it was timely.",
     "example": "Your timely phone call reminded me to turn off the oven before dinner burned.",
     "distractors": [
-      "prestigious",
-      "vanished",
-      "cinematic"
+      "hourly",
+      "foreseeable",
+      "underway"
     ],
     "synset": "oewn-01665994-s",
     "rev": 3
@@ -88,9 +88,9 @@
     "context": "He remembered the serum.",
     "example": "After the blood had clotted, the nurse sent the clear serum above it to the lab for testing.",
     "distractors": [
-      "hem",
-      "moustache",
-      "spade"
+      "lube",
+      "reagent",
+      "calcium"
     ],
     "synset": "oewn-05410492-n",
     "rev": 2
@@ -104,9 +104,9 @@
     "context": "They talked about the catalyst.",
     "example": "Losing her job was the catalyst that made her start her own business.",
     "distractors": [
-      "constituency",
-      "relevance",
-      "trumpet"
+      "climax",
+      "outcome",
+      "phenomenon"
     ],
     "synset": "oewn-09920164-n",
     "rev": 3
@@ -120,9 +120,9 @@
     "context": "They talked about the constituency.",
     "example": "The new member promised to listen to everyone in her constituency, including those who had voted against her.",
     "distractors": [
-      "nipple",
-      "watershed",
-      "screenplay"
+      "prefecture",
+      "caste",
+      "shortlist"
     ],
     "synset": "oewn-08255077-n",
     "rev": 3
@@ -136,9 +136,9 @@
     "context": "They wanted to rewrite it.",
     "example": "My teacher asked me to rewrite the last paragraph because the ending was not clear.",
     "distractors": [
-      "purge",
-      "shrug",
-      "deport"
+      "annotate",
+      "underline",
+      "redact"
     ],
     "synset": "oewn-00997883-v",
     "rev": 2
@@ -152,9 +152,9 @@
     "context": "He remembered the awe.",
     "example": "The children stared in awe as the huge rocket rose into the sky.",
     "distractors": [
-      "ding",
-      "onset",
-      "torpedo"
+      "fright",
+      "fascination",
+      "solace"
     ],
     "synset": "oewn-07525423-n",
     "rev": 3
@@ -168,9 +168,9 @@
     "context": "They said it was inherent.",
     "example": "Some danger is inherent in mountain climbing, however carefully you plan your trip.",
     "distractors": [
-      "aboriginal",
-      "adjustable",
-      "fertile"
+      "lifelong",
+      "involuntary",
+      "invariant"
     ],
     "synset": "oewn-01351376-s",
     "rev": 1
@@ -184,9 +184,9 @@
     "context": "They talked about the nipple.",
     "example": "The midwife showed the new mother how to help the baby find the nipple.",
     "distractors": [
-      "cactus",
-      "lotus",
-      "stature"
+      "flank",
+      "shoulder",
+      "genitalia"
     ],
     "synset": "oewn-05562286-n",
     "rev": 3
@@ -200,9 +200,9 @@
     "context": "They wanted to deport him.",
     "example": "The court decided to deport him to his home country because he had entered with a false passport.",
     "distractors": [
-      "rebind",
-      "equate",
-      "aspire"
+      "depart",
+      "trespass",
+      "purge"
     ],
     "synset": "oewn-02504961-v",
     "rev": 2
@@ -216,9 +216,9 @@
     "context": "They talked about the calcium.",
     "example": "Milk and cheese contain a lot of calcium, which children need for healthy bones and teeth.",
     "distractors": [
-      "robotics",
-      "apparatus",
-      "auntie"
+      "phosphate",
+      "tin",
+      "monoxide"
     ],
     "synset": "oewn-14656826-n",
     "rev": 1
@@ -232,9 +232,9 @@
     "context": "He remembered the scarf.",
     "example": "It was freezing outside, so he wrapped a thick wool scarf around his neck.",
     "distractors": [
-      "piston",
-      "cigar",
-      "hillside"
+      "tiara",
+      "visor",
+      "hem"
     ],
     "synset": "oewn-04150962-n",
     "rev": 2
@@ -248,9 +248,9 @@
     "context": "She told me about the enjoyment.",
     "example": "He plays the guitar purely for his own enjoyment and never performs for other people.",
     "distractors": [
-      "vogue",
-      "heater",
-      "phosphate"
+      "solace",
+      "goodwill",
+      "awe"
     ],
     "synset": "oewn-07506848-n",
     "rev": 2
@@ -264,9 +264,9 @@
     "context": "He remembered the hen.",
     "example": "Our brown hen laid an egg this morning, so I had it for breakfast.",
     "distractors": [
-      "photon",
-      "assertion",
-      "caste"
+      "grouse",
+      "finch",
+      "ferret"
     ],
     "synset": "oewn-01795281-n",
     "rev": 2
@@ -280,9 +280,9 @@
     "context": "They wanted to purge them.",
     "example": "The new chairman purged members who disagreed with him, and half of the committee was gone within weeks.",
     "distractors": [
-      "misplace",
-      "underline",
-      "rewrite"
+      "deport",
+      "plunder",
+      "boycott"
     ],
     "synset": "oewn-02571005-v",
     "rev": 2
@@ -296,8 +296,8 @@
     "context": "She called it aboriginal.",
     "example": "The aboriginal people of the island had lived there for thousands of years before the first settlers came.",
     "distractors": [
-      "inherent",
-      "adjustable",
+      "transatlantic",
+      "gubernatorial",
       "archival"
     ],
     "synset": "oewn-01040830-a",
@@ -312,9 +312,9 @@
     "context": "They talked about the eternity.",
     "example": "The couple promised to love each other for all eternity, not just for this life.",
     "distractors": [
-      "breakup",
-      "ascent",
-      "clipper"
+      "lifetime",
+      "probation",
+      "actuality"
     ],
     "synset": "oewn-15268787-n",
     "rev": 1
@@ -328,9 +328,9 @@
     "context": "She told me about the apparatus.",
     "example": "The students set up the apparatus for the experiment, including glass tubes, a burner and a thermometer.",
     "distractors": [
-      "climax",
-      "discord",
-      "neutron"
+      "workflow",
+      "robotics",
+      "piston"
     ],
     "synset": "oewn-02730750-n",
     "rev": 1
@@ -344,9 +344,9 @@
     "context": "I asked about the probation.",
     "example": "Instead of going to prison, he was given a year of probation and met an officer weekly.",
     "distractors": [
-      "persecution",
       "detention",
-      "abstraction"
+      "inquiry",
+      "midterm"
     ],
     "synset": "oewn-15322546-n",
     "rev": 3
@@ -360,9 +360,9 @@
     "context": "He remembered the assertion.",
     "example": "He repeated his assertion that the test was unfair, but he offered no proof.",
     "distractors": [
-      "fascination",
-      "enjoyment",
-      "fleece"
+      "understatement",
+      "proposal",
+      "pretext"
     ],
     "synset": "oewn-06742248-n",
     "rev": 2
@@ -376,9 +376,9 @@
     "context": "They tried to formulate it.",
     "example": "The team spent a month studying the problem before trying to formulate a plan.",
     "distractors": [
-      "char",
-      "legalize",
-      "boycott"
+      "annotate",
+      "distinguish",
+      "aspire"
     ],
     "synset": "oewn-01635953-v",
     "rev": 3
@@ -392,9 +392,9 @@
     "context": "They talked about the syrup.",
     "example": "She poured warm syrup over her pancakes until the plate was sticky.",
     "distractors": [
-      "awe",
-      "lieu",
-      "downfall"
+      "custard",
+      "mayo",
+      "lac"
     ],
     "synset": "oewn-07875559-n",
     "rev": 3
@@ -408,9 +408,9 @@
     "context": "She told me about the cigar.",
     "example": "My grandfather used to sit on the porch after dinner and smoke a fat brown cigar.",
     "distractors": [
-      "sultan",
-      "paddy",
-      "handicap"
+      "liquor",
+      "lantern",
+      "sausage"
     ],
     "synset": "oewn-03034020-n",
     "rev": 2
@@ -424,9 +424,9 @@
     "context": "They talked about the wrestler.",
     "example": "The wrestler grabbed his opponent around the waist and threw him onto the mat.",
     "distractors": [
-      "tanker",
-      "sustainability",
-      "serum"
+      "batsman",
+      "golfer",
+      "coach"
     ],
     "synset": "oewn-10812808-n",
     "rev": 3
@@ -440,9 +440,9 @@
     "context": "She told me about the sustainability.",
     "example": "To improve its sustainability, the company now uses wind power and plants a new tree for each one it cuts.",
     "distractors": [
-      "calcium",
-      "lantern",
-      "eternity"
+      "efficiency",
+      "convenience",
+      "tenacity"
     ],
     "synset": "oewn-05036760-n",
     "rev": 1
@@ -456,9 +456,9 @@
     "context": "They did it professionally.",
     "example": "She sang for fun at school, but now she sings professionally and earns a good living from it.",
     "distractors": [
-      "visibly",
-      "prematurely",
-      "seldom"
+      "remotely",
+      "actively",
+      "strictly"
     ],
     "synset": "oewn-00131209-r",
     "rev": 1
@@ -472,9 +472,9 @@
     "context": "I thought it was unveiled.",
     "example": "Crowds gathered around the newly unveiled statue to take their first photos of it.",
     "distractors": [
-      "playful",
-      "baked",
-      "prestigious"
+      "censored",
+      "emphasized",
+      "selected"
     ],
     "synset": "oewn-02518335-a",
     "rev": 3
@@ -488,9 +488,9 @@
     "context": "They talked about the trumpet.",
     "example": "He plays the trumpet in a jazz band, and the whole street hears him practise.",
     "distractors": [
-      "berth",
-      "wavelength",
-      "umpire"
+      "ukulele",
+      "concerto",
+      "cadence"
     ],
     "synset": "oewn-03115320-n",
     "rev": 3
@@ -504,9 +504,9 @@
     "context": "They talked about the persecution.",
     "example": "The families fled their country to escape persecution for their religious beliefs.",
     "distractors": [
-      "probation",
-      "appropriation",
-      "hamburger"
+      "tyranny",
+      "homicide",
+      "heresy"
     ],
     "synset": "oewn-00421490-n",
     "rev": 3
@@ -520,9 +520,9 @@
     "context": "He remembered the lantern.",
     "example": "She lit the candle inside the lantern and carried it along the dark path to the barn.",
     "distractors": [
-      "electrode",
-      "citadel",
-      "batsman"
+      "heater",
+      "canister",
+      "cauldron"
     ],
     "synset": "oewn-03646302-n",
     "rev": 1
@@ -536,9 +536,9 @@
     "context": "They seemed to despise him.",
     "example": "She despised her cousin for lying to their grandmother and refused to speak to him again.",
     "distractors": [
-      "practise",
-      "equate",
-      "misplace"
+      "woo",
+      "misunderstand",
+      "exclude"
     ],
     "synset": "oewn-01778720-v",
     "rev": 2
@@ -552,9 +552,9 @@
     "context": "It seemed lifelong to me.",
     "example": "The two women met at nursery school and became lifelong friends, still talking every day at ninety.",
     "distractors": [
-      "underway",
-      "emphasized",
-      "accustomed"
+      "unconditional",
+      "inherent",
+      "inseparable"
     ],
     "synset": "oewn-01443033-s",
     "rev": 2
@@ -568,9 +568,9 @@
     "context": "They talked about the relevance.",
     "example": "His story about fishing was funny, but it had no relevance to the meeting.",
     "distractors": [
-      "catalyst",
-      "spruce",
-      "tribune"
+      "affiliation",
+      "stature",
+      "connotation"
     ],
     "synset": "oewn-13816629-n",
     "rev": 3
@@ -584,9 +584,9 @@
     "context": "They did it remotely.",
     "example": "She works remotely from her home in the mountains and visits the city office twice a year.",
     "distractors": [
-      "strictly",
-      "wisely",
-      "professionally"
+      "closely",
+      "professionally",
+      "seldom"
     ],
     "synset": "oewn-00442738-r",
     "rev": 2
@@ -600,9 +600,9 @@
     "context": "I asked about the affiliation.",
     "example": "The school has an affiliation with a nearby university, so its pupils can use the labs there.",
     "distractors": [
-      "inclination",
-      "deprivation",
-      "computation"
+      "relevance",
+      "constituency",
+      "stature"
     ],
     "synset": "oewn-13953418-n",
     "rev": 3
@@ -616,9 +616,9 @@
     "context": "I saw her shrug.",
     "example": "When I asked him where the keys were, he just shrugged and went back to his book.",
     "distractors": [
-      "purge",
-      "rewrite",
-      "underline"
+      "pout",
+      "pant",
+      "flutter"
     ],
     "synset": "oewn-00033948-v",
     "rev": 2

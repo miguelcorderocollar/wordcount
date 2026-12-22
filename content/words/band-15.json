@@ -8,9 +8,9 @@
     "context": "It seemed enigmatic to me.",
     "example": "She gave an enigmatic smile, and nobody could tell what she was thinking.",
     "distractors": [
-      "pectoral",
-      "unholy",
-      "xenophobic"
+      "disconcerting",
+      "sardonic",
+      "archaic"
     ],
     "synset": "oewn-00536744-s",
     "rev": 3
@@ -24,9 +24,9 @@
     "context": "They talked about the tenacity.",
     "example": "Her tenacity paid off when, after ten failed attempts, she finally passed the pilot's exam.",
     "distractors": [
-      "purveyor",
-      "mote",
-      "despot"
+      "ingenuity",
+      "candor",
+      "reluctance"
     ],
     "synset": "oewn-04871746-n",
     "rev": 1
@@ -40,9 +40,9 @@
     "context": "I thought it was wishful.",
     "example": "Expecting sunshine all week was wishful thinking, as the forecast had promised rain.",
     "distractors": [
-      "minuscule",
-      "scalar",
-      "rheumatoid"
+      "expectant",
+      "unsubstantiated",
+      "foreseeable"
     ],
     "synset": "oewn-00891011-a",
     "rev": 3
@@ -56,9 +56,9 @@
     "context": "They had to redact it.",
     "example": "The office will redact all names and addresses before it releases the letters.",
     "distractors": [
-      "contravene",
-      "disclaim",
-      "excommunicate"
+      "annotate",
+      "rewrite",
+      "underline"
     ],
     "synset": "oewn-00200761-v",
     "rev": 3
@@ -72,9 +72,9 @@
     "context": "She told me about the preservative.",
     "example": "This bread contains no preservative, so it goes mouldy after a few days.",
     "distractors": [
-      "mourner",
-      "radon",
-      "plop"
+      "adjuvant",
+      "garnish",
+      "reagent"
     ],
     "synset": "oewn-15022096-n",
     "rev": 3
@@ -88,9 +88,9 @@
     "context": "He remembered the aeronautics.",
     "example": "She studied aeronautics because she had always dreamed of designing faster and safer planes.",
     "distractors": [
-      "spangle",
-      "eatery",
-      "dram"
+      "robotics",
+      "meteorology",
+      "metaphysics"
     ],
     "synset": "oewn-06106520-n",
     "rev": 3
@@ -104,9 +104,9 @@
     "context": "It seemed custodial to me.",
     "example": "The museum has a custodial role, keeping these old paintings safe for future visitors.",
     "distractors": [
-      "sacrificial",
-      "holographic",
-      "dismal"
+      "pediatric",
+      "archival",
+      "bureaucratic"
     ],
     "synset": "oewn-01894116-s",
     "rev": 2
@@ -120,9 +120,9 @@
     "context": "I asked about the takedown.",
     "example": "The wrestler grabbed his opponent's legs and scored points for a takedown when both landed on the mat.",
     "distractors": [
-      "leprechaun",
-      "flax",
-      "melatonin"
+      "tussle",
+      "fistfight",
+      "downfall"
     ],
     "synset": "oewn-07486654-n",
     "rev": 1
@@ -136,9 +136,9 @@
     "context": "They talked about the irradiation.",
     "example": "Irradiation of the spices kills harmful bacteria without heating them.",
     "distractors": [
-      "dispensation",
-      "prospector",
-      "cynic"
+      "dispersion",
+      "immunization",
+      "physiotherapy"
     ],
     "synset": "oewn-14601298-n",
     "rev": 3
@@ -152,9 +152,9 @@
     "context": "I asked about the thoroughbred.",
     "example": "The young thoroughbred came from a long line of champions and won its first race easily.",
     "distractors": [
-      "leprechaun",
-      "undertone",
-      "strangulation"
+      "bison",
+      "ferret",
+      "pedigree"
     ],
     "synset": "oewn-02385883-n",
     "rev": 1
@@ -168,9 +168,9 @@
     "context": "I saw it whiten.",
     "example": "His beard began to whiten when he was fifty, and now it looks like snow.",
     "distractors": [
-      "expunge",
+      "char",
       "stiffen",
-      "peruse"
+      "dwindle"
     ],
     "synset": "oewn-00281071-v",
     "rev": 3
@@ -184,9 +184,9 @@
     "context": "I asked about the catchment.",
     "example": "Heavy rain across the whole catchment caused the river to rise quickly.",
     "distractors": [
-      "tensor",
-      "kelp",
-      "centipede"
+      "paddy",
+      "grassland",
+      "constituency"
     ],
     "synset": "oewn-02986812-n",
     "rev": 3
@@ -200,9 +200,9 @@
     "context": "I asked about the bistro.",
     "example": "We had onion soup and a glass of wine at a cozy little bistro near our hotel in Paris.",
     "distractors": [
-      "despot",
-      "flak",
-      "caw"
+      "bodega",
+      "delicatessen",
+      "ballroom"
     ],
     "synset": "oewn-02847452-n",
     "rev": 1
@@ -216,9 +216,9 @@
     "context": "She told me about the genitalia.",
     "example": "The vet looked at the kitten's genitalia to find out whether it was male or female.",
     "distractors": [
-      "zig",
-      "milieu",
-      "physiotherapy"
+      "nipple",
+      "physique",
+      "moustache"
     ],
     "synset": "oewn-05521732-n",
     "rev": 2
@@ -232,9 +232,9 @@
     "context": "She told me about the tensor.",
     "example": "In physics, a tensor can describe how forces act in different directions inside a solid object.",
     "distractors": [
-      "catchment",
-      "prospector",
-      "mahatma"
+      "torque",
+      "waveform",
+      "photon"
     ],
     "synset": "oewn-05873065-n",
     "rev": 3
@@ -248,9 +248,9 @@
     "context": "They talked about the zig.",
     "example": "With a quick zig to the left, the rabbit escaped from the dog chasing it.",
     "distractors": [
-      "hysterectomy",
-      "stalwart",
-      "candor"
+      "crease",
+      "spasm",
+      "bevel"
     ],
     "synset": "oewn-13910012-n",
     "rev": 2
@@ -264,9 +264,9 @@
     "context": "She told me about the metaphysics.",
     "example": "In her metaphysics class, the students discussed whether time is real and what it means to exist.",
     "distractors": [
-      "keyhole",
-      "hyperbole",
-      "poi"
+      "nihilism",
+      "heresy",
+      "meteorology"
     ],
     "synset": "oewn-06172369-n",
     "rev": 2
@@ -280,9 +280,9 @@
     "context": "They did it meticulously.",
     "example": "She meticulously checked every number in the report twice, so not a single mistake was left.",
     "distractors": [
-      "instinctively",
-      "comically",
-      "figuratively"
+      "wisely",
+      "optimally",
+      "evenly"
     ],
     "synset": "oewn-00195747-r",
     "rev": 2
@@ -296,9 +296,9 @@
     "context": "They said it was sacrificial.",
     "example": "The priests placed sacrificial gifts of grain and fruit before the statue to please their god.",
     "distractors": [
-      "fanatical",
-      "undefined",
-      "healthful"
+      "doctrinal",
+      "unholy",
+      "rabbinical"
     ],
     "synset": "oewn-03124939-a",
     "rev": 2
@@ -312,9 +312,9 @@
     "context": "They talked about the visor.",
     "example": "The motorcyclist lifted the visor of his helmet so that she could see his face.",
     "distractors": [
-      "agitator",
-      "arbiter",
-      "thoroughbred"
+      "eyeglasses",
+      "tiara",
+      "chevron"
     ],
     "synset": "oewn-04546173-n",
     "rev": 2
@@ -328,9 +328,9 @@
     "context": "It seemed expendable to me.",
     "example": "When the company needed to save money, it decided the small design team was expendable and closed it.",
     "distractors": [
-      "transcendental",
-      "bottomless",
-      "compositional"
+      "recyclable",
+      "inoffensive",
+      "adjustable"
     ],
     "synset": "oewn-00935964-a",
     "rev": 1
@@ -345,8 +345,8 @@
     "example": "When the two companies could not agree, they asked a retired judge to act as arbiter.",
     "distractors": [
       "adjuster",
-      "homemaker",
-      "metaphysics"
+      "rapporteur",
+      "tribune"
     ],
     "synset": "oewn-09822852-n",
     "rev": 2
@@ -360,9 +360,9 @@
     "context": "She told me about the ukulele.",
     "example": "He learned to play the ukulele first because its four strings were easier for his small hands.",
     "distractors": [
-      "hotshot",
-      "acacia",
-      "hajji"
+      "trumpet",
+      "concerto",
+      "poi"
     ],
     "synset": "oewn-04513584-n",
     "rev": 2
@@ -376,9 +376,9 @@
     "context": "I asked about the mahatma.",
     "example": "The villagers called the old teacher a mahatma because of his wisdom and his love for all people.",
     "distractors": [
-      "polygamy",
-      "bosh",
-      "acetone"
+      "cantor",
+      "sultan",
+      "hajji"
     ],
     "synset": "oewn-10301593-n",
     "rev": 3
@@ -392,9 +392,9 @@
     "context": "She told me about the polygamy.",
     "example": "In societies that allow polygamy, a man may have two or three wives.",
     "distractors": [
-      "ard",
-      "wristwatch",
-      "eyeglasses"
+      "caste",
+      "breakup",
+      "nihilism"
     ],
     "synset": "oewn-13990322-n",
     "rev": 3
@@ -408,9 +408,9 @@
     "context": "I thought it was unholy.",
     "example": "In the old story, a wizard makes an unholy bargain with a demon to live forever.",
     "distractors": [
-      "infertile",
-      "nether",
-      "cursory"
+      "adulterous",
+      "fanatical",
+      "sacrificial"
     ],
     "synset": "oewn-01136015-s",
     "rev": 3
@@ -424,9 +424,9 @@
     "context": "He remembered the flak.",
     "example": "The restaurant took a lot of flak from angry customers after it doubled its prices overnight.",
     "distractors": [
-      "gam",
-      "caw",
-      "tenacity"
+      "hyperbole",
+      "discord",
+      "accolade"
     ],
     "synset": "oewn-06724098-n",
     "rev": 1
@@ -440,9 +440,9 @@
     "context": "They talked about the tiara.",
     "example": "The bride wore a long white dress and a silver tiara that sparkled in her hair.",
     "distractors": [
-      "methamphetamine",
-      "wormhole",
-      "waveform"
+      "spangle",
+      "visor",
+      "eyeglasses"
     ],
     "synset": "oewn-04439337-n",
     "rev": 2
@@ -456,9 +456,9 @@
     "context": "They said it was xenophobic.",
     "example": "The club was criticized for its xenophobic rule against foreign members.",
     "distractors": [
-      "stylistic",
-      "apical",
-      "femoral"
+      "fanatical",
+      "egotistical",
+      "exploitative"
     ],
     "synset": "oewn-00081983-s",
     "rev": 3
@@ -472,9 +472,9 @@
     "context": "I saw him eavesdrop.",
     "example": "He stood behind the door to eavesdrop on his sisters as they planned his birthday party.",
     "distractors": [
-      "whiten",
-      "stiffen",
-      "disassemble"
+      "trespass",
+      "tiptoe",
+      "peruse"
     ],
     "synset": "oewn-02194160-v",
     "rev": 3
@@ -488,9 +488,9 @@
     "context": "He remembered the stalwart.",
     "example": "Maria is a stalwart of the village theatre and has helped with every show for thirty years.",
     "distractors": [
-      "zig",
-      "physiotherapy",
-      "faerie"
+      "zealot",
+      "underling",
+      "valet"
     ],
     "synset": "oewn-10295092-n",
     "rev": 2
@@ -504,9 +504,9 @@
     "context": "They talked about the underwriter.",
     "example": "The underwriter studied the age and condition of the ship before agreeing to insure it.",
     "distractors": [
-      "misogynist",
-      "looter",
-      "monomer"
+      "adjuster",
+      "arbiter",
+      "purveyor"
     ],
     "synset": "oewn-10229332-n",
     "rev": 2
@@ -520,9 +520,9 @@
     "context": "I asked about the eatery.",
     "example": "They had lunch at a small eatery near the station that serves cheap noodles.",
     "distractors": [
-      "selenium",
-      "mica",
-      "preservative"
+      "bodega",
+      "caterer",
+      "restroom"
     ],
     "synset": "oewn-04088393-n",
     "rev": 3
@@ -536,9 +536,9 @@
     "context": "I asked about the acacia.",
     "example": "A giraffe stretched its long neck to eat leaves from between the thorns of an acacia.",
     "distractors": [
-      "tiara",
-      "meringue",
-      "bevel"
+      "spruce",
+      "cactus",
+      "tupelo"
     ],
     "synset": "oewn-11776561-n",
     "rev": 2
@@ -552,9 +552,9 @@
     "context": "They talked about the flax.",
     "example": "Farmers here grow flax, whose stems give the fibers that are made into linen cloth.",
     "distractors": [
-      "takedown",
-      "chinook",
-      "showman"
+      "dandelion",
+      "lotus",
+      "acacia"
     ],
     "synset": "oewn-12507079-n",
     "rev": 1
@@ -568,9 +568,9 @@
     "context": "She called it holographic.",
     "example": "Visitors walked around the holographic image of the ship, which seemed to float in the air.",
     "distractors": [
-      "anorexic",
-      "custodial",
-      "spacy"
+      "electromagnetic",
+      "cinematic",
+      "audiovisual"
     ],
     "synset": "oewn-03012936-a",
     "rev": 2
@@ -584,9 +584,9 @@
     "context": "She wanted to peruse it.",
     "example": "He sat down to peruse the contract, checking every line before he signed it.",
     "distractors": [
-      "eavesdrop",
-      "expunge",
-      "whiten"
+      "annotate",
+      "rewrite",
+      "eavesdrop"
     ],
     "synset": "oewn-02157242-v",
     "rev": 3
@@ -600,9 +600,9 @@
     "context": "She tried to foretell it.",
     "example": "In the story, an old woman can foretell the future by looking at the stars.",
     "distractors": [
-      "flay",
-      "tiptoe",
-      "venerate"
+      "disclaim",
+      "evangelize",
+      "formulate"
     ],
     "synset": "oewn-00919743-v",
     "rev": 1
@@ -616,9 +616,9 @@
     "context": "I asked about the wormhole.",
     "example": "In the film, the crew flies through a wormhole and comes out in a distant galaxy seconds later.",
     "distractors": [
-      "zealot",
-      "grimace",
-      "rune"
+      "keyhole",
+      "photon",
+      "eternity"
     ],
     "synset": "oewn-09504166-n",
     "rev": 2
@@ -632,9 +632,9 @@
     "context": "It seemed rheumatoid to me.",
     "example": "Because of her rheumatoid arthritis, her finger joints are swollen and painful in the mornings.",
     "distractors": [
-      "minuscule",
-      "meandering",
-      "wishful"
+      "ulcerative",
+      "renal",
+      "gastrointestinal"
     ],
     "synset": "oewn-01177339-s",
     "rev": 3

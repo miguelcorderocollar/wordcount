@@ -8,9 +8,9 @@
     "context": "She told me about the statistic.",
     "example": "One surprising statistic shows that forty percent of the students walk to school.",
     "distractors": [
-      "plastic",
-      "armor",
-      "illustration"
+      "stereotype",
+      "poll",
+      "fraction"
     ],
     "synset": "oewn-06030848-n",
     "rev": 2
@@ -24,9 +24,9 @@
     "context": "They typically did it.",
     "example": "The journey typically takes an hour, but today the traffic was very heavy.",
     "distractors": [
-      "actively",
-      "closely",
-      "actually"
+      "actually",
+      "seldom",
+      "strictly"
     ],
     "synset": "oewn-00129052-r",
     "rev": 3
@@ -40,9 +40,9 @@
     "context": "She told me about the pleasure.",
     "example": "He smiled with pleasure as he tasted the soup his grandmother used to make.",
     "distractors": [
-      "blossom",
-      "mall",
-      "phenomenon"
+      "awe",
+      "suffering",
+      "kindness"
     ],
     "synset": "oewn-07505853-n",
     "rev": 1
@@ -56,9 +56,9 @@
     "context": "She told me about the shadow.",
     "example": "In the evening sun, the tall tree threw a long shadow across the grass.",
     "distractors": [
-      "outlook",
-      "brace",
-      "fort"
+      "illustration",
+      "crease",
+      "photon"
     ],
     "synset": "oewn-14008429-n",
     "rev": 2
@@ -72,9 +72,9 @@
     "context": "She told me about the singer.",
     "example": "The singer has a beautiful voice, and her songs are played on the radio.",
     "distractors": [
-      "theater",
-      "limitation",
-      "grandmother"
+      "reporter",
+      "architect",
+      "wrestler"
     ],
     "synset": "oewn-10619214-n",
     "rev": 2
@@ -88,9 +88,9 @@
     "context": "They talked about the assistance.",
     "example": "The old man could not lift his suitcase without assistance, so a guard carried it for him.",
     "distractors": [
-      "buck",
-      "instructor",
-      "breakup"
+      "resistance",
+      "interference",
+      "convenience"
     ],
     "synset": "oewn-01210099-n",
     "rev": 1
@@ -104,9 +104,9 @@
     "context": "They wanted to rend it.",
     "example": "The wind was strong enough to rend the sails and leave them in pieces.",
     "distractors": [
-      "relax",
-      "woo",
-      "elevate"
+      "char",
+      "punch",
+      "embed"
     ],
     "synset": "oewn-01576107-v",
     "rev": 3
@@ -121,8 +121,8 @@
     "example": "After a long week at work, I like to relax with a good book.",
     "distractors": [
       "cease",
-      "retain",
-      "rend"
+      "behave",
+      "shrug"
     ],
     "synset": "oewn-00026378-v",
     "rev": 3
@@ -136,9 +136,9 @@
     "context": "I saw him punch it.",
     "example": "The boxer learned to punch the heavy bag with both hands without hurting his fingers.",
     "distractors": [
-      "engage",
-      "utilize",
-      "comprise"
+      "rend",
+      "embed",
+      "elevate"
     ],
     "synset": "oewn-01417939-v",
     "rev": 1
@@ -152,8 +152,8 @@
     "context": "They wanted to retain it.",
     "example": "The old house was repaired, but it managed to retain its original charm.",
     "distractors": [
-      "behave",
-      "leap",
+      "obtain",
+      "utilize",
       "exclude"
     ],
     "synset": "oewn-02415305-v",
@@ -168,9 +168,9 @@
     "context": "They talked about the plastic.",
     "example": "The cups are made of plastic, so they will not break if you drop them.",
     "distractors": [
-      "statistic",
-      "statue",
-      "mineral"
+      "tin",
+      "mineral",
+      "lac"
     ],
     "synset": "oewn-14616790-n",
     "rev": 2
@@ -184,9 +184,9 @@
     "context": "She told me about the resistance.",
     "example": "The plan to close the library met strong resistance from people in the town.",
     "distractors": [
-      "landscape",
-      "breakdown",
-      "gram"
+      "assistance",
+      "persecution",
+      "conservation"
     ],
     "synset": "oewn-00203133-n",
     "rev": 3
@@ -200,9 +200,9 @@
     "context": "I asked about the outcome.",
     "example": "Both teams played so well that nobody could guess the outcome of the match.",
     "distractors": [
-      "ounce",
-      "tier",
-      "shadow"
+      "onset",
+      "scenario",
+      "climax"
     ],
     "synset": "oewn-07307418-n",
     "rev": 2
@@ -216,9 +216,9 @@
     "context": "They talked about the suffering.",
     "example": "The new medicine cannot cure the disease, but it can reduce the suffering of patients.",
     "distractors": [
-      "cathedral",
-      "reporter",
-      "segment"
+      "fatigue",
+      "handicap",
+      "persecution"
     ],
     "synset": "oewn-07510467-n",
     "rev": 3
@@ -232,9 +232,9 @@
     "context": "They talked about the vessel.",
     "example": "The fishing vessel returned to the harbour before the storm reached the coast.",
     "distractors": [
-      "fortune",
-      "biology",
-      "assistance"
+      "torpedo",
+      "tractor",
+      "reef"
     ],
     "synset": "oewn-04537861-n",
     "rev": 2
@@ -248,9 +248,9 @@
     "context": "They said it was ultimate.",
     "example": "For many climbers, reaching the top of Everest is the ultimate challenge.",
     "distractors": [
-      "remarkable",
-      "dependent",
-      "active"
+      "overall",
+      "prestigious",
+      "intensive"
     ],
     "synset": "oewn-01582720-a",
     "rev": 3
@@ -264,9 +264,9 @@
     "context": "They did it closely.",
     "example": "Watch closely while I fold the paper, because the next step is difficult.",
     "distractors": [
-      "typically",
-      "recently",
-      "evenly"
+      "strictly",
+      "actively",
+      "wisely"
     ],
     "synset": "oewn-00507682-r",
     "rev": 3
@@ -280,9 +280,9 @@
     "context": "It seemed stable to me.",
     "example": "After weeks of going up and down, prices have finally become stable.",
     "distractors": [
-      "underway",
-      "superior",
-      "close"
+      "inherent",
+      "dependent",
+      "lifelong"
     ],
     "synset": "oewn-02281838-s",
     "rev": 2
@@ -296,9 +296,9 @@
     "context": "I heard him pant.",
     "example": "The dog began to pant after chasing the ball in the hot sun.",
     "distractors": [
-      "aspire",
-      "move",
-      "exclude"
+      "shrug",
+      "leap",
+      "flutter"
     ],
     "synset": "oewn-00005526-v",
     "rev": 2
@@ -312,9 +312,9 @@
     "context": "I asked about the reporter.",
     "example": "A reporter from the local newspaper asked the players about their victory.",
     "distractors": [
-      "conservation",
-      "reader",
-      "civilization"
+      "policeman",
+      "supervisor",
+      "archaeologist"
     ],
     "synset": "oewn-10541255-n",
     "rev": 3
@@ -328,9 +328,9 @@
     "context": "I thought it was superior.",
     "example": "The new camera is far superior to my old one and takes clear pictures even at night.",
     "distractors": [
-      "emerging",
-      "unlikely",
-      "invisible"
+      "satisfactory",
+      "intellectual",
+      "remarkable"
     ],
     "synset": "oewn-02349336-a",
     "rev": 1
@@ -344,9 +344,9 @@
     "context": "They talked about the landscape.",
     "example": "From the top of the hill, we admired the landscape of green fields and rivers.",
     "distractors": [
-      "resistance",
-      "inquiry",
-      "convenience"
+      "hillside",
+      "reef",
+      "suburb"
     ],
     "synset": "oewn-08664477-n",
     "rev": 3
@@ -360,9 +360,9 @@
     "context": "It was naturally like that.",
     "example": "Her hair is naturally curly, so she never has to do anything to it.",
     "distractors": [
-      "immediately",
-      "slightly",
-      "professionally"
+      "evenly",
+      "actively",
+      "remotely"
     ],
     "synset": "oewn-00141437-r",
     "rev": 1
@@ -376,9 +376,9 @@
     "context": "I asked about the fort.",
     "example": "The soldiers stayed inside the fort, protected from attack by its thick stone walls.",
     "distractors": [
-      "suburb",
-      "cemetery",
-      "evaluation"
+      "cathedral",
+      "mall",
+      "dairy"
     ],
     "synset": "oewn-03425469-n",
     "rev": 2
@@ -392,9 +392,9 @@
     "context": "She told me about the theater.",
     "example": "We sat in the front row of the theater and watched the actors on stage.",
     "distractors": [
-      "singer",
-      "shadow",
-      "destination"
+      "ballroom",
+      "cathedral",
+      "library"
     ],
     "synset": "oewn-04424944-n",
     "rev": 2
@@ -408,9 +408,9 @@
     "context": "I asked about the pizza.",
     "example": "We ordered a large pizza with extra cheese and mushrooms and cut it into eight slices.",
     "distractors": [
-      "equality",
-      "tin",
-      "buffalo"
+      "hamburger",
+      "sausage",
+      "meatball"
     ],
     "synset": "oewn-07889783-n",
     "rev": 1
@@ -424,9 +424,9 @@
     "context": "She told me about the segment.",
     "example": "She peeled the orange and gave each child one segment.",
     "distractors": [
-      "defender",
-      "regiment",
-      "champ"
+      "core",
+      "tier",
+      "clause"
     ],
     "synset": "oewn-09452291-n",
     "rev": 3
@@ -440,9 +440,9 @@
     "context": "They said it was alert.",
     "example": "Drivers must stay alert at night, because animals may suddenly run across the road.",
     "distractors": [
-      "mere",
-      "stable",
-      "nervous"
+      "nervous",
+      "confident",
+      "active"
     ],
     "synset": "oewn-00092165-a",
     "rev": 2
@@ -456,9 +456,9 @@
     "context": "They tried to distinguish them.",
     "example": "The twins look so similar that even their teacher cannot distinguish one from the other.",
     "distractors": [
-      "pant",
-      "cease",
-      "deserve"
+      "equate",
+      "exclude",
+      "assume"
     ],
     "synset": "oewn-00652006-v",
     "rev": 3
@@ -472,9 +472,9 @@
     "context": "They said it was confident.",
     "example": "After months of practice, she felt confident when she walked onto the stage.",
     "distractors": [
-      "ultimate",
-      "selected",
-      "dependent"
+      "adept",
+      "nervous",
+      "victorious"
     ],
     "synset": "oewn-00339715-a",
     "rev": 3
@@ -488,9 +488,9 @@
     "context": "They talked about the inquiry.",
     "example": "After the train accident, the government opened an inquiry to find out what went wrong.",
     "distractors": [
-      "scenario",
-      "biography",
-      "mommy"
+      "evaluation",
+      "interview",
+      "poll"
     ],
     "synset": "oewn-00637971-n",
     "rev": 3
@@ -504,9 +504,9 @@
     "context": "They talked about the buck.",
     "example": "The sandwich cost only five bucks, so I paid with a ten and got change.",
     "distractors": [
-      "assistance",
-      "debris",
-      "diva"
+      "ounce",
+      "dividend",
+      "gram"
     ],
     "synset": "oewn-13417070-n",
     "rev": 1
@@ -520,9 +520,9 @@
     "context": "I asked about the economics.",
     "example": "She studied economics because she wanted to understand why prices rise and fall.",
     "distractors": [
-      "dividend",
-      "entrepreneur",
-      "ditch"
+      "biology",
+      "statistic",
+      "science"
     ],
     "synset": "oewn-06158935-n",
     "rev": 3
@@ -536,9 +536,9 @@
     "context": "It seemed nervous to me.",
     "example": "He felt nervous before the exam, and his hands were shaking.",
     "distractors": [
-      "misleading",
-      "intensive",
-      "alert"
+      "alert",
+      "confident",
+      "dependent"
     ],
     "synset": "oewn-02465209-s",
     "rev": 2
@@ -552,9 +552,9 @@
     "context": "I asked about the lifetime.",
     "example": "My grandfather saw many changes during his lifetime, from the first televisions to smartphones.",
     "distractors": [
-      "chili",
+      "eternity",
       "lifestyle",
-      "outcome"
+      "probation"
     ],
     "synset": "oewn-15165365-n",
     "rev": 2
@@ -568,9 +568,9 @@
     "context": "He remembered the efficiency.",
     "example": "The new machines improved the efficiency of the factory, so orders were finished much sooner.",
     "distractors": [
-      "nominee",
-      "fort",
-      "pleasure"
+      "convenience",
+      "sustainability",
+      "speed"
     ],
     "synset": "oewn-05652372-n",
     "rev": 2
@@ -584,9 +584,9 @@
     "context": "It may comprise this.",
     "example": "The flat comprises two bedrooms, a kitchen, a bathroom and a small living room.",
     "distractors": [
-      "engage",
-      "unfold",
-      "punch"
+      "exclude",
+      "retain",
+      "supersede"
     ],
     "synset": "oewn-02639437-v",
     "rev": 1
@@ -600,9 +600,9 @@
     "context": "He remembered the rugby.",
     "example": "He came home from rugby covered in mud, with the oval ball under his arm.",
     "distractors": [
-      "pig",
-      "dividend",
-      "flank"
+      "innings",
+      "squad",
+      "puck"
     ],
     "synset": "oewn-00472041-n",
     "rev": 3
@@ -616,9 +616,9 @@
     "context": "They wanted to exclude him.",
     "example": "They decided to exclude him from the team because he never came to practice.",
     "distractors": [
-      "misunderstand",
-      "refresh",
-      "retain"
+      "boycott",
+      "distinguish",
+      "comprise"
     ],
     "synset": "oewn-00617464-v",
     "rev": 2

@@ -8,9 +8,9 @@
     "context": "I thought it was playful.",
     "example": "The playful kitten chased a ball of wool around the room all morning.",
     "distractors": [
-      "hurtful",
-      "foreseeable",
-      "submerged"
+      "comical",
+      "obedient",
+      "inventive"
     ],
     "synset": "oewn-02129139-a",
     "rev": 3
@@ -24,9 +24,9 @@
     "context": "He remembered the robotics.",
     "example": "In his robotics class, he built a small machine that can pick up toys and put them away.",
     "distractors": [
-      "citadel",
-      "codex",
-      "catheter"
+      "aeronautics",
+      "biology",
+      "meteorology"
     ],
     "synset": "oewn-06143105-n",
     "rev": 1
@@ -40,9 +40,9 @@
     "context": "I asked about the hairstyle.",
     "example": "Her new hairstyle is so short that I did not recognize her at first.",
     "distractors": [
-      "garnish",
-      "prefecture",
-      "ferret"
+      "moustache",
+      "physique",
+      "decor"
     ],
     "synset": "oewn-05264345-n",
     "rev": 3
@@ -56,9 +56,9 @@
     "context": "They wanted to underline it.",
     "example": "Please underline the most important words in each paragraph with a red pen.",
     "distractors": [
-      "misplace",
-      "toil",
-      "plunder"
+      "annotate",
+      "rewrite",
+      "redact"
     ],
     "synset": "oewn-01006280-v",
     "rev": 2
@@ -72,9 +72,9 @@
     "context": "She told me about the estimation.",
     "example": "By her estimation, the repairs would take about three weeks, but she had not measured everything yet.",
     "distractors": [
-      "connotation",
-      "decomposition",
-      "extremity"
+      "computation",
+      "statistic",
+      "assertion"
     ],
     "synset": "oewn-05811387-n",
     "rev": 2
@@ -88,9 +88,9 @@
     "context": "They wanted to utilise it.",
     "example": "The school decided to utilise the empty room by turning it into a small library.",
     "distractors": [
-      "subside",
-      "foretell",
-      "overdose"
+      "obtain",
+      "retain",
+      "entrust"
     ],
     "synset": "oewn-01161188-v",
     "rev": 1
@@ -104,9 +104,9 @@
     "context": "She called it submerged.",
     "example": "At high tide the rocks are submerged, so boats must be careful not to hit them.",
     "distractors": [
-      "colossal",
-      "renal",
-      "ascending"
+      "bottomless",
+      "vanished",
+      "entangled"
     ],
     "synset": "oewn-02481727-s",
     "rev": 3
@@ -120,9 +120,9 @@
     "context": "They talked about the broccoli.",
     "example": "He steamed some broccoli and served the green pieces with fish and rice.",
     "distractors": [
-      "hillside",
-      "hem",
-      "pedigree"
+      "chili",
+      "watermelon",
+      "cactus"
     ],
     "synset": "oewn-07730735-n",
     "rev": 2
@@ -136,9 +136,9 @@
     "context": "It seemed milky to me.",
     "example": "When you add water to the drink, the clear liquid turns milky and you cannot see through it.",
     "distractors": [
-      "monumental",
-      "gastrointestinal",
-      "unconditional"
+      "grayish",
+      "transparent",
+      "acidic"
     ],
     "synset": "oewn-00436098-s",
     "rev": 2
@@ -152,9 +152,9 @@
     "context": "I thought it was monumental.",
     "example": "Landing on the moon was a monumental achievement that changed how people thought about space.",
     "distractors": [
-      "drenched",
-      "touchy",
-      "chunky"
+      "monotonous",
+      "archaic",
+      "astronomical"
     ],
     "synset": "oewn-02170883-s",
     "rev": 1
@@ -168,9 +168,9 @@
     "context": "They were trespassing there.",
     "example": "The farmer put up a sign warning walkers not to trespass on his fields.",
     "distractors": [
-      "dwindle",
-      "affix",
-      "abstain"
+      "eavesdrop",
+      "plunder",
+      "tiptoe"
     ],
     "synset": "oewn-02577166-v",
     "rev": 3
@@ -184,9 +184,9 @@
     "context": "I asked about the vocalist.",
     "example": "The band has a guitarist and a drummer, but it still needs a vocalist to sing the songs.",
     "distractors": [
-      "ascent",
-      "anthropologist",
-      "dispersion"
+      "reporter",
+      "instructor",
+      "golfer"
     ],
     "synset": "oewn-10619214-n",
     "rev": 1
@@ -200,9 +200,9 @@
     "context": "He remembered the cactus.",
     "example": "I hardly ever water my cactus, because it stores water in its thick stem.",
     "distractors": [
-      "spasm",
-      "daze",
-      "streetcar"
+      "acacia",
+      "lotus",
+      "flax"
     ],
     "synset": "oewn-11862673-n",
     "rev": 3
@@ -216,9 +216,9 @@
     "context": "She told me about the crease.",
     "example": "She ironed the shirt twice, but there was still a crease where it had been folded.",
     "distractors": [
-      "robotics",
-      "discord",
-      "fob"
+      "hem",
+      "bevel",
+      "chevron"
     ],
     "synset": "oewn-13930429-n",
     "rev": 1
@@ -232,9 +232,9 @@
     "context": "They said it was astronomical.",
     "example": "The cost of repairing the old castle was astronomical, so the owners decided to sell it.",
     "distractors": [
-      "gubernatorial",
-      "playful",
-      "censored"
+      "minuscule",
+      "bottomless",
+      "ascending"
     ],
     "synset": "oewn-01386516-s",
     "rev": 3
@@ -248,9 +248,9 @@
     "context": "She called it unconditional.",
     "example": "Parents often feel unconditional love for their children, whatever mistakes they make.",
     "distractors": [
-      "glacial",
-      "directional",
-      "dismal"
+      "involuntary",
+      "inseparable",
+      "invariant"
     ],
     "synset": "oewn-00558935-a",
     "rev": 2
@@ -264,9 +264,9 @@
     "context": "I asked about the fascination.",
     "example": "Her fascination with the stars began when her father gave her a telescope.",
     "distractors": [
-      "gratification",
-      "estimation",
-      "phosphate"
+      "aversion",
+      "awe",
+      "gratification"
     ],
     "synset": "oewn-14431303-n",
     "rev": 2
@@ -280,9 +280,9 @@
     "context": "They wanted to cosplay.",
     "example": "Every year they cosplay as their favourite anime heroes at the comics festival.",
     "distractors": [
-      "counteract",
-      "flutter",
-      "annotate"
+      "sightsee",
+      "imagine",
+      "eavesdrop"
     ],
     "synset": "oewn-91001311-v",
     "rev": 3
@@ -296,9 +296,9 @@
     "context": "I asked about the outage.",
     "example": "The storm caused a power outage, and we had to cook dinner by candlelight.",
     "distractors": [
-      "monoxide",
-      "accolade",
-      "valet"
+      "slowdown",
+      "interference",
+      "onset"
     ],
     "synset": "oewn-07436459-n",
     "rev": 2
@@ -312,9 +312,9 @@
     "context": "I asked about the superpower.",
     "example": "With its huge army and economy, the country became a superpower that could influence events on every continent.",
     "distractors": [
-      "veneer",
-      "vocalist",
-      "catheter"
+      "tyranny",
+      "civilization",
+      "regiment"
     ],
     "synset": "oewn-08194510-n",
     "rev": 1
@@ -328,9 +328,9 @@
     "context": "She told me about the folly.",
     "example": "It would be folly to climb the mountain in this storm without a guide or warm clothes.",
     "distractors": [
-      "gratification",
-      "voicemail",
-      "assortment"
+      "ingenuity",
+      "reluctance",
+      "heresy"
     ],
     "synset": "oewn-04898528-n",
     "rev": 2
@@ -344,9 +344,9 @@
     "context": "They talked about the hillside.",
     "example": "Sheep were eating grass on the steep hillside above the village.",
     "distractors": [
-      "workflow",
-      "broccoli",
-      "rut"
+      "grassland",
+      "reef",
+      "paddy"
     ],
     "synset": "oewn-09326434-n",
     "rev": 2
@@ -360,9 +360,9 @@
     "context": "She told me about the phosphate.",
     "example": "The farmer added phosphate to the poor soil so that his crops would grow better.",
     "distractors": [
-      "kilogram",
-      "cannibal",
-      "connotation"
+      "calcium",
+      "monoxide",
+      "preservative"
     ],
     "synset": "oewn-15006824-n",
     "rev": 2
@@ -376,9 +376,9 @@
     "context": "They wanted to detonate it.",
     "example": "Experts moved everyone away before they used a robot to detonate the old bomb safely.",
     "distractors": [
-      "utilise",
-      "trespass",
-      "fortify"
+      "char",
+      "disassemble",
+      "plunder"
     ],
     "synset": "oewn-00307505-v",
     "rev": 3
@@ -392,9 +392,9 @@
     "context": "They talked about the discord.",
     "example": "The question of who should inherit the house caused discord in the family, and two brothers stopped speaking.",
     "distractors": [
-      "pretext",
-      "slowdown",
-      "ascent"
+      "agitation",
+      "heresy",
+      "aversion"
     ],
     "synset": "oewn-14002549-n",
     "rev": 1
@@ -408,9 +408,9 @@
     "context": "I asked about the ascent.",
     "example": "The ascent to the top of the mountain took six hours, but coming down took only three.",
     "distractors": [
-      "anthropologist",
-      "vocalist",
-      "solace"
+      "excursion",
+      "stretch",
+      "dispersion"
     ],
     "synset": "oewn-00325210-n",
     "rev": 1
@@ -424,9 +424,9 @@
     "context": "She told me about the inclination.",
     "example": "After a long day at work, I had no inclination to cook, so we ordered pizza.",
     "distractors": [
-      "ingenuity",
-      "annexation",
-      "fascination"
+      "reluctance",
+      "outlook",
+      "connotation"
     ],
     "synset": "oewn-06206319-n",
     "rev": 3
@@ -440,9 +440,9 @@
     "context": "They did it wrongly.",
     "example": "The letter was wrongly addressed, so it went to a house in another town.",
     "distractors": [
-      "evenly",
-      "uphill",
-      "seldom"
+      "prematurely",
+      "blatantly",
+      "wisely"
     ],
     "synset": "oewn-00205553-r",
     "rev": 3
@@ -456,9 +456,9 @@
     "context": "She told me about the computation.",
     "example": "The computation was so long that it took the machine three hours to find the answer.",
     "distractors": [
-      "inclination",
-      "abstraction",
-      "deprivation"
+      "statistic",
+      "robotics",
+      "workflow"
     ],
     "synset": "oewn-00870588-n",
     "rev": 3
@@ -472,9 +472,9 @@
     "context": "He remembered the hem.",
     "example": "Her dress was too long, and she kept stepping on the hem as she walked.",
     "distractors": [
-      "lube",
-      "chevron",
-      "outage"
+      "crease",
+      "scarf",
+      "bevel"
     ],
     "synset": "oewn-03518771-n",
     "rev": 2
@@ -488,9 +488,9 @@
     "context": "I asked about the stature.",
     "example": "Her discoveries gave her the stature of a leading scientist, respected all over the world.",
     "distractors": [
-      "lieu",
-      "spruce",
-      "clutter"
+      "pedigree",
+      "affiliation",
+      "grandeur"
     ],
     "synset": "oewn-14461442-n",
     "rev": 3
@@ -504,9 +504,9 @@
     "context": "She told me about the deprivation.",
     "example": "The charity helps children who grow up in deprivation, without enough food or warm clothes.",
     "distractors": [
-      "computation",
-      "agitation",
-      "aversion"
+      "detention",
+      "fatigue",
+      "persecution"
     ],
     "synset": "oewn-14517010-n",
     "rev": 3
@@ -520,9 +520,9 @@
     "context": "She told me about the fleece.",
     "example": "The farmer cut off the sheep's thick fleece in one piece and sold the wool.",
     "distractors": [
-      "cadence",
-      "fascination",
-      "miscarriage"
+      "bristle",
+      "flank",
+      "lac"
     ],
     "synset": "oewn-15129319-n",
     "rev": 2
@@ -536,9 +536,9 @@
     "context": "I asked about the lieu.",
     "example": "She worked on Sunday and took Monday off in lieu of extra pay.",
     "distractors": [
-      "computation",
-      "cheddar",
-      "playback"
+      "milieu",
+      "rut",
+      "vogue"
     ],
     "synset": "oewn-00722683-n",
     "rev": 3
@@ -552,9 +552,9 @@
     "context": "They talked about the kilogram.",
     "example": "The recipe needs one kilogram of potatoes, which is about six large ones.",
     "distractors": [
-      "sardine",
-      "discord",
-      "folly"
+      "ounce",
+      "gram",
+      "centimetre"
     ],
     "synset": "oewn-13746692-n",
     "rev": 2
@@ -568,9 +568,9 @@
     "context": "She told me about the clutter.",
     "example": "There was so much clutter on his desk that he could not find his keys.",
     "distractors": [
-      "binder",
-      "acidity",
-      "housekeeper"
+      "assortment",
+      "clump",
+      "debris"
     ],
     "synset": "oewn-14524151-n",
     "rev": 3
@@ -584,9 +584,9 @@
     "context": "They talked about the binder.",
     "example": "She keeps all her class notes in a blue binder, with a separate section for each subject.",
     "distractors": [
-      "superpower",
-      "understatement",
-      "heresy"
+      "hanger",
+      "divider",
+      "codex"
     ],
     "synset": "oewn-02843474-n",
     "rev": 2
@@ -600,9 +600,9 @@
     "context": "They might misplace it.",
     "example": "I often misplace my glasses and then spend half the morning looking for them.",
     "distractors": [
-      "underline",
-      "plunder",
-      "quash"
+      "redirect",
+      "divest",
+      "entrust"
     ],
     "synset": "oewn-01505740-v",
     "rev": 2
@@ -616,9 +616,9 @@
     "context": "He remembered the spruce.",
     "example": "Snow covered the branches of the tall spruce, and its cones lay on the forest floor.",
     "distractors": [
-      "clump",
-      "watermelon",
-      "bristle"
+      "acacia",
+      "cactus",
+      "lotus"
     ],
     "synset": "oewn-11644982-n",
     "rev": 3

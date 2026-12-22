@@ -8,9 +8,9 @@
     "context": "I thought it was verdant.",
     "example": "After weeks of rain, the dry brown hills had turned into verdant fields full of flowers.",
     "distractors": [
-      "flippant",
-      "rabbinical",
-      "anarchic"
+      "loamy",
+      "riparian",
+      "lustrous"
     ],
     "synset": "oewn-00016685-s",
     "rev": 2
@@ -24,9 +24,9 @@
     "context": "He remembered the underling.",
     "example": "The boss never made coffee himself; he always ordered an underling to do it.",
     "distractors": [
-      "commercialism",
-      "godliness",
-      "otherness"
+      "stalwart",
+      "deportee",
+      "waif"
     ],
     "synset": "oewn-10689430-n",
     "rev": 1
@@ -40,9 +40,9 @@
     "context": "It seemed aberrant to me.",
     "example": "His aberrant behaviour worried his friends, because he had always been so calm and polite before.",
     "distractors": [
-      "ectopic",
-      "disobedient",
-      "matey"
+      "unearthly",
+      "anarchic",
+      "invariant"
     ],
     "synset": "oewn-01600704-s",
     "rev": 2
@@ -56,9 +56,9 @@
     "context": "I thought it was counterintuitive.",
     "example": "It sounds counterintuitive, but adding a new road can sometimes make the traffic worse.",
     "distractors": [
-      "ulcerative",
-      "implacable",
-      "scrupulous"
+      "unfeasible",
+      "abstruse",
+      "unexplainable"
     ],
     "synset": "oewn-01951521-s",
     "rev": 1
@@ -72,9 +72,9 @@
     "context": "I asked about the ribosome.",
     "example": "Each ribosome reads the instructions carried by RNA and uses them to build a protein for the cell.",
     "distractors": [
-      "fishnet",
-      "pickaxe",
-      "woodsman"
+      "cytoskeleton",
+      "melatonin",
+      "monomer"
     ],
     "synset": "oewn-05453970-n",
     "rev": 2
@@ -88,9 +88,9 @@
     "context": "He began to convulse.",
     "example": "The patient had a high fever and began to convulse, so the nurse called for help.",
     "distractors": [
-      "scrounge",
-      "surveil",
-      "overstay"
+      "writhe",
+      "hyperventilate",
+      "stiffen"
     ],
     "synset": "oewn-01894081-v",
     "rev": 3
@@ -104,9 +104,9 @@
     "context": "They tried to carjack him.",
     "example": "Two men tried to carjack her at a red light, but she locked the doors and drove away.",
     "distractors": [
-      "unroll",
-      "surveil",
-      "reword"
+      "waylay",
+      "browbeat",
+      "surveil"
     ],
     "synset": "oewn-01475047-v",
     "rev": 2
@@ -121,8 +121,8 @@
     "example": "The vaccine contains an adjuvant that helps the body produce a stronger response to the virus.",
     "distractors": [
       "anticoagulant",
-      "hypnotist",
-      "mycelium"
+      "preservative",
+      "diluent"
     ],
     "synset": "oewn-02683801-n",
     "rev": 2
@@ -136,9 +136,9 @@
     "context": "I asked about the aerodrome.",
     "example": "The flying club keeps its three light planes at a small aerodrome outside the town.",
     "distractors": [
-      "insole",
-      "waif",
-      "applet"
+      "seaport",
+      "lyceum",
+      "aeronautics"
     ],
     "synset": "oewn-02695091-n",
     "rev": 3
@@ -152,9 +152,9 @@
     "context": "She did it fearlessly.",
     "example": "The firefighter ran fearlessly into the burning house to rescue the old man.",
     "distractors": [
-      "irresponsibly",
       "rashly",
-      "greedily"
+      "contemptuously",
+      "soberly"
     ],
     "synset": "oewn-00201116-r",
     "rev": 1
@@ -168,9 +168,9 @@
     "context": "He remembered the guppy.",
     "example": "The smallest fish in our tank is a guppy with a bright orange tail.",
     "distractors": [
-      "lyceum",
-      "underling",
-      "finality"
+      "sardine",
+      "shad",
+      "flathead"
     ],
     "synset": "oewn-01451235-n",
     "rev": 1
@@ -184,9 +184,9 @@
     "context": "She told me about the bung.",
     "example": "He pulled the bung out of the barrel and the wine poured into the jug.",
     "distractors": [
-      "swordfish",
-      "broomstick",
-      "aerodrome"
+      "thimble",
+      "phial",
+      "insole"
     ],
     "synset": "oewn-02923032-n",
     "rev": 3
@@ -200,9 +200,9 @@
     "context": "They talked about the plover.",
     "example": "We watched a plover run across the wet sand, stopping now and then to pick up a worm.",
     "distractors": [
-      "irresponsibility",
-      "looper",
-      "committal"
+      "curlew",
+      "coot",
+      "thrasher"
     ],
     "synset": "oewn-02025995-n",
     "rev": 2
@@ -216,9 +216,9 @@
     "context": "They talked about the zoologist.",
     "example": "The zoologist spent two years in the forest watching how gorillas care for their young.",
     "distractors": [
-      "tormentor",
-      "consternation",
-      "boozer"
+      "agriculturist",
+      "exterminator",
+      "stargazer"
     ],
     "synset": "oewn-10825826-n",
     "rev": 3
@@ -232,9 +232,9 @@
     "context": "I thought it was disobedient.",
     "example": "The disobedient boy kept running in the corridor although his teacher had told him to stop.",
     "distractors": [
-      "ulcerative",
-      "undignified",
-      "adulterous"
+      "obedient",
+      "flippant",
+      "implacable"
     ],
     "synset": "oewn-01618017-a",
     "rev": 1
@@ -248,9 +248,9 @@
     "context": "He remembered the swordfish.",
     "example": "The fishermen caught a huge swordfish, and its long, sharp bill almost cut the net.",
     "distractors": [
-      "antimony",
-      "megabyte",
-      "agglomeration"
+      "flathead",
+      "cephalopod",
+      "shad"
     ],
     "synset": "oewn-02632346-n",
     "rev": 3
@@ -264,9 +264,9 @@
     "context": "They wanted to unroll it.",
     "example": "He had to unroll the carpet and put heavy books on the corners to keep it flat.",
     "distractors": [
-      "carjack",
-      "innervate",
-      "undersell"
+      "unbox",
+      "disassemble",
+      "affix"
     ],
     "synset": "oewn-01526442-v",
     "rev": 2
@@ -280,9 +280,9 @@
     "context": "They didn't want to overstay.",
     "example": "Visitors who overstay their visas may have to pay a fine when they leave the country.",
     "distractors": [
-      "propound",
-      "overstretch",
-      "carjack"
+      "overspend",
+      "vacillate",
+      "overcompensate"
     ],
     "synset": "oewn-02643550-v",
     "rev": 2
@@ -296,9 +296,9 @@
     "context": "She told me about the lyceum.",
     "example": "In the 1840s, townspeople filled the lyceum every week to hear visiting speakers and musicians.",
     "distractors": [
-      "topside",
-      "meiosis",
-      "sandbank"
+      "yeshiva",
+      "solarium",
+      "vestry"
     ],
     "synset": "oewn-03704057-n",
     "rev": 1
@@ -312,9 +312,9 @@
     "context": "She called it tsarist.",
     "example": "The palace was built in tsarist Russia, long before the last emperor lost his throne.",
     "distractors": [
-      "smokeless",
-      "physiologic",
-      "rabbinical"
+      "gubernatorial",
+      "rabbinical",
+      "doctrinal"
     ],
     "synset": "oewn-02720779-a",
     "rev": 2
@@ -328,9 +328,9 @@
     "context": "She told me about the fishnet.",
     "example": "The dancers wore short black skirts and stockings made of fishnet, with their skin showing through the holes.",
     "distractors": [
-      "largesse",
-      "ribosome",
-      "tallow"
+      "organza",
+      "raffia",
+      "sheepskin"
     ],
     "synset": "oewn-03357474-n",
     "rev": 2
@@ -344,9 +344,9 @@
     "context": "She called it bulbous.",
     "example": "The clown wore huge shoes and a bulbous red nose.",
     "distractors": [
-      "vociferous",
-      "ambidextrous",
-      "trophic"
+      "capacious",
+      "asymmetric",
+      "burry"
     ],
     "synset": "oewn-02049227-s",
     "rev": 3
@@ -360,9 +360,9 @@
     "context": "I thought it was curative.",
     "example": "For centuries, people visited the hot springs because they believed the water had curative powers.",
     "distractors": [
-      "dastardly",
-      "lamentable",
-      "unscripted"
+      "postoperative",
+      "healthful",
+      "sensitized"
     ],
     "synset": "oewn-01169487-s",
     "rev": 3
@@ -376,9 +376,9 @@
     "context": "I thought it was ectopic.",
     "example": "In an ectopic pregnancy, the egg starts to grow outside the womb, which can be very dangerous.",
     "distractors": [
-      "philosophic",
-      "aberrant",
-      "matey"
+      "neoplastic",
+      "enteric",
+      "ulcerative"
     ],
     "synset": "oewn-02727885-a",
     "rev": 2
@@ -392,9 +392,9 @@
     "context": "They said it was lustrous.",
     "example": "She brushed her long, lustrous hair until it shone in the light of the lamp.",
     "distractors": [
-      "striate",
-      "rambunctious",
-      "verdant"
+      "verdant",
+      "grayish",
+      "voluptuous"
     ],
     "synset": "oewn-01817522-s",
     "rev": 2
@@ -408,9 +408,9 @@
     "context": "He remembered the megabyte.",
     "example": "The photo is only one megabyte in size, so you can easily send it by email.",
     "distractors": [
-      "prefab",
-      "sheepskin",
-      "presidium"
+      "terahertz",
+      "kiloton",
+      "diskette"
     ],
     "synset": "oewn-13649707-n",
     "rev": 3
@@ -424,9 +424,9 @@
     "context": "They talked about the snatcher.",
     "example": "The snatcher pulled the bag from her shoulder and disappeared into the crowd before she could shout.",
     "distractors": [
-      "kindergartner",
-      "stargazer",
-      "plover"
+      "looter",
+      "marauder",
+      "exploiter"
     ],
     "synset": "oewn-10635445-n",
     "rev": 2
@@ -440,9 +440,9 @@
     "context": "He remembered the irresponsibility.",
     "example": "Leaving a small child alone near the pool was an act of shocking irresponsibility.",
     "distractors": [
-      "committal",
-      "snatcher",
-      "speciation"
+      "smugness",
+      "messiness",
+      "tenacity"
     ],
     "synset": "oewn-04678103-n",
     "rev": 2
@@ -456,9 +456,9 @@
     "context": "She told me about the wheelbase.",
     "example": "A car with a long wheelbase usually gives a smoother ride and more leg room.",
     "distractors": [
-      "anthracite",
-      "mechanization",
-      "deportee"
+      "stabilizer",
+      "topside",
+      "midline"
     ],
     "synset": "oewn-05094380-n",
     "rev": 3
@@ -472,9 +472,9 @@
     "context": "He remembered the broomstick.",
     "example": "In children's stories, witches fly through the night sky on a broomstick.",
     "distractors": [
-      "bung",
-      "sayonara",
-      "scamp"
+      "pickaxe",
+      "wheelbarrow",
+      "whetstone"
     ],
     "synset": "oewn-02910407-n",
     "rev": 3
@@ -488,9 +488,9 @@
     "context": "She told me about the committal.",
     "example": "Two doctors had to examine the patient before the judge could order his committal to a mental hospital.",
     "distractors": [
-      "anticoagulant",
-      "speciation",
-      "firebrand"
+      "ouster",
+      "dispensation",
+      "legalisation"
     ],
     "synset": "oewn-01168182-n",
     "rev": 2
@@ -504,9 +504,9 @@
     "context": "They said it was dastardly.",
     "example": "In the film, a dastardly villain poisons the king and lets an innocent servant take the blame.",
     "distractors": [
-      "vociferous",
-      "bulbous",
-      "tsarist"
+      "misanthropic",
+      "adulterous",
+      "lamentable"
     ],
     "synset": "oewn-00266631-s",
     "rev": 3
@@ -520,9 +520,9 @@
     "context": "I thought it was raspy.",
     "example": "After shouting all through the match, he could only speak in a raspy whisper.",
     "distractors": [
-      "sardonic",
-      "elegiac",
-      "undesired"
+      "vociferous",
+      "monotonous",
+      "pungent"
     ],
     "synset": "oewn-00300342-s",
     "rev": 3
@@ -536,9 +536,9 @@
     "context": "It seemed ulcerative to me.",
     "example": "The ulcerative disease left painful open sores inside his stomach that took months to heal.",
     "distractors": [
-      "unbuttoned",
-      "counterintuitive",
-      "capacitive"
+      "rheumatoid",
+      "neoplastic",
+      "sebaceous"
     ],
     "synset": "oewn-03154304-a",
     "rev": 1
@@ -552,9 +552,9 @@
     "context": "They talked about the yore.",
     "example": "The old man loved to tell tales of yore about knights, dragons and brave kings.",
     "distractors": [
-      "orthography",
-      "tactician",
-      "solemnity"
+      "kismet",
+      "milieu",
+      "actuality"
     ],
     "synset": "oewn-15146030-n",
     "rev": 3
@@ -568,9 +568,9 @@
     "context": "She told me about the lawman.",
     "example": "In the old western, a brave lawman rides into town to arrest a gang of bank robbers.",
     "distractors": [
-      "swordfish",
-      "bung",
-      "broomstick"
+      "armorer",
+      "alcalde",
+      "woodsman"
     ],
     "synset": "oewn-84105775-n",
     "rev": 3
@@ -584,9 +584,9 @@
     "context": "She told me about the tactician.",
     "example": "The coach is a clever tactician who changes his team's formation to surprise each opponent.",
     "distractors": [
-      "midstream",
-      "yore",
-      "faun"
+      "conversationalist",
+      "agitator",
+      "mixologist"
     ],
     "synset": "oewn-10707852-n",
     "rev": 3
@@ -600,9 +600,9 @@
     "context": "They talked about the keystroke.",
     "example": "The program saves your work after every keystroke, so you never lose a single letter you type.",
     "distractors": [
-      "cluck",
-      "angiogenesis",
-      "sty"
+      "applet",
+      "footer",
+      "diskette"
     ],
     "synset": "oewn-00350346-n",
     "rev": 2
@@ -616,9 +616,9 @@
     "context": "He used to smatter it.",
     "example": "She can smatter French well enough to order lunch, but she cannot follow a real conversation.",
     "distractors": [
-      "waylay",
-      "castigate",
-      "venerate"
+      "reword",
+      "propound",
+      "denominate"
     ],
     "synset": "oewn-00965993-v",
     "rev": 1

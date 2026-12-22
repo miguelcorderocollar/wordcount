@@ -8,9 +8,9 @@
     "context": "They talked about the waif.",
     "example": "In the story, a kind baker takes in a hungry waif who has been sleeping in the street.",
     "distractors": [
-      "cottontail",
-      "deportee",
-      "scamp"
+      "scamp",
+      "preschooler",
+      "preemie"
     ],
     "synset": "oewn-10782743-n",
     "rev": 3
@@ -24,9 +24,9 @@
     "context": "She told me about the weekender.",
     "example": "The village is quiet until Friday evening, when the first weekender arrives from the city.",
     "distractors": [
-      "bullfighter",
-      "pinner",
-      "rapeseed"
+      "innkeeper",
+      "canoeist",
+      "stargazer"
     ],
     "synset": "oewn-10792140-n",
     "rev": 3
@@ -40,9 +40,9 @@
     "context": "I asked about the angiogenesis.",
     "example": "Tumours need a blood supply, so some cancer drugs work by blocking angiogenesis.",
     "distractors": [
-      "extensor",
-      "whippet",
-      "topcoat"
+      "meiosis",
+      "thrombosis",
+      "reuptake"
     ],
     "synset": "oewn-13453165-n",
     "rev": 2
@@ -56,9 +56,9 @@
     "context": "She told me about the legalisation.",
     "example": "Since the legalisation of electric scooters on public roads, many more people ride them to work.",
     "distractors": [
-      "stigmatization",
-      "weekender",
-      "flotsam"
+      "dispensation",
+      "novation",
+      "destabilization"
     ],
     "synset": "oewn-01197870-n",
     "rev": 3
@@ -72,9 +72,9 @@
     "context": "They talked about the applet.",
     "example": "The web page used a small applet to let visitors play chess in their browser.",
     "distractors": [
-      "midstream",
-      "blain",
-      "blacktop"
+      "diskette",
+      "digitizer",
+      "minicomputer"
     ],
     "synset": "oewn-06582823-n",
     "rev": 3
@@ -88,9 +88,9 @@
     "context": "She called it undignified.",
     "example": "The mayor slipped on the ice and made an undignified landing on his bottom in front of everyone.",
     "distractors": [
-      "unadorned",
-      "untainted",
-      "unfeasible"
+      "flippant",
+      "presumptuous",
+      "crotchety"
     ],
     "synset": "oewn-00755913-a",
     "rev": 1
@@ -104,9 +104,9 @@
     "context": "It seemed unfeasible to me.",
     "example": "Building a bridge there proved unfeasible because the water was too deep and the cost far too high.",
     "distractors": [
-      "girlish",
-      "untainted",
-      "multiethnic"
+      "unsubstantiated",
+      "unexplainable",
+      "counterintuitive"
     ],
     "synset": "oewn-01829060-s",
     "rev": 1
@@ -120,9 +120,9 @@
     "context": "I asked about the welter.",
     "example": "Lost in a welter of forms, emails and phone calls, she forgot what she had been trying to do.",
     "distractors": [
-      "presbyter",
-      "ardor",
-      "misanthrope"
+      "milieu",
+      "mote",
+      "flotsam"
     ],
     "synset": "oewn-14524151-n",
     "rev": 2
@@ -136,9 +136,9 @@
     "context": "She told me about the kindergartner.",
     "example": "The kindergartner proudly showed her parents the first letters she had learned to write at school.",
     "distractors": [
-      "stargazer",
-      "welter",
-      "armorer"
+      "preemie",
+      "scamp",
+      "waif"
     ],
     "synset": "oewn-10485626-n",
     "rev": 2
@@ -152,9 +152,9 @@
     "context": "He remembered the manse.",
     "example": "The new minister and his family moved into the manse beside the church.",
     "distractors": [
-      "tableland",
-      "niceness",
-      "topside"
+      "vestry",
+      "bedsit",
+      "houseboat"
     ],
     "synset": "oewn-03724474-n",
     "rev": 1
@@ -169,8 +169,8 @@
     "example": "Eye colour is heritable, so children often have the same colour as one of their parents.",
     "distractors": [
       "adoptable",
-      "burry",
-      "unexplainable"
+      "returnable",
+      "curative"
     ],
     "synset": "oewn-01316883-a",
     "rev": 3
@@ -184,9 +184,9 @@
     "context": "She did it reflexively.",
     "example": "When the ball flew towards his face, he reflexively raised his hands to block it.",
     "distractors": [
-      "amusingly",
+      "indifferently",
       "precariously",
-      "operatively"
+      "fearlessly"
     ],
     "synset": "oewn-00193383-r",
     "rev": 2
@@ -200,9 +200,9 @@
     "context": "They did it sensitively.",
     "example": "The teacher spoke sensitively to the boy about his poor marks, careful not to upset him.",
     "distractors": [
-      "extravagantly",
-      "qualitatively",
-      "credibly"
+      "dispassionately",
+      "soberly",
+      "prettily"
     ],
     "synset": "oewn-00379694-r",
     "rev": 3
@@ -216,9 +216,9 @@
     "context": "They seemed to innervate it.",
     "example": "Several nerves innervate the hand, allowing it to feel touch and make precise movements.",
     "distractors": [
-      "reunify",
-      "rededicate",
-      "instantiate"
+      "strangulate",
+      "overstretch",
+      "palpitate"
     ],
     "synset": "oewn-02231488-v",
     "rev": 2
@@ -232,9 +232,9 @@
     "context": "They said it was sensitized.",
     "example": "After years of working with the glue, his sensitized skin turned red whenever he touched it.",
     "distractors": [
-      "umpteenth",
-      "sunless",
-      "neurobiological"
+      "infertile",
+      "curative",
+      "anorexic"
     ],
     "synset": "oewn-02369499-s",
     "rev": 3
@@ -248,9 +248,9 @@
     "context": "They talked about the toucan.",
     "example": "High in the rainforest tree, a toucan used its huge orange beak to pick fruit.",
     "distractors": [
-      "sandbank",
-      "topside",
-      "handbill"
+      "lory",
+      "thrasher",
+      "curlew"
     ],
     "synset": "oewn-01846024-n",
     "rev": 1
@@ -264,9 +264,9 @@
     "context": "They said it was girlish.",
     "example": "At eighty, my grandmother still has a girlish giggle that makes her sound about ten years old.",
     "distractors": [
-      "unfeasible",
-      "untainted",
-      "misanthropic"
+      "rambunctious",
+      "matey",
+      "drowsy"
     ],
     "synset": "oewn-01653140-s",
     "rev": 1
@@ -280,9 +280,9 @@
     "context": "She called it lamentable.",
     "example": "The house was in a lamentable state, with broken windows and water running down the walls.",
     "distractors": [
-      "returnable",
-      "heritable",
-      "vociferous"
+      "mortifying",
+      "elegiac",
+      "inimical"
     ],
     "synset": "oewn-01130672-s",
     "rev": 3
@@ -296,9 +296,9 @@
     "context": "I asked about the midstream.",
     "example": "The boat stopped in midstream, too far from either bank for anyone to jump off.",
     "distractors": [
-      "whetstone",
-      "chambermaid",
-      "waif"
+      "sandbank",
+      "outfall",
+      "promontory"
     ],
     "synset": "oewn-09377408-n",
     "rev": 3
@@ -312,9 +312,9 @@
     "context": "They talked about the stargazer.",
     "example": "On clear nights the keen stargazer took her telescope up the hill to look at the planets.",
     "distractors": [
-      "armorer",
-      "kindergartner",
-      "beeper"
+      "mapper",
+      "zoologist",
+      "hypnotist"
     ],
     "synset": "oewn-09837748-n",
     "rev": 2
@@ -328,9 +328,9 @@
     "context": "She told me about the topside.",
     "example": "The crew painted the topside of the ship white and the part below the waterline red.",
     "distractors": [
-      "glucosamine",
-      "naris",
-      "internee"
+      "soffit",
+      "flotsam",
+      "yawl"
     ],
     "synset": "oewn-04463106-n",
     "rev": 1
@@ -344,9 +344,9 @@
     "context": "They wanted to instantiate it.",
     "example": "The two stories instantiate the same theme, each showing a different person who learns to forgive.",
     "distractors": [
-      "innervate",
-      "propound",
-      "undersell"
+      "universalize",
+      "denominate",
+      "propound"
     ],
     "synset": "oewn-02160229-v",
     "rev": 2
@@ -360,9 +360,9 @@
     "context": "They did it amusingly.",
     "example": "She amusingly described her terrible holiday, and soon the whole table was laughing.",
     "distractors": [
-      "operatively",
-      "reflexively",
-      "axially"
+      "foolishly",
+      "prettily",
+      "tactfully"
     ],
     "synset": "oewn-00094727-r",
     "rev": 2
@@ -376,9 +376,9 @@
     "context": "They did it extravagantly.",
     "example": "They spent extravagantly on the wedding and were still paying for it five years later.",
     "distractors": [
-      "sensitively",
-      "qualitatively",
-      "greedily"
+      "greedily",
+      "foolishly",
+      "gratis"
     ],
     "synset": "oewn-00337069-r",
     "rev": 3
@@ -392,9 +392,9 @@
     "context": "She told me about the rapeseed.",
     "example": "The farm presses its own rapeseed to make a golden oil for cooking.",
     "distractors": [
-      "trilby",
-      "triplicate",
-      "echolocation"
+      "vetch",
+      "tallow",
+      "raffia"
     ],
     "synset": "oewn-11900364-n",
     "rev": 2
@@ -408,9 +408,9 @@
     "context": "I asked about the presidium.",
     "example": "When the full assembly was not meeting, the presidium made decisions in its place.",
     "distractors": [
-      "curlew",
-      "hypochondriac",
-      "reuptake"
+      "yeshiva",
+      "jati",
+      "rulership"
     ],
     "synset": "oewn-08344320-n",
     "rev": 3
@@ -424,9 +424,9 @@
     "context": "They began to vacillate.",
     "example": "He continued to vacillate between the two jobs until both companies had chosen somebody else.",
     "distractors": [
-      "instantiate",
+      "disincline",
       "overcompensate",
-      "fluoridate"
+      "overstay"
     ],
     "synset": "oewn-02711906-v",
     "rev": 3
@@ -440,9 +440,9 @@
     "context": "He remembered the largesse.",
     "example": "Thanks to the largesse of a wealthy former student, the school built a new library.",
     "distractors": [
-      "dolman",
-      "tallow",
-      "goldenrod"
+      "felicitation",
+      "statesmanship",
+      "candor"
     ],
     "synset": "oewn-04839947-n",
     "rev": 2
@@ -456,9 +456,9 @@
     "context": "She called it mortifying.",
     "example": "It was mortifying to realise that I had called my new boss by the wrong name all day.",
     "distractors": [
-      "dispirited",
-      "unfeasible",
-      "girlish"
+      "nightmarish",
+      "backbreaking",
+      "lamentable"
     ],
     "synset": "oewn-01808452-s",
     "rev": 2
@@ -472,9 +472,9 @@
     "context": "They said it was vociferous.",
     "example": "The plan to close the library met vociferous protests from parents, who shouted throughout the meeting.",
     "distractors": [
-      "returnable",
-      "lamentable",
-      "ambidextrous"
+      "voracious",
+      "sardonic",
+      "implacable"
     ],
     "synset": "oewn-01926766-s",
     "rev": 3
@@ -488,9 +488,9 @@
     "context": "He remembered the tallow.",
     "example": "Before electric light, many families burned cheap candles made from tallow instead of wax.",
     "distractors": [
-      "peephole",
-      "largesse",
-      "domine"
+      "sheepskin",
+      "blacktop",
+      "slurry"
     ],
     "synset": "oewn-15087035-n",
     "rev": 2
@@ -504,9 +504,9 @@
     "context": "She told me about the cephalopod.",
     "example": "The squid is a cephalopod that can shoot out dark ink to escape its enemies.",
     "distractors": [
-      "biofeedback",
-      "beatnik",
-      "solarium"
+      "crustacean",
+      "nudibranch",
+      "hydroid"
     ],
     "synset": "oewn-01970956-n",
     "rev": 2
@@ -520,9 +520,9 @@
     "context": "She told me about the prefab.",
     "example": "Their first home was a prefab that arrived on a truck and was put together in two days.",
     "distractors": [
-      "pachinko",
-      "poinsettia",
-      "lockstep"
+      "houseboat",
+      "solarium",
+      "bedsit"
     ],
     "synset": "oewn-04005422-n",
     "rev": 3
@@ -536,9 +536,9 @@
     "context": "He remembered the titration.",
     "example": "In the titration, she added the base drop by drop until the acid turned pink, then calculated its concentration.",
     "distractors": [
-      "albinism",
-      "otherness",
-      "toucan"
+      "urinalysis",
+      "echolocation",
+      "chemotaxis"
     ],
     "synset": "oewn-00649480-n",
     "rev": 1
@@ -552,9 +552,9 @@
     "context": "He remembered the mapper.",
     "example": "The mapper walked every path in the valley and marked each one on her drawing.",
     "distractors": [
-      "welter",
-      "kindergartner",
-      "weekender"
+      "prospector",
+      "bookbinder",
+      "tactician"
     ],
     "synset": "oewn-10462147-n",
     "rev": 3
@@ -568,9 +568,9 @@
     "context": "I asked about the commercialism.",
     "example": "Many people dislike the commercialism of Christmas, when shops push us to buy more and more.",
     "distractors": [
-      "bookbinding",
-      "supernatant",
-      "rubidium"
+      "nihilism",
+      "electioneering",
+      "mechanization"
     ],
     "synset": "oewn-01092370-n",
     "rev": 1
@@ -584,9 +584,9 @@
     "context": "She called it philosophic.",
     "example": "The book explores philosophic questions, such as whether we can ever know anything for certain.",
     "distractors": [
-      "enteric",
-      "efferent",
-      "homonymous"
+      "doctrinal",
+      "metaphoric",
+      "neurobiological"
     ],
     "synset": "oewn-02869320-a",
     "rev": 2
@@ -600,9 +600,9 @@
     "context": "She called it physiologic.",
     "example": "A faster heartbeat during exercise is a normal physiologic response, not a sign of disease.",
     "distractors": [
-      "enteric",
       "philosophic",
-      "rambunctious"
+      "neurobiological",
+      "postoperative"
     ],
     "synset": "oewn-01784103-s",
     "rev": 2
@@ -616,9 +616,9 @@
     "context": "I thought it was unearthly.",
     "example": "An unearthly glow filled the empty house, though there was no lamp or moon to explain it.",
     "distractors": [
-      "alliterative",
-      "intramuscular",
-      "maintainable"
+      "godforsaken",
+      "nightmarish",
+      "sunless"
     ],
     "synset": "oewn-01579817-s",
     "rev": 2

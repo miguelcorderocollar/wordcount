@@ -8,9 +8,9 @@
     "context": "It seemed mean to me.",
     "example": "It was mean of him to laugh at her drawing in front of everyone.",
     "distractors": [
-      "perfect",
-      "straight",
-      "active"
+      "nervous",
+      "misleading",
+      "absurd"
     ],
     "synset": "oewn-01592194-s",
     "rev": 3
@@ -24,9 +24,9 @@
     "context": "They talked about the team.",
     "example": "Our team won the football match because everyone passed the ball well.",
     "distractors": [
-      "break",
-      "interview",
-      "example"
+      "household",
+      "constituency",
+      "civilization"
     ],
     "synset": "oewn-08225481-n",
     "rev": 2
@@ -40,9 +40,9 @@
     "context": "They wanted to talk.",
     "example": "My sister and I talk on the phone every evening about our day.",
     "distractors": [
-      "move",
-      "inspire",
-      "adopt"
+      "agree",
+      "rewrite",
+      "misunderstand"
     ],
     "synset": "oewn-00964479-v",
     "rev": 2
@@ -56,9 +56,9 @@
     "context": "They wanted to move.",
     "example": "Please move to the other side of the room so everyone can see the screen.",
     "distractors": [
-      "talk",
-      "pant",
-      "exclude"
+      "hurry",
+      "unfold",
+      "cease"
     ],
     "synset": "oewn-01839438-v",
     "rev": 2
@@ -72,9 +72,9 @@
     "context": "He remembered the care.",
     "example": "After the operation, he needed care day and night, so a nurse stayed at his home.",
     "distractors": [
-      "coach",
-      "pleasure",
-      "handle"
+      "conservation",
+      "injection",
+      "evaluation"
     ],
     "synset": "oewn-00656128-n",
     "rev": 1
@@ -88,9 +88,9 @@
     "context": "They said it was close.",
     "example": "The shop is so close to our house that we can walk there in two minutes.",
     "distractors": [
-      "involved",
-      "stable",
-      "overall"
+      "removed",
+      "straight",
+      "least"
     ],
     "synset": "oewn-00448955-a",
     "rev": 2
@@ -104,9 +104,9 @@
     "context": "He remembered the break.",
     "example": "After two hours of study, we took a break and had some coffee.",
     "distractors": [
-      "word",
-      "shadow",
-      "cream"
+      "breakdown",
+      "innings",
+      "breakup"
     ],
     "synset": "oewn-01064921-n",
     "rev": 2
@@ -120,9 +120,9 @@
     "context": "They did it, however.",
     "example": "The hotel was old and rather small; however, the rooms were clean and very comfortable.",
     "distractors": [
-      "immediately",
-      "slightly",
-      "naturally"
+      "either",
+      "actually",
+      "typically"
     ],
     "synset": "oewn-00027761-r",
     "rev": 1
@@ -136,9 +136,9 @@
     "context": "They talked about the word.",
     "example": "She looked up the word in a dictionary because she did not know its meaning.",
     "distractors": [
-      "risk",
-      "airport",
-      "team"
+      "assertion",
+      "segment",
+      "statute"
     ],
     "synset": "oewn-06297048-n",
     "rev": 2
@@ -152,9 +152,9 @@
     "context": "I asked about the everything.",
     "example": "She packed everything she owned into two bags and left the room completely empty.",
     "distractors": [
-      "option",
-      "buck",
-      "position"
+      "eternity",
+      "fraction",
+      "lifetime"
     ],
     "synset": "oewn-90004801-n",
     "rev": 1
@@ -168,8 +168,8 @@
     "context": "They actually did it.",
     "example": "He looks about thirty, but he is actually nearly fifty years old.",
     "distractors": [
-      "slowly",
-      "strictly",
+      "typically",
+      "however",
       "naturally"
     ],
     "synset": "oewn-00150568-r",
@@ -184,9 +184,9 @@
     "context": "I asked about the kid.",
     "example": "When I was a kid, I played outside with my friends every afternoon.",
     "distractors": [
-      "household",
-      "north",
-      "tire"
+      "mommy",
+      "champ",
+      "auntie"
     ],
     "synset": "oewn-09937051-n",
     "rev": 3
@@ -200,9 +200,9 @@
     "context": "I thought it was least.",
     "example": "Of the three workers, Tom had the least experience, so he asked the most questions.",
     "distractors": [
-      "close",
-      "various",
-      "similar"
+      "mere",
+      "ultimate",
+      "superior"
     ],
     "synset": "oewn-01560454-a",
     "rev": 3
@@ -216,9 +216,9 @@
     "context": "He remembered the university.",
     "example": "She is studying medicine at a university in the north of the country.",
     "distractors": [
-      "dog",
-      "north",
-      "crown"
+      "library",
+      "cathedral",
+      "theater"
     ],
     "synset": "oewn-08303490-n",
     "rev": 3
@@ -232,9 +232,9 @@
     "context": "They did it often.",
     "example": "We often eat at that small restaurant because it is close to our home.",
     "distractors": [
-      "either",
-      "closely",
-      "actually"
+      "recently",
+      "slightly",
+      "immediately"
     ],
     "synset": "oewn-00035445-r",
     "rev": 3
@@ -248,9 +248,9 @@
     "context": "He remembered the south.",
     "example": "In autumn, many birds fly from the cold north to the warmer south.",
     "distractors": [
-      "example",
-      "mate",
-      "science"
+      "north",
+      "port",
+      "core"
     ],
     "synset": "oewn-13858098-n",
     "rev": 2
@@ -264,9 +264,9 @@
     "context": "He remembered the example.",
     "example": "The teacher said that a lemon is a good example of a sour fruit.",
     "distractors": [
-      "south",
-      "language",
-      "jump"
+      "statistic",
+      "option",
+      "scenario"
     ],
     "synset": "oewn-05828980-n",
     "rev": 2
@@ -280,9 +280,9 @@
     "context": "She told me about the north.",
     "example": "The birds fly south in winter and return to the north in spring.",
     "distractors": [
-      "poll",
-      "university",
-      "dog"
+      "south",
+      "position",
+      "port"
     ],
     "synset": "oewn-13857626-n",
     "rev": 3
@@ -296,9 +296,9 @@
     "context": "I asked about the position.",
     "example": "The sailors used the stars to work out the position of their ship on the map.",
     "distractors": [
-      "everything",
-      "prince",
-      "option"
+      "destination",
+      "core",
+      "landscape"
     ],
     "synset": "oewn-08639173-n",
     "rev": 1
@@ -312,9 +312,9 @@
     "context": "They didn't do it either.",
     "example": "I don't like coffee, and my brother doesn't like it either.",
     "distractors": [
-      "often",
-      "recently",
-      "however"
+      "however",
+      "seldom",
+      "actually"
     ],
     "synset": "oewn-00025252-r",
     "rev": 3
@@ -328,9 +328,9 @@
     "context": "I saw them march.",
     "example": "The soldiers had to march ten miles in the rain before they could rest.",
     "distractors": [
-      "imagine",
-      "distinguish",
-      "agree"
+      "leap",
+      "depart",
+      "pant"
     ],
     "synset": "oewn-02000767-v",
     "rev": 3
@@ -344,9 +344,9 @@
     "context": "He remembered the dog.",
     "example": "Our dog barks and runs to the door whenever someone rings the bell.",
     "distractors": [
-      "stretch",
-      "port",
-      "language"
+      "pig",
+      "hen",
+      "buffalo"
     ],
     "synset": "oewn-02086723-n",
     "rev": 3
@@ -360,9 +360,9 @@
     "context": "They seemed to agree with us.",
     "example": "I agree with you that the first film was much better than the second.",
     "distractors": [
-      "reveal",
-      "struggle",
-      "deserve"
+      "assume",
+      "misunderstand",
+      "equate"
     ],
     "synset": "oewn-00807038-v",
     "rev": 3
@@ -376,9 +376,9 @@
     "context": "She called it similar.",
     "example": "The two coats look similar, but one is slightly longer than the other.",
     "distractors": [
-      "overall",
-      "alert",
-      "involved"
+      "various",
+      "perfect",
+      "fuzzy"
     ],
     "synset": "oewn-02078824-a",
     "rev": 2
@@ -392,9 +392,9 @@
     "context": "I thought it was perfect.",
     "example": "She answered every question correctly and got a perfect score on the test.",
     "distractors": [
-      "mean",
-      "straight",
-      "similar"
+      "remarkable",
+      "prestigious",
+      "superior"
     ],
     "synset": "oewn-01753804-a",
     "rev": 3
@@ -408,9 +408,9 @@
     "context": "I thought it was likely.",
     "example": "Dark clouds are coming this way, so rain is likely this afternoon.",
     "distractors": [
-      "various",
-      "least",
-      "selected"
+      "unlikely",
+      "confident",
+      "emerging"
     ],
     "synset": "oewn-01414308-a",
     "rev": 3
@@ -424,9 +424,9 @@
     "context": "They talked about the science.",
     "example": "In science we learned why ice floats and how plants make their own food.",
     "distractors": [
-      "handle",
-      "squad",
-      "coach"
+      "economics",
+      "magic",
+      "mythology"
     ],
     "synset": "oewn-06008975-n",
     "rev": 1
@@ -440,9 +440,9 @@
     "context": "He remembered the language.",
     "example": "She speaks French at home, but English is the language she uses at work.",
     "distractors": [
-      "south",
-      "handle",
-      "fort"
+      "clause",
+      "mythology",
+      "assertion"
     ],
     "synset": "oewn-06293304-n",
     "rev": 2
@@ -456,9 +456,9 @@
     "context": "She told me about the risk.",
     "example": "If you leave your bike unlocked, there is a risk that somebody will steal it.",
     "distractors": [
-      "peace",
-      "word",
-      "team"
+      "scenario",
+      "handicap",
+      "limitation"
     ],
     "synset": "oewn-14565454-n",
     "rev": 2
@@ -472,9 +472,9 @@
     "context": "They talked about the coach.",
     "example": "The coach made the players practise their passing for an hour before the big match.",
     "distractors": [
-      "care",
-      "option",
-      "core"
+      "umpire",
+      "supervisor",
+      "wrestler"
     ],
     "synset": "oewn-09951098-n",
     "rev": 1
@@ -488,9 +488,9 @@
     "context": "I thought it was various.",
     "example": "The shop sells shirts in various colours, from pale yellow to dark green.",
     "distractors": [
-      "least",
-      "likely",
-      "confident"
+      "similar",
+      "selected",
+      "overall"
     ],
     "synset": "oewn-02074895-s",
     "rev": 3
@@ -504,9 +504,9 @@
     "context": "They said it was involved.",
     "example": "Many parents are involved in the school and help at its events.",
     "distractors": [
-      "similar",
-      "close",
-      "overall"
+      "removed",
+      "dependent",
+      "selected"
     ],
     "synset": "oewn-01518910-a",
     "rev": 2
@@ -520,9 +520,9 @@
     "context": "She told me about the speed.",
     "example": "The train travels at a speed of 200 kilometres an hour.",
     "distractors": [
-      "improvement",
-      "peace",
-      "library"
+      "torque",
+      "turnover",
+      "wavelength"
     ],
     "synset": "oewn-15307914-n",
     "rev": 2
@@ -536,9 +536,9 @@
     "context": "He remembered the option.",
     "example": "You can go by bus or by train, but the train is the faster option.",
     "distractors": [
-      "prince",
-      "position",
-      "care"
+      "example",
+      "outcome",
+      "intent"
     ],
     "synset": "oewn-05798949-n",
     "rev": 1
@@ -552,9 +552,9 @@
     "context": "I asked about the handle.",
     "example": "The handle of the pan was so hot that she had to pick it up with a cloth.",
     "distractors": [
-      "science",
-      "pool",
-      "pizza"
+      "brace",
+      "roller",
+      "piston"
     ],
     "synset": "oewn-03491080-n",
     "rev": 1
@@ -568,9 +568,9 @@
     "context": "It seemed straight to me.",
     "example": "Use a ruler to draw a straight line from one corner to the other.",
     "distractors": [
-      "mean",
-      "perfect",
-      "likely"
+      "close",
+      "stable",
+      "transparent"
     ],
     "synset": "oewn-02318575-a",
     "rev": 3
@@ -584,9 +584,9 @@
     "context": "She told me about the interview.",
     "example": "In her interview for the job, she was asked about her past work.",
     "distractors": [
-      "break",
-      "outcome",
-      "efficiency"
+      "poll",
+      "inquiry",
+      "midterm"
     ],
     "synset": "oewn-07210735-n",
     "rev": 2
@@ -600,9 +600,9 @@
     "context": "They talked about the peace.",
     "example": "After ten years of war, the two countries finally lived in peace.",
     "distractors": [
-      "speed",
-      "risk",
-      "library"
+      "equality",
+      "goodwill",
+      "affiliation"
     ],
     "synset": "oewn-13993683-n",
     "rev": 2
@@ -616,8 +616,8 @@
     "context": "They did it recently.",
     "example": "They recently moved to a new flat, so there are still boxes everywhere.",
     "distractors": [
-      "slowly",
-      "closely",
+      "immediately",
+      "seldom",
       "often"
     ],
     "synset": "oewn-00108184-r",
@@ -632,9 +632,9 @@
     "context": "They wanted to reveal it.",
     "example": "After weeks of silence, she decided to reveal the name of the winner.",
     "distractors": [
-      "agree",
-      "obtain",
-      "assume"
+      "inspire",
+      "misunderstand",
+      "exclude"
     ],
     "synset": "oewn-00935783-v",
     "rev": 3

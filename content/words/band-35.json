@@ -8,9 +8,9 @@
     "context": "I asked about the expansiveness.",
     "example": "After a good meal, his usual silence gave way to a warm expansiveness.",
     "distractors": [
-      "landside",
-      "propinquity",
-      "cartage"
+      "courtliness",
+      "receptivity",
+      "ambitiousness"
     ],
     "synset": "oewn-04658366-n",
     "rev": 3
@@ -24,9 +24,9 @@
     "context": "They talked about the fadeout.",
     "example": "The song ends with a long fadeout, the music growing softer until there is only silence.",
     "distractors": [
-      "nasopharynx",
-      "urokinase",
-      "estriol"
+      "elision",
+      "disjuncture",
+      "recessional"
     ],
     "synset": "oewn-07350814-n",
     "rev": 1
@@ -40,9 +40,9 @@
     "context": "I asked about the pompon.",
     "example": "Her knitted hat had a big red pompon on top that bounced when she ran.",
     "distractors": [
-      "trichinosis",
-      "elemi",
-      "plantlet"
+      "riband",
+      "placket",
+      "eyeshade"
     ],
     "synset": "oewn-03987092-n",
     "rev": 3
@@ -56,9 +56,9 @@
     "context": "It seemed apocrine to me.",
     "example": "The apocrine glands under the arms become active when children reach their teens.",
     "distractors": [
-      "monotypic",
-      "thready",
-      "ascetical"
+      "efferent",
+      "azygos",
+      "pulmonic"
     ],
     "synset": "oewn-00099382-a",
     "rev": 3
@@ -72,9 +72,9 @@
     "context": "They talked about the bronchospasm.",
     "example": "Cold air can cause a bronchospasm in people with asthma, making it hard for them to breathe.",
     "distractors": [
-      "phlebitis",
-      "camarilla",
-      "poinciana"
+      "mydriasis",
+      "athetosis",
+      "saccade"
     ],
     "synset": "oewn-00227378-n",
     "rev": 2
@@ -88,9 +88,9 @@
     "context": "It seemed monotypic to me.",
     "example": "The genus is monotypic, so this small tree has no other species beside it.",
     "distractors": [
-      "apocrine",
-      "impolitic",
-      "unobjectionable"
+      "pleomorphic",
+      "univalent",
+      "heterogenous"
     ],
     "synset": "oewn-02776737-a",
     "rev": 3
@@ -104,9 +104,9 @@
     "context": "She told me about the landside.",
     "example": "We said goodbye on the landside, because only passengers could go through security.",
     "distractors": [
-      "kilocalorie",
-      "epiphenomenon",
-      "bronchospasm"
+      "coastland",
+      "stockroom",
+      "gatepost"
     ],
     "synset": "oewn-03645770-n",
     "rev": 3
@@ -120,9 +120,9 @@
     "context": "It started to aquaplane.",
     "example": "The car began to aquaplane on the flooded motorway, and the driver could not steer.",
     "distractors": [
-      "bouse",
-      "magnetise",
-      "unweave"
+      "sparge",
+      "exfiltrate",
+      "palpitate"
     ],
     "synset": "oewn-01960371-v",
     "rev": 2
@@ -136,9 +136,9 @@
     "context": "She told me about the grandnephew.",
     "example": "My sister's daughter has just had a baby boy, so I now have a grandnephew.",
     "distractors": [
-      "hyson",
-      "qoph",
-      "prepuce"
+      "premie",
+      "peeress",
+      "bondman"
     ],
     "synset": "oewn-10165522-n",
     "rev": 1
@@ -152,9 +152,9 @@
     "context": "They talked about the handgrip.",
     "example": "The rubber handgrip on my bike had worn away, so my palms hurt after long rides.",
     "distractors": [
-      "gatepost",
-      "chilblains",
-      "thymosin"
+      "clevis",
+      "secateurs",
+      "gatepost"
     ],
     "synset": "oewn-03491080-n",
     "rev": 3
@@ -168,9 +168,9 @@
     "context": "I asked about the ammeter.",
     "example": "The students connected an ammeter to the circuit to see how much current was flowing.",
     "distractors": [
-      "loiterer",
-      "mudskipper",
-      "playgoer"
+      "electrometer",
+      "electrocardiograph",
+      "interrupter"
     ],
     "synset": "oewn-02705848-n",
     "rev": 2
@@ -184,9 +184,9 @@
     "context": "It seemed barehanded to me.",
     "example": "The fan made a barehanded catch and then shook his stinging fingers.",
     "distractors": [
-      "unmarred",
-      "cylindric",
-      "pleomorphic"
+      "backbreaking",
+      "graceless",
+      "unprompted"
     ],
     "synset": "oewn-00144469-s",
     "rev": 3
@@ -200,9 +200,9 @@
     "context": "They talked about the cartage.",
     "example": "The price of the bricks includes cartage from the factory to the building site.",
     "distractors": [
-      "expansiveness",
-      "labetalol",
-      "lagomorph"
+      "needlecraft",
+      "corvee",
+      "bookbinding"
     ],
     "synset": "oewn-01108023-n",
     "rev": 3
@@ -216,9 +216,9 @@
     "context": "He remembered the largeness.",
     "example": "The largeness of the hall surprised us, as the building looked small from outside.",
     "distractors": [
-      "filthiness",
-      "tautness",
-      "druidism"
+      "roundedness",
+      "hairiness",
+      "sonority"
     ],
     "synset": "oewn-05111246-n",
     "rev": 2
@@ -232,9 +232,9 @@
     "context": "I asked about the limonite.",
     "example": "The yellow-brown stain on the rock was limonite, a sign that iron was present.",
     "distractors": [
-      "raunch",
-      "handgrip",
-      "milliwatt"
+      "wolframite",
+      "almandine",
+      "diorite"
     ],
     "synset": "oewn-14961939-n",
     "rev": 3
@@ -248,9 +248,9 @@
     "context": "She told me about the phimosis.",
     "example": "The doctor explained that phimosis, a tight foreskin, is normal in babies and usually goes away as a boy grows.",
     "distractors": [
-      "flavivirus",
-      "kalmia",
-      "lyssavirus"
+      "paronychia",
+      "phlebitis",
+      "lymphangioma"
     ],
     "synset": "oewn-14533185-n",
     "rev": 2
@@ -264,9 +264,9 @@
     "context": "She told me about the prepuce.",
     "example": "The doctor explained that circumcision is an operation to remove the prepuce.",
     "distractors": [
-      "anamnesis",
-      "backwoodsman",
-      "cyprinid"
+      "nasopharynx",
+      "albuginea",
+      "naris"
     ],
     "synset": "oewn-05534590-n",
     "rev": 1
@@ -280,9 +280,9 @@
     "context": "I asked about the squeamishness.",
     "example": "His squeamishness about blood meant that he could never become a surgeon.",
     "distractors": [
-      "eyeshade",
-      "rorqual",
-      "farsightedness"
+      "irascibility",
+      "diffidence",
+      "spitefulness"
     ],
     "synset": "oewn-04904329-n",
     "rev": 2
@@ -296,9 +296,9 @@
     "context": "He remembered the wellpoint.",
     "example": "The builders used a wellpoint to remove water from the wet ground before they started digging.",
     "distractors": [
-      "melasma",
-      "secateurs",
-      "eparchy"
+      "outfall",
+      "icepick",
+      "jackscrew"
     ],
     "synset": "oewn-04580415-n",
     "rev": 2
@@ -312,9 +312,9 @@
     "context": "They talked about the elemi.",
     "example": "The perfume maker added a little elemi, a resin with a fresh, lemony smell.",
     "distractors": [
-      "elasmobranch",
-      "parathion",
-      "popinjay"
+      "origanum",
+      "raffia",
+      "southernwood"
     ],
     "synset": "oewn-12711789-n",
     "rev": 3
@@ -328,9 +328,9 @@
     "context": "I thought it was bifocal.",
     "example": "With her bifocal glasses, she can read the menu and also see the sign across the street.",
     "distractors": [
-      "adaxial",
-      "unsurpassable",
-      "thalamocortical"
+      "zygomorphic",
+      "contrasty",
+      "cylindric"
     ],
     "synset": "oewn-00331294-s",
     "rev": 2
@@ -344,9 +344,9 @@
     "context": "I asked about the ctenophore.",
     "example": "The ctenophore looked like a jellyfish, but it moved by beating the rows of tiny hairs on its body.",
     "distractors": [
-      "dapsone",
-      "tangram",
-      "coquetry"
+      "squilla",
+      "hydroid",
+      "elasmobranch"
     ],
     "synset": "oewn-01921385-n",
     "rev": 2
@@ -360,9 +360,9 @@
     "context": "I asked about the filthiness.",
     "example": "The filthiness of the kitchen shocked us, with old food and grease covering every surface.",
     "distractors": [
-      "largeness",
-      "squeamishness",
-      "basileus"
+      "aridity",
+      "tawdriness",
+      "squeamishness"
     ],
     "synset": "oewn-14519345-n",
     "rev": 2
@@ -376,9 +376,9 @@
     "context": "It was done macroscopically.",
     "example": "The two rocks look the same macroscopically, but a microscope shows clear differences.",
     "distractors": [
-      "obligatorily",
-      "coquettishly",
-      "convulsively"
+      "biochemically",
+      "sociologically",
+      "axially"
     ],
     "synset": "oewn-00111881-r",
     "rev": 3
@@ -392,9 +392,9 @@
     "context": "They talked about the milliwatt.",
     "example": "The sensor uses less than one milliwatt, so its battery lasts for years.",
     "distractors": [
-      "limonite",
-      "pompon",
-      "wellpoint"
+      "farad",
+      "kilocalorie",
+      "gigahertz"
     ],
     "synset": "oewn-13665858-n",
     "rev": 3
@@ -408,9 +408,9 @@
     "context": "He remembered the antidiabetic.",
     "example": "The doctor prescribed an antidiabetic to keep her blood sugar at a safe level.",
     "distractors": [
-      "flypaper",
-      "disjuncture",
-      "litterbug"
+      "antiarrhythmic",
+      "expectorant",
+      "itraconazole"
     ],
     "synset": "oewn-02722016-n",
     "rev": 3
@@ -424,9 +424,9 @@
     "context": "He remembered the equipage.",
     "example": "The duke arrived in a splendid equipage drawn by four white horses.",
     "distractors": [
-      "indivisibility",
-      "punnet",
-      "icepick"
+      "argosy",
+      "yawl",
+      "cartage"
     ],
     "synset": "oewn-02971932-n",
     "rev": 2
@@ -440,9 +440,9 @@
     "context": "She told me about the kilocalorie.",
     "example": "A teaspoon of sugar has about sixteen kilocalories, while a single lettuce leaf has roughly one kilocalorie.",
     "distractors": [
-      "bondman",
-      "horseflesh",
-      "ataraxia"
+      "milliwatt",
+      "farad",
+      "gigahertz"
     ],
     "synset": "oewn-13748672-n",
     "rev": 3
@@ -456,9 +456,9 @@
     "context": "They said it was unreasoning.",
     "example": "She felt an unreasoning fear of the dark, though she knew the house was perfectly safe.",
     "distractors": [
-      "digressive",
-      "overfull",
-      "describable"
+      "unschooled",
+      "impolitic",
+      "digressive"
     ],
     "synset": "oewn-01933053-s",
     "rev": 2
@@ -472,9 +472,9 @@
     "context": "They talked about the punnet.",
     "example": "She bought a punnet of strawberries at the market and ate them all on the way home.",
     "distractors": [
-      "densitometry",
-      "swage",
-      "peperomia"
+      "ramekin",
+      "porringer",
+      "phial"
     ],
     "synset": "oewn-04031256-n",
     "rev": 2
@@ -488,9 +488,9 @@
     "context": "She told me about the horseflesh.",
     "example": "The butcher's shop sold horseflesh, which some customers preferred to beef.",
     "distractors": [
-      "ataraxia",
-      "litterbug",
-      "peeress"
+      "forcemeat",
+      "terrine",
+      "rissole"
     ],
     "synset": "oewn-07682151-n",
     "rev": 3
@@ -504,9 +504,9 @@
     "context": "It was done incontrovertibly.",
     "example": "The video proved incontrovertibly that the driver had stopped at the red light, so the case was dropped.",
     "distractors": [
-      "unrepentantly",
-      "indefatigably",
-      "anachronistically"
+      "advisedly",
+      "spuriously",
+      "obligatorily"
     ],
     "synset": "oewn-00309952-r",
     "rev": 1
@@ -520,7 +520,7 @@
     "context": "They said it was irremediable.",
     "example": "The flood did irremediable damage to the old books, and none of them could be saved.",
     "distractors": [
-      "unobjectionable",
+      "irreproducible",
       "irremovable",
       "insupportable"
     ],
@@ -536,9 +536,9 @@
     "context": "I thought it was pulmonic.",
     "example": "Most speech sounds are pulmonic, which means they are made with air pushed out of the lungs.",
     "distractors": [
-      "weensy",
-      "lightless",
-      "antithetic"
+      "patellar",
+      "caecal",
+      "meningeal"
     ],
     "synset": "oewn-02946452-a",
     "rev": 2
@@ -552,9 +552,9 @@
     "context": "It seemed unsurpassable to me.",
     "example": "The view from the top of the mountain was unsurpassable, and no other place we visited came close.",
     "distractors": [
-      "unploughed",
-      "decomposable",
-      "unreasoning"
+      "irreproducible",
+      "irremediable",
+      "unimpaired"
     ],
     "synset": "oewn-00231079-s",
     "rev": 2
@@ -568,9 +568,9 @@
     "context": "It was done anachronistically.",
     "example": "In the film, a Roman soldier anachronistically wears a wristwatch, which had not yet been invented.",
     "distractors": [
-      "incontrovertibly",
-      "bashfully",
-      "plastically"
+      "primitively",
+      "spuriously",
+      "sociologically"
     ],
     "synset": "oewn-00229728-r",
     "rev": 1
@@ -584,9 +584,9 @@
     "context": "They talked about the dapsone.",
     "example": "The patient took dapsone for many months as part of his treatment for leprosy.",
     "distractors": [
-      "acromion",
-      "vaquita",
-      "ctenophore"
+      "itraconazole",
+      "antidiabetic",
+      "labetalol"
     ],
     "synset": "oewn-03166837-n",
     "rev": 2
@@ -600,9 +600,9 @@
     "context": "They said it was lexicographical.",
     "example": "His lexicographical work involved collecting new words and writing clear definitions for the next edition of the dictionary.",
     "distractors": [
-      "sensate",
-      "contrasty",
-      "pantropical"
+      "homonymous",
+      "participial",
+      "alliterative"
     ],
     "synset": "oewn-02921121-a",
     "rev": 1
@@ -616,9 +616,9 @@
     "context": "She told me about the qoph.",
     "example": "In Hebrew, qoph comes just before resh and is usually pronounced like an English k.",
     "distractors": [
-      "grandnephew",
-      "exosphere",
-      "hyson"
+      "praenomen",
+      "secondo",
+      "orison"
     ],
     "synset": "oewn-06851702-n",
     "rev": 1
@@ -632,9 +632,9 @@
     "context": "It seemed sensate to me.",
     "example": "A stone is not sensate, but a dog can feel warmth, cold and pain.",
     "distractors": [
-      "univalent",
-      "polyatomic",
-      "decomposable"
+      "efferent",
+      "locomotor",
+      "unanimated"
     ],
     "synset": "oewn-00118465-s",
     "rev": 1

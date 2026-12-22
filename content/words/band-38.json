@@ -8,9 +8,9 @@
     "context": "I thought it was thalamocortical.",
     "example": "Thalamocortical pathways carry signals from deep inside the brain to its outer layer.",
     "distractors": [
-      "adaxial",
-      "nonracial",
-      "uncombed"
+      "meningeal",
+      "auscultatory",
+      "hilar"
     ],
     "synset": "oewn-02994388-a",
     "rev": 2
@@ -24,9 +24,9 @@
     "context": "I thought it was thready.",
     "example": "The old curtain had worn away until only a few thready strips of cloth were left.",
     "distractors": [
-      "pentavalent",
       "cylindric",
-      "irremovable"
+      "weensy",
+      "costate"
     ],
     "synset": "oewn-02422647-s",
     "rev": 3
@@ -40,9 +40,9 @@
     "context": "She told me about the thymosin.",
     "example": "The body uses thymosin to help certain white blood cells develop and fight infection.",
     "distractors": [
-      "roughcast",
-      "panjandrum",
-      "lymphangioma"
+      "ghrelin",
+      "urokinase",
+      "estriol"
     ],
     "synset": "oewn-05420445-n",
     "rev": 3
@@ -56,9 +56,9 @@
     "context": "They talked about the loiterer.",
     "example": "The guard asked the loiterer by the station entrance to move on, since he was not waiting for a train.",
     "distractors": [
-      "playgoer",
-      "mudskipper",
-      "densitometry"
+      "litterbug",
+      "backslider",
+      "borderer"
     ],
     "synset": "oewn-10289929-n",
     "rev": 2
@@ -72,9 +72,9 @@
     "context": "I asked about the pelter.",
     "example": "The snowball pelter hid behind a wall and hit every friend who walked past.",
     "distractors": [
-      "extensiveness",
-      "splasher",
-      "darnel"
+      "litterbug",
+      "ruiner",
+      "troller"
     ],
     "synset": "oewn-10433174-n",
     "rev": 3
@@ -88,9 +88,9 @@
     "context": "She told me about the benzoquinone.",
     "example": "In the lab, the students made benzoquinone, which formed bright yellow crystals.",
     "distractors": [
-      "forcemeat",
-      "plantlet",
-      "thyrotoxicosis"
+      "vanadate",
+      "parathion",
+      "amyl"
     ],
     "synset": "oewn-15025540-n",
     "rev": 3
@@ -104,9 +104,9 @@
     "context": "It was done deceivingly.",
     "example": "The lake looks deceivingly shallow, but it is more than thirty metres deep in the middle.",
     "distractors": [
-      "tautly",
-      "patrilineally",
-      "limitedly"
+      "disbelievingly",
+      "illegitimately",
+      "obtusely"
     ],
     "synset": "oewn-00082498-r",
     "rev": 2
@@ -120,9 +120,9 @@
     "context": "They talked about the densitometry.",
     "example": "The laboratory used densitometry to measure how dark each part of the photographic film was.",
     "distractors": [
-      "inula",
-      "needlecraft",
-      "filaria"
+      "electrocautery",
+      "cryptanalysis",
+      "auscultation"
     ],
     "synset": "oewn-01003950-n",
     "rev": 2
@@ -136,9 +136,9 @@
     "context": "I thought it was overfull.",
     "example": "The overfull suitcase burst open at the airport, and clothes spilled all over the floor.",
     "distractors": [
-      "bracteate",
-      "chelonian",
-      "contrasty"
+      "weensy",
+      "unvented",
+      "looseleaf"
     ],
     "synset": "oewn-01088855-s",
     "rev": 2
@@ -152,9 +152,9 @@
     "context": "I asked about the tangram.",
     "example": "The children moved the seven pieces of the tangram around until they formed the shape of a cat.",
     "distractors": [
-      "switchman",
-      "motoneuron",
-      "nomogram"
+      "ninepin",
+      "nomogram",
+      "icosahedron"
     ],
     "synset": "oewn-04395661-n",
     "rev": 2
@@ -168,9 +168,9 @@
     "context": "It was done tautly.",
     "example": "The rope was pulled so tautly between the two trees that it hardly moved when he stood on it.",
     "distractors": [
-      "deceivingly",
-      "patrilineally",
-      "limitedly"
+      "raggedly",
+      "plastically",
+      "crossways"
     ],
     "synset": "oewn-00476787-r",
     "rev": 2
@@ -184,9 +184,9 @@
     "context": "She told me about the mudskipper.",
     "example": "At low tide we watched a mudskipper pull itself across the wet shore on its strong front fins.",
     "distractors": [
-      "loiterer",
-      "eyeshade",
-      "almandine"
+      "cyprinid",
+      "redfish",
+      "squilla"
     ],
     "synset": "oewn-02622180-n",
     "rev": 2
@@ -200,9 +200,9 @@
     "context": "They talked about the cyprinid.",
     "example": "The carp is a well-known cyprinid that lives in slow rivers and lakes and has no teeth in its jaws.",
     "distractors": [
-      "wolframite",
-      "omphalocele",
-      "sprag"
+      "mudskipper",
+      "elasmobranch",
+      "redfish"
     ],
     "synset": "oewn-01441762-n",
     "rev": 1
@@ -216,9 +216,9 @@
     "context": "They talked about the gourde.",
     "example": "When she landed in Haiti, she changed her dollars and learned how much a gourde was worth.",
     "distractors": [
-      "splitsville",
-      "tautness",
-      "noontide"
+      "markka",
+      "hryvnia",
+      "riyal"
     ],
     "synset": "oewn-13701378-n",
     "rev": 2
@@ -232,9 +232,9 @@
     "context": "He remembered the murkiness.",
     "example": "Because of the murkiness of the lake, the divers could hardly see their own hands.",
     "distractors": [
-      "sensualist",
-      "pollinium",
-      "cyprinid"
+      "aridity",
+      "insidiousness",
+      "roundedness"
     ],
     "synset": "oewn-04711046-n",
     "rev": 1
@@ -248,9 +248,9 @@
     "context": "They talked about the plantlet.",
     "example": "Each plantlet had just two leaves when the gardener moved it into its own pot.",
     "distractors": [
-      "gemfibrozil",
-      "spearpoint",
-      "albuginea"
+      "pollinium",
+      "owlet",
+      "teliospore"
     ],
     "synset": "oewn-11551541-n",
     "rev": 3
@@ -264,9 +264,9 @@
     "context": "She did it unworthily.",
     "example": "He felt he had behaved unworthily by letting his friend take the blame.",
     "distractors": [
-      "girlishly",
-      "unsparingly",
-      "meagerly"
+      "unrepentantly",
+      "illegitimately",
+      "remorsefully"
     ],
     "synset": "oewn-00492424-r",
     "rev": 3
@@ -280,9 +280,9 @@
     "context": "They talked about the peeress.",
     "example": "The peeress inherited her title from her father and took his seat in the House of Lords.",
     "distractors": [
-      "thymosin",
-      "epiphenomenon",
-      "francium"
+      "villainess",
+      "bondwoman",
+      "basileus"
     ],
     "synset": "oewn-10262488-n",
     "rev": 3
@@ -296,9 +296,9 @@
     "context": "I asked about the canalisation.",
     "example": "After its canalisation, the once winding river ran straight and deep enough for large cargo boats.",
     "distractors": [
-      "inhabitation",
-      "cathexis",
-      "electrometer"
+      "vulcanization",
+      "polder",
+      "cartage"
     ],
     "synset": "oewn-01145128-n",
     "rev": 1
@@ -312,8 +312,8 @@
     "context": "They said it was cylindric.",
     "example": "The museum keeps the old map rolled up in a cylindric metal case.",
     "distractors": [
-      "polysynthetic",
-      "propaedeutic",
+      "cuneate",
+      "zygomorphic",
       "thready"
     ],
     "synset": "oewn-02053143-s",
@@ -328,9 +328,9 @@
     "context": "I asked about the electrometer.",
     "example": "The scientist used an electrometer to measure the tiny voltage between the two charged metal plates.",
     "distractors": [
-      "chukker",
-      "chatterer",
-      "warrener"
+      "electrocardiograph",
+      "synchronizer",
+      "densitometry"
     ],
     "synset": "oewn-03281607-n",
     "rev": 1
@@ -344,9 +344,9 @@
     "context": "She called it pentavalent.",
     "example": "Phosphorus is pentavalent in this compound, so each of its atoms forms five bonds.",
     "distractors": [
-      "coexistent",
-      "hadal",
-      "arbitrable"
+      "univalent",
+      "polyatomic",
+      "multinucleate"
     ],
     "synset": "oewn-03109847-a",
     "rev": 3
@@ -360,9 +360,9 @@
     "context": "They talked about the underlayment.",
     "example": "The workers put down a soft underlayment before fitting the carpet, to make the floor warmer and quieter.",
     "distractors": [
-      "medfly",
-      "bordelaise",
-      "archosaur"
+      "roughcast",
+      "soffit",
+      "splasher"
     ],
     "synset": "oewn-02971078-n",
     "rev": 2
@@ -376,9 +376,9 @@
     "context": "She called it contrasty.",
     "example": "The midday sun made the photo too contrasty, with bright white faces against deep black shadows.",
     "distractors": [
-      "tertian",
-      "analyzable",
-      "unhewn"
+      "opaline",
+      "lightless",
+      "pinstriped"
     ],
     "synset": "oewn-01025539-a",
     "rev": 1
@@ -392,9 +392,9 @@
     "context": "They talked about the parathion.",
     "example": "Many countries have banned parathion because it poisoned farm workers as well as insects.",
     "distractors": [
-      "bladderwort",
-      "athetosis",
-      "barratry"
+      "benzoquinone",
+      "vanadate",
+      "flypaper"
     ],
     "synset": "oewn-15036781-n",
     "rev": 3
@@ -408,9 +408,9 @@
     "context": "She did it unrepentantly.",
     "example": "\"Yes, I ate the whole cake, and I would do it again,\" he said unrepentantly.",
     "distractors": [
-      "plastically",
-      "sketchily",
-      "indefatigably"
+      "remorsefully",
+      "unworthily",
+      "disbelievingly"
     ],
     "synset": "oewn-00366712-r",
     "rev": 1
@@ -424,9 +424,9 @@
     "context": "She told me about the splasher.",
     "example": "The old steam engine had a brass splasher over each of its large driving wheels.",
     "distractors": [
-      "pelter",
-      "theologist",
-      "lagomorph"
+      "sprag",
+      "eyeshade",
+      "handgrip"
     ],
     "synset": "oewn-04288709-n",
     "rev": 3
@@ -440,9 +440,9 @@
     "context": "She told me about the greenshank.",
     "example": "A greenshank walked through the shallow water on its long legs, looking for small fish.",
     "distractors": [
-      "origanum",
-      "paronychia",
-      "modiolus"
+      "frogmouth",
+      "siskin",
+      "crossbill"
     ],
     "synset": "oewn-02030551-n",
     "rev": 2
@@ -456,9 +456,9 @@
     "context": "They talked about the lagomorph.",
     "example": "A rabbit is a lagomorph, although many people think it is a rodent.",
     "distractors": [
-      "parathion",
-      "ribaldry",
-      "thyrsus"
+      "archosaur",
+      "hinny",
+      "elasmobranch"
     ],
     "synset": "oewn-02326101-n",
     "rev": 3
@@ -472,9 +472,9 @@
     "context": "I asked about the propinquity.",
     "example": "Their friendship grew out of propinquity, since they had lived next door to each other for years.",
     "distractors": [
-      "irascibility",
-      "factuality",
-      "engrossment"
+      "disjuncture",
+      "extensiveness",
+      "orthogonality"
     ],
     "synset": "oewn-05093074-n",
     "rev": 3
@@ -488,9 +488,9 @@
     "context": "She did it coquettishly.",
     "example": "She smiled coquettishly at him over her fan and then looked away.",
     "distractors": [
-      "unworthily",
-      "autocratically",
-      "primly"
+      "bashfully",
+      "primly",
+      "jovially"
     ],
     "synset": "oewn-00304406-r",
     "rev": 3
@@ -505,8 +505,8 @@
     "example": "The painter complained of the town's philistinism when it sold its only gallery to build a shopping centre.",
     "distractors": [
       "sectionalism",
-      "vanadate",
-      "expectoration"
+      "industrialism",
+      "neoclassicism"
     ],
     "synset": "oewn-14062792-n",
     "rev": 2
@@ -520,8 +520,8 @@
     "context": "She called it unploughed.",
     "example": "Wild flowers and long grass covered the unploughed field, while the farmer planted wheat in the others.",
     "distractors": [
+      "unhewn",
       "uncombed",
-      "allegoric",
       "unvented"
     ],
     "synset": "oewn-01838944-a",
@@ -536,9 +536,9 @@
     "context": "She told me about the theologist.",
     "example": "The theologist gave a talk on how different faiths understand the idea of God.",
     "distractors": [
-      "vitalist",
-      "suprematist",
-      "splasher"
+      "phytologist",
+      "anchorite",
+      "vitalist"
     ],
     "synset": "oewn-10725264-n",
     "rev": 3
@@ -552,9 +552,9 @@
     "context": "They tried to bouse it.",
     "example": "The sailors had to bouse the heavy barrel up onto the deck with ropes and pulleys.",
     "distractors": [
-      "expostulate",
-      "federalise",
-      "aquaplane"
+      "unloose",
+      "sparge",
+      "unweave"
     ],
     "synset": "oewn-01457724-v",
     "rev": 2
@@ -568,9 +568,9 @@
     "context": "He remembered the labetalol.",
     "example": "Her blood pressure was dangerously high, so the doctor gave her labetalol to lower it.",
     "distractors": [
-      "electrocardiograph",
-      "epenthesis",
-      "peeress"
+      "gemfibrozil",
+      "antiarrhythmic",
+      "antidiabetic"
     ],
     "synset": "oewn-03635835-n",
     "rev": 3
@@ -584,9 +584,9 @@
     "context": "He remembered the splitsville.",
     "example": "After months of arguments, it was splitsville for the couple, and he moved out of their flat.",
     "distractors": [
-      "gourde",
-      "mydriasis",
-      "dishrag"
+      "disjuncture",
+      "fadeout",
+      "expatriation"
     ],
     "synset": "oewn-00216401-n",
     "rev": 2
@@ -600,9 +600,9 @@
     "context": "I asked about the eyeshade.",
     "example": "The old accountant wore a green eyeshade to protect himself from the bright lamp above his desk.",
     "distractors": [
-      "stonecrop",
-      "ninepin",
-      "rissole"
+      "pompon",
+      "splasher",
+      "placket"
     ],
     "synset": "oewn-02841963-n",
     "rev": 2
@@ -616,9 +616,9 @@
     "context": "He remembered the backwoodsman.",
     "example": "The old backwoodsman hunted for his food and walked to the nearest town only twice a year.",
     "distractors": [
-      "murkiness",
-      "exosphere",
-      "urokinase"
+      "borderer",
+      "sheepherder",
+      "warrener"
     ],
     "synset": "oewn-10132841-n",
     "rev": 1
@@ -632,9 +632,9 @@
     "context": "It did this plastically.",
     "example": "When heated, the metal bends plastically and keeps its new shape after it cools.",
     "distractors": [
-      "unrepentantly",
-      "grandiosely",
-      "remorsefully"
+      "tautly",
+      "sensuously",
+      "raggedly"
     ],
     "synset": "oewn-00227180-r",
     "rev": 1

@@ -8,9 +8,9 @@
     "context": "I asked about the preservationist.",
     "example": "A local preservationist persuaded the city to repair the old theatre instead of knocking it down.",
     "distractors": [
-      "mixologist",
       "agriculturist",
-      "eisteddfod"
+      "housebuilder",
+      "woodsman"
     ],
     "synset": "oewn-10486325-n",
     "rev": 2
@@ -24,9 +24,9 @@
     "context": "He remembered the chambermaid.",
     "example": "The chambermaid knocked on the door and asked if she could change the sheets.",
     "distractors": [
-      "goldenrod",
-      "smugness",
-      "sonority"
+      "innkeeper",
+      "mixologist",
+      "cottager"
     ],
     "synset": "oewn-09925746-n",
     "rev": 3
@@ -40,9 +40,9 @@
     "context": "She told me about the pinner.",
     "example": "The woman in the old painting wears a white pinner with long flaps falling to her shoulders.",
     "distractors": [
-      "bookbinder",
-      "rejoinder",
-      "diluent"
+      "trilby",
+      "dolman",
+      "sabot"
     ],
     "synset": "oewn-03949724-n",
     "rev": 3
@@ -56,9 +56,9 @@
     "context": "They wanted to enfranchise them.",
     "example": "The new law will enfranchise citizens living abroad, who could not take part in elections before.",
     "distractors": [
-      "conk",
-      "palpitate",
-      "fluoridate"
+      "suborn",
+      "reunify",
+      "evangelize"
     ],
     "synset": "oewn-02482434-v",
     "rev": 3
@@ -72,9 +72,9 @@
     "context": "She told me about the supernatant.",
     "example": "After the solid matter sank to the bottom of the tube, she poured the supernatant into a clean one.",
     "distractors": [
-      "myocarditis",
-      "colostrum",
-      "outfall"
+      "diluent",
+      "solute",
+      "colostrum"
     ],
     "synset": "oewn-09474233-n",
     "rev": 1
@@ -88,9 +88,9 @@
     "context": "I saw him conk her.",
     "example": "A coconut fell from the tree and nearly conked him on the head as he slept.",
     "distractors": [
-      "disincline",
-      "overstretch",
-      "propound"
+      "waylay",
+      "strangulate",
+      "browbeat"
     ],
     "synset": "oewn-01404025-v",
     "rev": 2
@@ -104,9 +104,9 @@
     "context": "I thought it was sunless.",
     "example": "After three sunless weeks of cloud and rain, everybody was longing for a bright blue sky.",
     "distractors": [
-      "inimical",
-      "rudderless",
-      "adoptable"
+      "godforsaken",
+      "vaporous",
+      "lustrous"
     ],
     "synset": "oewn-00464004-s",
     "rev": 3
@@ -120,9 +120,9 @@
     "context": "I asked about the dolman.",
     "example": "The museum displays a hussar's dolman, a short blue jacket covered in rows of gold braid.",
     "distractors": [
-      "ramekin",
-      "ghrelin",
-      "beignet"
+      "pinner",
+      "trilby",
+      "romper"
     ],
     "synset": "oewn-03224669-n",
     "rev": 2
@@ -136,9 +136,9 @@
     "context": "It may disincline them.",
     "example": "The long wait and rude service would disincline anyone to visit that restaurant again.",
     "distractors": [
-      "browbeat",
-      "mollycoddle",
-      "finagle"
+      "disabuse",
+      "suborn",
+      "browbeat"
     ],
     "synset": "oewn-00683044-v",
     "rev": 1
@@ -152,9 +152,9 @@
     "context": "He remembered the lockstep.",
     "example": "The soldiers crossed the square in lockstep, each leg moving at exactly the same moment.",
     "distractors": [
-      "poinsettia",
-      "bryozoan",
-      "soffit"
+      "gunnery",
+      "rollerblading",
+      "skeet"
     ],
     "synset": "oewn-00292244-n",
     "rev": 3
@@ -168,9 +168,9 @@
     "context": "They said it was multiethnic.",
     "example": "She grew up in a multiethnic neighborhood where families from a dozen backgrounds shared their food and festivals.",
     "distractors": [
-      "metaphoric",
-      "misanthropic",
-      "neoplastic"
+      "disunited",
+      "monotypic",
+      "tsarist"
     ],
     "synset": "oewn-02257081-s",
     "rev": 1
@@ -184,9 +184,9 @@
     "context": "They talked about the soaker.",
     "example": "After weeks of dry weather, last night's soaker filled the ponds and turned the paths to mud.",
     "distractors": [
-      "statesmanship",
-      "presbyter",
-      "apiary"
+      "outfall",
+      "aridity",
+      "midstream"
     ],
     "synset": "oewn-11522520-n",
     "rev": 3
@@ -200,9 +200,9 @@
     "context": "I asked about the poinsettia.",
     "example": "Every December she puts a poinsettia with bright red leaves on the table by the window.",
     "distractors": [
-      "falchion",
-      "acetaldehyde",
-      "lockstep"
+      "freesia",
+      "goldenrod",
+      "vetch"
     ],
     "synset": "oewn-12940964-n",
     "rev": 3
@@ -216,9 +216,9 @@
     "context": "She told me about the capon.",
     "example": "For the holiday dinner they roasted a capon, which was bigger and more tender than an ordinary chicken.",
     "distractors": [
-      "jati",
-      "sailfish",
-      "hydroid"
+      "coot",
+      "owlet",
+      "curlew"
     ],
     "synset": "oewn-01795171-n",
     "rev": 3
@@ -232,9 +232,9 @@
     "context": "He remembered the peephole.",
     "example": "When the bell rang, she looked through the peephole to see who was standing outside.",
     "distractors": [
-      "topcoat",
-      "junco",
-      "activewear"
+      "doorframe",
+      "viewfinder",
+      "archway"
     ],
     "synset": "oewn-03911327-n",
     "rev": 2
@@ -248,9 +248,9 @@
     "context": "I asked about the bookbinding.",
     "example": "In the bookbinding class, we learned to sew the pages together and glue them into a leather cover.",
     "distractors": [
-      "supernatant",
-      "stockroom",
-      "phial"
+      "emendation",
+      "orthography",
+      "abridgment"
     ],
     "synset": "oewn-00608489-n",
     "rev": 1
@@ -264,9 +264,9 @@
     "context": "He remembered the presbyter.",
     "example": "Each presbyter helped to guide the congregation and met with the other elders to make church decisions.",
     "distractors": [
-      "ruiner",
-      "ganger",
-      "cottager"
+      "anchorite",
+      "animist",
+      "alcalde"
     ],
     "synset": "oewn-10485397-n",
     "rev": 2
@@ -280,9 +280,9 @@
     "context": "I asked about the abridgment.",
     "example": "The novel has nine hundred pages, so the class read an abridgment of only two hundred.",
     "distractors": [
-      "preservationist",
-      "intercessor",
-      "splicer"
+      "emendation",
+      "redefinition",
+      "rejoinder"
     ],
     "synset": "oewn-06479794-n",
     "rev": 3
@@ -296,9 +296,9 @@
     "context": "She told me about the misanthrope.",
     "example": "The old misanthrope lived alone on the hill and avoided everyone because he thought all people were selfish.",
     "distractors": [
-      "preemie",
-      "ringlet",
-      "cytology"
+      "hypochondriac",
+      "anchorite",
+      "tormentor"
     ],
     "synset": "oewn-10341540-n",
     "rev": 2
@@ -312,9 +312,9 @@
     "context": "They talked about the rejoinder.",
     "example": "When he complained about her cooking, her rejoinder was that he was welcome to make dinner himself.",
     "distractors": [
-      "borderer",
-      "interrupter",
-      "supernatant"
+      "felicitation",
+      "denunciation",
+      "balderdash"
     ],
     "synset": "oewn-07214582-n",
     "rev": 3
@@ -328,9 +328,9 @@
     "context": "It was done axially.",
     "example": "The rod can move axially, sliding back and forth along its length, but it cannot move sideways.",
     "distractors": [
-      "indifferently",
-      "frontally",
-      "operatively"
+      "crossways",
+      "skywards",
+      "frontally"
     ],
     "synset": "oewn-00077086-r",
     "rev": 2
@@ -344,9 +344,9 @@
     "context": "She called it godforsaken.",
     "example": "Our car broke down in some godforsaken place with no houses, no trees and no phone signal.",
     "distractors": [
-      "kindhearted",
-      "capacious",
-      "crotchety"
+      "sunless",
+      "rudderless",
+      "pitiable"
     ],
     "synset": "oewn-01245976-s",
     "rev": 3
@@ -360,9 +360,9 @@
     "context": "She called it neoplastic.",
     "example": "Tests showed that the lump was neoplastic, so doctors checked whether the tumour was harmless or cancerous.",
     "distractors": [
-      "metaphoric",
-      "multiethnic",
-      "accommodative"
+      "gangrenous",
+      "ulcerative",
+      "tubercular"
     ],
     "synset": "oewn-02779043-a",
     "rev": 1
@@ -376,9 +376,9 @@
     "context": "They talked about the goldenrod.",
     "example": "By late summer, the field was bright yellow with goldenrod, and bees moved from flower to flower.",
     "distractors": [
-      "switcheroo",
-      "peephole",
-      "alcalde"
+      "vetch",
+      "freesia",
+      "poinsettia"
     ],
     "synset": "oewn-12036428-n",
     "rev": 2
@@ -392,9 +392,9 @@
     "context": "I asked about the undine.",
     "example": "In the old tale, an undine rises from the lake and falls in love with a fisherman.",
     "distractors": [
-      "misanthrope",
-      "preemie",
-      "dromedary"
+      "faun",
+      "villainess",
+      "waif"
     ],
     "synset": "oewn-09564457-n",
     "rev": 2
@@ -408,9 +408,9 @@
     "context": "He remembered the cottontail.",
     "example": "A cottontail ran across the garden, showing a flash of white as it disappeared under the fence.",
     "distractors": [
-      "abridgment",
-      "poinsettia",
-      "effendi"
+      "paca",
+      "whippet",
+      "dromedary"
     ],
     "synset": "oewn-02328018-n",
     "rev": 3
@@ -424,8 +424,8 @@
     "context": "They tried to browbeat her.",
     "example": "The manager tried to browbeat the staff into working on Sunday by shouting at them and threatening their jobs.",
     "distractors": [
-      "finagle",
-      "outmanoeuvre",
+      "castigate",
+      "suborn",
       "waylay"
     ],
     "synset": "oewn-01037071-v",
@@ -440,9 +440,9 @@
     "context": "I asked about the ischium.",
     "example": "When you sit on a hard chair, much of your weight rests on the ischium on each side.",
     "distractors": [
-      "ology",
-      "lory",
-      "naturopathy"
+      "glute",
+      "extensor",
+      "vagus"
     ],
     "synset": "oewn-05282965-n",
     "rev": 2
@@ -456,9 +456,9 @@
     "context": "He remembered the beeper.",
     "example": "Before mobile phones, the doctor carried a beeper so the hospital could reach her at any time.",
     "distractors": [
-      "pinscher",
-      "armorer",
-      "minicomputer"
+      "interrupter",
+      "digitizer",
+      "synchronizer"
     ],
     "synset": "oewn-02826266-n",
     "rev": 2
@@ -472,9 +472,9 @@
     "context": "He remembered the armorer.",
     "example": "The knight took his damaged helmet to the armorer, who hammered the metal back into shape.",
     "distractors": [
-      "spitter",
-      "beeper",
-      "animist"
+      "glassblower",
+      "bookbinder",
+      "ganger"
     ],
     "synset": "oewn-09828372-n",
     "rev": 2
@@ -488,9 +488,9 @@
     "context": "She told me about the blacktop.",
     "example": "The workers spread fresh blacktop over the old road, and by evening cars could use it.",
     "distractors": [
-      "cottontail",
-      "amyl",
-      "paca"
+      "fieldstone",
+      "topcoat",
+      "anthracite"
     ],
     "synset": "oewn-15001430-n",
     "rev": 3
@@ -504,9 +504,9 @@
     "context": "They talked about the sailfish.",
     "example": "The sailfish leapt from the waves, its tall blue fin spread wide along its back.",
     "distractors": [
-      "capon",
-      "chlorella",
-      "antiproton"
+      "flathead",
+      "redfish",
+      "guppy"
     ],
     "synset": "oewn-02632911-n",
     "rev": 3
@@ -520,9 +520,9 @@
     "context": "She called it efferent.",
     "example": "Efferent nerves carry orders from the brain to the muscles, telling them when to move.",
     "distractors": [
-      "alliterative",
       "locomotor",
-      "unbleached"
+      "meningeal",
+      "intramuscular"
     ],
     "synset": "oewn-00334885-a",
     "rev": 2
@@ -536,9 +536,9 @@
     "context": "I asked about the glute.",
     "example": "He hurt a glute while running up the hill, and sitting down was painful for a week.",
     "distractors": [
-      "terahertz",
-      "sabot",
-      "osteomyelitis"
+      "ischium",
+      "naris",
+      "vagus"
     ],
     "synset": "oewn-05577760-n",
     "rev": 3
@@ -552,9 +552,9 @@
     "context": "She told me about the effendi.",
     "example": "In the Ottoman story, the servant bows to the official and says, \"Your coffee is ready, effendi.\"",
     "distractors": [
-      "redfish",
-      "phagocyte",
-      "ischium"
+      "alcalde",
+      "basileus",
+      "domine"
     ],
     "synset": "oewn-09755222-n",
     "rev": 2
@@ -568,9 +568,9 @@
     "context": "He remembered the eisteddfod.",
     "example": "Her choir travelled to Wales to sing at the eisteddfod and won second prize in the competition.",
     "distractors": [
-      "catenary",
-      "goldenrod",
-      "ramekin"
+      "reenactment",
+      "recessional",
+      "pachinko"
     ],
     "synset": "oewn-00518287-n",
     "rev": 2
@@ -584,9 +584,9 @@
     "context": "It seemed homonymous to me.",
     "example": "The \"bank\" of a river and the \"bank\" that keeps your money are homonymous words.",
     "distractors": [
-      "unbleached",
-      "maintainable",
-      "efferent"
+      "alliterative",
+      "monosyllabic",
+      "euphemistic"
     ],
     "synset": "oewn-02751904-a",
     "rev": 2
@@ -600,9 +600,9 @@
     "context": "It was incomparably more so.",
     "example": "The view from the top was incomparably beautiful, far beyond anything we had seen before.",
     "distractors": [
-      "entertainingly",
-      "contemptuously",
-      "chaotically"
+      "incontrovertibly",
+      "extravagantly",
+      "qualitatively"
     ],
     "synset": "oewn-00372217-r",
     "rev": 1
@@ -616,9 +616,9 @@
     "context": "They did it inefficiently.",
     "example": "The old heater works so inefficiently that most of the warmth goes straight up the chimney.",
     "distractors": [
-      "dispassionately",
-      "axially",
-      "soberly"
+      "chaotically",
+      "irresponsibly",
+      "rashly"
     ],
     "synset": "oewn-00237747-r",
     "rev": 3
@@ -632,9 +632,9 @@
     "context": "They said it was metaphoric.",
     "example": "When he said he was drowning in work, his words were metaphoric, as there was no water involved.",
     "distractors": [
-      "neoplastic",
-      "misanthropic",
-      "multiethnic"
+      "alliterative",
+      "euphemistic",
+      "homonymous"
     ],
     "synset": "oewn-01422657-s",
     "rev": 1
