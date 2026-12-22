@@ -16,6 +16,22 @@
     "rev": 2
   },
   {
+    "lemma": "cynic",
+    "pos": "noun",
+    "rank": 16117,
+    "cefr": "C1",
+    "definition": "a person who believes that others act only for selfish reasons",
+    "context": "They talked about the cynic.",
+    "example": "A cynic would say that the company gave money to charity only to improve its image.",
+    "distractors": [
+      "dispensation",
+      "plaything",
+      "reenactment"
+    ],
+    "synset": "oewn-10006070-n",
+    "rev": 3
+  },
+  {
     "lemma": "candor",
     "pos": "noun",
     "rank": 16126,
@@ -62,6 +78,22 @@
     ],
     "synset": "oewn-00694169-s",
     "rev": 1
+  },
+  {
+    "lemma": "foolishly",
+    "pos": "adv",
+    "rank": 16168,
+    "cefr": "B2",
+    "definition": "in a silly way that shows poor judgement",
+    "context": "They did it foolishly.",
+    "example": "I foolishly left my umbrella at home, even though the sky was already full of dark clouds.",
+    "distractors": [
+      "organically",
+      "cleanly",
+      "posthumously"
+    ],
+    "synset": "oewn-00203162-r",
+    "rev": 3
   },
   {
     "lemma": "melatonin",
@@ -112,6 +144,38 @@
     "rev": 1
   },
   {
+    "lemma": "marauder",
+    "pos": "noun",
+    "rank": 16268,
+    "cefr": "C2",
+    "definition": "a person who roams around looking for places to attack and rob",
+    "context": "She told me about the marauder.",
+    "example": "The villagers built a high wall to keep out marauders who came to steal their animals.",
+    "distractors": [
+      "grabber",
+      "trawler",
+      "chowder"
+    ],
+    "synset": "oewn-10312833-n",
+    "rev": 3
+  },
+  {
+    "lemma": "cautionary",
+    "pos": "adj",
+    "rank": 16304,
+    "cefr": "C1",
+    "definition": "giving a warning about what could go wrong",
+    "context": "I thought it was cautionary.",
+    "example": "He told the new climbers a cautionary tale about a man who ignored the weather report.",
+    "distractors": [
+      "pungent",
+      "cursory",
+      "homesick"
+    ],
+    "synset": "oewn-01775648-s",
+    "rev": 3
+  },
+  {
     "lemma": "disconcerting",
     "pos": "adj",
     "rank": 16314,
@@ -142,6 +206,22 @@
     ],
     "synset": "oewn-01231670-s",
     "rev": 2
+  },
+  {
+    "lemma": "monotonous",
+    "pos": "adj",
+    "rank": 16328,
+    "cefr": "C1",
+    "definition": "boring because it is always the same",
+    "context": "They said it was monotonous.",
+    "example": "The work was monotonous, with the same three movements repeated all day long.",
+    "distractors": [
+      "voracious",
+      "nether",
+      "pectoral"
+    ],
+    "synset": "oewn-00811387-s",
+    "rev": 3
   },
   {
     "lemma": "bevel",
@@ -208,6 +288,22 @@
     "rev": 1
   },
   {
+    "lemma": "bosh",
+    "pos": "noun",
+    "rank": 16444,
+    "cefr": "C2",
+    "definition": "any talk or idea that is silly and makes no sense",
+    "context": "They talked about the bosh.",
+    "example": "Grandfather said the story about the ghost was complete bosh and went back to his newspaper.",
+    "distractors": [
+      "miso",
+      "wheelbase",
+      "radon"
+    ],
+    "synset": "oewn-06623500-n",
+    "rev": 3
+  },
+  {
     "lemma": "gratis",
     "pos": "adv",
     "rank": 16455,
@@ -222,6 +318,22 @@
     ],
     "synset": "oewn-00259685-r",
     "rev": 2
+  },
+  {
+    "lemma": "excommunicate",
+    "pos": "verb",
+    "rank": 16498,
+    "cefr": "C2",
+    "definition": "to officially ban someone from being a member of a church",
+    "context": "They wanted to excommunicate him.",
+    "example": "The bishop threatened to excommunicate the priest for teaching ideas that went against the church.",
+    "distractors": [
+      "hyperventilate",
+      "tantalize",
+      "pucker"
+    ],
+    "synset": "oewn-01032430-v",
+    "rev": 3
   },
   {
     "lemma": "grimace",
@@ -240,6 +352,22 @@
     "rev": 2
   },
   {
+    "lemma": "pectoral",
+    "pos": "adj",
+    "rank": 16506,
+    "cefr": "C2",
+    "definition": "relating to the chest",
+    "context": "They said it was pectoral.",
+    "example": "Push-ups are a simple way to strengthen the pectoral muscles at the front of your body.",
+    "distractors": [
+      "unsubstantiated",
+      "voracious",
+      "encircling"
+    ],
+    "synset": "oewn-02871478-a",
+    "rev": 3
+  },
+  {
     "lemma": "chinook",
     "pos": "noun",
     "rank": 16507,
@@ -254,6 +382,22 @@
     ],
     "synset": "oewn-11458726-n",
     "rev": 1
+  },
+  {
+    "lemma": "grayish",
+    "pos": "adj",
+    "rank": 16515,
+    "cefr": "B1",
+    "definition": "having a dull colour close to that of ash or rain clouds",
+    "context": "It seemed grayish to me.",
+    "example": "The old white curtains had turned a grayish color after years of dust and smoke.",
+    "distractors": [
+      "exploitative",
+      "meandering",
+      "homesick"
+    ],
+    "synset": "oewn-00390371-s",
+    "rev": 3
   },
   {
     "lemma": "zealot",
@@ -288,6 +432,22 @@
     "rev": 2
   },
   {
+    "lemma": "meandering",
+    "pos": "adj",
+    "rank": 16535,
+    "cefr": "C1",
+    "definition": "following a path with many bends instead of a straight one",
+    "context": "They said it was meandering.",
+    "example": "We followed the meandering river through the valley, turning left and right every few minutes.",
+    "distractors": [
+      "expectant",
+      "egotistical",
+      "spacy"
+    ],
+    "synset": "oewn-00766950-s",
+    "rev": 3
+  },
+  {
     "lemma": "doctrinal",
     "pos": "adj",
     "rank": 16595,
@@ -302,6 +462,54 @@
     ],
     "synset": "oewn-03017733-a",
     "rev": 1
+  },
+  {
+    "lemma": "homesick",
+    "pos": "adj",
+    "rank": 16607,
+    "cefr": "B1",
+    "definition": "sad because you are away from your family and the place you live",
+    "context": "I thought it was homesick.",
+    "example": "During her first month at university abroad, she felt homesick and called her parents every night.",
+    "distractors": [
+      "grayish",
+      "raspy",
+      "exploitative"
+    ],
+    "synset": "oewn-00892532-s",
+    "rev": 3
+  },
+  {
+    "lemma": "plop",
+    "pos": "noun",
+    "rank": 16681,
+    "cefr": "C1",
+    "definition": "a short, soft sound made by something dropping into water",
+    "context": "She told me about the plop.",
+    "example": "The frog jumped off the leaf and landed in the pond with a plop.",
+    "distractors": [
+      "selenium",
+      "acetone",
+      "wristwatch"
+    ],
+    "synset": "oewn-07404649-n",
+    "rev": 3
+  },
+  {
+    "lemma": "cursory",
+    "pos": "adj",
+    "rank": 16740,
+    "cefr": "C2",
+    "definition": "done quickly and without attention to detail",
+    "context": "She called it cursory.",
+    "example": "He gave the contract only a cursory look and missed an important mistake on page two.",
+    "distractors": [
+      "riparian",
+      "infertile",
+      "tatty"
+    ],
+    "synset": "oewn-00313032-s",
+    "rev": 3
   },
   {
     "lemma": "monomer",
@@ -320,6 +528,22 @@
     "rev": 2
   },
   {
+    "lemma": "selenium",
+    "pos": "noun",
+    "rank": 16772,
+    "cefr": "C2",
+    "definition": "a grey chemical element that conducts electricity better in light",
+    "context": "She told me about the selenium.",
+    "example": "Brazil nuts are rich in selenium, an element that the body needs in very small amounts.",
+    "distractors": [
+      "auger",
+      "bosh",
+      "eyeglasses"
+    ],
+    "synset": "oewn-14678354-n",
+    "rev": 3
+  },
+  {
     "lemma": "poi",
     "pos": "noun",
     "rank": 16827,
@@ -336,6 +560,38 @@
     "rev": 2
   },
   {
+    "lemma": "trawler",
+    "pos": "noun",
+    "rank": 16832,
+    "cefr": "C1",
+    "definition": "a fishing vessel that pulls a large net through the sea",
+    "context": "She told me about the trawler.",
+    "example": "The trawler returned to the harbour at dawn with its nets full of cod.",
+    "distractors": [
+      "auger",
+      "marauder",
+      "cynic"
+    ],
+    "synset": "oewn-04483351-n",
+    "rev": 3
+  },
+  {
+    "lemma": "centipede",
+    "pos": "noun",
+    "rank": 16860,
+    "cefr": "C1",
+    "definition": "a long, thin crawling creature with one pair of legs per body section",
+    "context": "They talked about the centipede.",
+    "example": "She lifted the stone and a centipede ran away on its many tiny legs.",
+    "distractors": [
+      "megabyte",
+      "hyperbole",
+      "chinook"
+    ],
+    "synset": "oewn-01787316-n",
+    "rev": 3
+  },
+  {
     "lemma": "inertial",
     "pos": "adj",
     "rank": 16909,
@@ -350,5 +606,37 @@
     ],
     "synset": "oewn-02759529-a",
     "rev": 1
+  },
+  {
+    "lemma": "pungent",
+    "pos": "adj",
+    "rank": 16928,
+    "cefr": "C1",
+    "definition": "having a very strong, sharp smell or taste",
+    "context": "She called it pungent.",
+    "example": "The pungent smell of raw garlic stayed on his fingers for hours.",
+    "distractors": [
+      "apical",
+      "femoral",
+      "monotonous"
+    ],
+    "synset": "oewn-02407331-s",
+    "rev": 3
+  },
+  {
+    "lemma": "prospector",
+    "pos": "noun",
+    "rank": 16983,
+    "cefr": "C2",
+    "definition": "a person who searches the land for gold or other minerals",
+    "context": "They talked about the prospector.",
+    "example": "The old prospector spent years digging in the hills before he found any gold.",
+    "distractors": [
+      "agitator",
+      "exterminator",
+      "nihilism"
+    ],
+    "synset": "oewn-10504883-n",
+    "rev": 3
   }
 ]

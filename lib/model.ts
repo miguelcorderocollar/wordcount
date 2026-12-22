@@ -141,9 +141,3 @@ export class Model {
     };
   }
 }
-
-/** Round for display: never show more precision than the test has. */
-export function roundSize(n: number): number {
-  const step = n < 1000 ? 50 : n < 10000 ? 100 : 500;
-  return Math.round(n / step) * step;
-}

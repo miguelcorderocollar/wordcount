@@ -16,6 +16,22 @@
     "rev": 2
   },
   {
+    "lemma": "elevate",
+    "pos": "verb",
+    "rank": 4096,
+    "cefr": "C1",
+    "definition": "to lift something to a higher position",
+    "context": "They tried to elevate it.",
+    "example": "The doctor told her to elevate her injured foot by resting it on a pillow.",
+    "distractors": [
+      "formulate",
+      "leap",
+      "refresh"
+    ],
+    "synset": "oewn-01978076-v",
+    "rev": 3
+  },
+  {
     "lemma": "strictly",
     "pos": "adv",
     "rank": 4145,
@@ -80,6 +96,22 @@
     "rev": 1
   },
   {
+    "lemma": "breakdown",
+    "pos": "noun",
+    "rank": 4194,
+    "cefr": "B2",
+    "definition": "an occasion when a car or machine stops working",
+    "context": "She told me about the breakdown.",
+    "example": "We arrived two hours late because the bus had a breakdown on the motorway.",
+    "distractors": [
+      "vet",
+      "champ",
+      "gram"
+    ],
+    "synset": "oewn-07435916-n",
+    "rev": 3
+  },
+  {
     "lemma": "cardinal",
     "pos": "noun",
     "rank": 4239,
@@ -128,6 +160,22 @@
     "rev": 2
   },
   {
+    "lemma": "vet",
+    "pos": "noun",
+    "rank": 4289,
+    "cefr": "A2",
+    "definition": "a doctor who treats sick or injured animals",
+    "context": "She told me about the vet.",
+    "example": "We took our cat to the vet because she had stopped eating.",
+    "distractors": [
+      "ramp",
+      "nipple",
+      "mommy"
+    ],
+    "synset": "oewn-10769383-n",
+    "rev": 3
+  },
+  {
     "lemma": "refresh",
     "pos": "verb",
     "rank": 4340,
@@ -160,6 +208,22 @@
     "rev": 2
   },
   {
+    "lemma": "injection",
+    "pos": "noun",
+    "rank": 4393,
+    "cefr": "B1",
+    "definition": "the act of putting medicine into the body with a needle",
+    "context": "I asked about the injection.",
+    "example": "The nurse gave him an injection in the arm to stop the pain.",
+    "distractors": [
+      "probation",
+      "affiliation",
+      "civilization"
+    ],
+    "synset": "oewn-00698618-n",
+    "rev": 3
+  },
+  {
     "lemma": "entertaining",
     "pos": "adj",
     "rank": 4420,
@@ -176,6 +240,22 @@
     "rev": 2
   },
   {
+    "lemma": "selfish",
+    "pos": "adj",
+    "rank": 4427,
+    "cefr": "B1",
+    "definition": "caring only about what you want and never about other people",
+    "context": "She called it selfish.",
+    "example": "It was selfish of him to eat the whole cake without offering anyone a piece.",
+    "distractors": [
+      "sunny",
+      "abstract",
+      "funky"
+    ],
+    "synset": "oewn-02105605-a",
+    "rev": 3
+  },
+  {
     "lemma": "supervisor",
     "pos": "noun",
     "rank": 4475,
@@ -190,6 +270,22 @@
     ],
     "synset": "oewn-10696316-n",
     "rev": 2
+  },
+  {
+    "lemma": "dairy",
+    "pos": "noun",
+    "rank": 4480,
+    "cefr": "B1",
+    "definition": "a farm that produces milk, butter and cheese",
+    "context": "He remembered the dairy.",
+    "example": "The cows at the dairy are milked twice a day, early in the morning and at night.",
+    "distractors": [
+      "vet",
+      "breakdown",
+      "champ"
+    ],
+    "synset": "oewn-03164201-n",
+    "rev": 3
   },
   {
     "lemma": "tin",
@@ -224,6 +320,22 @@
     "rev": 1
   },
   {
+    "lemma": "civilization",
+    "pos": "noun",
+    "rank": 4522,
+    "cefr": "B2",
+    "definition": "a large human society with well developed laws, culture and cities",
+    "context": "He remembered the civilization.",
+    "example": "The ancient civilization built great cities, made laws and wrote down its history.",
+    "distractors": [
+      "injection",
+      "regiment",
+      "contributor"
+    ],
+    "synset": "oewn-08128749-n",
+    "rev": 3
+  },
+  {
     "lemma": "invisible",
     "pos": "adj",
     "rank": 4536,
@@ -238,6 +350,22 @@
     ],
     "synset": "oewn-02527322-a",
     "rev": 1
+  },
+  {
+    "lemma": "gram",
+    "pos": "noun",
+    "rank": 4538,
+    "cefr": "A2",
+    "definition": "a very small unit of weight, used for things like spices",
+    "context": "They talked about the gram.",
+    "example": "A paper clip weighs about one gram, so a thousand of them weigh a kilo.",
+    "distractors": [
+      "relevance",
+      "catalyst",
+      "policeman"
+    ],
+    "synset": "oewn-13745822-n",
+    "rev": 3
   },
   {
     "lemma": "decoration",
@@ -272,6 +400,38 @@
     "rev": 1
   },
   {
+    "lemma": "ditch",
+    "pos": "noun",
+    "rank": 4574,
+    "cefr": "B2",
+    "definition": "a long, narrow hole cut beside a road or field to carry water",
+    "context": "I asked about the ditch.",
+    "example": "The car slid off the icy road and ended up in a ditch full of water.",
+    "distractors": [
+      "dividend",
+      "innings",
+      "wrestler"
+    ],
+    "synset": "oewn-03218956-n",
+    "rev": 3
+  },
+  {
+    "lemma": "sunny",
+    "pos": "adj",
+    "rank": 4598,
+    "cefr": "A1",
+    "definition": "bright because there are few or no clouds in the sky",
+    "context": "I thought it was sunny.",
+    "example": "It was a warm, sunny day, so we had lunch in the garden.",
+    "distractors": [
+      "selfish",
+      "mere",
+      "sane"
+    ],
+    "synset": "oewn-85737845-s",
+    "rev": 3
+  },
+  {
     "lemma": "outlook",
     "pos": "noun",
     "rank": 4611,
@@ -288,6 +448,22 @@
     "rev": 2
   },
   {
+    "lemma": "champ",
+    "pos": "noun",
+    "rank": 4619,
+    "cefr": "B2",
+    "definition": "a winner of a sports competition, in everyday speech",
+    "context": "They talked about the champ.",
+    "example": "The crowd cheered as the new tennis champ lifted the silver cup.",
+    "distractors": [
+      "fatigue",
+      "torpedo",
+      "constituency"
+    ],
+    "synset": "oewn-09926157-n",
+    "rev": 3
+  },
+  {
     "lemma": "roller",
     "pos": "noun",
     "rank": 4678,
@@ -302,6 +478,22 @@
     ],
     "synset": "oewn-04108591-n",
     "rev": 2
+  },
+  {
+    "lemma": "dividend",
+    "pos": "noun",
+    "rank": 4721,
+    "cefr": "C1",
+    "definition": "a part of a company's profit that is paid to its owners",
+    "context": "I asked about the dividend.",
+    "example": "The company had a good year and paid a dividend to everyone who owned its shares.",
+    "distractors": [
+      "flank",
+      "tribune",
+      "ditch"
+    ],
+    "synset": "oewn-13429196-n",
+    "rev": 3
   },
   {
     "lemma": "intensive",
@@ -336,6 +528,38 @@
     "rev": 2
   },
   {
+    "lemma": "convenience",
+    "pos": "noun",
+    "rank": 4820,
+    "cefr": "B2",
+    "definition": "the quality of being easy to use and saving time",
+    "context": "She told me about the convenience.",
+    "example": "Many people shop online for the convenience of having food brought to their door.",
+    "distractors": [
+      "biography",
+      "torque",
+      "lotus"
+    ],
+    "synset": "oewn-04725839-n",
+    "rev": 3
+  },
+  {
+    "lemma": "regiment",
+    "pos": "noun",
+    "rank": 4931,
+    "cefr": "C1",
+    "definition": "a large army unit made up of several smaller ones",
+    "context": "I asked about the regiment.",
+    "example": "His grandfather served in the same regiment for twenty years and became its commander.",
+    "distractors": [
+      "kindness",
+      "cathedral",
+      "injection"
+    ],
+    "synset": "oewn-08230738-n",
+    "rev": 3
+  },
+  {
     "lemma": "brace",
     "pos": "noun",
     "rank": 4937,
@@ -350,6 +574,22 @@
     ],
     "synset": "oewn-02890450-n",
     "rev": 2
+  },
+  {
+    "lemma": "dimensional",
+    "pos": "adj",
+    "rank": 4947,
+    "cefr": "C1",
+    "definition": "relating to size, such as length, width and height",
+    "context": "They said it was dimensional.",
+    "example": "The engineers made a dimensional check to be sure the parts had the right length and width.",
+    "distractors": [
+      "baked",
+      "prestigious",
+      "feminine"
+    ],
+    "synset": "oewn-02996534-a",
+    "rev": 3
   },
   {
     "lemma": "misunderstand",
@@ -382,5 +622,21 @@
     ],
     "synset": "oewn-07917827-n",
     "rev": 2
+  },
+  {
+    "lemma": "cathedral",
+    "pos": "noun",
+    "rank": 4980,
+    "cefr": "B1",
+    "definition": "the main church of an area, led by a bishop",
+    "context": "He remembered the cathedral.",
+    "example": "Visitors come from far away to see the tall towers and coloured windows of the cathedral.",
+    "distractors": [
+      "cardinal",
+      "kindness",
+      "convenience"
+    ],
+    "synset": "oewn-02987658-n",
+    "rev": 3
   }
 ]

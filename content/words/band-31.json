@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "noiseless",
+    "pos": "adj",
+    "rank": 30003,
+    "cefr": "B2",
+    "definition": "so quiet that it cannot be heard",
+    "context": "She called it noiseless.",
+    "example": "The new electric bus was almost noiseless, and we did not hear it arrive.",
+    "distractors": [
+      "corpulent",
+      "barehanded",
+      "wormy"
+    ],
+    "synset": "oewn-01925681-s",
+    "rev": 3
+  },
+  {
     "lemma": "nullity",
     "pos": "noun",
     "rank": 30006,
@@ -16,6 +32,22 @@
     "rev": 1
   },
   {
+    "lemma": "wormy",
+    "pos": "adj",
+    "rank": 30043,
+    "cefr": "C1",
+    "definition": "full of small, soft creatures that eat into it",
+    "context": "She called it wormy.",
+    "example": "She bit into the apple, saw that it was wormy, and threw it away at once.",
+    "distractors": [
+      "piebald",
+      "genitourinary",
+      "interrogatory"
+    ],
+    "synset": "oewn-02594641-s",
+    "rev": 3
+  },
+  {
     "lemma": "alehouse",
     "pos": "noun",
     "rank": 30044,
@@ -30,6 +62,22 @@
     ],
     "synset": "oewn-02699024-n",
     "rev": 2
+  },
+  {
+    "lemma": "genitourinary",
+    "pos": "adj",
+    "rank": 30113,
+    "cefr": "C2",
+    "definition": "relating to the body parts used for reproduction and for passing liquid waste",
+    "context": "She called it genitourinary.",
+    "example": "The clinic treats genitourinary problems, including kidney and bladder infections.",
+    "distractors": [
+      "heterogenous",
+      "apocrine",
+      "tubercular"
+    ],
+    "synset": "oewn-02893015-a",
+    "rev": 3
   },
   {
     "lemma": "graceless",
@@ -128,6 +176,54 @@
     "rev": 2
   },
   {
+    "lemma": "chlorella",
+    "pos": "noun",
+    "rank": 30262,
+    "cefr": "C2",
+    "definition": "a tiny, green, single-celled living thing from water, sold as a health food",
+    "context": "I asked about the chlorella.",
+    "example": "She stirs a spoonful of chlorella into her juice, which turns it dark green.",
+    "distractors": [
+      "novation",
+      "neoconservatism",
+      "naturopathy"
+    ],
+    "synset": "oewn-01414091-n",
+    "rev": 3
+  },
+  {
+    "lemma": "fieldstone",
+    "pos": "noun",
+    "rank": 30276,
+    "cefr": "C2",
+    "definition": "a rough natural rock used for building walls and houses",
+    "context": "I asked about the fieldstone.",
+    "example": "The farmer built the low wall from fieldstone he had cleared from his own land.",
+    "distractors": [
+      "alehouse",
+      "moire",
+      "phagocyte"
+    ],
+    "synset": "oewn-14892267-n",
+    "rev": 3
+  },
+  {
+    "lemma": "antiproton",
+    "pos": "noun",
+    "rank": 30362,
+    "cefr": "C2",
+    "definition": "a tiny particle, the negative opposite of a positive one found in every atom",
+    "context": "He remembered the antiproton.",
+    "example": "When an antiproton meets a proton, the two destroy each other and release energy.",
+    "distractors": [
+      "exacta",
+      "reinforcer",
+      "crossbill"
+    ],
+    "synset": "oewn-09223071-n",
+    "rev": 3
+  },
+  {
     "lemma": "interrogatory",
     "pos": "adj",
     "rank": 30371,
@@ -192,6 +288,38 @@
     "rev": 2
   },
   {
+    "lemma": "gangrenous",
+    "pos": "adj",
+    "rank": 30537,
+    "cefr": "C2",
+    "definition": "having flesh that has died, often because blood cannot reach it",
+    "context": "It seemed gangrenous to me.",
+    "example": "The climber's frozen toes had become gangrenous, and doctors had to remove two of them.",
+    "distractors": [
+      "transposable",
+      "heterogenous",
+      "impolitic"
+    ],
+    "synset": "oewn-01180517-s",
+    "rev": 3
+  },
+  {
+    "lemma": "moire",
+    "pos": "noun",
+    "rank": 30546,
+    "cefr": "C2",
+    "definition": "a silk cloth with a pattern that looks like waves on water",
+    "context": "I asked about the moire.",
+    "example": "Her evening dress was made of green moire that seemed to ripple like water as she moved.",
+    "distractors": [
+      "expectorant",
+      "rigatoni",
+      "bedpan"
+    ],
+    "synset": "oewn-03784779-n",
+    "rev": 3
+  },
+  {
     "lemma": "groundling",
     "pos": "noun",
     "rank": 30606,
@@ -222,6 +350,54 @@
     ],
     "synset": "oewn-05458464-n",
     "rev": 2
+  },
+  {
+    "lemma": "bedpan",
+    "pos": "noun",
+    "rank": 30632,
+    "cefr": "C1",
+    "definition": "a container used as a toilet by someone too ill to get up",
+    "context": "He remembered the bedpan.",
+    "example": "The nurse brought a bedpan because the patient could not walk to the bathroom.",
+    "distractors": [
+      "antiproton",
+      "kyanite",
+      "somite"
+    ],
+    "synset": "oewn-02824337-n",
+    "rev": 3
+  },
+  {
+    "lemma": "lineament",
+    "pos": "noun",
+    "rank": 30638,
+    "cefr": "C2",
+    "definition": "a feature of a person's face",
+    "context": "He remembered the lineament.",
+    "example": "The artist studied every lineament of the old man's face before he began to draw.",
+    "distractors": [
+      "fenland",
+      "emendation",
+      "antidiabetic"
+    ],
+    "synset": "oewn-05609513-n",
+    "rev": 3
+  },
+  {
+    "lemma": "putrefy",
+    "pos": "verb",
+    "rank": 30643,
+    "cefr": "C2",
+    "definition": "to rot and give off a very bad smell",
+    "context": "It began to putrefy.",
+    "example": "In the summer heat the dead fish began to putrefy, and the smell filled the harbour.",
+    "distractors": [
+      "suborn",
+      "channelize",
+      "sparge"
+    ],
+    "synset": "oewn-00400459-v",
+    "rev": 3
   },
   {
     "lemma": "disinter",
@@ -304,6 +480,54 @@
     "rev": 2
   },
   {
+    "lemma": "ectoderm",
+    "pos": "noun",
+    "rank": 30811,
+    "cefr": "C2",
+    "definition": "the outer layer of cells in an early embryo",
+    "context": "He remembered the ectoderm.",
+    "example": "In the growing embryo, the ectoderm later forms the skin and the nervous system.",
+    "distractors": [
+      "villainess",
+      "feticide",
+      "itraconazole"
+    ],
+    "synset": "oewn-01466380-n",
+    "rev": 3
+  },
+  {
+    "lemma": "fenland",
+    "pos": "noun",
+    "rank": 30902,
+    "cefr": "C2",
+    "definition": "a low, flat, wet area, often drained for farming",
+    "context": "I asked about the fenland.",
+    "example": "Much of the fenland was drained long ago, and its wet ground was turned into farms.",
+    "distractors": [
+      "ectoderm",
+      "cryptanalysis",
+      "premie"
+    ],
+    "synset": "oewn-09370676-n",
+    "rev": 3
+  },
+  {
+    "lemma": "troller",
+    "pos": "noun",
+    "rank": 30923,
+    "cefr": "C2",
+    "definition": "a person who catches fish by pulling lines behind a slow boat",
+    "context": "I asked about the troller.",
+    "example": "The troller moved his boat slowly along the coast, dragging several lines to catch salmon.",
+    "distractors": [
+      "hoper",
+      "pledger",
+      "housebuilder"
+    ],
+    "synset": "oewn-09813387-n",
+    "rev": 3
+  },
+  {
     "lemma": "pledger",
     "pos": "noun",
     "rank": 30933,
@@ -334,6 +558,22 @@
     ],
     "synset": "oewn-01624276-n",
     "rev": 2
+  },
+  {
+    "lemma": "arteriosclerosis",
+    "pos": "noun",
+    "rank": 30955,
+    "cefr": "C2",
+    "definition": "a disease in which blood vessel walls become thick and hard",
+    "context": "He remembered the arteriosclerosis.",
+    "example": "Because of his arteriosclerosis, blood could not flow easily through the hardened vessels to his heart.",
+    "distractors": [
+      "catenary",
+      "saccade",
+      "feticide"
+    ],
+    "synset": "oewn-14131806-n",
+    "rev": 3
   },
   {
     "lemma": "disunited",

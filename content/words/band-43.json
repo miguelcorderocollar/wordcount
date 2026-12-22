@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "frogmouth",
+    "pos": "noun",
+    "rank": 42003,
+    "cefr": "C2",
+    "definition": "a night bird of Asia and Australia with a very wide bill",
+    "context": "She told me about the frogmouth.",
+    "example": "The frogmouth sat still all day, looking like a broken branch, then hunted insects at night.",
+    "distractors": [
+      "saprophyte",
+      "rubeola",
+      "laelia"
+    ],
+    "synset": "oewn-01839713-n",
+    "rev": 3
+  },
+  {
     "lemma": "germander",
     "pos": "noun",
     "rank": 42007,
@@ -32,6 +48,22 @@
     "rev": 2
   },
   {
+    "lemma": "airsick",
+    "pos": "adj",
+    "rank": 42080,
+    "cefr": "B2",
+    "definition": "feeling ill because of the movement of a plane",
+    "context": "They said it was airsick.",
+    "example": "The flight was so bumpy that several passengers felt airsick and asked for paper bags.",
+    "distractors": [
+      "softish",
+      "placatory",
+      "justificatory"
+    ],
+    "synset": "oewn-02553445-s",
+    "rev": 3
+  },
+  {
     "lemma": "ambitiousness",
     "pos": "noun",
     "rank": 42082,
@@ -46,6 +78,22 @@
     ],
     "synset": "oewn-04843499-n",
     "rev": 2
+  },
+  {
+    "lemma": "bondwoman",
+    "pos": "noun",
+    "rank": 42093,
+    "cefr": "C2",
+    "definition": "one forced to work for an owner without pay or freedom",
+    "context": "He remembered the bondwoman.",
+    "example": "The story tells of a bondwoman who worked without pay until she finally won her freedom.",
+    "distractors": [
+      "nescience",
+      "forepart",
+      "lusciousness"
+    ],
+    "synset": "oewn-09884474-n",
+    "rev": 3
   },
   {
     "lemma": "calx",
@@ -78,6 +126,22 @@
     ],
     "synset": "oewn-03596215-n",
     "rev": 2
+  },
+  {
+    "lemma": "justificatory",
+    "pos": "adj",
+    "rank": 42131,
+    "cefr": "C2",
+    "definition": "giving good reasons for an action or belief",
+    "context": "I thought it was justificatory.",
+    "example": "The report included a justificatory section explaining why the extra spending had been necessary.",
+    "distractors": [
+      "softish",
+      "placatory",
+      "airsick"
+    ],
+    "synset": "oewn-00927031-s",
+    "rev": 3
   },
   {
     "lemma": "unweave",
@@ -128,6 +192,22 @@
     "rev": 2
   },
   {
+    "lemma": "porringer",
+    "pos": "noun",
+    "rank": 42296,
+    "cefr": "C2",
+    "definition": "a small shallow bowl, usually with a handle",
+    "context": "She told me about the porringer.",
+    "example": "The child ate warm soup from a silver porringer, holding it by its little handle.",
+    "distractors": [
+      "playday",
+      "demander",
+      "nescience"
+    ],
+    "synset": "oewn-03991117-n",
+    "rev": 3
+  },
+  {
     "lemma": "remorsefully",
     "pos": "adv",
     "rank": 42302,
@@ -142,6 +222,22 @@
     ],
     "synset": "oewn-00219478-r",
     "rev": 1
+  },
+  {
+    "lemma": "tawdriness",
+    "pos": "noun",
+    "rank": 42314,
+    "cefr": "C2",
+    "definition": "the quality of being bright but cheap and in bad taste",
+    "context": "She told me about the tawdriness.",
+    "example": "The tawdriness of the hotel, with its plastic gold and fake jewels, disappointed the guests.",
+    "distractors": [
+      "prosthodontist",
+      "exteriorization",
+      "assimilator"
+    ],
+    "synset": "oewn-04825931-n",
+    "rev": 3
   },
   {
     "lemma": "unanimated",
@@ -208,6 +304,22 @@
     "rev": 1
   },
   {
+    "lemma": "assimilator",
+    "pos": "noun",
+    "rank": 42438,
+    "cefr": "C2",
+    "definition": "one who takes in and absorbs new knowledge or ideas",
+    "context": "He remembered the assimilator.",
+    "example": "She was a quick assimilator of new ideas and soon understood everything her teacher explained.",
+    "distractors": [
+      "yellowthroat",
+      "bondwoman",
+      "bladderwort"
+    ],
+    "synset": "oewn-10271476-n",
+    "rev": 3
+  },
+  {
     "lemma": "distrait",
     "pos": "adj",
     "rank": 42462,
@@ -256,6 +368,54 @@
     "rev": 2
   },
   {
+    "lemma": "softish",
+    "pos": "adj",
+    "rank": 42524,
+    "cefr": "C1",
+    "definition": "fairly easy to press, rather than firm",
+    "context": "I thought it was softish.",
+    "example": "The pears were already softish, so we decided to eat them that evening.",
+    "distractors": [
+      "misogynous",
+      "airsick",
+      "propaedeutic"
+    ],
+    "synset": "oewn-01158389-s",
+    "rev": 3
+  },
+  {
+    "lemma": "yellowthroat",
+    "pos": "noun",
+    "rank": 42552,
+    "cefr": "C2",
+    "definition": "a small American bird with olive and bright golden feathers",
+    "context": "He remembered the yellowthroat.",
+    "example": "A yellowthroat sang from the reeds, showing its bright chest and olive-coloured back.",
+    "distractors": [
+      "athetosis",
+      "prolificacy",
+      "electrocardiograph"
+    ],
+    "synset": "oewn-01573317-n",
+    "rev": 3
+  },
+  {
+    "lemma": "nescience",
+    "pos": "noun",
+    "rank": 42631,
+    "cefr": "C2",
+    "definition": "a lack of knowledge",
+    "context": "I asked about the nescience.",
+    "example": "He admitted his complete nescience of modern physics and asked her to explain the basics.",
+    "distractors": [
+      "bondwoman",
+      "forepart",
+      "playday"
+    ],
+    "synset": "oewn-05997628-n",
+    "rev": 3
+  },
+  {
     "lemma": "specifiable",
     "pos": "adj",
     "rank": 42649,
@@ -270,6 +430,38 @@
     ],
     "synset": "oewn-01276143-s",
     "rev": 2
+  },
+  {
+    "lemma": "unloose",
+    "pos": "verb",
+    "rank": 42660,
+    "cefr": "C2",
+    "definition": "to undo something that is tied or held tightly",
+    "context": "She tried to unloose it.",
+    "example": "He bent down to unloose the knots in the rope that held the boat.",
+    "distractors": [
+      "unweave",
+      "miscreate",
+      "federalise"
+    ],
+    "synset": "oewn-01287762-v",
+    "rev": 3
+  },
+  {
+    "lemma": "lusciousness",
+    "pos": "noun",
+    "rank": 42716,
+    "cefr": "C2",
+    "definition": "the quality of being delicious and full of juice",
+    "context": "I asked about the lusciousness.",
+    "example": "The lusciousness of the ripe peaches made us eat them all before we got home.",
+    "distractors": [
+      "assimilator",
+      "unicyclist",
+      "frogmouth"
+    ],
+    "synset": "oewn-05002958-n",
+    "rev": 3
   },
   {
     "lemma": "miscreate",
@@ -320,6 +512,22 @@
     "rev": 1
   },
   {
+    "lemma": "placatory",
+    "pos": "adj",
+    "rank": 42856,
+    "cefr": "C2",
+    "definition": "intended to make somebody less angry",
+    "context": "They said it was placatory.",
+    "example": "He gave her a placatory smile and quickly apologized for arriving so late.",
+    "distractors": [
+      "softish",
+      "misogynous",
+      "subacid"
+    ],
+    "synset": "oewn-00763371-s",
+    "rev": 3
+  },
+  {
     "lemma": "righthander",
     "pos": "noun",
     "rank": 42866,
@@ -352,6 +560,38 @@
     "rev": 1
   },
   {
+    "lemma": "misogynous",
+    "pos": "adj",
+    "rank": 42950,
+    "cefr": "C2",
+    "definition": "showing hatred of women",
+    "context": "They said it was misogynous.",
+    "example": "Readers today are often shocked by the misogynous remarks about wives in the old book.",
+    "distractors": [
+      "uncorrectable",
+      "percipient",
+      "placatory"
+    ],
+    "synset": "oewn-01141816-s",
+    "rev": 3
+  },
+  {
+    "lemma": "playday",
+    "pos": "noun",
+    "rank": 42965,
+    "cefr": "C2",
+    "definition": "a time set aside for games and fun instead of work",
+    "context": "He remembered the playday.",
+    "example": "The school held a playday in June, with races, games and no lessons at all.",
+    "distractors": [
+      "bondwoman",
+      "porringer",
+      "nescience"
+    ],
+    "synset": "oewn-15163560-n",
+    "rev": 3
+  },
+  {
     "lemma": "rubeola",
     "pos": "noun",
     "rank": 42979,
@@ -366,6 +606,22 @@
     ],
     "synset": "oewn-14146526-n",
     "rev": 2
+  },
+  {
+    "lemma": "satyrical",
+    "pos": "adj",
+    "rank": 42980,
+    "cefr": "C2",
+    "definition": "like the half-man, half-goat creatures of Greek myth",
+    "context": "It seemed satyrical to me.",
+    "example": "The statue had a satyrical face, with pointed ears, small horns and a goat's beard.",
+    "distractors": [
+      "nonracial",
+      "justificatory",
+      "hadal"
+    ],
+    "synset": "oewn-03125549-a",
+    "rev": 3
   },
   {
     "lemma": "southernwood",

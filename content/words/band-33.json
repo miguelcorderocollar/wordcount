@@ -32,6 +32,22 @@
     "rev": 2
   },
   {
+    "lemma": "feticide",
+    "pos": "noun",
+    "rank": 32093,
+    "cefr": "C2",
+    "definition": "the act of destroying a developing human or animal before birth",
+    "context": "She told me about the feticide.",
+    "example": "The old law book treated feticide as a separate crime from the killing of a child.",
+    "distractors": [
+      "itraconazole",
+      "horseflesh",
+      "cartage"
+    ],
+    "synset": "oewn-00232182-n",
+    "rev": 3
+  },
+  {
     "lemma": "masculinize",
     "pos": "verb",
     "rank": 32116,
@@ -64,6 +80,38 @@
     "rev": 2
   },
   {
+    "lemma": "channelize",
+    "pos": "verb",
+    "rank": 32250,
+    "cefr": "C2",
+    "definition": "to make a river straighter or deeper by digging",
+    "context": "They wanted to channelize it.",
+    "example": "Engineers decided to channelize the stream so that boats could pass and floods would drain faster.",
+    "distractors": [
+      "universalize",
+      "demyelinate",
+      "putrefy"
+    ],
+    "synset": "oewn-01760865-v",
+    "rev": 3
+  },
+  {
+    "lemma": "homogenise",
+    "pos": "verb",
+    "rank": 32253,
+    "cefr": "C2",
+    "definition": "to make something the same all the way through",
+    "context": "They wanted to homogenise it.",
+    "example": "The machine is used to homogenise the paint so that the colour is even throughout.",
+    "distractors": [
+      "channelize",
+      "demyelinate",
+      "sparge"
+    ],
+    "synset": "oewn-00458055-v",
+    "rev": 3
+  },
+  {
     "lemma": "streambed",
     "pos": "noun",
     "rank": 32258,
@@ -78,6 +126,22 @@
     ],
     "synset": "oewn-09471839-n",
     "rev": 2
+  },
+  {
+    "lemma": "cryptanalysis",
+    "pos": "noun",
+    "rank": 32281,
+    "cefr": "C2",
+    "definition": "the study of breaking secret codes",
+    "context": "They talked about the cryptanalysis.",
+    "example": "Her skill in cryptanalysis helped the team read messages that the enemy thought were safe.",
+    "distractors": [
+      "orthogonality",
+      "icosahedron",
+      "cosmogony"
+    ],
+    "synset": "oewn-06182218-n",
+    "rev": 3
   },
   {
     "lemma": "parvo",
@@ -112,6 +176,22 @@
     "rev": 2
   },
   {
+    "lemma": "emendation",
+    "pos": "noun",
+    "rank": 32399,
+    "cefr": "C2",
+    "definition": "a correction made to a written text",
+    "context": "I asked about the emendation.",
+    "example": "The editor's only emendation was to change one wrong word in the old poem.",
+    "distractors": [
+      "antidiabetic",
+      "flypaper",
+      "streambed"
+    ],
+    "synset": "oewn-01252795-n",
+    "rev": 3
+  },
+  {
     "lemma": "hryvnia",
     "pos": "noun",
     "rank": 32403,
@@ -126,6 +206,22 @@
     ],
     "synset": "oewn-13725256-n",
     "rev": 2
+  },
+  {
+    "lemma": "heterogenous",
+    "pos": "adj",
+    "rank": 32448,
+    "cefr": "C2",
+    "definition": "made up of parts or members that are different from each other",
+    "context": "She called it heterogenous.",
+    "example": "The class was heterogenous, with students of many ages, languages and levels of experience.",
+    "distractors": [
+      "monotypic",
+      "apocrine",
+      "katabatic"
+    ],
+    "synset": "oewn-01202280-a",
+    "rev": 3
   },
   {
     "lemma": "icosahedron",
@@ -192,6 +288,22 @@
     "rev": 2
   },
   {
+    "lemma": "surficial",
+    "pos": "adj",
+    "rank": 32492,
+    "cefr": "C2",
+    "definition": "found on or near the top layer of the earth",
+    "context": "It seemed surficial to me.",
+    "example": "The geologists mapped the surficial deposits of sand and gravel before drilling deeper.",
+    "distractors": [
+      "irremediable",
+      "insupportable",
+      "heterogenous"
+    ],
+    "synset": "oewn-02816921-a",
+    "rev": 3
+  },
+  {
     "lemma": "orison",
     "pos": "noun",
     "rank": 32509,
@@ -206,6 +318,54 @@
     ],
     "synset": "oewn-07203790-n",
     "rev": 1
+  },
+  {
+    "lemma": "expectorant",
+    "pos": "noun",
+    "rank": 32523,
+    "cefr": "C2",
+    "definition": "a medicine that helps you cough up thick liquid from your lungs",
+    "context": "She told me about the expectorant.",
+    "example": "The pharmacist suggested an expectorant to loosen the mucus in his chest.",
+    "distractors": [
+      "neoclassicism",
+      "chilblains",
+      "sheepherder"
+    ],
+    "synset": "oewn-03309550-n",
+    "rev": 3
+  },
+  {
+    "lemma": "demyelinate",
+    "pos": "verb",
+    "rank": 32568,
+    "cefr": "C2",
+    "definition": "to destroy the protective covering around a nerve",
+    "context": "It can demyelinate them.",
+    "example": "Some diseases demyelinate nerves, which slows the signals between the brain and the body.",
+    "distractors": [
+      "palpitate",
+      "exfiltrate",
+      "deoxygenate"
+    ],
+    "synset": "oewn-01761040-v",
+    "rev": 3
+  },
+  {
+    "lemma": "itraconazole",
+    "pos": "noun",
+    "rank": 32587,
+    "cefr": "C2",
+    "definition": "a drug used to treat infections caused by a fungus",
+    "context": "I asked about the itraconazole.",
+    "example": "The doctor prescribed itraconazole for the fungus that had turned his toenails yellow.",
+    "distractors": [
+      "kilocalorie",
+      "horseflesh",
+      "epee"
+    ],
+    "synset": "oewn-03593855-n",
+    "rev": 3
   },
   {
     "lemma": "mazy",
@@ -288,6 +448,22 @@
     "rev": 2
   },
   {
+    "lemma": "orthogonality",
+    "pos": "noun",
+    "rank": 32754,
+    "cefr": "C2",
+    "definition": "the quality of being at right angles",
+    "context": "He remembered the orthogonality.",
+    "example": "The builder checked the orthogonality of the walls by measuring the angle in each corner.",
+    "distractors": [
+      "joviality",
+      "crudity",
+      "emendation"
+    ],
+    "synset": "oewn-05079247-n",
+    "rev": 3
+  },
+  {
     "lemma": "symbolical",
     "pos": "adj",
     "rank": 32775,
@@ -302,6 +478,38 @@
     ],
     "synset": "oewn-01989251-s",
     "rev": 2
+  },
+  {
+    "lemma": "housebuilder",
+    "pos": "noun",
+    "rank": 32796,
+    "cefr": "B2",
+    "definition": "a person or company whose business is putting up new homes",
+    "context": "He remembered the housebuilder.",
+    "example": "The housebuilder plans to finish forty new homes on the site by next spring.",
+    "distractors": [
+      "termer",
+      "vulcanization",
+      "sheepherder"
+    ],
+    "synset": "oewn-10201287-n",
+    "rev": 3
+  },
+  {
+    "lemma": "somite",
+    "pos": "noun",
+    "rank": 32816,
+    "cefr": "C2",
+    "definition": "one of a row of similar parts that make up some animals' bodies",
+    "context": "I asked about the somite.",
+    "example": "Each somite of the worm looks almost the same as the one in front of it.",
+    "distractors": [
+      "raunch",
+      "clevis",
+      "neoconservatism"
+    ],
+    "synset": "oewn-02668442-n",
+    "rev": 3
   },
   {
     "lemma": "advisedly",
@@ -320,6 +528,22 @@
     "rev": 1
   },
   {
+    "lemma": "deoxygenate",
+    "pos": "verb",
+    "rank": 32852,
+    "cefr": "C2",
+    "definition": "to remove from water the gas that fish need to breathe",
+    "context": "They wanted to deoxygenate it.",
+    "example": "Rotting weeds can deoxygenate a pond so badly that the fish die.",
+    "distractors": [
+      "strangulate",
+      "exfiltrate",
+      "homogenise"
+    ],
+    "synset": "oewn-02370072-v",
+    "rev": 3
+  },
+  {
     "lemma": "diffidence",
     "pos": "noun",
     "rank": 32854,
@@ -334,6 +558,22 @@
     ],
     "synset": "oewn-07538525-n",
     "rev": 1
+  },
+  {
+    "lemma": "industrialism",
+    "pos": "noun",
+    "rank": 32874,
+    "cefr": "C1",
+    "definition": "an economic system based on factories rather than farming or crafts",
+    "context": "They talked about the industrialism.",
+    "example": "With the rise of industrialism, many families left their farms to work in city factories.",
+    "distractors": [
+      "nomadism",
+      "trichinosis",
+      "neoclassicism"
+    ],
+    "synset": "oewn-08381684-n",
+    "rev": 3
   },
   {
     "lemma": "representable",
@@ -382,5 +622,21 @@
     ],
     "synset": "oewn-01764805-s",
     "rev": 1
+  },
+  {
+    "lemma": "vulcanization",
+    "pos": "noun",
+    "rank": 32922,
+    "cefr": "C2",
+    "definition": "a process of making rubber stronger by heating it with sulphur",
+    "context": "I asked about the vulcanization.",
+    "example": "Without vulcanization, rubber tyres would turn sticky in summer and crack in winter.",
+    "distractors": [
+      "expatriation",
+      "denazification",
+      "expectorant"
+    ],
+    "synset": "oewn-13595118-n",
+    "rev": 3
   }
 ]

@@ -64,6 +64,22 @@
     "rev": 2
   },
   {
+    "lemma": "autocratically",
+    "pos": "adv",
+    "rank": 39246,
+    "cefr": "C2",
+    "definition": "in a way that uses total power and ignores others' opinions",
+    "context": "He did it autocratically.",
+    "example": "He ran the club autocratically, making every decision himself and never asking the members.",
+    "distractors": [
+      "unfashionably",
+      "girlishly",
+      "disbelievingly"
+    ],
+    "synset": "oewn-00204504-r",
+    "rev": 3
+  },
+  {
     "lemma": "deracinate",
     "pos": "verb",
     "rank": 39259,
@@ -160,6 +176,38 @@
     "rev": 2
   },
   {
+    "lemma": "limnological",
+    "pos": "adj",
+    "rank": 39403,
+    "cefr": "C2",
+    "definition": "relating to the scientific study of lakes and other fresh water",
+    "context": "She called it limnological.",
+    "example": "The team carried out a limnological survey to learn how the lake's water and wildlife were changing.",
+    "distractors": [
+      "satyrical",
+      "azygos",
+      "adaxial"
+    ],
+    "synset": "oewn-02766797-a",
+    "rev": 3
+  },
+  {
+    "lemma": "eulogist",
+    "pos": "noun",
+    "rank": 39468,
+    "cefr": "C2",
+    "definition": "one who gives a speech praising somebody, especially at a funeral",
+    "context": "He remembered the eulogist.",
+    "example": "The eulogist spoke warmly about her old friend's kindness, and many people at the funeral cried.",
+    "distractors": [
+      "unicyclist",
+      "tawdriness",
+      "vitalist"
+    ],
+    "synset": "oewn-09640191-n",
+    "rev": 3
+  },
+  {
     "lemma": "chatterer",
     "pos": "noun",
     "rank": 39497,
@@ -192,6 +240,22 @@
     "rev": 2
   },
   {
+    "lemma": "irremovable",
+    "pos": "adj",
+    "rank": 39529,
+    "cefr": "C2",
+    "definition": "impossible to take away or get rid of",
+    "context": "It seemed irremovable to me.",
+    "example": "The ink left an irremovable stain on the carpet, even after hours of scrubbing.",
+    "distractors": [
+      "justificatory",
+      "softish",
+      "airsick"
+    ],
+    "synset": "oewn-01531194-a",
+    "rev": 3
+  },
+  {
     "lemma": "rissole",
     "pos": "noun",
     "rank": 39551,
@@ -206,6 +270,22 @@
     ],
     "synset": "oewn-07882253-n",
     "rev": 2
+  },
+  {
+    "lemma": "stableman",
+    "pos": "noun",
+    "rank": 39558,
+    "cefr": "C2",
+    "definition": "a worker who takes care of horses",
+    "context": "They talked about the stableman.",
+    "example": "The stableman fed and brushed the horses early each morning before the riders arrived.",
+    "distractors": [
+      "forepart",
+      "irascibility",
+      "bondwoman"
+    ],
+    "synset": "oewn-84190390-n",
+    "rev": 3
   },
   {
     "lemma": "wolframite",
@@ -224,6 +304,22 @@
     "rev": 1
   },
   {
+    "lemma": "panjandrum",
+    "pos": "noun",
+    "rank": 39671,
+    "cefr": "C2",
+    "definition": "a powerful figure who acts in a very self-important way",
+    "context": "I asked about the panjandrum.",
+    "example": "The local panjandrum expected everyone to stand up whenever he entered the meeting room.",
+    "distractors": [
+      "francium",
+      "lymphangioma",
+      "corvee"
+    ],
+    "synset": "oewn-10768288-n",
+    "rev": 3
+  },
+  {
     "lemma": "pollinium",
     "pos": "noun",
     "rank": 39679,
@@ -238,6 +334,22 @@
     ],
     "synset": "oewn-11696189-n",
     "rev": 1
+  },
+  {
+    "lemma": "ribaldry",
+    "pos": "noun",
+    "rank": 39688,
+    "cefr": "C2",
+    "definition": "any humorous talk or behaviour that is rude about sex",
+    "context": "She told me about the ribaldry.",
+    "example": "The old comedy is full of ribaldry, and its rude jokes still make audiences laugh.",
+    "distractors": [
+      "courtliness",
+      "ovolo",
+      "assimilator"
+    ],
+    "synset": "oewn-06794668-n",
+    "rev": 3
   },
   {
     "lemma": "vanadate",
@@ -256,6 +368,38 @@
     "rev": 2
   },
   {
+    "lemma": "vitalist",
+    "pos": "noun",
+    "rank": 39721,
+    "cefr": "C2",
+    "definition": "one who believes life depends on more than physics and chemistry",
+    "context": "I asked about the vitalist.",
+    "example": "As a vitalist, he argued that chemistry alone could never explain what makes a creature alive.",
+    "distractors": [
+      "eulogist",
+      "unicyclist",
+      "suprematist"
+    ],
+    "synset": "oewn-10777485-n",
+    "rev": 3
+  },
+  {
+    "lemma": "albuginea",
+    "pos": "noun",
+    "rank": 39727,
+    "cefr": "C2",
+    "definition": "a layer of tough white tissue around an organ of the body",
+    "context": "They talked about the albuginea.",
+    "example": "Under the microscope, the albuginea appeared as a dense white layer covering the organ.",
+    "distractors": [
+      "gemfibrozil",
+      "spearpoint",
+      "roughcast"
+    ],
+    "synset": "oewn-05614283-n",
+    "rev": 3
+  },
+  {
     "lemma": "antithetic",
     "pos": "adj",
     "rank": 39728,
@@ -270,6 +414,38 @@
     ],
     "synset": "oewn-02072808-s",
     "rev": 2
+  },
+  {
+    "lemma": "extensiveness",
+    "pos": "noun",
+    "rank": 39762,
+    "cefr": "C2",
+    "definition": "the quality of covering a large area or range",
+    "context": "They talked about the extensiveness.",
+    "example": "The extensiveness of the library's collection surprised us, with books on almost every subject.",
+    "distractors": [
+      "epenthesis",
+      "counterplan",
+      "playday"
+    ],
+    "synset": "oewn-05113617-n",
+    "rev": 3
+  },
+  {
+    "lemma": "gemfibrozil",
+    "pos": "noun",
+    "rank": 39769,
+    "cefr": "C2",
+    "definition": "a drug used to lower the level of fats in the blood",
+    "context": "She told me about the gemfibrozil.",
+    "example": "Her doctor prescribed gemfibrozil because the level of fats in her blood was too high.",
+    "distractors": [
+      "frogmouth",
+      "forcemeat",
+      "albuginea"
+    ],
+    "synset": "oewn-03437989-n",
+    "rev": 3
   },
   {
     "lemma": "motoneuron",
@@ -304,6 +480,22 @@
     "rev": 2
   },
   {
+    "lemma": "roughcast",
+    "pos": "noun",
+    "rank": 39815,
+    "cefr": "C2",
+    "definition": "a thick plaster, often with small stones, used on outside walls",
+    "context": "They talked about the roughcast.",
+    "example": "The builders covered the outside of the cottage with roughcast to protect it from wind and rain.",
+    "distractors": [
+      "ovolo",
+      "vitalist",
+      "panjandrum"
+    ],
+    "synset": "oewn-15030579-n",
+    "rev": 3
+  },
+  {
     "lemma": "cathexis",
     "pos": "noun",
     "rank": 39866,
@@ -334,6 +526,38 @@
     ],
     "synset": "oewn-14084944-n",
     "rev": 2
+  },
+  {
+    "lemma": "epenthesis",
+    "pos": "noun",
+    "rank": 39886,
+    "cefr": "C2",
+    "definition": "the adding of an extra sound inside a word",
+    "context": "He remembered the epenthesis.",
+    "example": "Saying \"athlete\" as \"ath-uh-lete\" is an example of epenthesis, because an extra vowel is added.",
+    "distractors": [
+      "stableman",
+      "electrocardiograph",
+      "lusciousness"
+    ],
+    "synset": "oewn-07132496-n",
+    "rev": 3
+  },
+  {
+    "lemma": "francium",
+    "pos": "noun",
+    "rank": 39894,
+    "cefr": "C2",
+    "definition": "a very rare radioactive metal that breaks down within minutes",
+    "context": "She told me about the francium.",
+    "example": "Scientists find francium hard to study because its atoms break down within minutes.",
+    "distractors": [
+      "bladderwort",
+      "athetosis",
+      "barratry"
+    ],
+    "synset": "oewn-14662042-n",
+    "rev": 3
   },
   {
     "lemma": "medfly",
@@ -368,6 +592,22 @@
     "rev": 2
   },
   {
+    "lemma": "suprematist",
+    "pos": "noun",
+    "rank": 39954,
+    "cefr": "C2",
+    "definition": "an artist in a Russian movement that used simple geometric shapes",
+    "context": "She told me about the suprematist.",
+    "example": "The suprematist filled his canvas with plain squares and circles instead of people or landscapes.",
+    "distractors": [
+      "eulogist",
+      "vitalist",
+      "vanadate"
+    ],
+    "synset": "oewn-10698288-n",
+    "rev": 3
+  },
+  {
     "lemma": "airmanship",
     "pos": "noun",
     "rank": 39973,
@@ -382,5 +622,21 @@
     ],
     "synset": "oewn-05643033-n",
     "rev": 1
+  },
+  {
+    "lemma": "arbitrable",
+    "pos": "adj",
+    "rank": 39976,
+    "cefr": "C2",
+    "definition": "suitable to be settled by an independent judge outside court",
+    "context": "It seemed arbitrable to me.",
+    "example": "The lawyers agreed that the dispute was arbitrable, so an independent expert settled it without a trial.",
+    "distractors": [
+      "substitutable",
+      "irreproducible",
+      "hadal"
+    ],
+    "synset": "oewn-00141501-a",
+    "rev": 3
   }
 ]

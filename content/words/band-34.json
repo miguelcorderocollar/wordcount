@@ -32,6 +32,22 @@
     "rev": 1
   },
   {
+    "lemma": "profiterole",
+    "pos": "noun",
+    "rank": 33059,
+    "cefr": "C1",
+    "definition": "a small hollow pastry filled with cream, often with chocolate on top",
+    "context": "He remembered the profiterole.",
+    "example": "She bit into the profiterole and cream squirted out onto her chin.",
+    "distractors": [
+      "wellpoint",
+      "milliwatt",
+      "elemi"
+    ],
+    "synset": "oewn-07643937-n",
+    "rev": 3
+  },
+  {
     "lemma": "matchlock",
     "pos": "noun",
     "rank": 33107,
@@ -46,6 +62,22 @@
     ],
     "synset": "oewn-03734973-n",
     "rev": 1
+  },
+  {
+    "lemma": "crudity",
+    "pos": "noun",
+    "rank": 33131,
+    "cefr": "C2",
+    "definition": "a rude way of speaking or behaving that shows bad taste",
+    "context": "He remembered the crudity.",
+    "example": "The crudity of his jokes embarrassed everyone at the dinner table.",
+    "distractors": [
+      "pompon",
+      "handgrip",
+      "factuality"
+    ],
+    "synset": "oewn-04922298-n",
+    "rev": 3
   },
   {
     "lemma": "efflorescence",
@@ -80,6 +112,22 @@
     "rev": 1
   },
   {
+    "lemma": "neoconservatism",
+    "pos": "noun",
+    "rank": 33163,
+    "cefr": "C2",
+    "definition": "a right-wing movement that supports free markets and an active foreign policy",
+    "context": "She told me about the neoconservatism.",
+    "example": "The lecture explained how neoconservatism grew in the United States during the late twentieth century.",
+    "distractors": [
+      "nomadism",
+      "monarchism",
+      "hoper"
+    ],
+    "synset": "oewn-06226345-n",
+    "rev": 3
+  },
+  {
     "lemma": "vaporous",
     "pos": "adj",
     "rank": 33198,
@@ -110,6 +158,38 @@
     ],
     "synset": "oewn-01823187-n",
     "rev": 2
+  },
+  {
+    "lemma": "epee",
+    "pos": "noun",
+    "rank": 33284,
+    "cefr": "C2",
+    "definition": "a sword with a stiff, narrow blade, used in fencing",
+    "context": "She told me about the epee.",
+    "example": "She picked up her epee, put on her mask and faced the other fencer.",
+    "distractors": [
+      "limonite",
+      "landside",
+      "bondman"
+    ],
+    "synset": "oewn-03297386-n",
+    "rev": 3
+  },
+  {
+    "lemma": "jovially",
+    "pos": "adv",
+    "rank": 33302,
+    "cefr": "C2",
+    "definition": "in a cheerful and friendly way",
+    "context": "She did it jovially.",
+    "example": "Our host greeted us jovially at the door, laughing and shaking everyone's hand.",
+    "distractors": [
+      "pensively",
+      "raggedly",
+      "spuriously"
+    ],
+    "synset": "oewn-00386509-r",
+    "rev": 3
   },
   {
     "lemma": "macer",
@@ -160,6 +240,22 @@
     "rev": 2
   },
   {
+    "lemma": "hoper",
+    "pos": "noun",
+    "rank": 33375,
+    "cefr": "C2",
+    "definition": "a person who wants something good to happen and believes it might",
+    "context": "She told me about the hoper.",
+    "example": "Always a hoper, he bought a ticket every week and waited for his luck to change.",
+    "distractors": [
+      "glassblower",
+      "profiterole",
+      "popinjay"
+    ],
+    "synset": "oewn-10204767-n",
+    "rev": 3
+  },
+  {
     "lemma": "entailment",
     "pos": "noun",
     "rank": 33435,
@@ -190,6 +286,22 @@
     ],
     "synset": "oewn-14391437-n",
     "rev": 2
+  },
+  {
+    "lemma": "pensively",
+    "pos": "adv",
+    "rank": 33473,
+    "cefr": "C1",
+    "definition": "in a quiet way that shows deep thought",
+    "context": "She did it pensively.",
+    "example": "He stared pensively out of the window, wondering whether he had made the right choice.",
+    "distractors": [
+      "noiselessly",
+      "convulsively",
+      "jovially"
+    ],
+    "synset": "oewn-00421486-r",
+    "rev": 3
   },
   {
     "lemma": "skywards",
@@ -240,6 +352,38 @@
     "rev": 2
   },
   {
+    "lemma": "crossbill",
+    "pos": "noun",
+    "rank": 33528,
+    "cefr": "C2",
+    "definition": "a small bird whose mouth tips overlap, helping it pull seeds from cones",
+    "context": "He remembered the crossbill.",
+    "example": "A crossbill hung from the branch, pulling seeds out of a pine cone with its odd beak.",
+    "distractors": [
+      "faille",
+      "kilocalorie",
+      "placket"
+    ],
+    "synset": "oewn-01536534-n",
+    "rev": 3
+  },
+  {
+    "lemma": "expatriation",
+    "pos": "noun",
+    "rank": 33591,
+    "cefr": "C2",
+    "definition": "the act of leaving your own country to live in another",
+    "context": "They talked about the expatriation.",
+    "example": "After years of expatriation, she found that her home town had changed completely.",
+    "distractors": [
+      "denazification",
+      "crudity",
+      "entailment"
+    ],
+    "synset": "oewn-00056907-n",
+    "rev": 3
+  },
+  {
     "lemma": "monarchism",
     "pos": "noun",
     "rank": 33616,
@@ -254,6 +398,22 @@
     ],
     "synset": "oewn-06229245-n",
     "rev": 2
+  },
+  {
+    "lemma": "sparge",
+    "pos": "verb",
+    "rank": 33691,
+    "cefr": "C2",
+    "definition": "to send bubbles of air or gas through a liquid",
+    "context": "They wanted to sparge it.",
+    "example": "The chemists sparge the water with nitrogen to drive out the oxygen dissolved in it.",
+    "distractors": [
+      "reinsure",
+      "suborn",
+      "dandify"
+    ],
+    "synset": "oewn-01894216-v",
+    "rev": 3
   },
   {
     "lemma": "reface",
@@ -286,6 +446,38 @@
     ],
     "synset": "oewn-02777507-n",
     "rev": 1
+  },
+  {
+    "lemma": "sheepherder",
+    "pos": "noun",
+    "rank": 33709,
+    "cefr": "C1",
+    "definition": "a person who looks after a flock on open land",
+    "context": "I asked about the sheepherder.",
+    "example": "The sheepherder and his two dogs moved the flock to fresh grass in the hills.",
+    "distractors": [
+      "termer",
+      "barkeeper",
+      "splasher"
+    ],
+    "synset": "oewn-10607013-n",
+    "rev": 3
+  },
+  {
+    "lemma": "impolitic",
+    "pos": "adj",
+    "rank": 33765,
+    "cefr": "C2",
+    "definition": "foolish because it may upset people or harm your own position",
+    "context": "She called it impolitic.",
+    "example": "It was impolitic to criticise the boss's plan in front of her most important clients.",
+    "distractors": [
+      "monotypic",
+      "katabatic",
+      "isentropic"
+    ],
+    "synset": "oewn-01819370-a",
+    "rev": 3
   },
   {
     "lemma": "isentropic",
@@ -350,6 +542,54 @@
     ],
     "synset": "oewn-09861253-n",
     "rev": 2
+  },
+  {
+    "lemma": "burbling",
+    "pos": "adj",
+    "rank": 33859,
+    "cefr": "C2",
+    "definition": "spoken in a fast, excited and happy way",
+    "context": "She called it burbling.",
+    "example": "His burbling praise for the new restaurant went on for ten minutes without a pause.",
+    "distractors": [
+      "unobjectionable",
+      "undiplomatic",
+      "cuneate"
+    ],
+    "synset": "oewn-00809634-s",
+    "rev": 3
+  },
+  {
+    "lemma": "insupportable",
+    "pos": "adj",
+    "rank": 33898,
+    "cefr": "C2",
+    "definition": "so bad or unpleasant that nobody could bear it",
+    "context": "She called it insupportable.",
+    "example": "The heat in the tiny room became insupportable, and we all had to go outside.",
+    "distractors": [
+      "irremediable",
+      "pleomorphic",
+      "substitutable"
+    ],
+    "synset": "oewn-01726584-s",
+    "rev": 3
+  },
+  {
+    "lemma": "neoclassicism",
+    "pos": "noun",
+    "rank": 33908,
+    "cefr": "C2",
+    "definition": "a style in the arts that copies ancient Greek and Roman models",
+    "context": "He remembered the neoclassicism.",
+    "example": "The white columns and simple lines of the museum are typical of neoclassicism.",
+    "distractors": [
+      "neoconservatism",
+      "hairiness",
+      "expatriation"
+    ],
+    "synset": "oewn-06163988-n",
+    "rev": 3
   },
   {
     "lemma": "obtusely",

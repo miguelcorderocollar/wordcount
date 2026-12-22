@@ -48,6 +48,38 @@
     "rev": 2
   },
   {
+    "lemma": "prestigious",
+    "pos": "adj",
+    "rank": 6111,
+    "cefr": "C1",
+    "definition": "highly respected and admired for quality or importance",
+    "context": "I thought it was prestigious.",
+    "example": "She won a place at one of the most prestigious music schools in the world.",
+    "distractors": [
+      "timely",
+      "sane",
+      "unveiled"
+    ],
+    "synset": "oewn-01990022-s",
+    "rev": 3
+  },
+  {
+    "lemma": "timely",
+    "pos": "adj",
+    "rank": 6167,
+    "cefr": "C1",
+    "definition": "happening at just the right moment",
+    "context": "They said it was timely.",
+    "example": "Your timely phone call reminded me to turn off the oven before dinner burned.",
+    "distractors": [
+      "prestigious",
+      "vanished",
+      "cinematic"
+    ],
+    "synset": "oewn-01665994-s",
+    "rev": 3
+  },
+  {
     "lemma": "serum",
     "pos": "noun",
     "rank": 6171,
@@ -62,6 +94,38 @@
     ],
     "synset": "oewn-05410492-n",
     "rev": 2
+  },
+  {
+    "lemma": "catalyst",
+    "pos": "noun",
+    "rank": 6208,
+    "cefr": "C1",
+    "definition": "an event or fact that causes an important change to happen",
+    "context": "They talked about the catalyst.",
+    "example": "Losing her job was the catalyst that made her start her own business.",
+    "distractors": [
+      "constituency",
+      "relevance",
+      "trumpet"
+    ],
+    "synset": "oewn-09920164-n",
+    "rev": 3
+  },
+  {
+    "lemma": "constituency",
+    "pos": "noun",
+    "rank": 6239,
+    "cefr": "C1",
+    "definition": "the voters in one area who choose someone to represent them",
+    "context": "They talked about the constituency.",
+    "example": "The new member promised to listen to everyone in her constituency, including those who had voted against her.",
+    "distractors": [
+      "nipple",
+      "watershed",
+      "screenplay"
+    ],
+    "synset": "oewn-08255077-n",
+    "rev": 3
   },
   {
     "lemma": "rewrite",
@@ -80,6 +144,22 @@
     "rev": 2
   },
   {
+    "lemma": "awe",
+    "pos": "noun",
+    "rank": 6303,
+    "cefr": "C1",
+    "definition": "a feeling of great wonder and respect",
+    "context": "He remembered the awe.",
+    "example": "The children stared in awe as the huge rocket rose into the sky.",
+    "distractors": [
+      "ding",
+      "onset",
+      "torpedo"
+    ],
+    "synset": "oewn-07525423-n",
+    "rev": 3
+  },
+  {
     "lemma": "inherent",
     "pos": "adj",
     "rank": 6328,
@@ -94,6 +174,22 @@
     ],
     "synset": "oewn-01351376-s",
     "rev": 1
+  },
+  {
+    "lemma": "nipple",
+    "pos": "noun",
+    "rank": 6361,
+    "cefr": "B2",
+    "definition": "the small raised point at the centre of a breast",
+    "context": "They talked about the nipple.",
+    "example": "The midwife showed the new mother how to help the baby find the nipple.",
+    "distractors": [
+      "cactus",
+      "lotus",
+      "stature"
+    ],
+    "synset": "oewn-05562286-n",
+    "rev": 3
   },
   {
     "lemma": "deport",
@@ -240,6 +336,22 @@
     "rev": 1
   },
   {
+    "lemma": "probation",
+    "pos": "noun",
+    "rank": 6610,
+    "cefr": "C1",
+    "definition": "a period when an offender stays out of prison but is supervised",
+    "context": "I asked about the probation.",
+    "example": "Instead of going to prison, he was given a year of probation and met an officer weekly.",
+    "distractors": [
+      "persecution",
+      "detention",
+      "abstraction"
+    ],
+    "synset": "oewn-15322546-n",
+    "rev": 3
+  },
+  {
     "lemma": "assertion",
     "pos": "noun",
     "rank": 6644,
@@ -256,6 +368,38 @@
     "rev": 2
   },
   {
+    "lemma": "formulate",
+    "pos": "verb",
+    "rank": 6656,
+    "cefr": "C1",
+    "definition": "to think out a plan or idea carefully and in detail",
+    "context": "They tried to formulate it.",
+    "example": "The team spent a month studying the problem before trying to formulate a plan.",
+    "distractors": [
+      "char",
+      "legalize",
+      "boycott"
+    ],
+    "synset": "oewn-01635953-v",
+    "rev": 3
+  },
+  {
+    "lemma": "syrup",
+    "pos": "noun",
+    "rank": 6659,
+    "cefr": "B1",
+    "definition": "a thick, sweet, sticky liquid made with sugar",
+    "context": "They talked about the syrup.",
+    "example": "She poured warm syrup over her pancakes until the plate was sticky.",
+    "distractors": [
+      "awe",
+      "lieu",
+      "downfall"
+    ],
+    "synset": "oewn-07875559-n",
+    "rev": 3
+  },
+  {
     "lemma": "cigar",
     "pos": "noun",
     "rank": 6677,
@@ -270,6 +414,22 @@
     ],
     "synset": "oewn-03034020-n",
     "rev": 2
+  },
+  {
+    "lemma": "wrestler",
+    "pos": "noun",
+    "rank": 6753,
+    "cefr": "B1",
+    "definition": "an athlete who fights by holding opponents and throwing them to the ground",
+    "context": "They talked about the wrestler.",
+    "example": "The wrestler grabbed his opponent around the waist and threw him onto the mat.",
+    "distractors": [
+      "tanker",
+      "sustainability",
+      "serum"
+    ],
+    "synset": "oewn-10812808-n",
+    "rev": 3
   },
   {
     "lemma": "sustainability",
@@ -302,6 +462,54 @@
     ],
     "synset": "oewn-00131209-r",
     "rev": 1
+  },
+  {
+    "lemma": "unveiled",
+    "pos": "adj",
+    "rank": 6882,
+    "cefr": "C1",
+    "definition": "shown to the public for the first time",
+    "context": "I thought it was unveiled.",
+    "example": "Crowds gathered around the newly unveiled statue to take their first photos of it.",
+    "distractors": [
+      "playful",
+      "baked",
+      "prestigious"
+    ],
+    "synset": "oewn-02518335-a",
+    "rev": 3
+  },
+  {
+    "lemma": "trumpet",
+    "pos": "noun",
+    "rank": 6920,
+    "cefr": "B1",
+    "definition": "a brass musical instrument that you blow, with three buttons to press",
+    "context": "They talked about the trumpet.",
+    "example": "He plays the trumpet in a jazz band, and the whole street hears him practise.",
+    "distractors": [
+      "berth",
+      "wavelength",
+      "umpire"
+    ],
+    "synset": "oewn-03115320-n",
+    "rev": 3
+  },
+  {
+    "lemma": "persecution",
+    "pos": "noun",
+    "rank": 6921,
+    "cefr": "C1",
+    "definition": "the cruel treatment of a group because of its religion or race",
+    "context": "They talked about the persecution.",
+    "example": "The families fled their country to escape persecution for their religious beliefs.",
+    "distractors": [
+      "probation",
+      "appropriation",
+      "hamburger"
+    ],
+    "synset": "oewn-00421490-n",
+    "rev": 3
   },
   {
     "lemma": "lantern",
@@ -352,6 +560,22 @@
     "rev": 2
   },
   {
+    "lemma": "relevance",
+    "pos": "noun",
+    "rank": 6963,
+    "cefr": "B2",
+    "definition": "the state of being closely connected with the subject being discussed",
+    "context": "They talked about the relevance.",
+    "example": "His story about fishing was funny, but it had no relevance to the meeting.",
+    "distractors": [
+      "catalyst",
+      "spruce",
+      "tribune"
+    ],
+    "synset": "oewn-13816629-n",
+    "rev": 3
+  },
+  {
     "lemma": "remotely",
     "pos": "adv",
     "rank": 6964,
@@ -366,6 +590,22 @@
     ],
     "synset": "oewn-00442738-r",
     "rev": 2
+  },
+  {
+    "lemma": "affiliation",
+    "pos": "noun",
+    "rank": 6974,
+    "cefr": "C1",
+    "definition": "an official link with a larger group or organization",
+    "context": "I asked about the affiliation.",
+    "example": "The school has an affiliation with a nearby university, so its pupils can use the labs there.",
+    "distractors": [
+      "inclination",
+      "deprivation",
+      "computation"
+    ],
+    "synset": "oewn-13953418-n",
+    "rev": 3
   },
   {
     "lemma": "shrug",

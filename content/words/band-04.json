@@ -32,6 +32,22 @@
     "rev": 2
   },
   {
+    "lemma": "pig",
+    "pos": "noun",
+    "rank": 3043,
+    "cefr": "A1",
+    "definition": "a pink or black farm animal with a flat nose and short legs",
+    "context": "They talked about the pig.",
+    "example": "The farmer keeps one fat pig that loves to roll in the mud.",
+    "distractors": [
+      "policeman",
+      "trumpet",
+      "entrepreneur"
+    ],
+    "synset": "oewn-02398058-n",
+    "rev": 3
+  },
+  {
     "lemma": "intellectual",
     "pos": "adj",
     "rank": 3086,
@@ -46,6 +62,22 @@
     ],
     "synset": "oewn-01784888-s",
     "rev": 2
+  },
+  {
+    "lemma": "scenario",
+    "pos": "noun",
+    "rank": 3087,
+    "cefr": "B2",
+    "definition": "a description of how events might happen in the future",
+    "context": "She told me about the scenario.",
+    "example": "In the worst scenario, the storm would close the airport for three days.",
+    "distractors": [
+      "convenience",
+      "homicide",
+      "innings"
+    ],
+    "synset": "oewn-06768822-n",
+    "rev": 3
   },
   {
     "lemma": "barrel",
@@ -80,6 +112,22 @@
     "rev": 1
   },
   {
+    "lemma": "defender",
+    "pos": "noun",
+    "rank": 3216,
+    "cefr": "B1",
+    "definition": "a person who protects someone or something from attack",
+    "context": "She told me about the defender.",
+    "example": "She is known as a defender of animals and speaks up whenever they are treated badly.",
+    "distractors": [
+      "intent",
+      "vet",
+      "architect"
+    ],
+    "synset": "oewn-09637714-n",
+    "rev": 3
+  },
+  {
     "lemma": "lifestyle",
     "pos": "noun",
     "rank": 3229,
@@ -96,6 +144,38 @@
     "rev": 2
   },
   {
+    "lemma": "conservation",
+    "pos": "noun",
+    "rank": 3242,
+    "cefr": "B2",
+    "definition": "the protection of nature so that it is not harmed or wasted",
+    "context": "He remembered the conservation.",
+    "example": "The conservation of forests helps to protect the many animals that live there.",
+    "distractors": [
+      "excitement",
+      "detention",
+      "persecution"
+    ],
+    "synset": "oewn-00820935-n",
+    "rev": 3
+  },
+  {
+    "lemma": "dependent",
+    "pos": "adj",
+    "rank": 3306,
+    "cefr": "B2",
+    "definition": "needing the help or support of someone or something else",
+    "context": "I thought it was dependent.",
+    "example": "Young birds are completely dependent on their parents for food.",
+    "distractors": [
+      "selfish",
+      "sunny",
+      "abstract"
+    ],
+    "synset": "oewn-00729216-a",
+    "rev": 3
+  },
+  {
     "lemma": "unlikely",
     "pos": "adj",
     "rank": 3333,
@@ -110,6 +190,86 @@
     ],
     "synset": "oewn-01415272-a",
     "rev": 1
+  },
+  {
+    "lemma": "architect",
+    "pos": "noun",
+    "rank": 3354,
+    "cefr": "B1",
+    "definition": "a person whose job is to design buildings",
+    "context": "She told me about the architect.",
+    "example": "The architect showed us her drawings of the new library before building work began.",
+    "distractors": [
+      "ramp",
+      "dairy",
+      "fatigue"
+    ],
+    "synset": "oewn-09824898-n",
+    "rev": 3
+  },
+  {
+    "lemma": "intent",
+    "pos": "noun",
+    "rank": 3367,
+    "cefr": "C1",
+    "definition": "the thing that someone plans to do",
+    "context": "She told me about the intent.",
+    "example": "He took the wrong coat by mistake and had no intent to steal it.",
+    "distractors": [
+      "defender",
+      "awe",
+      "syrup"
+    ],
+    "synset": "oewn-05991037-n",
+    "rev": 3
+  },
+  {
+    "lemma": "canal",
+    "pos": "noun",
+    "rank": 3402,
+    "cefr": "B1",
+    "definition": "a long, narrow water channel made by people for boats or farming",
+    "context": "I asked about the canal.",
+    "example": "Boats carried coal along the canal that workers had dug between the two cities.",
+    "distractors": [
+      "injection",
+      "conservation",
+      "ethic"
+    ],
+    "synset": "oewn-02950684-n",
+    "rev": 3
+  },
+  {
+    "lemma": "cease",
+    "pos": "verb",
+    "rank": 3407,
+    "cefr": "C1",
+    "definition": "to come to an end",
+    "context": "They wanted it to cease.",
+    "example": "The noise from the building site did not cease until late in the evening.",
+    "distractors": [
+      "woo",
+      "relax",
+      "behave"
+    ],
+    "synset": "oewn-02615799-v",
+    "rev": 3
+  },
+  {
+    "lemma": "remarkable",
+    "pos": "adj",
+    "rank": 3428,
+    "cefr": "B2",
+    "definition": "so unusual or surprising that people notice it",
+    "context": "They said it was remarkable.",
+    "example": "He made a remarkable recovery and was running again only a month after the operation.",
+    "distractors": [
+      "feminine",
+      "intellectual",
+      "unveiled"
+    ],
+    "synset": "oewn-01683076-s",
+    "rev": 3
   },
   {
     "lemma": "armor",
@@ -176,6 +336,22 @@
     "rev": 1
   },
   {
+    "lemma": "ethic",
+    "pos": "noun",
+    "rank": 3501,
+    "cefr": "C1",
+    "definition": "a set of beliefs about right and wrong that guides behaviour",
+    "context": "I asked about the ethic.",
+    "example": "The company was built on an ethic of honesty and respect for its workers.",
+    "distractors": [
+      "gram",
+      "civilization",
+      "contributor"
+    ],
+    "synset": "oewn-05964886-n",
+    "rev": 3
+  },
+  {
     "lemma": "behave",
     "pos": "verb",
     "rank": 3507,
@@ -240,6 +416,22 @@
     "rev": 1
   },
   {
+    "lemma": "entrepreneur",
+    "pos": "noun",
+    "rank": 3635,
+    "cefr": "B2",
+    "definition": "a person who starts a business and takes the risk of losing money",
+    "context": "I asked about the entrepreneur.",
+    "example": "The young entrepreneur started her company with a small loan and one employee.",
+    "distractors": [
+      "ditch",
+      "pig",
+      "dairy"
+    ],
+    "synset": "oewn-10080160-n",
+    "rev": 3
+  },
+  {
     "lemma": "tier",
     "pos": "noun",
     "rank": 3642,
@@ -254,6 +446,22 @@
     ],
     "synset": "oewn-04441039-n",
     "rev": 2
+  },
+  {
+    "lemma": "actively",
+    "pos": "adv",
+    "rank": 3727,
+    "cefr": "B2",
+    "definition": "by doing things with effort, instead of just waiting or watching",
+    "context": "They did it actively.",
+    "example": "She is actively looking for a new job and sends out letters every day.",
+    "distractors": [
+      "strictly",
+      "typically",
+      "either"
+    ],
+    "synset": "oewn-00079883-r",
+    "rev": 3
   },
   {
     "lemma": "diva",
@@ -320,6 +528,22 @@
     "rev": 2
   },
   {
+    "lemma": "abstract",
+    "pos": "adj",
+    "rank": 3854,
+    "cefr": "B2",
+    "definition": "existing as an idea and not as something you can touch",
+    "context": "She called it abstract.",
+    "example": "Time is an abstract idea, so it is hard to explain to small children.",
+    "distractors": [
+      "selfish",
+      "sunny",
+      "dimensional"
+    ],
+    "synset": "oewn-00011776-a",
+    "rev": 3
+  },
+  {
     "lemma": "hurry",
     "pos": "verb",
     "rank": 3880,
@@ -334,6 +558,22 @@
     ],
     "synset": "oewn-00460453-v",
     "rev": 2
+  },
+  {
+    "lemma": "depart",
+    "pos": "verb",
+    "rank": 3909,
+    "cefr": "B1",
+    "definition": "to leave a place, especially to start a journey",
+    "context": "They wanted to depart.",
+    "example": "The train will depart from platform two at exactly nine o'clock.",
+    "distractors": [
+      "boycott",
+      "hurry",
+      "utilize"
+    ],
+    "synset": "oewn-02012411-v",
+    "rev": 3
   },
   {
     "lemma": "illustration",
@@ -366,6 +606,22 @@
     ],
     "synset": "oewn-08571977-n",
     "rev": 2
+  },
+  {
+    "lemma": "excitement",
+    "pos": "noun",
+    "rank": 3949,
+    "cefr": "B1",
+    "definition": "the feeling of being very happy and full of energy about something",
+    "context": "She told me about the excitement.",
+    "example": "The children could not hide their excitement on the night before the trip.",
+    "distractors": [
+      "canal",
+      "detention",
+      "turnover"
+    ],
+    "synset": "oewn-07543600-n",
+    "rev": 3
   },
   {
     "lemma": "emerging",

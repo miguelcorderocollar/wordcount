@@ -48,6 +48,38 @@
     "rev": 2
   },
   {
+    "lemma": "nether",
+    "pos": "adj",
+    "rank": 17083,
+    "cefr": "C2",
+    "definition": "located in the lower part of something",
+    "context": "She called it nether.",
+    "example": "The heating never reached the nether regions of the castle, so the cellars were always freezing.",
+    "distractors": [
+      "emotive",
+      "voracious",
+      "unsubstantiated"
+    ],
+    "synset": "oewn-02450336-s",
+    "rev": 3
+  },
+  {
+    "lemma": "dispensation",
+    "pos": "noun",
+    "rank": 17119,
+    "cefr": "C2",
+    "definition": "an official permission to ignore a rule that others must follow",
+    "context": "She told me about the dispensation.",
+    "example": "The student was given a special dispensation to take the exam a week later than everyone else.",
+    "distractors": [
+      "agglomeration",
+      "preschooler",
+      "sleet"
+    ],
+    "synset": "oewn-01144335-n",
+    "rev": 3
+  },
+  {
     "lemma": "monopolize",
     "pos": "verb",
     "rank": 17163,
@@ -78,6 +110,38 @@
     ],
     "synset": "oewn-10209395-n",
     "rev": 2
+  },
+  {
+    "lemma": "femoral",
+    "pos": "adj",
+    "rank": 17212,
+    "cefr": "C2",
+    "definition": "relating to the thigh or the bone inside it",
+    "context": "She called it femoral.",
+    "example": "The femoral artery carries blood down through the upper leg.",
+    "distractors": [
+      "apical",
+      "egotistical",
+      "bulbous"
+    ],
+    "synset": "oewn-02736753-a",
+    "rev": 3
+  },
+  {
+    "lemma": "radon",
+    "pos": "noun",
+    "rank": 17231,
+    "cefr": "C2",
+    "definition": "a natural radioactive gas that can enter buildings from the ground",
+    "context": "They talked about the radon.",
+    "example": "They tested the cellar for radon, a gas that can cause lung cancer over many years.",
+    "distractors": [
+      "solute",
+      "gunnery",
+      "acetone"
+    ],
+    "synset": "oewn-14676283-n",
+    "rev": 3
   },
   {
     "lemma": "emotive",
@@ -112,6 +176,54 @@
     "rev": 2
   },
   {
+    "lemma": "unsubstantiated",
+    "pos": "adj",
+    "rank": 17396,
+    "cefr": "C2",
+    "definition": "having no proof to support it",
+    "context": "She called it unsubstantiated.",
+    "example": "The newspaper apologised for printing unsubstantiated claims that it could not support with any evidence.",
+    "distractors": [
+      "encircling",
+      "emotive",
+      "unscripted"
+    ],
+    "synset": "oewn-02362155-s",
+    "rev": 3
+  },
+  {
+    "lemma": "kelp",
+    "pos": "noun",
+    "rank": 17429,
+    "cefr": "C2",
+    "definition": "a large brown plant-like organism that grows in cool, shallow seas",
+    "context": "She told me about the kelp.",
+    "example": "The divers swam through a forest of kelp that rose from the sea floor to the surface.",
+    "distractors": [
+      "swordfish",
+      "bung",
+      "skeet"
+    ],
+    "synset": "oewn-01406098-n",
+    "rev": 3
+  },
+  {
+    "lemma": "empathize",
+    "pos": "verb",
+    "rank": 17452,
+    "cefr": "C1",
+    "definition": "to understand and share the feelings of another person",
+    "context": "She tried to empathize with him.",
+    "example": "Having lost a job himself, he could empathize with workers who were worried about the future.",
+    "distractors": [
+      "tantalize",
+      "contravene",
+      "monopolize"
+    ],
+    "synset": "oewn-00595453-v",
+    "rev": 3
+  },
+  {
     "lemma": "faerie",
     "pos": "noun",
     "rank": 17457,
@@ -128,6 +240,22 @@
     "rev": 2
   },
   {
+    "lemma": "apical",
+    "pos": "adj",
+    "rank": 17496,
+    "cefr": "C2",
+    "definition": "located at the tip or highest point of something",
+    "context": "It seemed apical to me.",
+    "example": "Cutting off the apical bud at the top of the stem makes the plant grow wider.",
+    "distractors": [
+      "femoral",
+      "compositional",
+      "dastardly"
+    ],
+    "synset": "oewn-02449388-s",
+    "rev": 3
+  },
+  {
     "lemma": "physiotherapy",
     "pos": "noun",
     "rank": 17533,
@@ -142,6 +270,22 @@
     ],
     "synset": "oewn-00701253-n",
     "rev": 2
+  },
+  {
+    "lemma": "posthumously",
+    "pos": "adv",
+    "rank": 17535,
+    "cefr": "C2",
+    "definition": "at a time when the one concerned has already died",
+    "context": "It was done posthumously.",
+    "example": "Her last novel was published posthumously, a year after her death.",
+    "distractors": [
+      "foolishly",
+      "organically",
+      "comically"
+    ],
+    "synset": "oewn-00425509-r",
+    "rev": 3
   },
   {
     "lemma": "meringue",
@@ -208,6 +352,22 @@
     "rev": 1
   },
   {
+    "lemma": "infertile",
+    "pos": "adj",
+    "rank": 17655,
+    "cefr": "C1",
+    "definition": "unable to have babies or produce young",
+    "context": "They said it was infertile.",
+    "example": "Tests showed that the bull was infertile, so the farmer bought another one for breeding.",
+    "distractors": [
+      "riparian",
+      "unsubstantiated",
+      "nether"
+    ],
+    "synset": "oewn-01005778-a",
+    "rev": 3
+  },
+  {
     "lemma": "thrombosis",
     "pos": "noun",
     "rank": 17677,
@@ -272,6 +432,22 @@
     "rev": 1
   },
   {
+    "lemma": "expunge",
+    "pos": "verb",
+    "rank": 17718,
+    "cefr": "C2",
+    "definition": "to completely remove something from a record",
+    "context": "They wanted to expunge it.",
+    "example": "The judge agreed to expunge the offence from his record, so employers would never see it.",
+    "distractors": [
+      "imbibe",
+      "disclaim",
+      "denominate"
+    ],
+    "synset": "oewn-01552202-v",
+    "rev": 3
+  },
+  {
     "lemma": "keyhole",
     "pos": "noun",
     "rank": 17723,
@@ -320,6 +496,22 @@
     "rev": 2
   },
   {
+    "lemma": "exploitative",
+    "pos": "adj",
+    "rank": 17801,
+    "cefr": "C1",
+    "definition": "treating others in an unfair way to gain money or an advantage",
+    "context": "I thought it was exploitative.",
+    "example": "The workers complained about exploitative employers who paid them almost nothing for long hours.",
+    "distractors": [
+      "recyclable",
+      "presumptuous",
+      "curative"
+    ],
+    "synset": "oewn-01873718-s",
+    "rev": 3
+  },
+  {
     "lemma": "leprechaun",
     "pos": "noun",
     "rank": 17868,
@@ -334,6 +526,38 @@
     ],
     "synset": "oewn-09564545-n",
     "rev": 1
+  },
+  {
+    "lemma": "agate",
+    "pos": "noun",
+    "rank": 17891,
+    "cefr": "C2",
+    "definition": "a hard stone with bands of different colours, used in jewellery",
+    "context": "He remembered the agate.",
+    "example": "She wore a ring made of polished agate, with thin stripes of brown, white and orange.",
+    "distractors": [
+      "broomstick",
+      "kelp",
+      "aerodrome"
+    ],
+    "synset": "oewn-14732393-n",
+    "rev": 3
+  },
+  {
+    "lemma": "contravene",
+    "pos": "verb",
+    "rank": 17892,
+    "cefr": "C2",
+    "definition": "to do something that a law or rule forbids",
+    "context": "It seemed to contravene it.",
+    "example": "The factory was fined because its waste system contravened safety regulations.",
+    "distractors": [
+      "disclaim",
+      "overspend",
+      "empathize"
+    ],
+    "synset": "oewn-02573062-v",
+    "rev": 3
   },
   {
     "lemma": "hotshot",
@@ -352,6 +576,22 @@
     "rev": 2
   },
   {
+    "lemma": "sleet",
+    "pos": "noun",
+    "rank": 17900,
+    "cefr": "C1",
+    "definition": "a mixture of rain and snow that falls from the sky",
+    "context": "He remembered the sleet.",
+    "example": "The snow turned to sleet as it got warmer, and we came home cold and wet.",
+    "distractors": [
+      "agate",
+      "lawman",
+      "wristwatch"
+    ],
+    "synset": "oewn-11528369-n",
+    "rev": 3
+  },
+  {
     "lemma": "purveyor",
     "pos": "noun",
     "rank": 17919,
@@ -366,5 +606,21 @@
     ],
     "synset": "oewn-10514884-n",
     "rev": 1
+  },
+  {
+    "lemma": "pucker",
+    "pos": "verb",
+    "rank": 17998,
+    "cefr": "C2",
+    "definition": "to draw tightly together into small folds, as lips do",
+    "context": "It began to pucker.",
+    "example": "The lemon was so sour that it made her lips pucker.",
+    "distractors": [
+      "convulse",
+      "hyperventilate",
+      "overspend"
+    ],
+    "synset": "oewn-01281618-v",
+    "rev": 3
   }
 ]

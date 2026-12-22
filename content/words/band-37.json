@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "cuneate",
+    "pos": "adj",
+    "rank": 36009,
+    "cefr": "C2",
+    "definition": "shaped like a wedge, as some leaves are",
+    "context": "She called it cuneate.",
+    "example": "The plant has cuneate leaves, wide at the tip and narrow where they join the stem.",
+    "distractors": [
+      "pentavalent",
+      "unmarred",
+      "coexistent"
+    ],
+    "synset": "oewn-02175297-s",
+    "rev": 3
+  },
+  {
     "lemma": "farsightedness",
     "pos": "noun",
     "rank": 36021,
@@ -64,6 +80,54 @@
     "rev": 2
   },
   {
+    "lemma": "bondman",
+    "pos": "noun",
+    "rank": 36112,
+    "cefr": "C2",
+    "definition": "a servant forced to work for a master without pay",
+    "context": "I asked about the bondman.",
+    "example": "The bondman worked his master's fields for years and never received a coin.",
+    "distractors": [
+      "parathion",
+      "lagomorph",
+      "ribaldry"
+    ],
+    "synset": "oewn-09884374-n",
+    "rev": 3
+  },
+  {
+    "lemma": "ataraxia",
+    "pos": "noun",
+    "rank": 36129,
+    "cefr": "C2",
+    "definition": "a state of complete calm, free from worry",
+    "context": "He remembered the ataraxia.",
+    "example": "The philosopher taught that giving up useless desires leads to ataraxia, a deep and lasting calm.",
+    "distractors": [
+      "electromyogram",
+      "disjuncture",
+      "labetalol"
+    ],
+    "synset": "oewn-04911737-n",
+    "rev": 3
+  },
+  {
+    "lemma": "undiplomatic",
+    "pos": "adj",
+    "rank": 36221,
+    "cefr": "C1",
+    "definition": "likely to offend people by being too direct",
+    "context": "I thought it was undiplomatic.",
+    "example": "It was undiplomatic to tell your host that the soup tasted like dishwater.",
+    "distractors": [
+      "pleomorphic",
+      "thready",
+      "eulogistic"
+    ],
+    "synset": "oewn-00763003-a",
+    "rev": 3
+  },
+  {
     "lemma": "swage",
     "pos": "noun",
     "rank": 36239,
@@ -78,6 +142,22 @@
     ],
     "synset": "oewn-04522739-n",
     "rev": 2
+  },
+  {
+    "lemma": "barkeeper",
+    "pos": "noun",
+    "rank": 36254,
+    "cefr": "B2",
+    "definition": "a person whose job is to serve alcoholic drinks",
+    "context": "They talked about the barkeeper.",
+    "example": "The barkeeper wiped the counter and asked what we would like to drink.",
+    "distractors": [
+      "labetalol",
+      "peeress",
+      "epenthesis"
+    ],
+    "synset": "oewn-09860576-n",
+    "rev": 3
   },
   {
     "lemma": "decomposable",
@@ -96,6 +176,22 @@
     "rev": 1
   },
   {
+    "lemma": "faille",
+    "pos": "noun",
+    "rank": 36270,
+    "cefr": "C2",
+    "definition": "a woven cloth with fine raised lines, often made of silk",
+    "context": "She told me about the faille.",
+    "example": "The evening dress was made of black faille, and you could feel the fine ribs in the cloth.",
+    "distractors": [
+      "francium",
+      "ovolo",
+      "electrocautery"
+    ],
+    "synset": "oewn-03322834-n",
+    "rev": 3
+  },
+  {
     "lemma": "kalmia",
     "pos": "noun",
     "rank": 36287,
@@ -110,6 +206,22 @@
     ],
     "synset": "oewn-12258003-n",
     "rev": 2
+  },
+  {
+    "lemma": "raggedly",
+    "pos": "adv",
+    "rank": 36314,
+    "cefr": "C2",
+    "definition": "in an uneven way that lacks order",
+    "context": "It was done raggedly.",
+    "example": "The choir began raggedly, with some singers coming in a beat late.",
+    "distractors": [
+      "spuriously",
+      "noiselessly",
+      "unsparingly"
+    ],
+    "synset": "oewn-00441018-r",
+    "rev": 3
   },
   {
     "lemma": "urokinase",
@@ -176,6 +288,22 @@
     "rev": 2
   },
   {
+    "lemma": "litterbug",
+    "pos": "noun",
+    "rank": 36486,
+    "cefr": "C1",
+    "definition": "a person who drops rubbish in public places",
+    "context": "I asked about the litterbug.",
+    "example": "Some litterbug had left empty cans and sandwich wrappers all over the beach.",
+    "distractors": [
+      "ataraxia",
+      "bondman",
+      "epiphenomenon"
+    ],
+    "synset": "oewn-10286863-n",
+    "rev": 3
+  },
+  {
     "lemma": "bashfully",
     "pos": "adv",
     "rank": 36516,
@@ -190,6 +318,22 @@
     ],
     "synset": "oewn-00230526-r",
     "rev": 1
+  },
+  {
+    "lemma": "hairiness",
+    "pos": "noun",
+    "rank": 36555,
+    "cefr": "B2",
+    "definition": "the quality of having a lot of fur or a thick beard",
+    "context": "They talked about the hairiness.",
+    "example": "The dog's hairiness meant that we had to sweep the floor every day.",
+    "distractors": [
+      "farsightedness",
+      "eulogist",
+      "faille"
+    ],
+    "synset": "oewn-04690810-n",
+    "rev": 3
   },
   {
     "lemma": "indefatigably",
@@ -224,6 +368,22 @@
     "rev": 1
   },
   {
+    "lemma": "clevis",
+    "pos": "noun",
+    "rank": 36661,
+    "cefr": "C2",
+    "definition": "a U-shaped metal connector with a pin or bolt through its ends",
+    "context": "I asked about the clevis.",
+    "example": "He slid the pin through the clevis to join the trailer to the tractor.",
+    "distractors": [
+      "thyrotoxicosis",
+      "paratyphoid",
+      "cyclothymia"
+    ],
+    "synset": "oewn-03046124-n",
+    "rev": 3
+  },
+  {
     "lemma": "sensuously",
     "pos": "adv",
     "rank": 36737,
@@ -240,6 +400,22 @@
     "rev": 2
   },
   {
+    "lemma": "spuriously",
+    "pos": "adv",
+    "rank": 36743,
+    "cefr": "C2",
+    "definition": "in a way that seems true but is false",
+    "context": "It was done spuriously.",
+    "example": "The painting was spuriously sold as the work of a famous artist, but a student had made it.",
+    "distractors": [
+      "autocratically",
+      "raggedly",
+      "coquettishly"
+    ],
+    "synset": "oewn-00466752-r",
+    "rev": 3
+  },
+  {
     "lemma": "univalent",
     "pos": "adj",
     "rank": 36761,
@@ -254,6 +430,54 @@
     ],
     "synset": "oewn-01550389-a",
     "rev": 1
+  },
+  {
+    "lemma": "reinsure",
+    "pos": "verb",
+    "rank": 36767,
+    "cefr": "C2",
+    "definition": "to pass part of a policy's financial risk to another company",
+    "context": "They wanted to reinsure it.",
+    "example": "The company chose to reinsure its storm policies so that one hurricane could not ruin it.",
+    "distractors": [
+      "deconsecrate",
+      "bouse",
+      "exfiltrate"
+    ],
+    "synset": "oewn-00893255-v",
+    "rev": 3
+  },
+  {
+    "lemma": "elasmobranch",
+    "pos": "noun",
+    "rank": 36771,
+    "cefr": "C2",
+    "definition": "a fish whose skeleton has no real bone, such as a shark or ray",
+    "context": "She told me about the elasmobranch.",
+    "example": "The ray is an elasmobranch, so its skeleton is made of cartilage instead of bone.",
+    "distractors": [
+      "clevis",
+      "popinjay",
+      "gemfibrozil"
+    ],
+    "synset": "oewn-01484712-n",
+    "rev": 3
+  },
+  {
+    "lemma": "factuality",
+    "pos": "noun",
+    "rank": 36820,
+    "cefr": "C2",
+    "definition": "the quality of being true and based on evidence",
+    "context": "She told me about the factuality.",
+    "example": "Reporters checked the factuality of each claim before the story was printed.",
+    "distractors": [
+      "propinquity",
+      "joviality",
+      "theologist"
+    ],
+    "synset": "oewn-04766683-n",
+    "rev": 3
   },
   {
     "lemma": "groundfish",
@@ -302,6 +526,22 @@
     ],
     "synset": "oewn-01343426-n",
     "rev": 2
+  },
+  {
+    "lemma": "popinjay",
+    "pos": "noun",
+    "rank": 36864,
+    "cefr": "C2",
+    "definition": "a vain person who talks a lot and likes to show off",
+    "context": "She told me about the popinjay.",
+    "example": "The young popinjay strutted about in his bright silk coat, boasting to everyone he met.",
+    "distractors": [
+      "albuginea",
+      "hairiness",
+      "roughcast"
+    ],
+    "synset": "oewn-10474201-n",
+    "rev": 3
   },
   {
     "lemma": "weensy",
@@ -382,5 +622,21 @@
     ],
     "synset": "oewn-92417426-n",
     "rev": 2
+  },
+  {
+    "lemma": "katabatic",
+    "pos": "adj",
+    "rank": 36972,
+    "cefr": "C2",
+    "definition": "describing wind that flows down a slope because the air is cold",
+    "context": "It seemed katabatic to me.",
+    "example": "At night, a katabatic wind rushed down from the ice and shook the tents below.",
+    "distractors": [
+      "polysynthetic",
+      "participial",
+      "coexistent"
+    ],
+    "synset": "oewn-00110593-a",
+    "rev": 3
   }
 ]

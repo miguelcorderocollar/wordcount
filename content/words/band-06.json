@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "innings",
+    "pos": "noun",
+    "rank": 5013,
+    "cefr": "C1",
+    "definition": "a period in cricket when one team or player is batting",
+    "context": "She told me about the innings.",
+    "example": "The home team scored 250 runs in its first innings before the last batter was out.",
+    "distractors": [
+      "homicide",
+      "berth",
+      "mythology"
+    ],
+    "synset": "oewn-00458252-n",
+    "rev": 3
+  },
+  {
     "lemma": "transparent",
     "pos": "adj",
     "rank": 5097,
@@ -16,6 +32,38 @@
     "rev": 2
   },
   {
+    "lemma": "kindness",
+    "pos": "noun",
+    "rank": 5115,
+    "cefr": "B1",
+    "definition": "the quality of being gentle, caring and helpful to others",
+    "context": "I asked about the kindness.",
+    "example": "I will never forget the kindness of the stranger who helped me find my way home.",
+    "distractors": [
+      "nipple",
+      "affiliation",
+      "tandem"
+    ],
+    "synset": "oewn-04847242-n",
+    "rev": 3
+  },
+  {
+    "lemma": "ramp",
+    "pos": "noun",
+    "rank": 5166,
+    "cefr": "B2",
+    "definition": "a sloping surface that joins two different levels",
+    "context": "She told me about the ramp.",
+    "example": "They built a ramp beside the steps so that wheelchair users could enter the library.",
+    "distractors": [
+      "onset",
+      "awe",
+      "downfall"
+    ],
+    "synset": "oewn-04058661-n",
+    "rev": 3
+  },
+  {
     "lemma": "interference",
     "pos": "noun",
     "rank": 5172,
@@ -30,6 +78,22 @@
     ],
     "synset": "oewn-01075919-n",
     "rev": 2
+  },
+  {
+    "lemma": "contributor",
+    "pos": "noun",
+    "rank": 5173,
+    "cefr": "B2",
+    "definition": "a person who gives money or help to a shared cause",
+    "context": "He remembered the contributor.",
+    "example": "Every contributor to the hospital fund received a letter of thanks.",
+    "distractors": [
+      "mythology",
+      "constituency",
+      "policeman"
+    ],
+    "synset": "oewn-10689749-n",
+    "rev": 3
   },
   {
     "lemma": "statute",
@@ -96,6 +160,54 @@
     "rev": 2
   },
   {
+    "lemma": "biography",
+    "pos": "noun",
+    "rank": 5284,
+    "cefr": "B1",
+    "definition": "a book about someone's life, written by another person",
+    "context": "She told me about the biography.",
+    "example": "I am reading a biography of a famous painter, from his childhood to his last years.",
+    "distractors": [
+      "duct",
+      "homicide",
+      "catalyst"
+    ],
+    "synset": "oewn-06527818-n",
+    "rev": 3
+  },
+  {
+    "lemma": "detention",
+    "pos": "noun",
+    "rank": 5296,
+    "cefr": "C1",
+    "definition": "the state of being kept locked up by the police or government",
+    "context": "She told me about the detention.",
+    "example": "The suspect was released after two days in detention because there was no evidence.",
+    "distractors": [
+      "probation",
+      "persecution",
+      "umpire"
+    ],
+    "synset": "oewn-14023148-n",
+    "rev": 3
+  },
+  {
+    "lemma": "boycott",
+    "pos": "verb",
+    "rank": 5381,
+    "cefr": "B2",
+    "definition": "to refuse to buy or take part in something as a protest",
+    "context": "They wanted to boycott it.",
+    "example": "Customers decided to boycott the shop until it paid its workers fairly.",
+    "distractors": [
+      "seduce",
+      "char",
+      "legalize"
+    ],
+    "synset": "oewn-02470917-v",
+    "rev": 3
+  },
+  {
     "lemma": "reef",
     "pos": "noun",
     "rank": 5386,
@@ -128,6 +240,22 @@
     "rev": 1
   },
   {
+    "lemma": "policeman",
+    "pos": "noun",
+    "rank": 5449,
+    "cefr": "A2",
+    "definition": "an officer whose job is to catch criminals and keep order",
+    "context": "He remembered the policeman.",
+    "example": "A policeman stopped the traffic so that the children could cross the road safely.",
+    "distractors": [
+      "mommy",
+      "buffalo",
+      "wavelength"
+    ],
+    "synset": "oewn-80600405-n",
+    "rev": 3
+  },
+  {
     "lemma": "stereotype",
     "pos": "noun",
     "rank": 5451,
@@ -158,6 +286,38 @@
     ],
     "synset": "oewn-01433985-s",
     "rev": 2
+  },
+  {
+    "lemma": "flank",
+    "pos": "noun",
+    "rank": 5549,
+    "cefr": "C1",
+    "definition": "the side of an animal's body between the ribs and the hip",
+    "context": "She told me about the flank.",
+    "example": "The rider gently patted the horse on its flank to calm it down.",
+    "distractors": [
+      "wavelength",
+      "turnover",
+      "relevance"
+    ],
+    "synset": "oewn-02466854-n",
+    "rev": 3
+  },
+  {
+    "lemma": "fatigue",
+    "pos": "noun",
+    "rank": 5556,
+    "cefr": "B2",
+    "definition": "a feeling of being extremely tired after hard work",
+    "context": "I asked about the fatigue.",
+    "example": "After three night shifts in a row, the nurse was struggling with fatigue.",
+    "distractors": [
+      "syrup",
+      "facet",
+      "midterm"
+    ],
+    "synset": "oewn-14039832-n",
+    "rev": 3
   },
   {
     "lemma": "hedge",
@@ -208,6 +368,22 @@
     "rev": 2
   },
   {
+    "lemma": "woo",
+    "pos": "verb",
+    "rank": 5624,
+    "cefr": "C1",
+    "definition": "to try to win someone's love",
+    "context": "He tried to woo her.",
+    "example": "He tried to woo her with flowers, poems and long walks by the river.",
+    "distractors": [
+      "entrust",
+      "redirect",
+      "trespass"
+    ],
+    "synset": "oewn-02540158-v",
+    "rev": 3
+  },
+  {
     "lemma": "practise",
     "pos": "verb",
     "rank": 5657,
@@ -238,6 +414,22 @@
     ],
     "synset": "oewn-09519093-n",
     "rev": 2
+  },
+  {
+    "lemma": "baked",
+    "pos": "adj",
+    "rank": 5669,
+    "cefr": "A2",
+    "definition": "cooked by dry heat in an oven",
+    "context": "She called it baked.",
+    "example": "The kitchen smelled of freshly baked bread and warm apple pie.",
+    "distractors": [
+      "vanished",
+      "unveiled",
+      "misleading"
+    ],
+    "synset": "oewn-00619151-s",
+    "rev": 3
   },
   {
     "lemma": "debris",
@@ -272,6 +464,22 @@
     "rev": 1
   },
   {
+    "lemma": "mommy",
+    "pos": "noun",
+    "rank": 5704,
+    "cefr": "A1",
+    "definition": "a female parent, in the words of a small child",
+    "context": "They talked about the mommy.",
+    "example": "The little girl ran to her mommy and showed her the picture she had made.",
+    "distractors": [
+      "screenplay",
+      "torque",
+      "biography"
+    ],
+    "synset": "oewn-10297825-n",
+    "rev": 3
+  },
+  {
     "lemma": "flourish",
     "pos": "verb",
     "rank": 5715,
@@ -288,6 +496,22 @@
     "rev": 2
   },
   {
+    "lemma": "feminine",
+    "pos": "adj",
+    "rank": 5743,
+    "cefr": "B2",
+    "definition": "having qualities that people traditionally connect with women",
+    "context": "She called it feminine.",
+    "example": "She chose a soft, feminine dress with lace and small pink flowers.",
+    "distractors": [
+      "baked",
+      "timely",
+      "funky"
+    ],
+    "synset": "oewn-01488294-a",
+    "rev": 3
+  },
+  {
     "lemma": "tractor",
     "pos": "noun",
     "rank": 5769,
@@ -302,6 +526,22 @@
     ],
     "synset": "oewn-04472736-n",
     "rev": 2
+  },
+  {
+    "lemma": "turnover",
+    "pos": "noun",
+    "rank": 5791,
+    "cefr": "C1",
+    "definition": "the rate at which workers leave a company and others replace them",
+    "context": "They talked about the turnover.",
+    "example": "Staff turnover is high at the restaurant, and few waiters stay longer than a year.",
+    "distractors": [
+      "wrestler",
+      "rover",
+      "tanker"
+    ],
+    "synset": "oewn-13848434-n",
+    "rev": 3
   },
   {
     "lemma": "blossom",
@@ -366,6 +606,22 @@
     ],
     "synset": "oewn-01582662-v",
     "rev": 1
+  },
+  {
+    "lemma": "homicide",
+    "pos": "noun",
+    "rank": 5941,
+    "cefr": "C1",
+    "definition": "the killing of one person by another, whether planned or not",
+    "context": "They talked about the homicide.",
+    "example": "The police are treating the death as a homicide and are looking for witnesses.",
+    "distractors": [
+      "trumpet",
+      "innings",
+      "duct"
+    ],
+    "synset": "oewn-00220890-n",
+    "rev": 3
   },
   {
     "lemma": "nun",

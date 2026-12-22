@@ -16,6 +16,54 @@
     "rev": 2
   },
   {
+    "lemma": "duct",
+    "pos": "noun",
+    "rank": 7080,
+    "cefr": "C1",
+    "definition": "a tube that carries air, liquid or cables through a building",
+    "context": "I asked about the duct.",
+    "example": "Cool air flows through a metal duct in the ceiling to every room in the office.",
+    "distractors": [
+      "spruce",
+      "voodoo",
+      "hamburger"
+    ],
+    "synset": "oewn-03258101-n",
+    "rev": 3
+  },
+  {
+    "lemma": "tribune",
+    "pos": "noun",
+    "rank": 7140,
+    "cefr": "C2",
+    "definition": "an official in ancient Rome chosen to protect the rights of ordinary people",
+    "context": "They talked about the tribune.",
+    "example": "The poor citizens of Rome asked their tribune to stop the unfair law.",
+    "distractors": [
+      "hairstyle",
+      "bison",
+      "bristle"
+    ],
+    "synset": "oewn-10748480-n",
+    "rev": 3
+  },
+  {
+    "lemma": "onset",
+    "pos": "noun",
+    "rank": 7154,
+    "cefr": "C1",
+    "definition": "the beginning of something, especially something unpleasant",
+    "context": "I asked about the onset.",
+    "example": "Drink plenty of water and rest at the onset of a cold.",
+    "distractors": [
+      "ding",
+      "downfall",
+      "lieu"
+    ],
+    "synset": "oewn-07340590-n",
+    "rev": 3
+  },
+  {
     "lemma": "mayo",
     "pos": "noun",
     "rank": 7163,
@@ -46,6 +94,38 @@
     ],
     "synset": "oewn-00370893-s",
     "rev": 2
+  },
+  {
+    "lemma": "char",
+    "pos": "verb",
+    "rank": 7191,
+    "cefr": "C1",
+    "definition": "to burn the surface of something so that it turns black",
+    "context": "He wanted to char it.",
+    "example": "Turn the peppers over the flame until you char the skin, then peel it off.",
+    "distractors": [
+      "seduce",
+      "cosplay",
+      "supersede"
+    ],
+    "synset": "oewn-00380111-v",
+    "rev": 3
+  },
+  {
+    "lemma": "vanished",
+    "pos": "adj",
+    "rank": 7215,
+    "cefr": "B2",
+    "definition": "gone completely, no longer existing",
+    "context": "She called it vanished.",
+    "example": "Old photographs are all that remain of the vanished village beneath the lake.",
+    "distractors": [
+      "adept",
+      "renal",
+      "censored"
+    ],
+    "synset": "oewn-00931655-s",
+    "rev": 3
   },
   {
     "lemma": "vogue",
@@ -160,6 +240,38 @@
     "rev": 2
   },
   {
+    "lemma": "ding",
+    "pos": "noun",
+    "rank": 7379,
+    "cefr": "B2",
+    "definition": "a short, high ringing sound",
+    "context": "They talked about the ding.",
+    "example": "We heard the ding of the lift, and then its doors opened.",
+    "distractors": [
+      "reluctance",
+      "onset",
+      "clutter"
+    ],
+    "synset": "oewn-07397857-n",
+    "rev": 3
+  },
+  {
+    "lemma": "sane",
+    "pos": "adj",
+    "rank": 7440,
+    "cefr": "B2",
+    "definition": "having a healthy mind and able to think clearly",
+    "context": "It seemed sane to me.",
+    "example": "The doctors agreed that he was sane and understood exactly what he was doing.",
+    "distractors": [
+      "electromagnetic",
+      "funky",
+      "involuntary"
+    ],
+    "synset": "oewn-02080847-a",
+    "rev": 3
+  },
+  {
     "lemma": "breakup",
     "pos": "noun",
     "rank": 7475,
@@ -176,6 +288,22 @@
     "rev": 1
   },
   {
+    "lemma": "legalize",
+    "pos": "verb",
+    "rank": 7491,
+    "cefr": "B2",
+    "definition": "to change the rules of a country so that something is allowed",
+    "context": "They wanted to legalize it.",
+    "example": "The country voted to legalize the sale of raw milk, which had been banned for years.",
+    "distractors": [
+      "seduce",
+      "char",
+      "cosplay"
+    ],
+    "synset": "oewn-02487025-v",
+    "rev": 3
+  },
+  {
     "lemma": "paddy",
     "pos": "noun",
     "rank": 7573,
@@ -190,6 +318,22 @@
     ],
     "synset": "oewn-08631804-n",
     "rev": 2
+  },
+  {
+    "lemma": "torque",
+    "pos": "noun",
+    "rank": 7574,
+    "cefr": "C2",
+    "definition": "a force that makes something turn around a central point",
+    "context": "I asked about the torque.",
+    "example": "A longer spanner gives you more torque, so it is easier to turn a tight bolt.",
+    "distractors": [
+      "stature",
+      "mythology",
+      "watermelon"
+    ],
+    "synset": "oewn-11540135-n",
+    "rev": 3
   },
   {
     "lemma": "appropriation",
@@ -240,6 +384,22 @@
     "rev": 2
   },
   {
+    "lemma": "mythology",
+    "pos": "noun",
+    "rank": 7654,
+    "cefr": "B2",
+    "definition": "the ancient stories of a culture about its gods and heroes",
+    "context": "She told me about the mythology.",
+    "example": "In Greek mythology, Zeus was the king of the gods and threw lightning from the sky.",
+    "distractors": [
+      "watershed",
+      "torque",
+      "clump"
+    ],
+    "synset": "oewn-07994846-n",
+    "rev": 3
+  },
+  {
     "lemma": "sultan",
     "pos": "noun",
     "rank": 7659,
@@ -270,6 +430,22 @@
     ],
     "synset": "oewn-00785203-s",
     "rev": 1
+  },
+  {
+    "lemma": "torpedo",
+    "pos": "noun",
+    "rank": 7676,
+    "cefr": "C1",
+    "definition": "a long bomb that travels underwater to hit ships",
+    "context": "They talked about the torpedo.",
+    "example": "The submarine fired a torpedo, which sped through the water towards the empty target ship.",
+    "distractors": [
+      "midterm",
+      "lotus",
+      "ding"
+    ],
+    "synset": "oewn-04463707-n",
+    "rev": 3
   },
   {
     "lemma": "puck",
@@ -352,6 +528,54 @@
     "rev": 2
   },
   {
+    "lemma": "evenly",
+    "pos": "adv",
+    "rank": 7825,
+    "cefr": "B2",
+    "definition": "in equal amounts or shares",
+    "context": "They did it evenly.",
+    "example": "Divide the dough evenly between the two tins so that both cakes are the same size.",
+    "distractors": [
+      "wrongly",
+      "wisely",
+      "uphill"
+    ],
+    "synset": "oewn-00333793-r",
+    "rev": 3
+  },
+  {
+    "lemma": "funky",
+    "pos": "adj",
+    "rank": 7899,
+    "cefr": "B2",
+    "definition": "stylish in an unusual and fun way",
+    "context": "I thought it was funky.",
+    "example": "She wore funky purple boots and a jacket covered in bright patches.",
+    "distractors": [
+      "sane",
+      "astronomical",
+      "cinematic"
+    ],
+    "synset": "oewn-00612141-s",
+    "rev": 3
+  },
+  {
+    "lemma": "wavelength",
+    "pos": "noun",
+    "rank": 7911,
+    "cefr": "C1",
+    "definition": "the distance between one peak and the next in light or sound",
+    "context": "He remembered the wavelength.",
+    "example": "Red light has a longer wavelength than blue light, so its peaks are further apart.",
+    "distractors": [
+      "hairstyle",
+      "duct",
+      "grassland"
+    ],
+    "synset": "oewn-05093476-n",
+    "rev": 3
+  },
+  {
     "lemma": "accustomed",
     "pos": "adj",
     "rank": 7912,
@@ -368,6 +592,22 @@
     "rev": 2
   },
   {
+    "lemma": "lotus",
+    "pos": "noun",
+    "rank": 7937,
+    "cefr": "B2",
+    "definition": "a water plant with large pink or white flowers",
+    "context": "He remembered the lotus.",
+    "example": "A pink lotus opened its petals above the still water of the temple pond.",
+    "distractors": [
+      "facet",
+      "tandem",
+      "torpedo"
+    ],
+    "synset": "oewn-11737868-n",
+    "rev": 3
+  },
+  {
     "lemma": "electrode",
     "pos": "noun",
     "rank": 7941,
@@ -382,5 +622,21 @@
     ],
     "synset": "oewn-03279707-n",
     "rev": 1
+  },
+  {
+    "lemma": "seduce",
+    "pos": "verb",
+    "rank": 7950,
+    "cefr": "C1",
+    "definition": "to use charm to draw someone into a romantic or sexual relationship",
+    "context": "He tried to seduce her.",
+    "example": "In the film, a handsome spy tries to seduce a rich widow with compliments and candlelit dinners.",
+    "distractors": [
+      "entrust",
+      "formulate",
+      "redirect"
+    ],
+    "synset": "oewn-01431211-v",
+    "rev": 3
   }
 ]

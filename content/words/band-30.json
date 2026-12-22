@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "hyperpigmentation",
+    "pos": "noun",
+    "rank": 29010,
+    "cefr": "C2",
+    "definition": "a condition in which areas of skin become darker than usual",
+    "context": "He remembered the hyperpigmentation.",
+    "example": "Years of strong sun had caused hyperpigmentation, leaving dark patches on her cheeks.",
+    "distractors": [
+      "vulcanization",
+      "expatriation",
+      "diorite"
+    ],
+    "synset": "oewn-14314383-n",
+    "rev": 3
+  },
+  {
     "lemma": "stockroom",
     "pos": "noun",
     "rank": 29044,
@@ -80,6 +96,54 @@
     "rev": 2
   },
   {
+    "lemma": "bryozoan",
+    "pos": "noun",
+    "rank": 29127,
+    "cefr": "C2",
+    "definition": "a tiny water animal that lives in groups that often look like moss",
+    "context": "I asked about the bryozoan.",
+    "example": "What looked like moss on the stone was really a bryozoan colony made of hundreds of tiny animals.",
+    "distractors": [
+      "falchion",
+      "somite",
+      "amyl"
+    ],
+    "synset": "oewn-02316361-n",
+    "rev": 3
+  },
+  {
+    "lemma": "falchion",
+    "pos": "noun",
+    "rank": 29148,
+    "cefr": "C2",
+    "definition": "a short, wide sword with a curved edge, used in the Middle Ages",
+    "context": "She told me about the falchion.",
+    "example": "The museum displays a falchion whose broad, curved blade was made in the thirteenth century.",
+    "distractors": [
+      "crossbill",
+      "kyanite",
+      "chemotaxis"
+    ],
+    "synset": "oewn-03323810-n",
+    "rev": 3
+  },
+  {
+    "lemma": "riband",
+    "pos": "noun",
+    "rank": 29181,
+    "cefr": "C2",
+    "definition": "a long, narrow strip of cloth used as a decoration",
+    "context": "I asked about the riband.",
+    "example": "The winner's medal hung from a blue riband around her neck.",
+    "distractors": [
+      "bedsit",
+      "balderdash",
+      "chaw"
+    ],
+    "synset": "oewn-04094544-n",
+    "rev": 3
+  },
+  {
     "lemma": "unalienable",
     "pos": "adj",
     "rank": 29199,
@@ -94,6 +158,22 @@
     ],
     "synset": "oewn-00094663-a",
     "rev": 2
+  },
+  {
+    "lemma": "soffit",
+    "pos": "noun",
+    "rank": 29216,
+    "cefr": "C2",
+    "definition": "the surface underneath a part of a building, such as an arch",
+    "context": "I asked about the soffit.",
+    "example": "Birds had built a nest against the soffit, just under the edge of the roof.",
+    "distractors": [
+      "profiterole",
+      "moire",
+      "arteriosclerosis"
+    ],
+    "synset": "oewn-04263868-n",
+    "rev": 3
   },
   {
     "lemma": "finagle",
@@ -144,6 +224,22 @@
     "rev": 2
   },
   {
+    "lemma": "splicer",
+    "pos": "noun",
+    "rank": 29361,
+    "cefr": "C2",
+    "definition": "a device for joining two pieces of film or tape",
+    "context": "She told me about the splicer.",
+    "example": "The editor cut out the bad scene and joined the two ends of film with a splicer.",
+    "distractors": [
+      "hyperpigmentation",
+      "incomprehension",
+      "ganger"
+    ],
+    "synset": "oewn-04289369-n",
+    "rev": 3
+  },
+  {
     "lemma": "ganger",
     "pos": "noun",
     "rank": 29369,
@@ -174,6 +270,22 @@
     ],
     "synset": "oewn-09419876-n",
     "rev": 1
+  },
+  {
+    "lemma": "housebreak",
+    "pos": "verb",
+    "rank": 29384,
+    "cefr": "C1",
+    "definition": "to train a pet to go to the toilet in the right place",
+    "context": "They wanted to housebreak it.",
+    "example": "It took us a month to housebreak the puppy, and the carpet suffered until then.",
+    "distractors": [
+      "suborn",
+      "putrefy",
+      "strangulate"
+    ],
+    "synset": "oewn-00605620-v",
+    "rev": 3
   },
   {
     "lemma": "ramekin",
@@ -208,6 +320,22 @@
     "rev": 2
   },
   {
+    "lemma": "proprioception",
+    "pos": "noun",
+    "rank": 29469,
+    "cefr": "C2",
+    "definition": "the sense that tells you where your body parts are and how they move",
+    "context": "He remembered the proprioception.",
+    "example": "Thanks to proprioception, you can touch your nose with your eyes closed.",
+    "distractors": [
+      "novation",
+      "exacta",
+      "chlorella"
+    ],
+    "synset": "oewn-05667466-n",
+    "rev": 3
+  },
+  {
     "lemma": "redfish",
     "pos": "noun",
     "rank": 29471,
@@ -240,6 +368,22 @@
     "rev": 2
   },
   {
+    "lemma": "borderer",
+    "pos": "noun",
+    "rank": 29513,
+    "cefr": "C2",
+    "definition": "a person who lives near the line between two countries",
+    "context": "They talked about the borderer.",
+    "example": "As a borderer, he did his shopping in England and slept at home in Scotland.",
+    "distractors": [
+      "splicer",
+      "sheepherder",
+      "arteriosclerosis"
+    ],
+    "synset": "oewn-09886560-n",
+    "rev": 3
+  },
+  {
     "lemma": "ology",
     "pos": "noun",
     "rank": 29525,
@@ -254,6 +398,38 @@
     ],
     "synset": "oewn-06007902-n",
     "rev": 2
+  },
+  {
+    "lemma": "jati",
+    "pos": "noun",
+    "rank": 29645,
+    "cefr": "C2",
+    "definition": "a Hindu social group, often linked to a particular job, that people are born into",
+    "context": "They talked about the jati.",
+    "example": "In the village, most families in the same jati had worked as potters for centuries.",
+    "distractors": [
+      "antiproton",
+      "hydroid",
+      "bryozoan"
+    ],
+    "synset": "oewn-08323301-n",
+    "rev": 3
+  },
+  {
+    "lemma": "crotchety",
+    "pos": "adj",
+    "rank": 29697,
+    "cefr": "C2",
+    "definition": "often in a bad mood and easily annoyed",
+    "context": "It seemed crotchety to me.",
+    "example": "My crotchety uncle complains about the noise, the weather and the food at every family party.",
+    "distractors": [
+      "interrogatory",
+      "seemly",
+      "tubercular"
+    ],
+    "synset": "oewn-01139173-s",
+    "rev": 3
   },
   {
     "lemma": "euphemistic",
@@ -288,6 +464,22 @@
     "rev": 2
   },
   {
+    "lemma": "hydroid",
+    "pos": "noun",
+    "rank": 29784,
+    "cefr": "C2",
+    "definition": "a tiny water animal shaped like a tube, usually living joined to many others",
+    "context": "I asked about the hydroid.",
+    "example": "Under the microscope, the feathery hydroid on the shell turned out to be a colony of tiny animals.",
+    "distractors": [
+      "exacta",
+      "jati",
+      "soffit"
+    ],
+    "synset": "oewn-01914480-n",
+    "rev": 3
+  },
+  {
     "lemma": "ruiner",
     "pos": "noun",
     "rank": 29787,
@@ -318,6 +510,22 @@
     ],
     "synset": "oewn-14362792-n",
     "rev": 1
+  },
+  {
+    "lemma": "seemly",
+    "pos": "adj",
+    "rank": 29874,
+    "cefr": "C2",
+    "definition": "proper and polite according to what society expects",
+    "context": "It seemed seemly to me.",
+    "example": "It was not thought seemly to laugh loudly during the ceremony, so we kept quiet.",
+    "distractors": [
+      "premenstrual",
+      "uncorroborated",
+      "burbling"
+    ],
+    "synset": "oewn-01884969-s",
+    "rev": 3
   },
   {
     "lemma": "freesia",
@@ -368,6 +576,22 @@
     "rev": 1
   },
   {
+    "lemma": "amyl",
+    "pos": "noun",
+    "rank": 29964,
+    "cefr": "C2",
+    "definition": "a chemical group with five carbon atoms, found in many compounds",
+    "context": "I asked about the amyl.",
+    "example": "The chemist explained that amyl contains five carbon atoms and forms part of many fruit-scented compounds.",
+    "distractors": [
+      "riband",
+      "ramekin",
+      "dustpan"
+    ],
+    "synset": "oewn-14642012-n",
+    "rev": 3
+  },
+  {
     "lemma": "ghrelin",
     "pos": "noun",
     "rank": 29990,
@@ -382,5 +606,21 @@
     ],
     "synset": "oewn-05417006-n",
     "rev": 2
+  },
+  {
+    "lemma": "incomprehension",
+    "pos": "noun",
+    "rank": 29994,
+    "cefr": "C1",
+    "definition": "a failure to understand something",
+    "context": "She told me about the incomprehension.",
+    "example": "She explained the rules twice, but his look of incomprehension told her he was still lost.",
+    "distractors": [
+      "lineament",
+      "orthogonality",
+      "emendation"
+    ],
+    "synset": "oewn-05814239-n",
+    "rev": 3
   }
 ]

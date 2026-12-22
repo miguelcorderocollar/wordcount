@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "expansiveness",
+    "pos": "noun",
+    "rank": 34013,
+    "cefr": "C2",
+    "definition": "a friendly, open quality in someone who enjoys talking",
+    "context": "I asked about the expansiveness.",
+    "example": "After a good meal, his usual silence gave way to a warm expansiveness.",
+    "distractors": [
+      "landside",
+      "propinquity",
+      "cartage"
+    ],
+    "synset": "oewn-04658366-n",
+    "rev": 3
+  },
+  {
     "lemma": "fadeout",
     "pos": "noun",
     "rank": 34015,
@@ -16,6 +32,38 @@
     "rev": 1
   },
   {
+    "lemma": "pompon",
+    "pos": "noun",
+    "rank": 34085,
+    "cefr": "C1",
+    "definition": "a small fluffy ball of wool used to decorate a hat",
+    "context": "I asked about the pompon.",
+    "example": "Her knitted hat had a big red pompon on top that bounced when she ran.",
+    "distractors": [
+      "trichinosis",
+      "elemi",
+      "plantlet"
+    ],
+    "synset": "oewn-03987092-n",
+    "rev": 3
+  },
+  {
+    "lemma": "apocrine",
+    "pos": "adj",
+    "rank": 34118,
+    "cefr": "C2",
+    "definition": "describing glands whose cells lose part of themselves when they release fluid",
+    "context": "It seemed apocrine to me.",
+    "example": "The apocrine glands under the arms become active when children reach their teens.",
+    "distractors": [
+      "monotypic",
+      "thready",
+      "ascetical"
+    ],
+    "synset": "oewn-00099382-a",
+    "rev": 3
+  },
+  {
     "lemma": "bronchospasm",
     "pos": "noun",
     "rank": 34126,
@@ -30,6 +78,38 @@
     ],
     "synset": "oewn-00227378-n",
     "rev": 2
+  },
+  {
+    "lemma": "monotypic",
+    "pos": "adj",
+    "rank": 34164,
+    "cefr": "C2",
+    "definition": "having only one kind, as in a group with a single species",
+    "context": "It seemed monotypic to me.",
+    "example": "The genus is monotypic, so this small tree has no other species beside it.",
+    "distractors": [
+      "apocrine",
+      "impolitic",
+      "unobjectionable"
+    ],
+    "synset": "oewn-02776737-a",
+    "rev": 3
+  },
+  {
+    "lemma": "landside",
+    "pos": "noun",
+    "rank": 34287,
+    "cefr": "C2",
+    "definition": "the area of an airport before the security checks",
+    "context": "She told me about the landside.",
+    "example": "We said goodbye on the landside, because only passengers could go through security.",
+    "distractors": [
+      "kilocalorie",
+      "epiphenomenon",
+      "bronchospasm"
+    ],
+    "synset": "oewn-03645770-n",
+    "rev": 3
   },
   {
     "lemma": "aquaplane",
@@ -64,6 +144,22 @@
     "rev": 1
   },
   {
+    "lemma": "handgrip",
+    "pos": "noun",
+    "rank": 34357,
+    "cefr": "C1",
+    "definition": "the part of a tool, bag or bike that you hold",
+    "context": "They talked about the handgrip.",
+    "example": "The rubber handgrip on my bike had worn away, so my palms hurt after long rides.",
+    "distractors": [
+      "gatepost",
+      "chilblains",
+      "thymosin"
+    ],
+    "synset": "oewn-03491080-n",
+    "rev": 3
+  },
+  {
     "lemma": "ammeter",
     "pos": "noun",
     "rank": 34363,
@@ -80,6 +176,38 @@
     "rev": 2
   },
   {
+    "lemma": "barehanded",
+    "pos": "adj",
+    "rank": 34367,
+    "cefr": "C1",
+    "definition": "using no gloves, tools or weapons",
+    "context": "It seemed barehanded to me.",
+    "example": "The fan made a barehanded catch and then shook his stinging fingers.",
+    "distractors": [
+      "unmarred",
+      "cylindric",
+      "pleomorphic"
+    ],
+    "synset": "oewn-00144469-s",
+    "rev": 3
+  },
+  {
+    "lemma": "cartage",
+    "pos": "noun",
+    "rank": 34372,
+    "cefr": "C2",
+    "definition": "the work of moving goods by truck or wagon",
+    "context": "They talked about the cartage.",
+    "example": "The price of the bricks includes cartage from the factory to the building site.",
+    "distractors": [
+      "expansiveness",
+      "labetalol",
+      "lagomorph"
+    ],
+    "synset": "oewn-01108023-n",
+    "rev": 3
+  },
+  {
     "lemma": "largeness",
     "pos": "noun",
     "rank": 34408,
@@ -94,6 +222,22 @@
     ],
     "synset": "oewn-05111246-n",
     "rev": 2
+  },
+  {
+    "lemma": "limonite",
+    "pos": "noun",
+    "rank": 34412,
+    "cefr": "C2",
+    "definition": "a yellow-brown rock material from which iron can be obtained",
+    "context": "I asked about the limonite.",
+    "example": "The yellow-brown stain on the rock was limonite, a sign that iron was present.",
+    "distractors": [
+      "raunch",
+      "handgrip",
+      "milliwatt"
+    ],
+    "synset": "oewn-14961939-n",
+    "rev": 3
   },
   {
     "lemma": "phimosis",
@@ -160,6 +304,22 @@
     "rev": 2
   },
   {
+    "lemma": "elemi",
+    "pos": "noun",
+    "rank": 34477,
+    "cefr": "C2",
+    "definition": "a sweet-smelling tree resin that is burned for its scent",
+    "context": "They talked about the elemi.",
+    "example": "The perfume maker added a little elemi, a resin with a fresh, lemony smell.",
+    "distractors": [
+      "elasmobranch",
+      "parathion",
+      "popinjay"
+    ],
+    "synset": "oewn-12711789-n",
+    "rev": 3
+  },
+  {
     "lemma": "bifocal",
     "pos": "adj",
     "rank": 34522,
@@ -208,6 +368,54 @@
     "rev": 2
   },
   {
+    "lemma": "macroscopically",
+    "pos": "adv",
+    "rank": 34564,
+    "cefr": "C2",
+    "definition": "in a way that can be seen with the eye alone",
+    "context": "It was done macroscopically.",
+    "example": "The two rocks look the same macroscopically, but a microscope shows clear differences.",
+    "distractors": [
+      "obligatorily",
+      "coquettishly",
+      "convulsively"
+    ],
+    "synset": "oewn-00111881-r",
+    "rev": 3
+  },
+  {
+    "lemma": "milliwatt",
+    "pos": "noun",
+    "rank": 34630,
+    "cefr": "C2",
+    "definition": "a tiny unit of power, used for very small electronic devices",
+    "context": "They talked about the milliwatt.",
+    "example": "The sensor uses less than one milliwatt, so its battery lasts for years.",
+    "distractors": [
+      "limonite",
+      "pompon",
+      "wellpoint"
+    ],
+    "synset": "oewn-13665858-n",
+    "rev": 3
+  },
+  {
+    "lemma": "antidiabetic",
+    "pos": "noun",
+    "rank": 34638,
+    "cefr": "C2",
+    "definition": "a drug that lowers high blood sugar",
+    "context": "He remembered the antidiabetic.",
+    "example": "The doctor prescribed an antidiabetic to keep her blood sugar at a safe level.",
+    "distractors": [
+      "flypaper",
+      "disjuncture",
+      "litterbug"
+    ],
+    "synset": "oewn-02722016-n",
+    "rev": 3
+  },
+  {
     "lemma": "equipage",
     "pos": "noun",
     "rank": 34665,
@@ -222,6 +430,22 @@
     ],
     "synset": "oewn-02971932-n",
     "rev": 2
+  },
+  {
+    "lemma": "kilocalorie",
+    "pos": "noun",
+    "rank": 34683,
+    "cefr": "C1",
+    "definition": "a unit used to show how much energy food contains",
+    "context": "She told me about the kilocalorie.",
+    "example": "A teaspoon of sugar has about sixteen kilocalories, while a single lettuce leaf has roughly one kilocalorie.",
+    "distractors": [
+      "bondman",
+      "horseflesh",
+      "ataraxia"
+    ],
+    "synset": "oewn-13748672-n",
+    "rev": 3
   },
   {
     "lemma": "unreasoning",
@@ -256,6 +480,22 @@
     "rev": 2
   },
   {
+    "lemma": "horseflesh",
+    "pos": "noun",
+    "rank": 34805,
+    "cefr": "C2",
+    "definition": "the meat of an animal that people often ride",
+    "context": "She told me about the horseflesh.",
+    "example": "The butcher's shop sold horseflesh, which some customers preferred to beef.",
+    "distractors": [
+      "ataraxia",
+      "litterbug",
+      "peeress"
+    ],
+    "synset": "oewn-07682151-n",
+    "rev": 3
+  },
+  {
     "lemma": "incontrovertibly",
     "pos": "adv",
     "rank": 34807,
@@ -270,6 +510,22 @@
     ],
     "synset": "oewn-00309952-r",
     "rev": 1
+  },
+  {
+    "lemma": "irremediable",
+    "pos": "adj",
+    "rank": 34810,
+    "cefr": "C2",
+    "definition": "so bad that nothing can put it right",
+    "context": "They said it was irremediable.",
+    "example": "The flood did irremediable damage to the old books, and none of them could be saved.",
+    "distractors": [
+      "unobjectionable",
+      "irremovable",
+      "insupportable"
+    ],
+    "synset": "oewn-01969644-a",
+    "rev": 3
   },
   {
     "lemma": "pulmonic",

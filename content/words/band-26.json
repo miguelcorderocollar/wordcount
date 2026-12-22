@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "stigmatization",
+    "pos": "noun",
+    "rank": 25028,
+    "cefr": "C2",
+    "definition": "the act of treating a group as shameful and worth less than others",
+    "context": "They talked about the stigmatization.",
+    "example": "The campaign hopes to end the stigmatization of mental illness so that people feel free to ask for help.",
+    "distractors": [
+      "proprioception",
+      "canoeist",
+      "hyperpigmentation"
+    ],
+    "synset": "oewn-01225977-n",
+    "rev": 3
+  },
+  {
     "lemma": "beatnik",
     "pos": "noun",
     "rank": 25031,
@@ -96,6 +112,22 @@
     "rev": 2
   },
   {
+    "lemma": "kiloton",
+    "pos": "noun",
+    "rank": 25188,
+    "cefr": "C2",
+    "definition": "a unit for measuring the power of a very large explosion",
+    "context": "She told me about the kiloton.",
+    "example": "Scientists said the space rock exploded high in the air with a force of about one kiloton.",
+    "distractors": [
+      "kismet",
+      "carillon",
+      "abridgment"
+    ],
+    "synset": "oewn-13668833-n",
+    "rev": 3
+  },
+  {
     "lemma": "biofeedback",
     "pos": "noun",
     "rank": 25198,
@@ -110,6 +142,22 @@
     ],
     "synset": "oewn-05918664-n",
     "rev": 2
+  },
+  {
+    "lemma": "electioneering",
+    "pos": "noun",
+    "rank": 25218,
+    "cefr": "C2",
+    "definition": "the activity of trying to persuade people to vote for someone",
+    "context": "He remembered the electioneering.",
+    "example": "After weeks of electioneering, the candidates for class president were tired of speeches and posters.",
+    "distractors": [
+      "abridgment",
+      "intercessor",
+      "messiness"
+    ],
+    "synset": "oewn-07260545-n",
+    "rev": 3
   },
   {
     "lemma": "niceness",
@@ -142,6 +190,54 @@
     ],
     "synset": "oewn-03330886-n",
     "rev": 2
+  },
+  {
+    "lemma": "kismet",
+    "pos": "noun",
+    "rank": 25296,
+    "cefr": "C2",
+    "definition": "the power believed to decide everything that happens in your life",
+    "context": "She told me about the kismet.",
+    "example": "They met by chance in three different cities, and she decided it must be kismet.",
+    "distractors": [
+      "diskette",
+      "messiness",
+      "argosy"
+    ],
+    "synset": "oewn-07345160-n",
+    "rev": 3
+  },
+  {
+    "lemma": "sundress",
+    "pos": "noun",
+    "rank": 25305,
+    "cefr": "B2",
+    "definition": "a light piece of women's clothing for hot weather, leaving the shoulders bare",
+    "context": "He remembered the sundress.",
+    "example": "It was so hot that she wore a thin cotton sundress and sandals all week.",
+    "distractors": [
+      "acetaldehyde",
+      "poinsettia",
+      "sailfish"
+    ],
+    "synset": "oewn-04362589-n",
+    "rev": 3
+  },
+  {
+    "lemma": "snivel",
+    "pos": "verb",
+    "rank": 25325,
+    "cefr": "C2",
+    "definition": "to cry and complain in a weak, annoying way, with a wet nose",
+    "context": "They began to snivel.",
+    "example": "The boy began to snivel when he was told to clean his room, wiping his nose on his sleeve.",
+    "distractors": [
+      "housebreak",
+      "reunify",
+      "overstretch"
+    ],
+    "synset": "oewn-00067045-v",
+    "rev": 3
   },
   {
     "lemma": "ardor",
@@ -224,6 +320,22 @@
     "rev": 2
   },
   {
+    "lemma": "improver",
+    "pos": "noun",
+    "rank": 25487,
+    "cefr": "C2",
+    "definition": "a substance added to something, such as flour, to make it better",
+    "context": "She told me about the improver.",
+    "example": "The baker adds a flour improver so that the dough rises more and the bread stays soft.",
+    "distractors": [
+      "rejoinder",
+      "interrupter",
+      "pinner"
+    ],
+    "synset": "oewn-02682269-n",
+    "rev": 3
+  },
+  {
     "lemma": "albinism",
     "pos": "noun",
     "rank": 25502,
@@ -304,6 +416,54 @@
     "rev": 2
   },
   {
+    "lemma": "alkalinity",
+    "pos": "noun",
+    "rank": 25649,
+    "cefr": "C2",
+    "definition": "the state of having a pH above 7",
+    "context": "She told me about the alkalinity.",
+    "example": "The gardener tested the alkalinity of the soil because some plants only grow well in acid ground.",
+    "distractors": [
+      "soaker",
+      "sonority",
+      "apiary"
+    ],
+    "synset": "oewn-05046863-n",
+    "rev": 3
+  },
+  {
+    "lemma": "pharmacopoeia",
+    "pos": "noun",
+    "rank": 25730,
+    "cefr": "C2",
+    "definition": "an official book that lists medicines and explains their use",
+    "context": "I asked about the pharmacopoeia.",
+    "example": "The chemist checked the pharmacopoeia to see how the medicine should be prepared and stored.",
+    "distractors": [
+      "aioli",
+      "baobab",
+      "kiloton"
+    ],
+    "synset": "oewn-03927331-n",
+    "rev": 3
+  },
+  {
+    "lemma": "baobab",
+    "pos": "noun",
+    "rank": 25753,
+    "cefr": "C2",
+    "definition": "an African tree with a very thick trunk",
+    "context": "I asked about the baobab.",
+    "example": "The villagers meet in the shade of an ancient baobab whose trunk is wider than a car.",
+    "distractors": [
+      "blain",
+      "chambermaid",
+      "riband"
+    ],
+    "synset": "oewn-12210504-n",
+    "rev": 3
+  },
+  {
     "lemma": "overstretch",
     "pos": "verb",
     "rank": 25795,
@@ -320,6 +480,22 @@
     "rev": 2
   },
   {
+    "lemma": "carillon",
+    "pos": "noun",
+    "rank": 25798,
+    "cefr": "C2",
+    "definition": "a set of bells in a tower, used for playing tunes",
+    "context": "They talked about the carillon.",
+    "example": "Every Sunday the carillon in the church tower plays a tune that can be heard across town.",
+    "distractors": [
+      "electioneering",
+      "bookbinder",
+      "urinalysis"
+    ],
+    "synset": "oewn-02968981-n",
+    "rev": 3
+  },
+  {
     "lemma": "aioli",
     "pos": "noun",
     "rank": 25812,
@@ -334,6 +510,38 @@
     ],
     "synset": "oewn-07850750-n",
     "rev": 2
+  },
+  {
+    "lemma": "blain",
+    "pos": "noun",
+    "rank": 25823,
+    "cefr": "C2",
+    "definition": "a sore, swollen place on the skin",
+    "context": "She told me about the blain.",
+    "example": "The old medical book advised putting a warm cloth on a blain until the swelling went down.",
+    "distractors": [
+      "alkalinity",
+      "statesmanship",
+      "glute"
+    ],
+    "synset": "oewn-14206902-n",
+    "rev": 3
+  },
+  {
+    "lemma": "smugness",
+    "pos": "noun",
+    "rank": 25873,
+    "cefr": "C1",
+    "definition": "the annoying quality of being too pleased with yourself",
+    "context": "They talked about the smugness.",
+    "example": "His smugness after winning the quiz was so annoying that nobody wanted to play with him again.",
+    "distractors": [
+      "soaker",
+      "infliction",
+      "alkalinity"
+    ],
+    "synset": "oewn-07547386-n",
+    "rev": 3
   },
   {
     "lemma": "waylay",
@@ -366,6 +574,22 @@
     ],
     "synset": "oewn-05302105-n",
     "rev": 2
+  },
+  {
+    "lemma": "burry",
+    "pos": "adj",
+    "rank": 25957,
+    "cefr": "C2",
+    "definition": "covered with small sharp parts that stick to things",
+    "context": "It seemed burry to me.",
+    "example": "The dog came home with burry seed heads stuck all over its coat.",
+    "distractors": [
+      "sunless",
+      "crotchety",
+      "agog"
+    ],
+    "synset": "oewn-00146351-s",
+    "rev": 3
   },
   {
     "lemma": "cytoskeleton",

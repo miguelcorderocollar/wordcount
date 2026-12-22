@@ -32,6 +32,22 @@
     "rev": 1
   },
   {
+    "lemma": "organically",
+    "pos": "adv",
+    "rank": 15164,
+    "cefr": "C1",
+    "definition": "in a slow, natural way, without being forced or planned",
+    "context": "It happened organically.",
+    "example": "The group grew organically, as members brought their friends along week after week.",
+    "distractors": [
+      "posthumously",
+      "foolishly",
+      "cleanly"
+    ],
+    "synset": "oewn-00114629-r",
+    "rev": 3
+  },
+  {
     "lemma": "radiating",
     "pos": "adj",
     "rank": 15168,
@@ -62,6 +78,22 @@
     ],
     "synset": "oewn-08656633-n",
     "rev": 1
+  },
+  {
+    "lemma": "nosy",
+    "pos": "adj",
+    "rank": 15213,
+    "cefr": "B2",
+    "definition": "too interested in other people's private lives",
+    "context": "I thought it was nosy.",
+    "example": "Our nosy neighbour always asks who visited us and how long they stayed.",
+    "distractors": [
+      "cautionary",
+      "infertile",
+      "monotonous"
+    ],
+    "synset": "oewn-00668361-s",
+    "rev": 3
   },
   {
     "lemma": "undertone",
@@ -112,6 +144,22 @@
     "rev": 2
   },
   {
+    "lemma": "cleanly",
+    "pos": "adv",
+    "rank": 15263,
+    "cefr": "C1",
+    "definition": "smoothly and exactly, without any difficulty",
+    "context": "It was done cleanly.",
+    "example": "The sharp knife cut cleanly through the rope with a single stroke.",
+    "distractors": [
+      "organically",
+      "foolishly",
+      "posthumously"
+    ],
+    "synset": "oewn-00232612-r",
+    "rev": 3
+  },
+  {
     "lemma": "fanatical",
     "pos": "adj",
     "rank": 15271,
@@ -126,6 +174,22 @@
     ],
     "synset": "oewn-01731073-s",
     "rev": 2
+  },
+  {
+    "lemma": "disassemble",
+    "pos": "verb",
+    "rank": 15350,
+    "cefr": "C1",
+    "definition": "to take something such as a machine to pieces",
+    "context": "They had to disassemble it.",
+    "example": "We had to disassemble the bed because it was too wide to fit through the door.",
+    "distractors": [
+      "empathize",
+      "contravene",
+      "pucker"
+    ],
+    "synset": "oewn-01661660-v",
+    "rev": 3
   },
   {
     "lemma": "rune",
@@ -160,6 +224,22 @@
     "rev": 1
   },
   {
+    "lemma": "roux",
+    "pos": "noun",
+    "rank": 15439,
+    "cefr": "C2",
+    "definition": "a cooked mixture of flour and fat used to make sauces less thin",
+    "context": "They talked about the roux.",
+    "example": "Melt the butter, stir in the flour to make a roux, and then slowly add the milk.",
+    "distractors": [
+      "crustacean",
+      "solute",
+      "hajji"
+    ],
+    "synset": "oewn-07855454-n",
+    "rev": 3
+  },
+  {
     "lemma": "transcendental",
     "pos": "adj",
     "rank": 15461,
@@ -192,6 +272,38 @@
     "rev": 2
   },
   {
+    "lemma": "mica",
+    "pos": "noun",
+    "rank": 15496,
+    "cefr": "C2",
+    "definition": "a shiny mineral that splits easily into very thin sheets",
+    "context": "He remembered the mica.",
+    "example": "The rock sparkled because it contained thin, shiny flakes of mica.",
+    "distractors": [
+      "plop",
+      "gynecology",
+      "seaport"
+    ],
+    "synset": "oewn-14705716-n",
+    "rev": 3
+  },
+  {
+    "lemma": "gynecology",
+    "pos": "noun",
+    "rank": 15535,
+    "cefr": "C1",
+    "definition": "the area of medicine that deals with women's health",
+    "context": "They talked about the gynecology.",
+    "example": "After years of general medicine, the doctor chose gynecology so that she could focus on women's health.",
+    "distractors": [
+      "spangle",
+      "facelift",
+      "agate"
+    ],
+    "synset": "oewn-06060432-n",
+    "rev": 3
+  },
+  {
     "lemma": "undiscovered",
     "pos": "adj",
     "rank": 15591,
@@ -222,6 +334,38 @@
     ],
     "synset": "oewn-10342306-n",
     "rev": 2
+  },
+  {
+    "lemma": "dram",
+    "pos": "noun",
+    "rank": 15655,
+    "cefr": "C2",
+    "definition": "a small drink of strong alcohol, especially whisky",
+    "context": "I asked about the dram.",
+    "example": "The old sailor poured himself a dram of whisky and sat down by the fire.",
+    "distractors": [
+      "yore",
+      "miso",
+      "archway"
+    ],
+    "synset": "oewn-13741913-n",
+    "rev": 3
+  },
+  {
+    "lemma": "minuscule",
+    "pos": "adj",
+    "rank": 15657,
+    "cefr": "C1",
+    "definition": "so small that it is hard to see or notice",
+    "context": "I thought it was minuscule.",
+    "example": "The writing on the label was so minuscule that I needed a magnifying glass.",
+    "distractors": [
+      "scalar",
+      "cautionary",
+      "grayish"
+    ],
+    "synset": "oewn-01397180-s",
+    "rev": 3
   },
   {
     "lemma": "writhe",
@@ -272,6 +416,38 @@
     "rev": 2
   },
   {
+    "lemma": "facelift",
+    "pos": "noun",
+    "rank": 15795,
+    "cefr": "C1",
+    "definition": "an operation to tighten the skin and make someone look younger",
+    "context": "He remembered the facelift.",
+    "example": "The actor looked ten years younger after his facelift, with hardly a wrinkle left.",
+    "distractors": [
+      "sleet",
+      "radon",
+      "skeet"
+    ],
+    "synset": "oewn-00675401-n",
+    "rev": 3
+  },
+  {
+    "lemma": "crustacean",
+    "pos": "noun",
+    "rank": 15806,
+    "cefr": "C1",
+    "definition": "a creature with a hard shell and many legs, such as a crab",
+    "context": "They talked about the crustacean.",
+    "example": "The lobster is a large crustacean with a hard shell and two strong claws.",
+    "distractors": [
+      "roux",
+      "kelp",
+      "dateline"
+    ],
+    "synset": "oewn-01977414-n",
+    "rev": 3
+  },
+  {
     "lemma": "hajji",
     "pos": "noun",
     "rank": 15832,
@@ -302,6 +478,22 @@
     ],
     "synset": "oewn-00612329-s",
     "rev": 2
+  },
+  {
+    "lemma": "stiffen",
+    "pos": "verb",
+    "rank": 15835,
+    "cefr": "C1",
+    "definition": "to become hard to bend or move",
+    "context": "I felt it stiffen.",
+    "example": "Wet leather will stiffen as it dries, so rub some oil into your boots.",
+    "distractors": [
+      "expunge",
+      "imbibe",
+      "peruse"
+    ],
+    "synset": "oewn-00419488-v",
+    "rev": 3
   },
   {
     "lemma": "slurry",
@@ -366,5 +558,69 @@
     ],
     "synset": "oewn-14067936-n",
     "rev": 2
+  },
+  {
+    "lemma": "spangle",
+    "pos": "noun",
+    "rank": 15951,
+    "cefr": "C2",
+    "definition": "a small shiny disc sewn onto clothes as decoration",
+    "context": "I asked about the spangle.",
+    "example": "A silver spangle fell off her costume and glittered on the dance floor.",
+    "distractors": [
+      "gynecology",
+      "archway",
+      "houseboat"
+    ],
+    "synset": "oewn-04180759-n",
+    "rev": 3
+  },
+  {
+    "lemma": "scalar",
+    "pos": "adj",
+    "rank": 15961,
+    "cefr": "C2",
+    "definition": "having size but no direction, like mass or temperature",
+    "context": "It seemed scalar to me.",
+    "example": "Speed is a scalar quantity because it tells you how fast something moves, but not which way.",
+    "distractors": [
+      "nosy",
+      "tatty",
+      "recyclable"
+    ],
+    "synset": "oewn-03146439-a",
+    "rev": 3
+  },
+  {
+    "lemma": "mourner",
+    "pos": "noun",
+    "rank": 15989,
+    "cefr": "C1",
+    "definition": "a person who feels deep sadness because someone has died",
+    "context": "They talked about the mourner.",
+    "example": "Each mourner placed a white flower on the grave and said a quiet goodbye.",
+    "distractors": [
+      "trawler",
+      "marauder",
+      "caterer"
+    ],
+    "synset": "oewn-10354959-n",
+    "rev": 3
+  },
+  {
+    "lemma": "caterer",
+    "pos": "noun",
+    "rank": 15997,
+    "cefr": "C1",
+    "definition": "a business that supplies meals and drinks for parties and events",
+    "context": "She told me about the caterer.",
+    "example": "The caterer brought sandwiches, cakes and drinks for all eighty wedding guests.",
+    "distractors": [
+      "mourner",
+      "cynic",
+      "chowder"
+    ],
+    "synset": "oewn-09921095-n",
+    "rev": 3
   }
 ]

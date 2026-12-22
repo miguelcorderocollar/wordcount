@@ -64,6 +64,22 @@
     "rev": 2
   },
   {
+    "lemma": "kindhearted",
+    "pos": "adj",
+    "rank": 27146,
+    "cefr": "B2",
+    "definition": "gentle, caring and generous towards others by nature",
+    "context": "She called it kindhearted.",
+    "example": "A kindhearted neighbour brought us hot soup every day while we were ill.",
+    "distractors": [
+      "uncorroborated",
+      "oversubscribed",
+      "inimical"
+    ],
+    "synset": "oewn-01376472-s",
+    "rev": 3
+  },
+  {
     "lemma": "loamy",
     "pos": "adj",
     "rank": 27151,
@@ -78,6 +94,38 @@
     ],
     "synset": "oewn-01428173-a",
     "rev": 2
+  },
+  {
+    "lemma": "monosyllabic",
+    "pos": "adj",
+    "rank": 27156,
+    "cefr": "C1",
+    "definition": "having only one beat when spoken, like the words \"cat\" and \"dog\"",
+    "context": "I thought it was monosyllabic.",
+    "example": "The first reading book uses only monosyllabic words such as \"sun\", \"hat\" and \"big\".",
+    "distractors": [
+      "gangrenous",
+      "genitourinary",
+      "enteric"
+    ],
+    "synset": "oewn-02296750-s",
+    "rev": 3
+  },
+  {
+    "lemma": "statesmanship",
+    "pos": "noun",
+    "rank": 27175,
+    "cefr": "C1",
+    "definition": "the skill of leading a country wisely",
+    "context": "She told me about the statesmanship.",
+    "example": "Her statesmanship was clear when she brought both sides together and ended the long dispute.",
+    "distractors": [
+      "lineament",
+      "fenland",
+      "incomprehension"
+    ],
+    "synset": "oewn-04898060-n",
+    "rev": 3
   },
   {
     "lemma": "outmanoeuvre",
@@ -192,6 +240,38 @@
     "rev": 2
   },
   {
+    "lemma": "bookbinder",
+    "pos": "noun",
+    "rank": 27399,
+    "cefr": "B2",
+    "definition": "a worker who joins pages together and puts covers on them",
+    "context": "She told me about the bookbinder.",
+    "example": "The bookbinder sewed the loose pages together and gave the old diary a new leather cover.",
+    "distractors": [
+      "troller",
+      "splicer",
+      "diskette"
+    ],
+    "synset": "oewn-09885150-n",
+    "rev": 3
+  },
+  {
+    "lemma": "capacious",
+    "pos": "adj",
+    "rank": 27437,
+    "cefr": "C2",
+    "definition": "having a lot of space inside",
+    "context": "It seemed capacious to me.",
+    "example": "She pulled a coat, two books and an umbrella out of her capacious bag.",
+    "distractors": [
+      "corpulent",
+      "oversubscribed",
+      "seemly"
+    ],
+    "synset": "oewn-01387506-s",
+    "rev": 3
+  },
+  {
     "lemma": "misanthropic",
     "pos": "adj",
     "rank": 27476,
@@ -224,6 +304,54 @@
     "rev": 2
   },
   {
+    "lemma": "terahertz",
+    "pos": "noun",
+    "rank": 27502,
+    "cefr": "C2",
+    "definition": "a unit equal to one trillion waves or cycles per second",
+    "context": "I asked about the terahertz.",
+    "example": "The scanner uses waves with a frequency of about one terahertz to see through clothing and paper.",
+    "distractors": [
+      "fieldstone",
+      "moire",
+      "amyl"
+    ],
+    "synset": "oewn-15305326-n",
+    "rev": 3
+  },
+  {
+    "lemma": "urinalysis",
+    "pos": "noun",
+    "rank": 27511,
+    "cefr": "C1",
+    "definition": "a medical test of the liquid waste that leaves the body",
+    "context": "He remembered the urinalysis.",
+    "example": "The urinalysis showed too much sugar, so the doctor tested her for diabetes.",
+    "distractors": [
+      "terahertz",
+      "diskette",
+      "messiness"
+    ],
+    "synset": "oewn-00647575-n",
+    "rev": 3
+  },
+  {
+    "lemma": "diskette",
+    "pos": "noun",
+    "rank": 27553,
+    "cefr": "C1",
+    "definition": "a small, flat, magnetic object once used for storing computer data",
+    "context": "I asked about the diskette.",
+    "example": "He found an old diskette with his school essays on it, but no computer that could read it.",
+    "distractors": [
+      "diorite",
+      "chemotaxis",
+      "paca"
+    ],
+    "synset": "oewn-03214631-n",
+    "rev": 3
+  },
+  {
     "lemma": "agriculturist",
     "pos": "noun",
     "rank": 27556,
@@ -240,6 +368,22 @@
     "rev": 2
   },
   {
+    "lemma": "interrupter",
+    "pos": "noun",
+    "rank": 27559,
+    "cefr": "C2",
+    "definition": "a device that automatically stops the flow of an electric current",
+    "context": "She told me about the interrupter.",
+    "example": "The interrupter cut the current many times a second, making the old electric bell ring.",
+    "distractors": [
+      "bookbinder",
+      "argosy",
+      "borderer"
+    ],
+    "synset": "oewn-03586159-n",
+    "rev": 3
+  },
+  {
     "lemma": "locomotor",
     "pos": "adj",
     "rank": 27619,
@@ -254,6 +398,22 @@
     ],
     "synset": "oewn-03005956-a",
     "rev": 2
+  },
+  {
+    "lemma": "soberly",
+    "pos": "adv",
+    "rank": 27651,
+    "cefr": "C1",
+    "definition": "in a serious and calm way",
+    "context": "She did it soberly.",
+    "example": "The doctor spoke soberly about the risks, and nobody in the room smiled.",
+    "distractors": [
+      "prettily",
+      "inefficiently",
+      "jovially"
+    ],
+    "synset": "oewn-00185309-r",
+    "rev": 3
   },
   {
     "lemma": "mixologist",
@@ -304,6 +464,38 @@
     "rev": 2
   },
   {
+    "lemma": "sonority",
+    "pos": "noun",
+    "rank": 27719,
+    "cefr": "C2",
+    "definition": "the quality of having a deep, rich, full sound",
+    "context": "I asked about the sonority.",
+    "example": "The sonority of the cello filled the hall, deep and warm even in the back row.",
+    "distractors": [
+      "canoeist",
+      "villainess",
+      "diluent"
+    ],
+    "synset": "oewn-04996893-n",
+    "rev": 3
+  },
+  {
+    "lemma": "acetaldehyde",
+    "pos": "noun",
+    "rank": 27738,
+    "cefr": "C2",
+    "definition": "a clear liquid chemical, also made in the body when it breaks down alcohol",
+    "context": "He remembered the acetaldehyde.",
+    "example": "The liver turns alcohol into acetaldehyde, which is partly to blame for feeling ill the next day.",
+    "distractors": [
+      "hydroid",
+      "bedpan",
+      "bryozoan"
+    ],
+    "synset": "oewn-14735169-n",
+    "rev": 3
+  },
+  {
     "lemma": "alliterative",
     "pos": "adj",
     "rank": 27740,
@@ -318,6 +510,22 @@
     ],
     "synset": "oewn-01972914-s",
     "rev": 2
+  },
+  {
+    "lemma": "neurobiological",
+    "pos": "adj",
+    "rank": 27786,
+    "cefr": "C2",
+    "definition": "relating to the scientific study of the brain and nerves",
+    "context": "They said it was neurobiological.",
+    "example": "Neurobiological research has shown how sleep helps the brain store new memories.",
+    "distractors": [
+      "backbreaking",
+      "locomotor",
+      "adoptable"
+    ],
+    "synset": "oewn-02676999-a",
+    "rev": 3
   },
   {
     "lemma": "rubidium",
@@ -366,6 +574,54 @@
     ],
     "synset": "oewn-09801245-n",
     "rev": 2
+  },
+  {
+    "lemma": "adoptable",
+    "pos": "adj",
+    "rank": 27889,
+    "cefr": "C1",
+    "definition": "suitable to be taken into a new family or home",
+    "context": "They said it was adoptable.",
+    "example": "The shelter's website shows photos of all its adoptable dogs, so families can choose one to take home.",
+    "distractors": [
+      "neurobiological",
+      "monosyllabic",
+      "facultative"
+    ],
+    "synset": "oewn-00056005-a",
+    "rev": 3
+  },
+  {
+    "lemma": "inimical",
+    "pos": "adj",
+    "rank": 27925,
+    "cefr": "C2",
+    "definition": "opposed to something and likely to harm it",
+    "context": "It seemed inimical to me.",
+    "example": "The two families were inimical to each other and blocked every plan the other side made.",
+    "distractors": [
+      "kindhearted",
+      "neurobiological",
+      "wormy"
+    ],
+    "synset": "oewn-01249262-s",
+    "rev": 3
+  },
+  {
+    "lemma": "messiness",
+    "pos": "noun",
+    "rank": 27931,
+    "cefr": "B2",
+    "definition": "a state in which things are dirty or out of place",
+    "context": "She told me about the messiness.",
+    "example": "The messiness of his desk made it impossible to find the letter.",
+    "distractors": [
+      "terahertz",
+      "urinalysis",
+      "arteriosclerosis"
+    ],
+    "synset": "oewn-14523631-n",
+    "rev": 3
   },
   {
     "lemma": "spitter",

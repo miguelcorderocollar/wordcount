@@ -16,6 +16,22 @@
     "rev": 2
   },
   {
+    "lemma": "typically",
+    "pos": "adv",
+    "rank": 2023,
+    "cefr": "B2",
+    "definition": "in most cases, in the usual way",
+    "context": "They typically did it.",
+    "example": "The journey typically takes an hour, but today the traffic was very heavy.",
+    "distractors": [
+      "actively",
+      "closely",
+      "actually"
+    ],
+    "synset": "oewn-00129052-r",
+    "rev": 3
+  },
+  {
     "lemma": "pleasure",
     "pos": "noun",
     "rank": 2042,
@@ -80,6 +96,38 @@
     "rev": 1
   },
   {
+    "lemma": "rend",
+    "pos": "verb",
+    "rank": 2138,
+    "cefr": "C2",
+    "definition": "to tear something apart with great force",
+    "context": "They wanted to rend it.",
+    "example": "The wind was strong enough to rend the sails and leave them in pieces.",
+    "distractors": [
+      "relax",
+      "woo",
+      "elevate"
+    ],
+    "synset": "oewn-01576107-v",
+    "rev": 3
+  },
+  {
+    "lemma": "relax",
+    "pos": "verb",
+    "rank": 2146,
+    "cefr": "A2",
+    "definition": "to rest and become calm",
+    "context": "They wanted to relax.",
+    "example": "After a long week at work, I like to relax with a good book.",
+    "distractors": [
+      "cease",
+      "retain",
+      "rend"
+    ],
+    "synset": "oewn-00026378-v",
+    "rev": 3
+  },
+  {
     "lemma": "punch",
     "pos": "verb",
     "rank": 2217,
@@ -128,6 +176,22 @@
     "rev": 2
   },
   {
+    "lemma": "resistance",
+    "pos": "noun",
+    "rank": 2260,
+    "cefr": "B2",
+    "definition": "the act of opposing something and refusing to accept it",
+    "context": "She told me about the resistance.",
+    "example": "The plan to close the library met strong resistance from people in the town.",
+    "distractors": [
+      "landscape",
+      "breakdown",
+      "gram"
+    ],
+    "synset": "oewn-00203133-n",
+    "rev": 3
+  },
+  {
     "lemma": "outcome",
     "pos": "noun",
     "rank": 2309,
@@ -144,6 +208,22 @@
     "rev": 2
   },
   {
+    "lemma": "suffering",
+    "pos": "noun",
+    "rank": 2328,
+    "cefr": "B2",
+    "definition": "the experience of great pain in the body or mind",
+    "context": "They talked about the suffering.",
+    "example": "The new medicine cannot cure the disease, but it can reduce the suffering of patients.",
+    "distractors": [
+      "cathedral",
+      "reporter",
+      "segment"
+    ],
+    "synset": "oewn-07510467-n",
+    "rev": 3
+  },
+  {
     "lemma": "vessel",
     "pos": "noun",
     "rank": 2351,
@@ -158,6 +238,38 @@
     ],
     "synset": "oewn-04537861-n",
     "rev": 2
+  },
+  {
+    "lemma": "ultimate",
+    "pos": "adj",
+    "rank": 2370,
+    "cefr": "B2",
+    "definition": "greatest or most extreme, above all others",
+    "context": "They said it was ultimate.",
+    "example": "For many climbers, reaching the top of Everest is the ultimate challenge.",
+    "distractors": [
+      "remarkable",
+      "dependent",
+      "active"
+    ],
+    "synset": "oewn-01582720-a",
+    "rev": 3
+  },
+  {
+    "lemma": "closely",
+    "pos": "adv",
+    "rank": 2374,
+    "cefr": "B1",
+    "definition": "with great care and attention",
+    "context": "They did it closely.",
+    "example": "Watch closely while I fold the paper, because the next step is difficult.",
+    "distractors": [
+      "typically",
+      "recently",
+      "evenly"
+    ],
+    "synset": "oewn-00507682-r",
+    "rev": 3
   },
   {
     "lemma": "stable",
@@ -192,6 +304,22 @@
     "rev": 2
   },
   {
+    "lemma": "reporter",
+    "pos": "noun",
+    "rank": 2461,
+    "cefr": "B1",
+    "definition": "a person whose job is to find and write news stories",
+    "context": "I asked about the reporter.",
+    "example": "A reporter from the local newspaper asked the players about their victory.",
+    "distractors": [
+      "conservation",
+      "reader",
+      "civilization"
+    ],
+    "synset": "oewn-10541255-n",
+    "rev": 3
+  },
+  {
     "lemma": "superior",
     "pos": "adj",
     "rank": 2527,
@@ -206,6 +334,22 @@
     ],
     "synset": "oewn-02349336-a",
     "rev": 1
+  },
+  {
+    "lemma": "landscape",
+    "pos": "noun",
+    "rank": 2561,
+    "cefr": "B1",
+    "definition": "a wide view of fields, hills or other natural areas",
+    "context": "They talked about the landscape.",
+    "example": "From the top of the hill, we admired the landscape of green fields and rivers.",
+    "distractors": [
+      "resistance",
+      "inquiry",
+      "convenience"
+    ],
+    "synset": "oewn-08664477-n",
+    "rev": 3
   },
   {
     "lemma": "naturally",
@@ -272,6 +416,22 @@
     "rev": 1
   },
   {
+    "lemma": "segment",
+    "pos": "noun",
+    "rank": 2660,
+    "cefr": "B2",
+    "definition": "one of the parts into which something is divided",
+    "context": "She told me about the segment.",
+    "example": "She peeled the orange and gave each child one segment.",
+    "distractors": [
+      "defender",
+      "regiment",
+      "champ"
+    ],
+    "synset": "oewn-09452291-n",
+    "rev": 3
+  },
+  {
     "lemma": "alert",
     "pos": "adj",
     "rank": 2719,
@@ -288,6 +448,54 @@
     "rev": 2
   },
   {
+    "lemma": "distinguish",
+    "pos": "verb",
+    "rank": 2775,
+    "cefr": "B2",
+    "definition": "to see or understand how two things are different",
+    "context": "They tried to distinguish them.",
+    "example": "The twins look so similar that even their teacher cannot distinguish one from the other.",
+    "distractors": [
+      "pant",
+      "cease",
+      "deserve"
+    ],
+    "synset": "oewn-00652006-v",
+    "rev": 3
+  },
+  {
+    "lemma": "confident",
+    "pos": "adj",
+    "rank": 2776,
+    "cefr": "B1",
+    "definition": "sure of your own abilities",
+    "context": "They said it was confident.",
+    "example": "After months of practice, she felt confident when she walked onto the stage.",
+    "distractors": [
+      "ultimate",
+      "selected",
+      "dependent"
+    ],
+    "synset": "oewn-00339715-a",
+    "rev": 3
+  },
+  {
+    "lemma": "inquiry",
+    "pos": "noun",
+    "rank": 2787,
+    "cefr": "B2",
+    "definition": "an official process to find out the facts about something",
+    "context": "They talked about the inquiry.",
+    "example": "After the train accident, the government opened an inquiry to find out what went wrong.",
+    "distractors": [
+      "scenario",
+      "biography",
+      "mommy"
+    ],
+    "synset": "oewn-00637971-n",
+    "rev": 3
+  },
+  {
     "lemma": "buck",
     "pos": "noun",
     "rank": 2790,
@@ -302,6 +510,22 @@
     ],
     "synset": "oewn-13417070-n",
     "rev": 1
+  },
+  {
+    "lemma": "economics",
+    "pos": "noun",
+    "rank": 2831,
+    "cefr": "B1",
+    "definition": "the study of how goods and services are made, sold and used",
+    "context": "I asked about the economics.",
+    "example": "She studied economics because she wanted to understand why prices rise and fall.",
+    "distractors": [
+      "dividend",
+      "entrepreneur",
+      "ditch"
+    ],
+    "synset": "oewn-06158935-n",
+    "rev": 3
   },
   {
     "lemma": "nervous",
@@ -366,6 +590,22 @@
     ],
     "synset": "oewn-02639437-v",
     "rev": 1
+  },
+  {
+    "lemma": "rugby",
+    "pos": "noun",
+    "rank": 2935,
+    "cefr": "A2",
+    "definition": "a team sport in which players carry, kick and throw an egg-shaped ball",
+    "context": "He remembered the rugby.",
+    "example": "He came home from rugby covered in mud, with the oval ball under his arm.",
+    "distractors": [
+      "pig",
+      "dividend",
+      "flank"
+    ],
+    "synset": "oewn-00472041-n",
+    "rev": 3
   },
   {
     "lemma": "exclude",

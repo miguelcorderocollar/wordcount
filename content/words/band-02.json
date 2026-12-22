@@ -1,5 +1,21 @@
 [
   {
+    "lemma": "imagine",
+    "pos": "verb",
+    "rank": 1012,
+    "cefr": "A2",
+    "definition": "to make a picture of something in your mind",
+    "context": "They tried to imagine it.",
+    "example": "Close your eyes and imagine a quiet beach with warm sand and blue water.",
+    "distractors": [
+      "deserve",
+      "rend",
+      "inspire"
+    ],
+    "synset": "oewn-01639939-v",
+    "rev": 3
+  },
+  {
     "lemma": "immediately",
     "pos": "adv",
     "rank": 1058,
@@ -32,6 +48,22 @@
     "rev": 2
   },
   {
+    "lemma": "investment",
+    "pos": "noun",
+    "rank": 1142,
+    "cefr": "B2",
+    "definition": "an amount of money put into something in the hope of earning more",
+    "context": "She told me about the investment.",
+    "example": "Buying the old house was a good investment, because its value doubled in ten years.",
+    "distractors": [
+      "excitement",
+      "shoulder",
+      "canal"
+    ],
+    "synset": "oewn-13354252-n",
+    "rev": 3
+  },
+  {
     "lemma": "library",
     "pos": "noun",
     "rank": 1161,
@@ -46,6 +78,54 @@
     ],
     "synset": "oewn-03666369-n",
     "rev": 2
+  },
+  {
+    "lemma": "active",
+    "pos": "adj",
+    "rank": 1169,
+    "cefr": "A2",
+    "definition": "always busy doing things, especially moving around a lot",
+    "context": "They said it was active.",
+    "example": "My grandmother is very active and still swims and rides her bike every week.",
+    "distractors": [
+      "remarkable",
+      "abstract",
+      "dimensional"
+    ],
+    "synset": "oewn-00032087-a",
+    "rev": 3
+  },
+  {
+    "lemma": "struggle",
+    "pos": "verb",
+    "rank": 1175,
+    "cefr": "B1",
+    "definition": "to try very hard to do something that is difficult",
+    "context": "They had to struggle with it.",
+    "example": "Many new students struggle with the language at first, but it gets easier.",
+    "distractors": [
+      "march",
+      "depart",
+      "imagine"
+    ],
+    "synset": "oewn-02412468-v",
+    "rev": 3
+  },
+  {
+    "lemma": "assume",
+    "pos": "verb",
+    "rank": 1183,
+    "cefr": "B1",
+    "definition": "to believe something is true without having proof",
+    "context": "They seemed to assume it.",
+    "example": "I saw her coat by the door, so I assume she is still here.",
+    "distractors": [
+      "obtain",
+      "relax",
+      "reveal"
+    ],
+    "synset": "oewn-00633898-v",
+    "rev": 3
   },
   {
     "lemma": "overall",
@@ -64,6 +144,22 @@
     "rev": 2
   },
   {
+    "lemma": "deserve",
+    "pos": "verb",
+    "rank": 1260,
+    "cefr": "B1",
+    "definition": "to have earned something by your actions or qualities",
+    "context": "They seemed to deserve it.",
+    "example": "You have worked hard all year, so you deserve a long holiday.",
+    "distractors": [
+      "struggle",
+      "distinguish",
+      "depart"
+    ],
+    "synset": "oewn-02652462-v",
+    "rev": 3
+  },
+  {
     "lemma": "airport",
     "pos": "noun",
     "rank": 1263,
@@ -78,6 +174,38 @@
     ],
     "synset": "oewn-02695091-n",
     "rev": 2
+  },
+  {
+    "lemma": "port",
+    "pos": "noun",
+    "rank": 1279,
+    "cefr": "B1",
+    "definition": "a place where ships stop to pick up or leave goods and people",
+    "context": "He remembered the port.",
+    "example": "The ship waited outside the port until there was space to unload its goods.",
+    "distractors": [
+      "shoulder",
+      "household",
+      "rugby"
+    ],
+    "synset": "oewn-08651532-n",
+    "rev": 3
+  },
+  {
+    "lemma": "tire",
+    "pos": "noun",
+    "rank": 1305,
+    "cefr": "A2",
+    "definition": "a thick black ring, usually filled with air, around a car wheel",
+    "context": "He remembered the tire.",
+    "example": "We stopped at the side of the road because the car had a flat tire.",
+    "distractors": [
+      "entrepreneur",
+      "pig",
+      "scenario"
+    ],
+    "synset": "oewn-04447883-n",
+    "rev": 3
   },
   {
     "lemma": "engage",
@@ -110,6 +238,22 @@
     ],
     "synset": "oewn-01650224-v",
     "rev": 2
+  },
+  {
+    "lemma": "obtain",
+    "pos": "verb",
+    "rank": 1457,
+    "cefr": "B2",
+    "definition": "to get something, especially by making an effort",
+    "context": "They wanted to obtain it.",
+    "example": "You must obtain permission from the owner before you take photos inside the building.",
+    "distractors": [
+      "assume",
+      "rend",
+      "engage"
+    ],
+    "synset": "oewn-02242867-v",
+    "rev": 3
   },
   {
     "lemma": "removed",
@@ -158,6 +302,22 @@
     ],
     "synset": "oewn-00526784-s",
     "rev": 2
+  },
+  {
+    "lemma": "magic",
+    "pos": "noun",
+    "rank": 1592,
+    "cefr": "A2",
+    "definition": "the secret power to make impossible things happen",
+    "context": "He remembered the magic.",
+    "example": "In the story, the old woman uses magic to turn a frog into a prince.",
+    "distractors": [
+      "ethic",
+      "kid",
+      "architect"
+    ],
+    "synset": "oewn-05976844-n",
+    "rev": 3
   },
   {
     "lemma": "prince",
@@ -304,6 +464,38 @@
     "rev": 2
   },
   {
+    "lemma": "selected",
+    "pos": "adj",
+    "rank": 1822,
+    "cefr": "B1",
+    "definition": "chosen from a larger group",
+    "context": "It seemed selected to me.",
+    "example": "Only a few selected students were invited to meet the famous scientist.",
+    "distractors": [
+      "ultimate",
+      "confident",
+      "fantastic"
+    ],
+    "synset": "oewn-02130856-a",
+    "rev": 3
+  },
+  {
+    "lemma": "shoulder",
+    "pos": "noun",
+    "rank": 1830,
+    "cefr": "A2",
+    "definition": "the part of the body between the neck and the top of the arm",
+    "context": "I asked about the shoulder.",
+    "example": "He carried the heavy bag on his left shoulder all the way home.",
+    "distractors": [
+      "rugby",
+      "investment",
+      "reporter"
+    ],
+    "synset": "oewn-05556473-n",
+    "rev": 3
+  },
+  {
     "lemma": "reader",
     "pos": "noun",
     "rank": 1831,
@@ -336,6 +528,38 @@
     "rev": 2
   },
   {
+    "lemma": "crown",
+    "pos": "noun",
+    "rank": 1914,
+    "cefr": "B1",
+    "definition": "a gold circle that a king or queen wears on the head",
+    "context": "They talked about the crown.",
+    "example": "The queen wore a heavy gold crown covered with jewels during the ceremony.",
+    "distractors": [
+      "stretch",
+      "economics",
+      "poll"
+    ],
+    "synset": "oewn-03143320-n",
+    "rev": 3
+  },
+  {
+    "lemma": "mayor",
+    "pos": "noun",
+    "rank": 1930,
+    "cefr": "B1",
+    "definition": "the elected or official leader of a town or city",
+    "context": "He remembered the mayor.",
+    "example": "The mayor promised to build two new schools and repair the city's roads.",
+    "distractors": [
+      "magic",
+      "segment",
+      "suffering"
+    ],
+    "synset": "oewn-10323481-n",
+    "rev": 3
+  },
+  {
     "lemma": "cream",
     "pos": "noun",
     "rank": 1936,
@@ -350,6 +574,54 @@
     ],
     "synset": "oewn-07863174-n",
     "rev": 2
+  },
+  {
+    "lemma": "stretch",
+    "pos": "noun",
+    "rank": 1944,
+    "cefr": "B1",
+    "definition": "an act of making your arms or legs as long as possible",
+    "context": "He remembered the stretch.",
+    "example": "After sitting at her desk for hours, she stood up and had a good stretch.",
+    "distractors": [
+      "mayor",
+      "economics",
+      "kid"
+    ],
+    "synset": "oewn-00629932-n",
+    "rev": 3
+  },
+  {
+    "lemma": "poll",
+    "pos": "noun",
+    "rank": 1959,
+    "cefr": "B2",
+    "definition": "a set of questions asked to many people to learn public opinion",
+    "context": "I asked about the poll.",
+    "example": "In a recent poll, most people said they would like more parks in the city.",
+    "distractors": [
+      "tire",
+      "crown",
+      "port"
+    ],
+    "synset": "oewn-05809006-n",
+    "rev": 3
+  },
+  {
+    "lemma": "household",
+    "pos": "noun",
+    "rank": 1980,
+    "cefr": "B1",
+    "definition": "the group of people who live together in one home",
+    "context": "I asked about the household.",
+    "example": "Everyone in the household helps with the cooking, even the youngest child.",
+    "distractors": [
+      "resistance",
+      "landscape",
+      "inquiry"
+    ],
+    "synset": "oewn-08094856-n",
+    "rev": 3
   },
   {
     "lemma": "slowly",
