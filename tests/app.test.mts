@@ -9,6 +9,7 @@ import { nextBand } from "../lib/plan";
 import { curveSentence } from "../lib/present";
 import { addMissed, answer, newPractice, pickWord } from "../lib/practice";
 import { root } from "../lib/rules";
+import { clearUnfinished, loadUnfinished, saveUnfinished } from "../lib/store";
 
 const word = (lemma: string, rank: number, rev = 1): BankWord => ({ lemma, pos: "noun", rank, rev, definition: `the ${lemma}`, context: "", example: "", distractors: [] });
 /** 8 made-up words per band, chained as each other's distractors. */
@@ -92,4 +93,19 @@ test("levels and the curve sentence", () => {
 test("the client never bundles the word-list rules", () => {
   assert.ok(root("huskiness"));
   for (const f of ["lib/bank.ts", "lib/practice.ts", "components/TestRunner.tsx"]) assert.doesNotMatch(readFileSync(new URL(`../${f}`, import.meta.url), "utf8"), /from ".*rules"/);
+});
+
+test("an unfinished test is kept for a while, for the same test only", () => {
+  const kept = new Map<string, string>();
+  const stub = { getItem: (k: string) => kept.get(k) ?? null, setItem: (k: string, v: string) => void kept.set(k, v) };
+  Object.defineProperty(globalThis, "localStorage", { value: stub, configurable: true });
+  const answers = quick().slice(0, 5);
+  saveUnfinished({ key: "quick", rev: 3, seed: 9, answers });
+  assert.deepEqual(loadUnfinished("quick")?.answers, answers);
+  assert.equal(loadUnfinished("standard"), null);
+  assert.equal(loadUnfinished("quick", Date.now() + 4 * 3600_000), null);
+  clearUnfinished();
+  assert.equal(loadUnfinished("quick"), null);
+  saveUnfinished({ key: "quick", rev: 3, seed: 9, answers: [{ band: 99, outcome: RIGHT }] });
+  assert.equal(loadUnfinished("quick"), null);
 });

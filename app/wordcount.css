@@ -447,3 +447,18 @@ button { font: inherit; color: inherit; }
 [tabindex="-1"]:focus { outline: none; box-shadow: none; }
 .answers button { font-size: inherit; }
 .scale-note { font-size: var(--wc-size-small); color: var(--wc-ink-2); margin: var(--wc-space-3) 0 0; }
+
+/* ---------- Phone and installed app ---------- */
+button, a, label, summary { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+/* Notches and the home bar. */
+.page { padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left); }
+.question:not(.question--practice), .switch { padding-bottom: calc(var(--wc-space-5) + env(safe-area-inset-bottom)); }
+.foot { padding-bottom: calc(var(--wc-space-6) + env(safe-area-inset-bottom)); }
+/* Pulling down to refresh would interrupt a test. */
+html:has(.test-bar) { overscroll-behavior-y: none; }
+.foot-link { border: 0; background: none; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 0.2em; }
+.foot-link:hover { color: var(--wc-ink); }
+.start .practice-link + .practice-link { margin-top: calc(-1 * var(--wc-space-2)); }
+@media (min-width: 960px) {
+  .question:not(.question--practice) { padding-bottom: var(--wc-space-8); }
+}

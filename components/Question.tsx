@@ -21,8 +21,11 @@ export function Question({ q, picked, onPick, practice = false }: { q: Q; picked
   const { word, exercise, options, right } = q;
   const answered = picked !== null;
 
-  // Move screen readers to the new prompt.
-  useEffect(() => heading.current?.focus({ preventScroll: true }), [word.lemma]);
+  // Move screen readers to the new prompt, and start it at the top on short screens.
+  useEffect(() => {
+    heading.current?.focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  }, [word.lemma]);
 
   useEffect(() => {
     if (answered) return;
