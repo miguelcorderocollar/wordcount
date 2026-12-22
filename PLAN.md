@@ -1,6 +1,8 @@
 # Wordcount: how many English words do you know?
 
-> Agreed with Miguel 2026-12-22. Remaining open items are marked **[decide]**.
+> The original plan, agreed with Miguel 2026-12-22 and kept as written. The
+> **[decide]** items are settled in [docs/method.md](docs/method.md), which wins
+> where the two differ.
 
 How many English words do you know? A short test that estimates your
 vocabulary size, gives you a number you can compare with other people, and an
