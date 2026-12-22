@@ -4,3 +4,7 @@ node_modules/
 .env*
 !.env.example
 *.tsbuildinfo
+data/raw/
+data/build/
+pipeline/.venv/
+__pycache__/

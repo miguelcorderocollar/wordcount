@@ -1,0 +1,244 @@
+{
+  "generated_by": "pipeline/wordlist/build_wordlist.py",
+  "sources": {
+    "frequency": "wordfreq 3.1.1 (en, large)",
+    "lemmas": "Open English WordNet 2026",
+    "cross_check": "English Wiktionary via kaikki.org"
+  },
+  "band_size": 1000,
+  "bands": 43,
+  "counted": 43000,
+  "testable": 41743,
+  "candidates_dropped": {
+    "no-frequency": 12667,
+    "only-obsolete-archaic-senses": 181,
+    "inflection-merged-into-base": 2660
+  },
+  "count_only_reasons": {
+    "function-word": 70,
+    "too-short": 49,
+    "homograph-of": 425,
+    "slang-rare-or-dated": 442,
+    "offensive": 300,
+    "regional": 64
+  },
+  "per_band": {
+    "1": {
+      "counted": 1000,
+      "testable": 889
+    },
+    "2": {
+      "counted": 1000,
+      "testable": 972
+    },
+    "3": {
+      "counted": 1000,
+      "testable": 967
+    },
+    "4": {
+      "counted": 1000,
+      "testable": 960
+    },
+    "5": {
+      "counted": 1000,
+      "testable": 969
+    },
+    "6": {
+      "counted": 1000,
+      "testable": 978
+    },
+    "7": {
+      "counted": 1000,
+      "testable": 976
+    },
+    "8": {
+      "counted": 1000,
+      "testable": 987
+    },
+    "9": {
+      "counted": 1000,
+      "testable": 979
+    },
+    "10": {
+      "counted": 1000,
+      "testable": 981
+    },
+    "11": {
+      "counted": 1000,
+      "testable": 978
+    },
+    "12": {
+      "counted": 1000,
+      "testable": 979
+    },
+    "13": {
+      "counted": 1000,
+      "testable": 978
+    },
+    "14": {
+      "counted": 1000,
+      "testable": 978
+    },
+    "15": {
+      "counted": 1000,
+      "testable": 979
+    },
+    "16": {
+      "counted": 1000,
+      "testable": 978
+    },
+    "17": {
+      "counted": 1000,
+      "testable": 975
+    },
+    "18": {
+      "counted": 1000,
+      "testable": 975
+    },
+    "19": {
+      "counted": 1000,
+      "testable": 965
+    },
+    "20": {
+      "counted": 1000,
+      "testable": 969
+    },
+    "21": {
+      "counted": 1000,
+      "testable": 973
+    },
+    "22": {
+      "counted": 1000,
+      "testable": 970
+    },
+    "23": {
+      "counted": 1000,
+      "testable": 976
+    },
+    "24": {
+      "counted": 1000,
+      "testable": 971
+    },
+    "25": {
+      "counted": 1000,
+      "testable": 967
+    },
+    "26": {
+      "counted": 1000,
+      "testable": 971
+    },
+    "27": {
+      "counted": 1000,
+      "testable": 970
+    },
+    "28": {
+      "counted": 1000,
+      "testable": 963
+    },
+    "29": {
+      "counted": 1000,
+      "testable": 968
+    },
+    "30": {
+      "counted": 1000,
+      "testable": 963
+    },
+    "31": {
+      "counted": 1000,
+      "testable": 969
+    },
+    "32": {
+      "counted": 1000,
+      "testable": 977
+    },
+    "33": {
+      "counted": 1000,
+      "testable": 976
+    },
+    "34": {
+      "counted": 1000,
+      "testable": 969
+    },
+    "35": {
+      "counted": 1000,
+      "testable": 972
+    },
+    "36": {
+      "counted": 1000,
+      "testable": 969
+    },
+    "37": {
+      "counted": 1000,
+      "testable": 971
+    },
+    "38": {
+      "counted": 1000,
+      "testable": 976
+    },
+    "39": {
+      "counted": 1000,
+      "testable": 969
+    },
+    "40": {
+      "counted": 1000,
+      "testable": 968
+    },
+    "41": {
+      "counted": 1000,
+      "testable": 972
+    },
+    "42": {
+      "counted": 1000,
+      "testable": 972
+    },
+    "43": {
+      "counted": 1000,
+      "testable": 979
+    }
+  },
+  "zipf_at_band_start": {
+    "1": 7.551,
+    "2": 5.009,
+    "3": 4.63,
+    "4": 4.386,
+    "5": 4.183,
+    "6": 4.022,
+    "7": 3.872,
+    "8": 3.744,
+    "9": 3.63,
+    "10": 3.53,
+    "11": 3.439,
+    "12": 3.35,
+    "13": 3.269,
+    "14": 3.19,
+    "15": 3.111,
+    "16": 3.041,
+    "17": 2.97,
+    "18": 2.905,
+    "19": 2.839,
+    "20": 2.768,
+    "21": 2.7,
+    "22": 2.634,
+    "23": 2.571,
+    "24": 2.501,
+    "25": 2.439,
+    "26": 2.367,
+    "27": 2.301,
+    "28": 2.23,
+    "29": 2.166,
+    "30": 2.1,
+    "31": 2.029,
+    "32": 1.96,
+    "33": 1.89,
+    "34": 1.82,
+    "35": 1.75,
+    "36": 1.679,
+    "37": 1.6,
+    "38": 1.53,
+    "39": 1.45,
+    "40": 1.369,
+    "41": 1.281,
+    "42": 1.199,
+    "43": 1.111
+  }
+}
