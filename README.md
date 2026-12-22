@@ -1,3 +1,5 @@
+[![Wordcount: How many English words do you know? A free test in 3 minutes, no sign-up.](docs/images/banner.png)](https://wordcount-navy.vercel.app)
+
 # Wordcount
 
 **How many English words do you know?** Take a short test and get one number, a

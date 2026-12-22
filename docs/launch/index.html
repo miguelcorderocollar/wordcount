@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Wordcount launch images</title>
+<!-- Every launch still. Open with ?format=readme|social|square; sizes are in brand.json. -->
+<style>
+  @font-face { font-family: Display; src: url(../design/assets/fonts/Wordcount-Display-ExtraBold.ttf); }
+  @font-face { font-family: Text; font-weight: 500; src: url(../design/assets/fonts/Wordcount-Text-Medium.ttf); }
+  @font-face { font-family: Text; font-weight: 700; src: url(../design/assets/fonts/Wordcount-Text-Bold.ttf); }
+  :root { --mark: #ffe14d; --ink: #1c1c1f; --ground: var(--mark); --muted: #1c1c1f; }
+  * { box-sizing: border-box; margin: 0; }
+  body { position: relative; width: 100vw; height: 100vh; overflow: hidden; background: var(--ground); color: var(--ink); font-family: Text; font-weight: 500; }
+  body.white { --ground: #fff; --muted: #5d5d66; }
+  .copy { position: absolute; display: flex; flex-direction: column; align-items: flex-start; }
+  .word { height: 1.5em; }
+  h1 { font-family: Display; font-weight: 400; line-height: .94; letter-spacing: -.012em; }
+  h1 span { white-space: nowrap; display: block; }
+  .sub { color: var(--muted); }
+  .url { font-weight: 700; margin-top: auto; }
+  .shot { position: absolute; overflow: hidden; aspect-ratio: 390 / 844; border: 3px solid var(--ink); background: #fff; }
+  .white .shot { border: 2px solid #c9c9d0; }
+  .shot img { display: block; width: 100%; }
+
+  .readme .copy { left: 88px; top: 70px; bottom: 66px; width: 820px; font-size: 38px; }
+  .readme h1 { font-size: 130px; margin: 34px 0 26px; }
+  .readme .url { display: none; } /* the README's own link sits right below */
+  .readme .shot { width: 340px; border-radius: 40px; }
+  .readme .a { right: 440px; top: -86px; } .readme .b { right: 72px; top: 72px; }
+
+  .social .copy { left: 72px; top: 60px; bottom: 58px; width: 680px; font-size: 32px; }
+  .social h1 { font-size: 116px; margin: 34px 0 24px; }
+  .social .shot { width: 290px; border-radius: 36px; }
+  .social .shot { width: 276px; }
+  .social .a { right: 336px; top: -30px; } .social .b { right: 44px; top: 78px; }
+
+  .square .copy { left: 72px; right: 72px; top: 68px; font-size: 38px; }
+  .square h1 { font-size: 176px; margin: 40px 0 26px; }
+  .square .url { position: absolute; right: 0; top: 4px; margin: 0; font-size: 32px; }
+  .square .shot { width: 420px; border-radius: 48px; }
+  .square .a { left: 96px; top: 800px; } .square .b { right: 96px; top: 760px; }
+</style>
+<body>
+<div class="copy" data-safe="copy" data-fit="copy">
+  <img class="word" id="word" alt="Wordcount">
+  <h1 data-fit="headline"><span>How many</span><span>English words</span><span>do you know?</span></h1>
+  <p class="sub">A free test in 3 minutes. No sign-up.</p>
+  <p class="url">wordcount-navy.vercel.app</p>
+</div>
+<div class="shot a"><img src="../../public/screenshots/question.png" alt=""></div>
+<div class="shot b"><img src="../../public/screenshots/result.png" alt=""></div>
+<script>
+  const q = new URLSearchParams(location.search);
+  document.body.className = `${q.get('layout') ?? q.get('format') ?? 'readme'} ${q.get('theme') ?? ''}`;
+  word.src = '../design/assets/wordmark.svg';
+  window.__ready = (async () => {
+    // On yellow the wordmark's own highlighter disappears into the ground, which is what we want.
+    await Promise.all(['148px Display', '500 38px Text', '700 38px Text'].map((f) => document.fonts.load(f)));
+    await Promise.all([...document.images].map((i) => i.decode()));
+  })();
+</script>
+</body>
+</html>
