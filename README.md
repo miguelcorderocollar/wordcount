@@ -64,6 +64,12 @@ pnpm simulate   # accuracy of each test length on simulated people
 | `pipeline/` | Scripts and prompts that build both |
 | `docs/` | Method, research, design and how to add words |
 
+## Offline
+
+Wordcount installs as an app and works without a connection after the first visit.
+`public/sw.js` keeps the pages, their files and the word bank; `/offline` draws a
+result from its link. It only runs in production builds: `pnpm build && pnpm start`.
+
 ## Licences and credits
 
 - **Code:** [MIT](LICENSE).

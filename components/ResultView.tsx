@@ -68,8 +68,8 @@ export function ResultView({ code, origin, answers, estimate }: { code: string; 
             <h2 className="h2">{own ? "You and others" : "Next to others"}</h2>
             <Compare rows={everyone} max={LIST_SIZE} />
             <p className="scale-note">
-              Grey bands show the range the studies found for each group. The studies asked people to tick the words they know, which is easier than picking a
-              meaning, so you may land a little lower here. <Link href="/how-it-works#groups">Where these numbers come from</Link>
+              Grey bands show each group&apos;s usual range. Those studies used an easier kind of test, so you may land a little lower.{" "}
+              <Link href="/how-it-works#groups">Where these numbers come from</Link>
             </p>
           </section>
 

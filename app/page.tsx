@@ -9,7 +9,7 @@ export default function Home() {
         <div className="home">
           <div>
             <h1 className="display">{TAGLINE}</h1>
-            <p className="lede">Pick the meaning of each word, or say you don&apos;t know it. You get one number, a likely range and your level. No sign-up.</p>
+            <p className="lede">A few minutes, one number and your level. No sign-up.</p>
           </div>
           <HomePicker />
         </div>

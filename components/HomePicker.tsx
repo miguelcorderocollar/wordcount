@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { LastResult } from "./LastResult";
 import { MODES, modeBySlug, type ModeSlug } from "@/lib/plan";
 
 export function HomePicker() {
@@ -36,6 +37,7 @@ export function HomePicker() {
         <b>Practice</b>
         <span>Endless questions at your level</span>
       </Link>
+      <LastResult />
     </form>
   );
 }

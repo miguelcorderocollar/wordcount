@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { InstallButton } from "./Pwa";
 
 /** Header and footer for every page except the test and practice. */
 export function Shell({ children }: { children: ReactNode }) {
@@ -22,6 +23,7 @@ export function Shell({ children }: { children: ReactNode }) {
       <footer className="foot">
         <span>Your answers stay in your browser.</span>
         <Link href="/how-it-works">Method and sources</Link>
+        <InstallButton />
       </footer>
     </div>
   );

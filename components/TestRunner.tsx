@@ -8,7 +8,7 @@ import { DONT_KNOW, Model, RIGHT, WRONG, type Answer } from "@/lib/model";
 import { BLOCK, exerciseAt, isDone, modeBySlug, nextBand, STOP, type ModeSlug } from "@/lib/plan";
 import { addMissed, newPractice, ratingFromCurve } from "@/lib/practice";
 import { randomSeed } from "@/lib/rng";
-import { loadPractice, saveMine, savePractice } from "@/lib/store";
+import { clearUnfinished, loadPractice, loadUnfinished, saveMine, savePractice, saveUnfinished } from "@/lib/store";
 import { Close } from "./icons";
 import { BatchSwitch, Question, type Pick } from "./Question";
 
@@ -34,12 +34,18 @@ export function TestRunner({ mode, challenge }: { mode: ModeSlug; challenge?: st
       (bank) => {
         if (!live) return;
         const from = challenge ? decodeResult(challenge) : null;
-        const deck = from ? bank.deck(from.seed, from.rev) : bank.deck(randomSeed());
+        const saved = loadUnfinished(challenge ?? mode);
+        // Pick up where they left off, unless the bank has changed since.
+        const old = saved && saved.rev === (from?.rev ?? bank.rev) && (!from || (saved.seed === from.seed && saved.answers.length < from.answers.length)) ? saved : null;
+        const deck = from ? bank.deck(from.seed, from.rev) : bank.deck(old?.seed ?? randomSeed());
         const fixed = from ? from.answers.map((a) => a.band) : null;
         if (challenge && (!from || from.rev > bank.rev || fixed!.some((_, i) => !deck.question(fixed!, i)))) return setFailed("challenge");
-        const bands = [fixed ? fixed[0] : nextBand([], deck.seed, deck.available)];
+        const done = old?.answers ?? [];
+        const bands = [...done.map((a) => a.band), fixed ? fixed[done.length] : nextBand(done, deck.seed, deck.available)];
         setSession({ bank, deck, mode: from?.mode ?? mode, fixed });
-        setView({ q: deck.question(bands, 0)!, bands, picked: null, intro: true });
+        setAnswers(done);
+        setProgress(done.length / 120);
+        setView({ q: deck.question(bands, done.length)!, bands, picked: null, intro: true });
       },
       () => live && setFailed("load"),
     );
@@ -76,11 +82,13 @@ export function TestRunner({ mode, challenge }: { mode: ModeSlug; challenge?: st
         if (done) {
           const code = encodeResult({ mode: session.mode, rev: deck.rev, seed: deck.seed, answers: next });
           upcoming.current = () => {
+            clearUnfinished();
             saveMine({ code, vs: challenge });
             savePractice(addMissed(loadPractice() ?? newPractice(ratingFromCurve(model.estimate().curve)), deck.missed(next).map((w) => w.lemma)));
             router.replace(`/r/${code}`);
           };
         } else {
+          saveUnfinished({ key: challenge ?? mode, rev: deck.rev, seed: deck.seed, answers: next });
           const bands = [...view.bands, fixed ? fixed[next.length] : nextBand(next, deck.seed, deck.available, model)];
           const q = deck.question(bands, next.length)!;
           upcoming.current = () => setView({ q, bands, picked: null, intro: next.length % BLOCK === 0 });
@@ -88,7 +96,7 @@ export function TestRunner({ mode, challenge }: { mode: ModeSlug; challenge?: st
       }, 30);
       timer.current = window.setTimeout(advance, outcome === RIGHT ? 600 : 2400);
     },
-    [session, view, answers, advance, router, challenge],
+    [session, view, answers, advance, router, challenge, mode],
   );
 
   const marking = view?.picked != null;
@@ -142,7 +150,7 @@ export function TestRunner({ mode, challenge }: { mode: ModeSlug; challenge?: st
         <p>Your answers won&apos;t be saved.</p>
         <div className="actions">
           <button type="button" className="btn" onClick={() => quit.current?.close()}>Keep going</button>
-          <button type="button" className="btn btn--quiet" onClick={() => router.push("/")}>Quit</button>
+          <button type="button" className="btn btn--quiet" onClick={() => { clearUnfinished(); router.push("/"); }}>Quit</button>
         </div>
       </dialog>
     </div>
