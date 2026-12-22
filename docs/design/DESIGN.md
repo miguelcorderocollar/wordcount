@@ -205,8 +205,11 @@ share buttons, chart, comparison, what to do next.
 
 ### Band chart
 
-One bar per 1,000 words, always all 40, so charts from different people compare.
+One bar per 1,000 words, always every band in the bank, so charts from different
+people compare. The bank has 43 bands today; the mockups draw 40.
 
+- Label every 10,000 at its true position (`left: 10 / bands * 100%`), "Common" at the
+  start and "Rare, 43k" at the end. Drop the last 10,000 label if it would touch the end one.
 - Height is the share known, on a fixed 0 to 100% scale. 160px high, 2px gaps.
 - Solid ink: tested. Hatched: estimated, because the test skipped that band.
 - The first band under 50% has a yellow track. If there is none, mark nothing and
@@ -219,7 +222,7 @@ One bar per 1,000 words, always all 40, so charts from different people compare.
 
 ### Comparison
 
-Rows on one 0 to 40,000 scale, sorted by value, with you in place. Groups are a dot
+Rows on one scale, from 0 to the top band, sorted by value, with you in place. Groups are a dot
 with a grey band for their usual spread. You are a yellow square with an ink outline.
 
 **Every group and number in the mockup is made up.** Replace them with sourced
@@ -289,6 +292,7 @@ The inline styles can be copied into `next/og`. Tested with scores of 3 to 5 dig
 ## Left for the build
 
 - Reference groups, the CEFR mapping and the "Sources" list: sample content only.
-- "What counts as a word" on How it works assumes forms count once. Match it to the
-  counting unit you choose.
+- "What counts as a word" on How it works says a word and its forms count once, which
+  fits the lemma list. Reword it if the counting unit changes.
+- "All 40 groups" on How it works should use the bank's band count.
 - Sample words in the mockups aren't from the bank.
