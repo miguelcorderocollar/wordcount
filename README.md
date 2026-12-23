@@ -1,9 +1,11 @@
+[![Wordcount: How many English words do you know? A free test in 3 minutes, no sign-up.](docs/images/banner.png)](https://wordcount.miguelcorderocollar.com)
+
 # Wordcount
 
 **How many English words do you know?** Take a short test and get one number, a
 likely range and your level. For learners and native speakers.
 
-### [Take the test →](https://wordcount-navy.vercel.app)
+### [Take the test →](https://wordcount.miguelcorderocollar.com)
 
 ![Three phone screens: choosing a test, a question about the word "cleanly", and a result of 9,200 words](docs/images/screens.png)
 

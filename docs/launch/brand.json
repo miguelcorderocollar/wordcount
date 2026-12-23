@@ -1,0 +1,8 @@
+{
+  "formats": {
+    "readme": { "size": [1600, 670], "scale": 2, "file": "../../images/banner.png", "maxKB": 500 },
+    "social": { "size": [1280, 640], "scale": 1, "file": "social-preview.png", "maxKB": 1000 },
+    "square": { "size": [1080, 1080], "scale": 1, "file": "square.png", "maxKB": 1000 },
+    "readme-white": { "size": [1600, 670], "scale": 1, "file": "banner-white.png", "query": "layout=readme&theme=white" }
+  }
+}
